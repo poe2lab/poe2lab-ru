@@ -14,10 +14,22 @@
     <meta property="og:url" content="https://poe2lab.net/" />
     <meta property="og:title" content="poe2lab — билд-планировщик и база предметов" />
     <meta property="og:description" content="Примерочная со всеми статами персонажа, дерево пассивок, урон умений с учётом вещей. Бесплатный фан-проект." />
-    <script type="module" crossorigin src="/assets/index-DrHApdtj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DMegNHzF.css">
+    <script type="module" crossorigin src="/assets/index-CKu2FvQC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DKx6Qv-S.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+         Если скрипт за 10 с не запустился, переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 10000);
+    </script>
   </body>
 </html>
