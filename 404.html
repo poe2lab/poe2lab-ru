@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>poe2lab — база и билд-планировщик (фан-проект)</title>
     <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
     <meta name="description" content="Билд-планировщик и база предметов: примерочная со всеми статами персонажа, дерево пассивок, урон умений с учётом вещей. Build planner and item database: gear, passive tree, skill damage." />
@@ -14,8 +17,8 @@
     <meta property="og:url" content="https://poe2lab.net/" />
     <meta property="og:title" content="poe2lab — билд-планировщик и база предметов" />
     <meta property="og:description" content="Примерочная со всеми статами персонажа, дерево пассивок, урон умений с учётом вещей. Бесплатный фан-проект." />
-    <script type="module" crossorigin src="/assets/index-BRdBncyS.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DKx6Qv-S.css">
+    <script type="module" crossorigin src="/assets/index-mneDEnu-.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BhULTbjN.css">
   </head>
   <body>
     <div id="root"></div>
