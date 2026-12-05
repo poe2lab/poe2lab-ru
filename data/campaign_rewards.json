@@ -1,0 +1,1138 @@
+{
+  "gameVersion": "0.5",
+  "stages": [
+    {
+      "id": "act1",
+      "name": {
+        "ru": "Акт 1",
+        "en": "Act 1"
+      },
+      "resistPenalty": 0
+    },
+    {
+      "id": "act2",
+      "name": {
+        "ru": "Акт 2",
+        "en": "Act 2"
+      },
+      "resistPenalty": -10
+    },
+    {
+      "id": "act3",
+      "name": {
+        "ru": "Акт 3",
+        "en": "Act 3"
+      },
+      "resistPenalty": -20
+    },
+    {
+      "id": "act4",
+      "name": {
+        "ru": "Акт 4",
+        "en": "Act 4"
+      },
+      "resistPenalty": -30
+    },
+    {
+      "id": "interludes",
+      "name": {
+        "ru": "Интерлюдии (обл. 54–59)",
+        "en": "Interludes (area 54–59)"
+      },
+      "resistPenalty": -40
+    },
+    {
+      "id": "interludes2",
+      "name": {
+        "ru": "Интерлюдии (обл. 60–64)",
+        "en": "Interludes (area 60–64)"
+      },
+      "resistPenalty": -50
+    },
+    {
+      "id": "endgame",
+      "name": {
+        "ru": "Эндгейм (атлас)",
+        "en": "Endgame (Atlas)"
+      },
+      "resistPenalty": -60
+    }
+  ],
+  "rewards": [
+    {
+      "id": "a1_beira",
+      "stage": "act1",
+      "source": {
+        "ru": "Бейра (убийство)",
+        "en": "Beira of the Rotten Pack"
+      },
+      "options": [
+        {
+          "id": "main",
+          "name": {
+            "ru": "+10% к сопротивлению холоду",
+            "en": "+10% Cold Resistance"
+          },
+          "mods": [
+            {
+              "stat": "base_cold_damage_resistance_%",
+              "values": [
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "main",
+      "verified": true
+    },
+    {
+      "id": "a1_crowbell",
+      "stage": "act1",
+      "source": {
+        "ru": "Колокольщик",
+        "en": "The Crowbell"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "a1_una_lute",
+      "stage": "act1",
+      "source": {
+        "ru": "Хижина Уны, лютня",
+        "en": "Una's Lute"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "a1_candlemass",
+      "stage": "act1",
+      "source": {
+        "ru": "Сретение",
+        "en": "Candlemass"
+      },
+      "options": [
+        {
+          "id": "main",
+          "name": {
+            "ru": "+20 к максимуму здоровья",
+            "en": "+20 maximum Life"
+          },
+          "mods": [
+            {
+              "stat": "base_maximum_life",
+              "values": [
+                20
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "main",
+      "verified": true
+    },
+    {
+      "id": "a1_king_in_the_mists",
+      "stage": "act1",
+      "source": {
+        "ru": "Хозяин в туманах",
+        "en": "King in the Mists"
+      },
+      "options": [
+        {
+          "id": "main",
+          "name": {
+            "ru": "+30 к духу",
+            "en": "+30 Spirit"
+          },
+          "mods": [
+            {
+              "stat": "base_spirit",
+              "values": [
+                30
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "main",
+      "verified": true
+    },
+    {
+      "id": "a2_garukhan",
+      "stage": "act2",
+      "source": {
+        "ru": "Сёстры Гарухан",
+        "en": "Sisters of Garukhan"
+      },
+      "options": [
+        {
+          "id": "main",
+          "name": {
+            "ru": "+10% к сопротивлению молнии",
+            "en": "+10% Lightning Resistance"
+          },
+          "mods": [
+            {
+              "stat": "base_lightning_damage_resistance_%",
+              "values": [
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "main",
+      "verified": true
+    },
+    {
+      "id": "a2_farewell_letter",
+      "stage": "act2",
+      "source": {
+        "ru": "Прощальное письмо",
+        "en": "Farewell letter"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "a2_titans_medallion",
+      "stage": "act2",
+      "source": {
+        "ru": "Долина титанов (медальон)",
+        "en": "Valley of the Titans (medallion)"
+      },
+      "options": [
+        {
+          "id": "charges",
+          "name": {
+            "ru": "30% увеличение количества получаемых зарядов оберегов, +1 ячейка для оберегов",
+            "en": "+1 Charm Slot, 30% increased Charm Charges gained"
+          },
+          "mods": [
+            {
+              "stat": "num_charm_slots",
+              "values": [
+                1
+              ]
+            },
+            {
+              "stat": "charm_charges_gained_+%",
+              "values": [
+                30
+              ]
+            }
+          ]
+        },
+        {
+          "id": "duration",
+          "name": {
+            "ru": "30% увеличение длительности эффекта оберега, +1 ячейка для оберегов",
+            "en": "+1 Charm Slot, 30% increased Charm Effect Duration"
+          },
+          "mods": [
+            {
+              "stat": "num_charm_slots",
+              "values": [
+                1
+              ]
+            },
+            {
+              "stat": "charm_duration_+%",
+              "values": [
+                30
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "charges",
+      "verified": true,
+      "note": "Оба варианта сверены по скриншоту Дмитрия (2026-12)"
+    },
+    {
+      "id": "a2_kabala",
+      "stage": "act2",
+      "source": {
+        "ru": "Царица Кабала",
+        "en": "Kabala, Constrictor Queen"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "a3_blackjaw",
+      "stage": "act3",
+      "source": {
+        "ru": "Чёрнозев",
+        "en": "Blackjaw"
+      },
+      "options": [
+        {
+          "id": "main",
+          "name": {
+            "ru": "+10% к сопротивлению огню",
+            "en": "+10% Fire Resistance"
+          },
+          "mods": [
+            {
+              "stat": "base_fire_damage_resistance_%",
+              "values": [
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "main",
+      "verified": true
+    },
+    {
+      "id": "a3_venom_vial",
+      "stage": "act3",
+      "source": {
+        "ru": "Вытяжка из яда",
+        "en": "Venom vial"
+      },
+      "options": [
+        {
+          "id": "stun",
+          "name": {
+            "ru": "+25% к порогу оглушения",
+            "en": "25% increased Stun Threshold"
+          },
+          "mods": [
+            {
+              "stat": "stun_threshold_+%",
+              "values": [
+                25
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ailment",
+          "name": {
+            "ru": "+30% к порогу стихийных состояний",
+            "en": "30% increased Elemental Ailment Threshold"
+          },
+          "mods": [
+            {
+              "stat": "ailment_threshold_+%",
+              "values": [
+                30
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mana_regen",
+          "name": {
+            "ru": "+25% к скорости регенерации маны",
+            "en": "25% increased Mana Regeneration Rate"
+          },
+          "mods": [
+            {
+              "stat": "mana_regeneration_rate_+%",
+              "values": [
+                25
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "stun",
+      "verified": true
+    },
+    {
+      "id": "a3_silverfist",
+      "stage": "act3",
+      "source": {
+        "ru": "Седой Кулак",
+        "en": "Silverfist"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "a3_ignagduk",
+      "stage": "act3",
+      "source": {
+        "ru": "Игнагдук",
+        "en": "Ignagduk, the Bog Witch"
+      },
+      "options": [
+        {
+          "id": "main",
+          "name": {
+            "ru": "+30 к духу",
+            "en": "+30 Spirit"
+          },
+          "mods": [
+            {
+              "stat": "base_spirit",
+              "values": [
+                30
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "main",
+      "verified": true
+    },
+    {
+      "id": "a3_heart",
+      "stage": "act3",
+      "source": {
+        "ru": "Сердце (проколоть)",
+        "en": "The heart"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "a4_goddess_of_justice",
+      "stage": "act4",
+      "source": {
+        "ru": "Богиня правосудия",
+        "en": "Goddess of Justice"
+      },
+      "options": [
+        {
+          "id": "life",
+          "name": {
+            "ru": "+30% восстановления здоровья от флаконов",
+            "en": "30% increased Life Recovery from Flasks"
+          },
+          "mods": [
+            {
+              "stat": "flask_life_to_recover_+%",
+              "values": [
+                30
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mana",
+          "name": {
+            "ru": "+30% восстановления маны от флаконов",
+            "en": "30% increased Mana Recovery from Flasks"
+          },
+          "mods": [
+            {
+              "stat": "flask_mana_to_recover_+%",
+              "values": [
+                30
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "life",
+      "verified": true
+    },
+    {
+      "id": "a4_great_white_one",
+      "stage": "act4",
+      "source": {
+        "ru": "Великая белая туша",
+        "en": "The Great White One"
+      },
+      "options": [
+        {
+          "id": "defences",
+          "name": {
+            "ru": "+30% к броне, уклонению и ЭЩ",
+            "en": "30% increased Global Defences"
+          },
+          "mods": [
+            {
+              "stat": "global_armour_evasion_energy_shield_+%",
+              "values": [
+                30
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trio",
+          "name": {
+            "ru": "15% брони против стихий, отклонение 12% от уклонения, ЭЩ на 12% быстрее",
+            "en": "15% Armour vs Elemental, Deflection 12% of Evasion, 12% faster ES recharge start"
+          },
+          "mods": [
+            {
+              "stat": "armour_%_applies_to_fire_cold_lightning_damage",
+              "values": [
+                15
+              ]
+            },
+            {
+              "stat": "base_deflection_rating_%_of_evasion_rating",
+              "values": [
+                12
+              ]
+            },
+            {
+              "stat": "energy_shield_delay_-%",
+              "values": [
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "defences",
+      "verified": true
+    },
+    {
+      "id": "a4_white_yama",
+      "stage": "act4",
+      "source": {
+        "ru": "Белый Яма",
+        "en": "Yama the White"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "a4_navali_grave",
+      "stage": "act4",
+      "source": {
+        "ru": "Могила Навали",
+        "en": "Navali's grave"
+      },
+      "options": [
+        {
+          "id": "main",
+          "name": {
+            "ru": "+5% к максимуму маны",
+            "en": "5% increased maximum Mana"
+          },
+          "mods": [
+            {
+              "stat": "maximum_mana_+%",
+              "values": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "main",
+      "verified": true
+    },
+    {
+      "id": "a4_omniphobia",
+      "stage": "act4",
+      "source": {
+        "ru": "Омнифобия",
+        "en": "Omniphobia"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "i_ozvin",
+      "stage": "interludes",
+      "source": {
+        "ru": "Озвин",
+        "en": "Ozvin"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "i_kharian_pass",
+      "stage": "interludes",
+      "source": {
+        "ru": "Харийский перевал",
+        "en": "Khari Crossing"
+      },
+      "options": [
+        {
+          "id": "main",
+          "name": {
+            "ru": "+5% к максимуму здоровья",
+            "en": "5% increased maximum Life"
+          },
+          "mods": [
+            {
+              "stat": "maximum_life_+%",
+              "values": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "main",
+      "verified": true
+    },
+    {
+      "id": "i_akhi_anundr",
+      "stage": "interludes",
+      "source": {
+        "ru": "Акхи и Анундр",
+        "en": "Akhi and Anundr"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "i_kimah",
+      "stage": "interludes",
+      "source": {
+        "ru": "Кимах",
+        "en": "Kimah"
+      },
+      "options": [
+        {
+          "id": "res",
+          "name": {
+            "ru": "+5% ко всем стихийным сопротивлениям",
+            "en": "+5% to all Elemental Resistances"
+          },
+          "mods": [
+            {
+              "stat": "base_resist_all_elements_%",
+              "values": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attr",
+          "name": {
+            "ru": "+5 ко всем характеристикам",
+            "en": "+5 to all Attributes"
+          },
+          "mods": [
+            {
+              "stat": "additional_all_attributes",
+              "values": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cd",
+          "name": {
+            "ru": "+12% к скорости перезарядки умений",
+            "en": "12% increased Cooldown Recovery Rate"
+          },
+          "mods": [
+            {
+              "stat": "base_cooldown_speed_+%",
+              "values": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ms",
+          "name": {
+            "ru": "+3% к скорости передвижения",
+            "en": "3% increased Movement Speed"
+          },
+          "mods": [
+            {
+              "stat": "base_movement_velocity_+%",
+              "values": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "presence",
+          "name": {
+            "ru": "+20% к области присутствия",
+            "en": "20% increased Presence Area"
+          },
+          "mods": [
+            {
+              "stat": "presence_area_+%",
+              "values": [
+                20
+              ]
+            }
+          ]
+        },
+        {
+          "id": "def",
+          "name": {
+            "ru": "+15% к глобальной защите",
+            "en": "15% increased Global Defences"
+          },
+          "mods": [
+            {
+              "stat": "global_armour_evasion_energy_shield_+%",
+              "values": [
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exp",
+          "name": {
+            "ru": "+5% опыта (и все 6 штрафов)",
+            "en": "5% increased Experience (with all 6 penalties)"
+          },
+          "mods": [
+            {
+              "stat": "experience_gain_+%",
+              "values": [
+                5
+              ]
+            },
+            {
+              "stat": "base_resist_all_elements_%",
+              "values": [
+                -5
+              ]
+            },
+            {
+              "stat": "global_armour_evasion_energy_shield_+%",
+              "values": [
+                -15
+              ]
+            },
+            {
+              "stat": "all_attributes_+%",
+              "values": [
+                -5
+              ]
+            },
+            {
+              "stat": "base_movement_velocity_+%",
+              "values": [
+                -3
+              ]
+            },
+            {
+              "stat": "base_cooldown_speed_+%",
+              "values": [
+                -12
+              ]
+            },
+            {
+              "stat": "presence_area_+%",
+              "values": [
+                -20
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "res",
+      "verified": true,
+      "note": "Опыт +5% идёт сразу со всеми штрафами: −5% стихийные резисты, −15% глобальная защита, −5% характеристики, −3% скорость, −12% перезарядка, −20% присутствие"
+    },
+    {
+      "id": "i_lythara",
+      "stage": "interludes",
+      "source": {
+        "ru": "Литара",
+        "en": "Lythara"
+      },
+      "options": [
+        {
+          "id": "main",
+          "name": {
+            "ru": "+40 к духу",
+            "en": "+40 Spirit"
+          },
+          "mods": [
+            {
+              "stat": "base_spirit",
+              "values": [
+                40
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "main",
+      "verified": true
+    },
+    {
+      "id": "i_yeti",
+      "stage": "interludes",
+      "source": {
+        "ru": "Отвратительный Йети",
+        "en": "Abominable Yeti"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "i_tattoo_tawhoa",
+      "stage": "interludes",
+      "source": {
+        "ru": "Испытание Тахоа (татуировка)",
+        "en": "Tawhoa's Test (tattoo)"
+      },
+      "options": [
+        {
+          "id": "dex",
+          "name": {
+            "ru": "+5 к ловкости",
+            "en": "+5 to Dexterity"
+          },
+          "mods": [
+            {
+              "stat": "additional_dexterity",
+              "values": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lightning",
+          "name": {
+            "ru": "+5% к сопротивлению молнии",
+            "en": "+5% to Lightning Resistance"
+          },
+          "mods": [
+            {
+              "stat": "base_lightning_damage_resistance_%",
+              "values": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "lightning",
+      "verified": true
+    },
+    {
+      "id": "i_tattoo_tasalio",
+      "stage": "interludes",
+      "source": {
+        "ru": "Испытание Тасалио (татуировка)",
+        "en": "Tasalio's Test (tattoo)"
+      },
+      "options": [
+        {
+          "id": "int",
+          "name": {
+            "ru": "+5 к интеллекту",
+            "en": "+5 to Intelligence"
+          },
+          "mods": [
+            {
+              "stat": "additional_intelligence",
+              "values": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cold",
+          "name": {
+            "ru": "+5% к сопротивлению холоду",
+            "en": "+5% to Cold Resistance"
+          },
+          "mods": [
+            {
+              "stat": "base_cold_damage_resistance_%",
+              "values": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "cold",
+      "verified": true
+    },
+    {
+      "id": "i_tattoo_ngamahu",
+      "stage": "interludes",
+      "source": {
+        "ru": "Испытание Нгамаху (татуировка)",
+        "en": "Ngamahu's Test (tattoo)"
+      },
+      "options": [
+        {
+          "id": "str",
+          "name": {
+            "ru": "+5 к силе",
+            "en": "+5 to Strength"
+          },
+          "mods": [
+            {
+              "stat": "additional_strength",
+              "values": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fire",
+          "name": {
+            "ru": "+5% к сопротивлению огню",
+            "en": "+5% to Fire Resistance"
+          },
+          "mods": [
+            {
+              "stat": "base_fire_damage_resistance_%",
+              "values": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultOption": "fire",
+      "verified": true
+    },
+    {
+      "id": "i_hooded_one",
+      "stage": "interludes",
+      "source": {
+        "ru": "Странник в капюшоне (все три части интерлюдии)",
+        "en": "The Hooded One (all three interludes)"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивного дерева",
+            "en": "+2 passive skill points"
+          },
+          "mods": [],
+          "passivePoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    }
+  ],
+  "bonuses": [
+    {
+      "id": "arbiter_sacrifice",
+      "default": true,
+      "passivePoints": 1,
+      "mods": [],
+      "name": {
+        "ru": "+1 очко пассивного дерева",
+        "en": "+1 passive skill point"
+      },
+      "source": {
+        "ru": "Жертва персонажа 100 уровня (нужно убить Арбитра)",
+        "en": "Sacrifice of a level 100 character (requires killing the Arbiter)"
+      }
+    },
+    {
+      "id": "olroth_boon",
+      "weaponSetPoints": 1,
+      "mods": [],
+      "name": {
+        "ru": "+1 очко пассивных умений для наборов оружия",
+        "en": "+1 Weapon Set Passive Skill Point"
+      },
+      "source": {
+        "ru": "Дар Олрота (экспедиция)",
+        "en": "Olroth's Boon (Expedition)"
+      }
+    },
+    {
+      "id": "uhtred_boon",
+      "mods": [
+        {
+          "stat": "base_spirit",
+          "values": [
+            10
+          ]
+        }
+      ],
+      "name": {
+        "ru": "+10 к максимуму духа",
+        "en": "+10 to maximum Spirit"
+      },
+      "source": {
+        "ru": "Дар Утреда (экспедиция)",
+        "en": "Uhtred's Boon (Expedition)"
+      }
+    },
+    {
+      "id": "vorana_boon",
+      "mods": [
+        {
+          "stat": "base_resist_all_elements_%",
+          "values": [
+            5
+          ]
+        }
+      ],
+      "name": {
+        "ru": "+5% к сопротивлению всем стихиям",
+        "en": "+5% to all Elemental Resistances"
+      },
+      "source": {
+        "ru": "Дар Вораны (экспедиция)",
+        "en": "Vorana's Boon (Expedition)"
+      }
+    },
+    {
+      "id": "medved_boon",
+      "mods": [
+        {
+          "stat": "maximum_life_+%",
+          "values": [
+            5
+          ]
+        },
+        {
+          "stat": "maximum_mana_+%",
+          "values": [
+            5
+          ]
+        }
+      ],
+      "name": {
+        "ru": "5% увеличение максимума здоровья и маны",
+        "en": "5% increased maximum Life and Mana"
+      },
+      "source": {
+        "ru": "Дар Медведа (экспедиция)",
+        "en": "Medved's Boon (Expedition)"
+      }
+    }
+  ]
+}

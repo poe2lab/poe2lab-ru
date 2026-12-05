@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /feedback
+
+Sitemap: https://poe2lab.net/sitemap.xml

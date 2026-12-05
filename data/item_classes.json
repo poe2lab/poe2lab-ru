@@ -1,0 +1,275 @@
+[
+ {
+  "id": "one_hand_sword",
+  "name": "One Hand Sword",
+  "slots": [
+   "weapon",
+   "offhand"
+  ],
+  "category": "weapon"
+ },
+ {
+  "id": "one_hand_axe",
+  "name": "One Hand Axe",
+  "slots": [
+   "weapon",
+   "offhand"
+  ],
+  "category": "weapon"
+ },
+ {
+  "id": "one_hand_mace",
+  "name": "One Hand Mace",
+  "slots": [
+   "weapon",
+   "offhand"
+  ],
+  "category": "weapon"
+ },
+ {
+  "id": "dagger",
+  "name": "Dagger",
+  "slots": [
+   "weapon",
+   "offhand"
+  ],
+  "category": "weapon"
+ },
+ {
+  "id": "claw",
+  "name": "Claw",
+  "slots": [
+   "weapon",
+   "offhand"
+  ],
+  "category": "weapon"
+ },
+ {
+  "id": "flail",
+  "name": "Flail",
+  "slots": [
+   "weapon",
+   "offhand"
+  ],
+  "category": "weapon"
+ },
+ {
+  "id": "spear",
+  "name": "Spear",
+  "slots": [
+   "weapon",
+   "offhand"
+  ],
+  "category": "weapon"
+ },
+ {
+  "id": "wand",
+  "name": "Wand",
+  "slots": [
+   "weapon",
+   "offhand"
+  ],
+  "category": "weapon"
+ },
+ {
+  "id": "sceptre",
+  "name": "Sceptre",
+  "slots": [
+   "weapon",
+   "offhand"
+  ],
+  "category": "weapon"
+ },
+ {
+  "id": "two_hand_sword",
+  "name": "Two Hand Sword",
+  "slots": [
+   "weapon"
+  ],
+  "category": "weapon",
+  "twoHanded": true
+ },
+ {
+  "id": "two_hand_axe",
+  "name": "Two Hand Axe",
+  "slots": [
+   "weapon"
+  ],
+  "category": "weapon",
+  "twoHanded": true
+ },
+ {
+  "id": "two_hand_mace",
+  "name": "Two Hand Mace",
+  "slots": [
+   "weapon"
+  ],
+  "category": "weapon",
+  "twoHanded": true
+ },
+ {
+  "id": "warstaff",
+  "name": "Quarterstaff",
+  "slots": [
+   "weapon"
+  ],
+  "category": "weapon",
+  "twoHanded": true
+ },
+ {
+  "id": "staff",
+  "name": "Staff",
+  "slots": [
+   "weapon"
+  ],
+  "category": "weapon",
+  "twoHanded": true
+ },
+ {
+  "id": "bow",
+  "name": "Bow",
+  "slots": [
+   "weapon"
+  ],
+  "category": "weapon",
+  "twoHanded": true
+ },
+ {
+  "id": "crossbow",
+  "name": "Crossbow",
+  "slots": [
+   "weapon"
+  ],
+  "category": "weapon",
+  "twoHanded": true
+ },
+ {
+  "id": "talisman",
+  "name": "Talisman",
+  "slots": [
+   "weapon"
+  ],
+  "category": "weapon",
+  "twoHanded": true
+ },
+ {
+  "id": "shield",
+  "name": "Shield",
+  "slots": [
+   "offhand"
+  ],
+  "category": "armour"
+ },
+ {
+  "id": "buckler",
+  "name": "Buckler",
+  "slots": [
+   "offhand"
+  ],
+  "category": "armour"
+ },
+ {
+  "id": "focus",
+  "name": "Focus",
+  "slots": [
+   "offhand"
+  ],
+  "category": "armour"
+ },
+ {
+  "id": "quiver",
+  "name": "Quiver",
+  "slots": [
+   "offhand"
+  ],
+  "category": "armour"
+ },
+ {
+  "id": "helmet",
+  "name": "Helmet",
+  "slots": [
+   "helmet"
+  ],
+  "category": "armour"
+ },
+ {
+  "id": "body_armour",
+  "name": "Body Armour",
+  "slots": [
+   "body"
+  ],
+  "category": "armour"
+ },
+ {
+  "id": "gloves",
+  "name": "Gloves",
+  "slots": [
+   "gloves"
+  ],
+  "category": "armour"
+ },
+ {
+  "id": "boots",
+  "name": "Boots",
+  "slots": [
+   "boots"
+  ],
+  "category": "armour"
+ },
+ {
+  "id": "amulet",
+  "name": "Amulet",
+  "slots": [
+   "amulet"
+  ],
+  "category": "jewellery"
+ },
+ {
+  "id": "ring",
+  "name": "Ring",
+  "slots": [
+   "ring"
+  ],
+  "category": "jewellery"
+ },
+ {
+  "id": "belt",
+  "name": "Belt",
+  "slots": [
+   "belt"
+  ],
+  "category": "jewellery"
+ },
+ {
+  "id": "life_flask",
+  "name": "Life Flask",
+  "slots": [
+   "life_flask"
+  ],
+  "category": "flask"
+ },
+ {
+  "id": "mana_flask",
+  "name": "Mana Flask",
+  "slots": [
+   "mana_flask"
+  ],
+  "category": "flask"
+ },
+ {
+  "id": "charm",
+  "name": "Charm",
+  "slots": [
+   "charm"
+  ],
+  "category": "flask"
+ },
+ {
+  "id": "jewel",
+  "name": "Jewel",
+  "slots": [
+   "jewel"
+  ],
+  "category": "jewel"
+ }
+]

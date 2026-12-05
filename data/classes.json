@@ -1,0 +1,227 @@
+[
+ {
+  "id": "witch",
+  "name": "Witch",
+  "primary": [
+   "intelligence"
+  ],
+  "base": {
+   "strength": 7,
+   "dexterity": 7,
+   "intelligence": 15,
+   "life": 16,
+   "mana": 30,
+   "unarmed_min_physical": 2,
+   "unarmed_max_physical": 5,
+   "unarmed_attack_time_ms": 606
+  },
+  "ascendancies": [
+   "Infernalist",
+   "Blood Mage",
+   "Lich",
+   "Abyssal Lich"
+  ],
+  "nameRu": "Ведьма",
+  "ascendanciesRu": {
+   "Infernalist": "Инферналист",
+   "Blood Mage": "Маг крови",
+   "Lich": "Лич",
+   "Abyssal Lich": "Лич Бездны"
+  }
+ },
+ {
+  "id": "ranger",
+  "name": "Ranger",
+  "primary": [
+   "dexterity"
+  ],
+  "base": {
+   "strength": 7,
+   "dexterity": 15,
+   "intelligence": 7,
+   "life": 16,
+   "mana": 30,
+   "unarmed_min_physical": 2,
+   "unarmed_max_physical": 5,
+   "unarmed_attack_time_ms": 606
+  },
+  "ascendancies": [
+   "Deadeye",
+   "Pathfinder"
+  ],
+  "nameRu": "Охотница",
+  "ascendanciesRu": {
+   "Deadeye": "Снайпер",
+   "Pathfinder": "Следопыт"
+  }
+ },
+ {
+  "id": "warrior",
+  "name": "Warrior",
+  "primary": [
+   "strength"
+  ],
+  "base": {
+   "strength": 15,
+   "dexterity": 7,
+   "intelligence": 7,
+   "life": 16,
+   "mana": 30,
+   "unarmed_min_physical": 2,
+   "unarmed_max_physical": 8,
+   "unarmed_attack_time_ms": 606
+  },
+  "ascendancies": [
+   "Titan",
+   "Warbringer",
+   "Smith of Kitava"
+  ],
+  "nameRu": "Воин",
+  "ascendanciesRu": {
+   "Titan": "Титан",
+   "Warbringer": "Вестник войны",
+   "Smith of Kitava": "Кузнец Китавы"
+  }
+ },
+ {
+  "id": "sorceress",
+  "name": "Sorceress",
+  "primary": [
+   "intelligence"
+  ],
+  "base": {
+   "strength": 7,
+   "dexterity": 7,
+   "intelligence": 15,
+   "life": 16,
+   "mana": 30,
+   "unarmed_min_physical": 2,
+   "unarmed_max_physical": 5,
+   "unarmed_attack_time_ms": 606
+  },
+  "ascendancies": [
+   "Stormweaver",
+   "Chronomancer",
+   "Disciple of Varashta"
+  ],
+  "nameRu": "Чародейка",
+  "ascendanciesRu": {
+   "Stormweaver": "Ткач бурь",
+   "Chronomancer": "Хрономант",
+   "Disciple of Varashta": "Ученица Варашты"
+  }
+ },
+ {
+  "id": "huntress",
+  "name": "Huntress",
+  "primary": [
+   "dexterity"
+  ],
+  "base": {
+   "strength": 7,
+   "dexterity": 15,
+   "intelligence": 7,
+   "life": 16,
+   "mana": 30,
+   "unarmed_min_physical": 2,
+   "unarmed_max_physical": 5,
+   "unarmed_attack_time_ms": 606
+  },
+  "ascendancies": [
+   "Amazon",
+   "Spirit Walker",
+   "Ritualist"
+  ],
+  "nameRu": "Копейщица",
+  "ascendanciesRu": {
+   "Amazon": "Амазонка",
+   "Spirit Walker": "Ходящая среди духов",
+   "Ritualist": "Ритуалист"
+  }
+ },
+ {
+  "id": "mercenary",
+  "name": "Mercenary",
+  "primary": [
+   "strength",
+   "dexterity"
+  ],
+  "base": {
+   "strength": 11,
+   "dexterity": 11,
+   "intelligence": 7,
+   "life": 16,
+   "mana": 30,
+   "unarmed_min_physical": 2,
+   "unarmed_max_physical": 6,
+   "unarmed_attack_time_ms": 606
+  },
+  "ascendancies": [
+   "Tactician",
+   "Witchhunter",
+   "Gemling Legionnaire"
+  ],
+  "nameRu": "Наёмник",
+  "ascendanciesRu": {
+   "Tactician": "Тактик",
+   "Witchhunter": "Охотник на ведьм",
+   "Gemling Legionnaire": "Легионер каменитов"
+  }
+ },
+ {
+  "id": "monk",
+  "name": "Monk",
+  "primary": [
+   "dexterity",
+   "intelligence"
+  ],
+  "base": {
+   "strength": 7,
+   "dexterity": 11,
+   "intelligence": 11,
+   "life": 16,
+   "mana": 30,
+   "unarmed_min_physical": 2,
+   "unarmed_max_physical": 5,
+   "unarmed_attack_time_ms": 606
+  },
+  "ascendancies": [
+   "Martial Artist",
+   "Invoker",
+   "Acolyte of Chayula"
+  ],
+  "nameRu": "Монах",
+  "ascendanciesRu": {
+   "Martial Artist": "Мастер боевых искусств",
+   "Invoker": "Заклинатель стихий",
+   "Acolyte of Chayula": "Служитель Чаюлы"
+  }
+ },
+ {
+  "id": "druid",
+  "name": "Druid",
+  "primary": [
+   "strength",
+   "intelligence"
+  ],
+  "base": {
+   "strength": 11,
+   "dexterity": 7,
+   "intelligence": 11,
+   "life": 16,
+   "mana": 30,
+   "unarmed_min_physical": 2,
+   "unarmed_max_physical": 6,
+   "unarmed_attack_time_ms": 606
+  },
+  "ascendancies": [
+   "Oracle",
+   "Shaman"
+  ],
+  "nameRu": "Друид",
+  "ascendanciesRu": {
+   "Oracle": "Оракул",
+   "Shaman": "Шаман"
+  }
+ }
+]
