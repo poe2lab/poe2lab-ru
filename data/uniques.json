@@ -47747,6 +47747,18 @@
     ]
    },
    {
+    "name": "Arcane Archery",
+    "implicits": [],
+    "explicits": [],
+    "keystone": 55208,
+    "text": [
+     {
+      "en": "Passives in Radius of Arcane Archery can be Allocated without being connected to your tree",
+      "ru": "Пассивные умения в радиусе «Arcane Archery» могут быть выбраны без связи с остальным деревом"
+     }
+    ]
+   },
+   {
     "name": "Avatar of Fire",
     "implicits": [],
     "explicits": [],
@@ -47831,18 +47843,6 @@
     ]
    },
    {
-    "name": "Dance with Death",
-    "implicits": [],
-    "explicits": [],
-    "keystone": 14226,
-    "text": [
-     {
-      "en": "Passives in Radius of Dance with Death can be Allocated without being connected to your tree",
-      "ru": "Пассивные умения в радиусе «Танец со смертью» могут быть выбраны без связи с остальным деревом"
-     }
-    ]
-   },
-   {
     "name": "Eldritch Battery",
     "implicits": [],
     "explicits": [],
@@ -47863,6 +47863,30 @@
      {
       "en": "Passives in Radius of Elemental Equilibrium can be Allocated without being connected to your tree",
       "ru": "Пассивные умения в радиусе «Равновесие стихий» могут быть выбраны без связи с остальным деревом"
+     }
+    ]
+   },
+   {
+    "name": "Embrace the Night",
+    "implicits": [],
+    "explicits": [],
+    "keystone": 14793,
+    "text": [
+     {
+      "en": "Passives in Radius of Embrace the Night can be Allocated without being connected to your tree",
+      "ru": "Пассивные умения в радиусе «Embrace the Night» могут быть выбраны без связи с остальным деревом"
+     }
+    ]
+   },
+   {
+    "name": "Emergency Aid",
+    "implicits": [],
+    "explicits": [],
+    "keystone": 33255,
+    "text": [
+     {
+      "en": "Passives in Radius of Emergency Aid can be Allocated without being connected to your tree",
+      "ru": "Пассивные умения в радиусе «Emergency Aid» могут быть выбраны без связи с остальным деревом"
      }
     ]
    },
@@ -47923,6 +47947,18 @@
      {
       "en": "Passives in Radius of Hollow Palm Technique can be Allocated without being connected to your tree",
       "ru": "Пассивные умения в радиусе «Техника пустой длани» могут быть выбраны без связи с остальным деревом"
+     }
+    ]
+   },
+   {
+    "name": "Indomitable Will",
+    "implicits": [],
+    "explicits": [],
+    "keystone": 16498,
+    "text": [
+     {
+      "en": "Passives in Radius of Indomitable Will can be Allocated without being connected to your tree",
+      "ru": "Пассивные умения в радиусе «Indomitable Will» могут быть выбраны без связи с остальным деревом"
      }
     ]
    },
@@ -48059,6 +48095,18 @@
     ]
    },
    {
+    "name": "Trarthan Ingenuity",
+    "implicits": [],
+    "explicits": [],
+    "keystone": 33420,
+    "text": [
+     {
+      "en": "Passives in Radius of Trarthan Ingenuity can be Allocated without being connected to your tree",
+      "ru": "Пассивные умения в радиусе «Trarthan Ingenuity» могут быть выбраны без связи с остальным деревом"
+     }
+    ]
+   },
+   {
     "name": "Trusted Kinship",
     "implicits": [],
     "explicits": [],
@@ -48115,6 +48163,18 @@
      {
       "en": "Passives in Radius of Wildsurge Incantation can be Allocated without being connected to your tree",
       "ru": "Пассивные умения в радиусе «Заклинание бушующей природы» могут быть выбраны без связи с остальным деревом"
+     }
+    ]
+   },
+   {
+    "name": "Withering Disintegration",
+    "implicits": [],
+    "explicits": [],
+    "keystone": 59451,
+    "text": [
+     {
+      "en": "Passives in Radius of Withering Disintegration can be Allocated without being connected to your tree",
+      "ru": "Пассивные умения в радиусе «Withering Disintegration» могут быть выбраны без связи с остальным деревом"
      }
     ]
    },
@@ -48324,6 +48384,19 @@
     ]
    },
    {
+    "name": "Arcane Archery",
+    "implicits": [],
+    "explicits": [],
+    "node": 55208,
+    "group": 1,
+    "text": [
+     {
+      "en": "Arcane Archery",
+      "ru": "Arcane Archery"
+     }
+    ]
+   },
+   {
     "name": "Avatar of Fire",
     "implicits": [],
     "explicits": [],
@@ -48415,19 +48488,6 @@
     ]
    },
    {
-    "name": "Dance with Death",
-    "implicits": [],
-    "explicits": [],
-    "node": 14226,
-    "group": 1,
-    "text": [
-     {
-      "en": "Dance with Death",
-      "ru": "Танец со смертью"
-     }
-    ]
-   },
-   {
     "name": "Eldritch Battery",
     "implicits": [],
     "explicits": [],
@@ -48450,6 +48510,32 @@
      {
       "en": "Elemental Equilibrium",
       "ru": "Равновесие стихий"
+     }
+    ]
+   },
+   {
+    "name": "Embrace the Night",
+    "implicits": [],
+    "explicits": [],
+    "node": 14793,
+    "group": 1,
+    "text": [
+     {
+      "en": "Embrace the Night",
+      "ru": "Embrace the Night"
+     }
+    ]
+   },
+   {
+    "name": "Emergency Aid",
+    "implicits": [],
+    "explicits": [],
+    "node": 33255,
+    "group": 1,
+    "text": [
+     {
+      "en": "Emergency Aid",
+      "ru": "Emergency Aid"
      }
     ]
    },
@@ -48515,6 +48601,19 @@
      {
       "en": "Hollow Palm Technique",
       "ru": "Техника пустой длани"
+     }
+    ]
+   },
+   {
+    "name": "Indomitable Will",
+    "implicits": [],
+    "explicits": [],
+    "node": 16498,
+    "group": 1,
+    "text": [
+     {
+      "en": "Indomitable Will",
+      "ru": "Indomitable Will"
      }
     ]
    },
@@ -48662,6 +48761,19 @@
     ]
    },
    {
+    "name": "Trarthan Ingenuity",
+    "implicits": [],
+    "explicits": [],
+    "node": 33420,
+    "group": 1,
+    "text": [
+     {
+      "en": "Trarthan Ingenuity",
+      "ru": "Trarthan Ingenuity"
+     }
+    ]
+   },
+   {
     "name": "Trusted Kinship",
     "implicits": [],
     "explicits": [],
@@ -48723,6 +48835,19 @@
      {
       "en": "Wildsurge Incantation",
       "ru": "Заклинание бушующей природы"
+     }
+    ]
+   },
+   {
+    "name": "Withering Disintegration",
+    "implicits": [],
+    "explicits": [],
+    "node": 59451,
+    "group": 1,
+    "text": [
+     {
+      "en": "Withering Disintegration",
+      "ru": "Withering Disintegration"
      }
     ]
    },
@@ -48973,6 +49098,30 @@
   ],
   "source": "game",
   "options": [
+   {
+    "name": "A Debt to Darkness",
+    "implicits": [],
+    "explicits": [],
+    "node": 47569,
+    "text": [
+     {
+      "en": "Allocates A Debt to Darkness",
+      "ru": "Активирует A Debt to Darkness"
+     }
+    ]
+   },
+   {
+    "name": "A Thirst for More",
+    "implicits": [],
+    "explicits": [],
+    "node": 16330,
+    "text": [
+     {
+      "en": "Allocates A Thirst for More",
+      "ru": "Активирует A Thirst for More"
+     }
+    ]
+   },
    {
     "name": "Abasement",
     "implicits": [],
@@ -49250,50 +49399,26 @@
     ]
    },
    {
-    "name": "Ancestral Conduits",
+    "name": "Ancestral Blockade",
     "implicits": [],
     "explicits": [],
-    "node": 51820,
+    "node": 6681,
     "text": [
      {
-      "en": "Allocates Ancestral Conduits",
-      "ru": "Активирует Проводники предков"
+      "en": "Allocates Ancestral Blockade",
+      "ru": "Активирует Ancestral Blockade"
      }
     ]
    },
    {
-    "name": "Ancestral Mending",
+    "name": "Ancestral Boon",
     "implicits": [],
     "explicits": [],
-    "node": 18419,
+    "node": 27049,
     "text": [
      {
-      "en": "Allocates Ancestral Mending",
-      "ru": "Активирует Исцеление предков"
-     }
-    ]
-   },
-   {
-    "name": "Ancestral Reach",
-    "implicits": [],
-    "explicits": [],
-    "node": 43396,
-    "text": [
-     {
-      "en": "Allocates Ancestral Reach",
-      "ru": "Активирует Досягаемость предков"
-     }
-    ]
-   },
-   {
-    "name": "Ancestral Unity",
-    "implicits": [],
-    "explicits": [],
-    "node": 62609,
-    "text": [
-     {
-      "en": "Allocates Ancestral Unity",
-      "ru": "Активирует Союз предков"
+      "en": "Allocates Ancestral Boon",
+      "ru": "Активирует Ancestral Boon"
      }
     ]
    },
@@ -49330,6 +49455,18 @@
      {
       "en": "Allocates Apocalypse",
       "ru": "Активирует Апокалипсис"
+     }
+    ]
+   },
+   {
+    "name": "Apostle of Decay",
+    "implicits": [],
+    "explicits": [],
+    "node": 2226,
+    "text": [
+     {
+      "en": "Allocates Apostle of Decay",
+      "ru": "Активирует Apostle of Decay"
      }
     ]
    },
@@ -49442,6 +49579,30 @@
     ]
    },
    {
+    "name": "Armed Force",
+    "implicits": [],
+    "explicits": [],
+    "node": 49088,
+    "text": [
+     {
+      "en": "Allocates Armed Force",
+      "ru": "Активирует Armed Force"
+     }
+    ]
+   },
+   {
+    "name": "Arohongui's Crescent",
+    "implicits": [],
+    "explicits": [],
+    "node": 51820,
+    "text": [
+     {
+      "en": "Allocates Arohongui's Crescent",
+      "ru": "Активирует Arohongui's Crescent"
+     }
+    ]
+   },
+   {
     "name": "Arsonist",
     "implicits": [],
     "explicits": [],
@@ -49526,6 +49687,30 @@
     ]
    },
    {
+    "name": "Autumn Forest",
+    "implicits": [],
+    "explicits": [],
+    "node": 28272,
+    "text": [
+     {
+      "en": "Allocates Autumn Forest",
+      "ru": "Активирует Autumn Forest"
+     }
+    ]
+   },
+   {
+    "name": "Avalanche",
+    "implicits": [],
+    "explicits": [],
+    "node": 31356,
+    "text": [
+     {
+      "en": "Allocates Avalanche",
+      "ru": "Активирует Avalanche"
+     }
+    ]
+   },
+   {
     "name": "Avoiding Deflection",
     "implicits": [],
     "explicits": [],
@@ -49586,6 +49771,18 @@
     ]
    },
    {
+    "name": "Barbed Head",
+    "implicits": [],
+    "explicits": [],
+    "node": 22817,
+    "text": [
+     {
+      "en": "Allocates Barbed Head",
+      "ru": "Активирует Barbed Head"
+     }
+    ]
+   },
+   {
     "name": "Barrier of Venarius",
     "implicits": [],
     "explicits": [],
@@ -49618,6 +49815,18 @@
      {
       "en": "Allocates Bastion of Light",
       "ru": "Активирует Бастион света"
+     }
+    ]
+   },
+   {
+    "name": "Battle Dance",
+    "implicits": [],
+    "explicits": [],
+    "node": 3608,
+    "text": [
+     {
+      "en": "Allocates Battle Dance",
+      "ru": "Активирует Battle Dance"
      }
     ]
    },
@@ -49730,6 +49939,30 @@
     ]
    },
    {
+    "name": "Blackfire Brew",
+    "implicits": [],
+    "explicits": [],
+    "node": 143,
+    "text": [
+     {
+      "en": "Allocates Blackfire Brew",
+      "ru": "Активирует Blackfire Brew"
+     }
+    ]
+   },
+   {
+    "name": "Blade Capacitor",
+    "implicits": [],
+    "explicits": [],
+    "node": 21816,
+    "text": [
+     {
+      "en": "Allocates Blade Capacitor",
+      "ru": "Активирует Blade Capacitor"
+     }
+    ]
+   },
+   {
     "name": "Blade Catcher",
     "implicits": [],
     "explicits": [],
@@ -49750,6 +49983,42 @@
      {
       "en": "Allocates Blade Flurry",
       "ru": "Активирует Порыв клинков"
+     }
+    ]
+   },
+   {
+    "name": "Blade Transistor",
+    "implicits": [],
+    "explicits": [],
+    "node": 49770,
+    "text": [
+     {
+      "en": "Allocates Blade Transistor",
+      "ru": "Активирует Blade Transistor"
+     }
+    ]
+   },
+   {
+    "name": "Bladekeeper",
+    "implicits": [],
+    "explicits": [],
+    "node": 53237,
+    "text": [
+     {
+      "en": "Allocates Bladekeeper",
+      "ru": "Активирует Bladekeeper"
+     }
+    ]
+   },
+   {
+    "name": "Blademaster",
+    "implicits": [],
+    "explicits": [],
+    "node": 32979,
+    "text": [
+     {
+      "en": "Allocates Blademaster",
+      "ru": "Активирует Blademaster"
      }
     ]
    },
@@ -49790,14 +50059,26 @@
     ]
    },
    {
-    "name": "Blinding Flash",
+    "name": "Blighted Barbs",
     "implicits": [],
     "explicits": [],
-    "node": 42354,
+    "node": 57538,
     "text": [
      {
-      "en": "Allocates Blinding Flash",
-      "ru": "Активирует Слепящая вспышка"
+      "en": "Allocates Blighted Barbs",
+      "ru": "Активирует Blighted Barbs"
+     }
+    ]
+   },
+   {
+    "name": "Blighted Blade",
+    "implicits": [],
+    "explicits": [],
+    "node": 4423,
+    "text": [
+     {
+      "en": "Allocates Blighted Blade",
+      "ru": "Активирует Blighted Blade"
      }
     ]
    },
@@ -49810,6 +50091,18 @@
      {
       "en": "Allocates Blinding Strike",
       "ru": "Активирует Слепящий удар"
+     }
+    ]
+   },
+   {
+    "name": "Blistering Sandstorm",
+    "implicits": [],
+    "explicits": [],
+    "node": 52684,
+    "text": [
+     {
+      "en": "Allocates Blistering Sandstorm",
+      "ru": "Активирует Blistering Sandstorm"
      }
     ]
    },
@@ -49846,18 +50139,6 @@
      {
       "en": "Allocates Blood Rush",
       "ru": "Активирует Прилив крови"
-     }
-    ]
-   },
-   {
-    "name": "Blood Tearing",
-    "implicits": [],
-    "explicits": [],
-    "node": 58183,
-    "text": [
-     {
-      "en": "Allocates Blood Tearing",
-      "ru": "Активирует Вырывающий кровь"
      }
     ]
    },
@@ -49994,26 +50275,26 @@
     ]
    },
    {
-    "name": "Bonded Precision",
+    "name": "Bone Armour",
     "implicits": [],
     "explicits": [],
-    "node": 17725,
+    "node": 33229,
     "text": [
      {
-      "en": "Allocates Bonded Precision",
-      "ru": "Активирует Связанная меткость"
+      "en": "Allocates Bone Armour",
+      "ru": "Активирует Bone Armour"
      }
     ]
    },
    {
-    "name": "Bone Chains",
+    "name": "Bone Spike",
     "implicits": [],
     "explicits": [],
     "node": 26563,
     "text": [
      {
-      "en": "Allocates Bone Chains",
-      "ru": "Активирует Костяные цепи"
+      "en": "Allocates Bone Spike",
+      "ru": "Активирует Bone Spike"
      }
     ]
    },
@@ -50210,6 +50491,18 @@
     ]
    },
    {
+    "name": "Brother in Arms",
+    "implicits": [],
+    "explicits": [],
+    "node": 17600,
+    "text": [
+     {
+      "en": "Allocates Brother in Arms",
+      "ru": "Активирует Brother in Arms"
+     }
+    ]
+   },
+   {
     "name": "Brush Off",
     "implicits": [],
     "explicits": [],
@@ -50330,18 +50623,6 @@
     ]
    },
    {
-    "name": "Careful Assassin",
-    "implicits": [],
-    "explicits": [],
-    "node": 46197,
-    "text": [
-     {
-      "en": "Allocates Careful Assassin",
-      "ru": "Активирует Осторожный убийца"
-     }
-    ]
-   },
-   {
     "name": "Careful Consideration",
     "implicits": [],
     "explicits": [],
@@ -50354,14 +50635,14 @@
     ]
    },
    {
-    "name": "Carved Earth",
+    "name": "Careful Planning",
     "implicits": [],
     "explicits": [],
-    "node": 52348,
+    "node": 47994,
     "text": [
      {
-      "en": "Allocates Carved Earth",
-      "ru": "Активирует Разрытая земля"
+      "en": "Allocates Careful Planning",
+      "ru": "Активирует Careful Planning"
      }
     ]
    },
@@ -50378,6 +50659,18 @@
     ]
    },
    {
+    "name": "Cataclysm",
+    "implicits": [],
+    "explicits": [],
+    "node": 54603,
+    "text": [
+     {
+      "en": "Allocates Cataclysm",
+      "ru": "Активирует Cataclysm"
+     }
+    ]
+   },
+   {
     "name": "Catalysis",
     "implicits": [],
     "explicits": [],
@@ -50390,6 +50683,18 @@
     ]
    },
    {
+    "name": "Catalytic Trigger",
+    "implicits": [],
+    "explicits": [],
+    "node": 29726,
+    "text": [
+     {
+      "en": "Allocates Catalytic Trigger",
+      "ru": "Активирует Catalytic Trigger"
+     }
+    ]
+   },
+   {
     "name": "Catapult",
     "implicits": [],
     "explicits": [],
@@ -50398,6 +50703,18 @@
      {
       "en": "Allocates Catapult",
       "ru": "Активирует Катапульта"
+     }
+    ]
+   },
+   {
+    "name": "Celestial Concoction",
+    "implicits": [],
+    "explicits": [],
+    "node": 54425,
+    "text": [
+     {
+      "en": "Allocates Celestial Concoction",
+      "ru": "Активирует Celestial Concoction"
      }
     ]
    },
@@ -50498,6 +50815,30 @@
     ]
    },
    {
+    "name": "Champion of Sarn",
+    "implicits": [],
+    "explicits": [],
+    "node": 43370,
+    "text": [
+     {
+      "en": "Allocates Champion of Sarn",
+      "ru": "Активирует Champion of Sarn"
+     }
+    ]
+   },
+   {
+    "name": "Champion of Theopolis",
+    "implicits": [],
+    "explicits": [],
+    "node": 23537,
+    "text": [
+     {
+      "en": "Allocates Champion of Theopolis",
+      "ru": "Активирует Champion of Theopolis"
+     }
+    ]
+   },
+   {
     "name": "Channelled Heritage",
     "implicits": [],
     "explicits": [],
@@ -50558,14 +50899,26 @@
     ]
    },
    {
-    "name": "Clear Space",
+    "name": "Clawed Hammer",
     "implicits": [],
     "explicits": [],
-    "node": 57805,
+    "node": 1466,
     "text": [
      {
-      "en": "Allocates Clear Space",
-      "ru": "Активирует Открытое пространство"
+      "en": "Allocates Clawed Hammer",
+      "ru": "Активирует Clawed Hammer"
+     }
+    ]
+   },
+   {
+    "name": "Clever Construction",
+    "implicits": [],
+    "explicits": [],
+    "node": 63659,
+    "text": [
+     {
+      "en": "Allocates Clever Construction",
+      "ru": "Активирует Хитроумная конструкция"
      }
     ]
    },
@@ -50606,6 +50959,18 @@
     ]
    },
    {
+    "name": "Coagulation",
+    "implicits": [],
+    "explicits": [],
+    "node": 9290,
+    "text": [
+     {
+      "en": "Allocates Coagulation",
+      "ru": "Активирует Coagulation"
+     }
+    ]
+   },
+   {
     "name": "Coated Arms",
     "implicits": [],
     "explicits": [],
@@ -50642,6 +51007,18 @@
     ]
    },
    {
+    "name": "Colossal Shield",
+    "implicits": [],
+    "explicits": [],
+    "node": 45751,
+    "text": [
+     {
+      "en": "Allocates Colossal Shield",
+      "ru": "Активирует Colossal Shield"
+     }
+    ]
+   },
+   {
     "name": "Colossal Weapon",
     "implicits": [],
     "explicits": [],
@@ -50650,6 +51027,18 @@
      {
       "en": "Allocates Colossal Weapon",
       "ru": "Активирует Громадное оружие"
+     }
+    ]
+   },
+   {
+    "name": "Combat Prowess",
+    "implicits": [],
+    "explicits": [],
+    "node": 24753,
+    "text": [
+     {
+      "en": "Allocates Combat Prowess",
+      "ru": "Активирует Combat Prowess"
      }
     ]
    },
@@ -50714,6 +51103,42 @@
     ]
    },
    {
+    "name": "Congelation",
+    "implicits": [],
+    "explicits": [],
+    "node": 32094,
+    "text": [
+     {
+      "en": "Allocates Congelation",
+      "ru": "Активирует Congelation"
+     }
+    ]
+   },
+   {
+    "name": "Conjurer's Catalyst",
+    "implicits": [],
+    "explicits": [],
+    "node": 35356,
+    "text": [
+     {
+      "en": "Allocates Conjurer's Catalyst",
+      "ru": "Активирует Conjurer's Catalyst"
+     }
+    ]
+   },
+   {
+    "name": "Conjurer's Cocktail",
+    "implicits": [],
+    "explicits": [],
+    "node": 15740,
+    "text": [
+     {
+      "en": "Allocates Conjurer's Cocktail",
+      "ru": "Активирует Conjurer's Cocktail"
+     }
+    ]
+   },
+   {
     "name": "Conservative Casting",
     "implicits": [],
     "explicits": [],
@@ -50746,30 +51171,6 @@
      {
       "en": "Allocates Constricting",
       "ru": "Активирует Удушение"
-     }
-    ]
-   },
-   {
-    "name": "Controlled Chaos",
-    "implicits": [],
-    "explicits": [],
-    "node": 30748,
-    "text": [
-     {
-      "en": "Allocates Controlled Chaos",
-      "ru": "Активирует Управляемый хаос"
-     }
-    ]
-   },
-   {
-    "name": "Controlling Magic",
-    "implicits": [],
-    "explicits": [],
-    "node": 13823,
-    "text": [
-     {
-      "en": "Allocates Controlling Magic",
-      "ru": "Активирует Контроль магии"
      }
     ]
    },
@@ -50894,18 +51295,6 @@
     ]
    },
    {
-    "name": "Critical Exploit",
-    "implicits": [],
-    "explicits": [],
-    "node": 57204,
-    "text": [
-     {
-      "en": "Allocates Critical Exploit",
-      "ru": "Активирует Критическая уязвимость"
-     }
-    ]
-   },
-   {
     "name": "Cross Strike",
     "implicits": [],
     "explicits": [],
@@ -50930,6 +51319,18 @@
     ]
    },
    {
+    "name": "Crushing Fear",
+    "implicits": [],
+    "explicits": [],
+    "node": 7668,
+    "text": [
+     {
+      "en": "Allocates Crushing Fear",
+      "ru": "Активирует Crushing Fear"
+     }
+    ]
+   },
+   {
     "name": "Crushing Judgement",
     "implicits": [],
     "explicits": [],
@@ -50950,6 +51351,30 @@
      {
       "en": "Allocates Crushing Verdict",
       "ru": "Активирует Сокрушительный приговор"
+     }
+    ]
+   },
+   {
+    "name": "Crypt Acolyte",
+    "implicits": [],
+    "explicits": [],
+    "node": 7706,
+    "text": [
+     {
+      "en": "Allocates Crypt Acolyte",
+      "ru": "Активирует Crypt Acolyte"
+     }
+    ]
+   },
+   {
+    "name": "Crypt Keeper",
+    "implicits": [],
+    "explicits": [],
+    "node": 4810,
+    "text": [
+     {
+      "en": "Allocates Crypt Keeper",
+      "ru": "Активирует Crypt Keeper"
      }
     ]
    },
@@ -51038,6 +51463,18 @@
     ]
    },
    {
+    "name": "Danger Close",
+    "implicits": [],
+    "explicits": [],
+    "node": 64326,
+    "text": [
+     {
+      "en": "Allocates Danger Close",
+      "ru": "Активирует Danger Close"
+     }
+    ]
+   },
+   {
     "name": "Dangerous Blossom",
     "implicits": [],
     "explicits": [],
@@ -51074,18 +51511,6 @@
     ]
    },
    {
-    "name": "Dazing Blocks",
-    "implicits": [],
-    "explicits": [],
-    "node": 10500,
-    "text": [
-     {
-      "en": "Allocates Dazing Blocks",
-      "ru": "Активирует Оцепеняющий блок"
-     }
-    ]
-   },
-   {
     "name": "Dead can Dance",
     "implicits": [],
     "explicits": [],
@@ -51106,18 +51531,6 @@
      {
       "en": "Allocates Deadly Flourish",
       "ru": "Активирует Смертельное процветание"
-     }
-    ]
-   },
-   {
-    "name": "Deadly Force",
-    "implicits": [],
-    "explicits": [],
-    "node": 13724,
-    "text": [
-     {
-      "en": "Allocates Deadly Force",
-      "ru": "Активирует Смертоносная сила"
      }
     ]
    },
@@ -51158,6 +51571,18 @@
     ]
    },
    {
+    "name": "Deceptive Coin",
+    "implicits": [],
+    "explicits": [],
+    "node": 19206,
+    "text": [
+     {
+      "en": "Allocates Deceptive Coin",
+      "ru": "Активирует Deceptive Coin"
+     }
+    ]
+   },
+   {
     "name": "Decisive Retreat",
     "implicits": [],
     "explicits": [],
@@ -51182,6 +51607,18 @@
     ]
    },
    {
+    "name": "Deep Chalice",
+    "implicits": [],
+    "explicits": [],
+    "node": 4914,
+    "text": [
+     {
+      "en": "Allocates Deep Chalice",
+      "ru": "Активирует Deep Chalice"
+     }
+    ]
+   },
+   {
     "name": "Deep Freeze",
     "implicits": [],
     "explicits": [],
@@ -51202,18 +51639,6 @@
      {
       "en": "Allocates Deep Trance",
       "ru": "Активирует Глубокий транс"
-     }
-    ]
-   },
-   {
-    "name": "Deep Wounds",
-    "implicits": [],
-    "explicits": [],
-    "node": 33216,
-    "text": [
-     {
-      "en": "Allocates Deep Wounds",
-      "ru": "Активирует Глубокие раны"
      }
     ]
    },
@@ -51250,6 +51675,18 @@
      {
       "en": "Allocates Defiance",
       "ru": "Активирует Непокорность"
+     }
+    ]
+   },
+   {
+    "name": "Dekhara Swiftness",
+    "implicits": [],
+    "explicits": [],
+    "node": 24387,
+    "text": [
+     {
+      "en": "Allocates Dekhara Swiftness",
+      "ru": "Активирует Dekhara Swiftness"
      }
     ]
    },
@@ -51326,6 +51763,18 @@
     ]
    },
    {
+    "name": "Despoliation",
+    "implicits": [],
+    "explicits": [],
+    "node": 40926,
+    "text": [
+     {
+      "en": "Allocates Despoliation",
+      "ru": "Активирует Despoliation"
+     }
+    ]
+   },
+   {
     "name": "Deterioration",
     "implicits": [],
     "explicits": [],
@@ -51338,14 +51787,26 @@
     ]
    },
    {
-    "name": "Determined Precision",
+    "name": "Devastating Devices",
     "implicits": [],
     "explicits": [],
-    "node": 24753,
+    "node": 37688,
     "text": [
      {
-      "en": "Allocates Determined Precision",
-      "ru": "Активирует Уверенное попадание"
+      "en": "Allocates Devastating Devices",
+      "ru": "Активирует Разрушительные устройства"
+     }
+    ]
+   },
+   {
+    "name": "Devastation",
+    "implicits": [],
+    "explicits": [],
+    "node": 1155,
+    "text": [
+     {
+      "en": "Allocates Devastation",
+      "ru": "Активирует Devastation"
      }
     ]
    },
@@ -51422,6 +51883,18 @@
     ]
    },
    {
+    "name": "Dissimulation",
+    "implicits": [],
+    "explicits": [],
+    "node": 5207,
+    "text": [
+     {
+      "en": "Allocates Dissimulation",
+      "ru": "Активирует Dissimulation"
+     }
+    ]
+   },
+   {
     "name": "Distant Dreamer",
     "implicits": [],
     "explicits": [],
@@ -51434,6 +51907,18 @@
     ]
    },
    {
+    "name": "Distilled Power",
+    "implicits": [],
+    "explicits": [],
+    "node": 4544,
+    "text": [
+     {
+      "en": "Allocates Distilled Power",
+      "ru": "Активирует Distilled Power"
+     }
+    ]
+   },
+   {
     "name": "Distracted Target",
     "implicits": [],
     "explicits": [],
@@ -51442,18 +51927,6 @@
      {
       "en": "Allocates Distracted Target",
       "ru": "Активирует Дезориентированная цель"
-     }
-    ]
-   },
-   {
-    "name": "Distracting Presence",
-    "implicits": [],
-    "explicits": [],
-    "node": 44765,
-    "text": [
-     {
-      "en": "Allocates Distracting Presence",
-      "ru": "Активирует Отвлекающее присутствие"
      }
     ]
    },
@@ -51926,6 +52399,18 @@
     ]
    },
    {
+    "name": "Emergency Cork",
+    "implicits": [],
+    "explicits": [],
+    "node": 23685,
+    "text": [
+     {
+      "en": "Allocates Emergency Cork",
+      "ru": "Активирует Emergency Cork"
+     }
+    ]
+   },
+   {
     "name": "Empowering Infusions",
     "implicits": [],
     "explicits": [],
@@ -51994,6 +52479,18 @@
      {
       "en": "Allocates Endless Circuit",
       "ru": "Активирует Замкнутый круг"
+     }
+    ]
+   },
+   {
+    "name": "Endless Dance",
+    "implicits": [],
+    "explicits": [],
+    "node": 62210,
+    "text": [
+     {
+      "en": "Allocates Endless Dance",
+      "ru": "Активирует Endless Dance"
      }
     ]
    },
@@ -52094,6 +52591,18 @@
     ]
    },
    {
+    "name": "Engineering Enigma",
+    "implicits": [],
+    "explicits": [],
+    "node": 53287,
+    "text": [
+     {
+      "en": "Allocates Engineering Enigma",
+      "ru": "Активирует Engineering Enigma"
+     }
+    ]
+   },
+   {
     "name": "Enhanced Barrier",
     "implicits": [],
     "explicits": [],
@@ -52162,18 +52671,6 @@
      {
       "en": "Allocates Equilibrium",
       "ru": "Активирует Равновесие"
-     }
-    ]
-   },
-   {
-    "name": "Eroding Chains",
-    "implicits": [],
-    "explicits": [],
-    "node": 52684,
-    "text": [
-     {
-      "en": "Allocates Eroding Chains",
-      "ru": "Активирует Разъеденные цепи"
      }
     ]
    },
@@ -52262,6 +52759,18 @@
     ]
    },
    {
+    "name": "Eternal Agony",
+    "implicits": [],
+    "explicits": [],
+    "node": 2967,
+    "text": [
+     {
+      "en": "Allocates Eternal Agony",
+      "ru": "Активирует Eternal Agony"
+     }
+    ]
+   },
+   {
     "name": "Ether Flow",
     "implicits": [],
     "explicits": [],
@@ -52318,6 +52827,18 @@
      {
       "en": "Allocates Evocational Practitioner",
       "ru": "Активирует Практикующий вызыватель"
+     }
+    ]
+   },
+   {
+    "name": "Excruciation",
+    "implicits": [],
+    "explicits": [],
+    "node": 52977,
+    "text": [
+     {
+      "en": "Allocates Excruciation",
+      "ru": "Активирует Excruciation"
      }
     ]
    },
@@ -52430,14 +52951,14 @@
     ]
    },
    {
-    "name": "Falcon Dive",
+    "name": "Eye for Trouble",
     "implicits": [],
     "explicits": [],
-    "node": 60034,
+    "node": 44914,
     "text": [
      {
-      "en": "Allocates Falcon Dive",
-      "ru": "Активирует Соколиное пике"
+      "en": "Allocates Eye for Trouble",
+      "ru": "Активирует Eye for Trouble"
      }
     ]
    },
@@ -52486,18 +53007,6 @@
      {
       "en": "Allocates Fast Acting Toxins",
       "ru": "Активирует Быстродействующие токсины"
-     }
-    ]
-   },
-   {
-    "name": "Fast Metabolism",
-    "implicits": [],
-    "explicits": [],
-    "node": 8827,
-    "text": [
-     {
-      "en": "Allocates Fast Metabolism",
-      "ru": "Активирует Быстрый метаболизм"
      }
     ]
    },
@@ -52586,6 +53095,18 @@
     ]
    },
    {
+    "name": "Festering Wounds",
+    "implicits": [],
+    "explicits": [],
+    "node": 41601,
+    "text": [
+     {
+      "en": "Allocates Festering Wounds",
+      "ru": "Активирует Festering Wounds"
+     }
+    ]
+   },
+   {
     "name": "Final Barrage",
     "implicits": [],
     "explicits": [],
@@ -52622,6 +53143,18 @@
     ]
    },
    {
+    "name": "Finish the Job",
+    "implicits": [],
+    "explicits": [],
+    "node": 61601,
+    "text": [
+     {
+      "en": "Allocates Finish the Job",
+      "ru": "Активирует Finish the Job"
+     }
+    ]
+   },
+   {
     "name": "Finish Them",
     "implicits": [],
     "explicits": [],
@@ -52630,18 +53163,6 @@
      {
       "en": "Allocates Finish Them",
       "ru": "Активирует Прикончи их"
-     }
-    ]
-   },
-   {
-    "name": "Finishing Blows",
-    "implicits": [],
-    "explicits": [],
-    "node": 45013,
-    "text": [
-     {
-      "en": "Allocates Finishing Blows",
-      "ru": "Активирует Завершающие удары"
      }
     ]
    },
@@ -52838,14 +53359,50 @@
     ]
    },
    {
-    "name": "For the Jugular",
+    "name": "For Battle",
     "implicits": [],
     "explicits": [],
-    "node": 20677,
+    "node": 44424,
     "text": [
      {
-      "en": "Allocates For the Jugular",
-      "ru": "Активирует Ударить по больному"
+      "en": "Allocates For Battle",
+      "ru": "Активирует For Battle"
+     }
+    ]
+   },
+   {
+    "name": "For Honour",
+    "implicits": [],
+    "explicits": [],
+    "node": 47490,
+    "text": [
+     {
+      "en": "Allocates For Honour",
+      "ru": "Активирует For Honour"
+     }
+    ]
+   },
+   {
+    "name": "For Justice",
+    "implicits": [],
+    "explicits": [],
+    "node": 16981,
+    "text": [
+     {
+      "en": "Allocates For Justice",
+      "ru": "Активирует For Justice"
+     }
+    ]
+   },
+   {
+    "name": "Forager",
+    "implicits": [],
+    "explicits": [],
+    "node": 5780,
+    "text": [
+     {
+      "en": "Allocates Forager",
+      "ru": "Активирует Forager"
      }
     ]
    },
@@ -52894,6 +53451,18 @@
      {
       "en": "Allocates Fortified Aegis",
       "ru": "Активирует Укреплённая эгида"
+     }
+    ]
+   },
+   {
+    "name": "Fortified Flask",
+    "implicits": [],
+    "explicits": [],
+    "node": 29875,
+    "text": [
+     {
+      "en": "Allocates Fortified Flask",
+      "ru": "Активирует Fortified Flask"
      }
     ]
    },
@@ -52994,18 +53563,6 @@
     ]
    },
    {
-    "name": "Frightening Shield",
-    "implicits": [],
-    "explicits": [],
-    "node": 45751,
-    "text": [
-     {
-      "en": "Allocates Frightening Shield",
-      "ru": "Активирует Устрашающий щит"
-     }
-    ]
-   },
-   {
     "name": "Frostwalker",
     "implicits": [],
     "explicits": [],
@@ -53038,6 +53595,30 @@
      {
       "en": "Allocates Frozen Limit",
       "ru": "Активирует Предел мороза"
+     }
+    ]
+   },
+   {
+    "name": "Fuel the Fight",
+    "implicits": [],
+    "explicits": [],
+    "node": 14383,
+    "text": [
+     {
+      "en": "Allocates Fuel the Fight",
+      "ru": "Активирует Fuel the Fight"
+     }
+    ]
+   },
+   {
+    "name": "Full Counter",
+    "implicits": [],
+    "explicits": [],
+    "node": 20827,
+    "text": [
+     {
+      "en": "Allocates Full Counter",
+      "ru": "Активирует Full Counter"
      }
     ]
    },
@@ -53078,6 +53659,18 @@
     ]
    },
    {
+    "name": "Gelid Fangs",
+    "implicits": [],
+    "explicits": [],
+    "node": 17725,
+    "text": [
+     {
+      "en": "Allocates Gelid Fangs",
+      "ru": "Активирует Gelid Fangs"
+     }
+    ]
+   },
+   {
     "name": "Gem Enthusiast",
     "implicits": [],
     "explicits": [],
@@ -53114,6 +53707,18 @@
     ]
    },
    {
+    "name": "Giants Bellow",
+    "implicits": [],
+    "explicits": [],
+    "node": 26278,
+    "text": [
+     {
+      "en": "Allocates Giants Bellow",
+      "ru": "Активирует Giants Bellow"
+     }
+    ]
+   },
+   {
     "name": "Giantslayer",
     "implicits": [],
     "explicits": [],
@@ -53134,6 +53739,18 @@
      {
       "en": "Allocates Gigantic Following",
       "ru": "Активирует Огромная свита"
+     }
+    ]
+   },
+   {
+    "name": "Glaciated",
+    "implicits": [],
+    "explicits": [],
+    "node": 11645,
+    "text": [
+     {
+      "en": "Allocates Glaciated",
+      "ru": "Активирует Glaciated"
      }
     ]
    },
@@ -53210,6 +53827,18 @@
     ]
    },
    {
+    "name": "Grandstanding",
+    "implicits": [],
+    "explicits": [],
+    "node": 14865,
+    "text": [
+     {
+      "en": "Allocates Grandstanding",
+      "ru": "Активирует Grandstanding"
+     }
+    ]
+   },
+   {
     "name": "Gravedigger",
     "implicits": [],
     "explicits": [],
@@ -53230,6 +53859,18 @@
      {
       "en": "Allocates Greatest Defence",
       "ru": "Активирует Величайшая защита"
+     }
+    ]
+   },
+   {
+    "name": "Greatsword",
+    "implicits": [],
+    "explicits": [],
+    "node": 10048,
+    "text": [
+     {
+      "en": "Allocates Greatsword",
+      "ru": "Активирует Greatsword"
      }
     ]
    },
@@ -53266,6 +53907,30 @@
      {
       "en": "Allocates Grit",
       "ru": "Активирует Выдержка"
+     }
+    ]
+   },
+   {
+    "name": "Groundbreaking",
+    "implicits": [],
+    "explicits": [],
+    "node": 56959,
+    "text": [
+     {
+      "en": "Allocates Groundbreaking",
+      "ru": "Активирует Groundbreaking"
+     }
+    ]
+   },
+   {
+    "name": "Grounded Chalice",
+    "implicits": [],
+    "explicits": [],
+    "node": 19195,
+    "text": [
+     {
+      "en": "Allocates Grounded Chalice",
+      "ru": "Активирует Grounded Chalice"
      }
     ]
    },
@@ -53330,18 +53995,6 @@
     ]
    },
    {
-    "name": "Haemorrhaging Cuts",
-    "implicits": [],
-    "explicits": [],
-    "node": 33229,
-    "text": [
-     {
-      "en": "Allocates Haemorrhaging Cuts",
-      "ru": "Активирует Кровоточащие порезы"
-     }
-    ]
-   },
-   {
     "name": "Hail",
     "implicits": [],
     "explicits": [],
@@ -53386,18 +54039,6 @@
      {
       "en": "Allocates Hallowed",
       "ru": "Активирует Святость"
-     }
-    ]
-   },
-   {
-    "name": "Hardened Wood",
-    "implicits": [],
-    "explicits": [],
-    "node": 24438,
-    "text": [
-     {
-      "en": "Allocates Hardened Wood",
-      "ru": "Активирует Крепкое дерево"
      }
     ]
    },
@@ -53462,6 +54103,18 @@
     ]
    },
    {
+    "name": "Heart of the Brave",
+    "implicits": [],
+    "explicits": [],
+    "node": 16820,
+    "text": [
+     {
+      "en": "Allocates Heart of the Brave",
+      "ru": "Активирует Heart of the Brave"
+     }
+    ]
+   },
+   {
     "name": "Heart Tissue",
     "implicits": [],
     "explicits": [],
@@ -53470,30 +54123,6 @@
      {
       "en": "Allocates Heart Tissue",
       "ru": "Активирует Сердечные ткани"
-     }
-    ]
-   },
-   {
-    "name": "Heartbreaking",
-    "implicits": [],
-    "explicits": [],
-    "node": 13407,
-    "text": [
-     {
-      "en": "Allocates Heartbreaking",
-      "ru": "Активирует Душераздирающий"
-     }
-    ]
-   },
-   {
-    "name": "Heartstopping",
-    "implicits": [],
-    "explicits": [],
-    "node": 38537,
-    "text": [
-     {
-      "en": "Allocates Heartstopping",
-      "ru": "Активирует Замирание сердца"
      }
     ]
    },
@@ -53542,6 +54171,18 @@
      {
       "en": "Allocates Heavy Armour",
       "ru": "Активирует Тяжёлая броня"
+     }
+    ]
+   },
+   {
+    "name": "Heavy Blade",
+    "implicits": [],
+    "explicits": [],
+    "node": 27290,
+    "text": [
+     {
+      "en": "Allocates Heavy Blade",
+      "ru": "Активирует Тяжёлый клинок"
      }
     ]
    },
@@ -53618,14 +54259,14 @@
     ]
    },
    {
-    "name": "Hidden Barb",
+    "name": "Hidden Hand",
     "implicits": [],
     "explicits": [],
-    "node": 45777,
+    "node": 14258,
     "text": [
      {
-      "en": "Allocates Hidden Barb",
-      "ru": "Активирует Невидимый шип"
+      "en": "Allocates Hidden Hand",
+      "ru": "Активирует Hidden Hand"
      }
     ]
    },
@@ -53678,6 +54319,42 @@
     ]
    },
    {
+    "name": "Hinekora's Fury",
+    "implicits": [],
+    "explicits": [],
+    "node": 23935,
+    "text": [
+     {
+      "en": "Allocates Hinekora's Fury",
+      "ru": "Активирует Hinekora's Fury"
+     }
+    ]
+   },
+   {
+    "name": "Hinekora's Protection",
+    "implicits": [],
+    "explicits": [],
+    "node": 5660,
+    "text": [
+     {
+      "en": "Allocates Hinekora's Protection",
+      "ru": "Активирует Hinekora's Protection"
+     }
+    ]
+   },
+   {
+    "name": "Hoarfrost",
+    "implicits": [],
+    "explicits": [],
+    "node": 28329,
+    "text": [
+     {
+      "en": "Allocates Hoarfrost",
+      "ru": "Активирует Hoarfrost"
+     }
+    ]
+   },
+   {
     "name": "Holy Protector",
     "implicits": [],
     "explicits": [],
@@ -53690,6 +54367,18 @@
     ]
    },
    {
+    "name": "Honed Blade",
+    "implicits": [],
+    "explicits": [],
+    "node": 53150,
+    "text": [
+     {
+      "en": "Allocates Honed Blade",
+      "ru": "Активирует Honed Blade"
+     }
+    ]
+   },
+   {
     "name": "Honourless",
     "implicits": [],
     "explicits": [],
@@ -53698,18 +54387,6 @@
      {
       "en": "Allocates Honourless",
       "ru": "Активирует Бесчестный"
-     }
-    ]
-   },
-   {
-    "name": "Howling Beast",
-    "implicits": [],
-    "explicits": [],
-    "node": 30395,
-    "text": [
-     {
-      "en": "Allocates Howling Beast",
-      "ru": "Активирует Воющий зверь"
      }
     ]
    },
@@ -53830,6 +54507,18 @@
      {
       "en": "Allocates Ignore Pain",
       "ru": "Активирует Игнорирование боли"
+     }
+    ]
+   },
+   {
+    "name": "Ikiaho's Teachings",
+    "implicits": [],
+    "explicits": [],
+    "node": 51105,
+    "text": [
+     {
+      "en": "Allocates Ikiaho's Teachings",
+      "ru": "Активирует Ikiaho's Teachings"
      }
     ]
    },
@@ -54002,18 +54691,6 @@
     ]
    },
    {
-    "name": "Incision",
-    "implicits": [],
-    "explicits": [],
-    "node": 36630,
-    "text": [
-     {
-      "en": "Allocates Incision",
-      "ru": "Активирует Разрез"
-     }
-    ]
-   },
-   {
     "name": "Inescapable Cold",
     "implicits": [],
     "explicits": [],
@@ -54026,18 +54703,6 @@
     ]
    },
    {
-    "name": "Inevitable Rupture",
-    "implicits": [],
-    "explicits": [],
-    "node": 22817,
-    "text": [
-     {
-      "en": "Allocates Inevitable Rupture",
-      "ru": "Активирует Неизбежное разрывание"
-     }
-    ]
-   },
-   {
     "name": "Infernal Limit",
     "implicits": [],
     "explicits": [],
@@ -54046,6 +54711,18 @@
      {
       "en": "Allocates Infernal Limit",
       "ru": "Активирует Предел жара"
+     }
+    ]
+   },
+   {
+    "name": "Infused Edge",
+    "implicits": [],
+    "explicits": [],
+    "node": 36085,
+    "text": [
+     {
+      "en": "Allocates Infused Edge",
+      "ru": "Активирует Infused Edge"
      }
     ]
    },
@@ -54182,14 +54859,14 @@
     ]
    },
    {
-    "name": "Instability",
+    "name": "Instilled Venom",
     "implicits": [],
     "explicits": [],
-    "node": 43944,
+    "node": 33755,
     "text": [
      {
-      "en": "Allocates Instability",
-      "ru": "Активирует Нестабильность"
+      "en": "Allocates Instilled Venom",
+      "ru": "Активирует Instilled Venom"
      }
     ]
    },
@@ -54242,18 +54919,6 @@
     ]
    },
    {
-    "name": "Internal Bleeding",
-    "implicits": [],
-    "explicits": [],
-    "node": 7668,
-    "text": [
-     {
-      "en": "Allocates Internal Bleeding",
-      "ru": "Активирует Внутреннее кровотечение"
-     }
-    ]
-   },
-   {
     "name": "Investing Energies",
     "implicits": [],
     "explicits": [],
@@ -54274,18 +54939,6 @@
      {
       "en": "Allocates Invigorating Archon",
       "ru": "Активирует Бодрость архонта"
-     }
-    ]
-   },
-   {
-    "name": "Invigorating Grandeur",
-    "implicits": [],
-    "explicits": [],
-    "node": 50023,
-    "text": [
-     {
-      "en": "Allocates Invigorating Grandeur",
-      "ru": "Активирует Воодушевляющая грандиозность"
      }
     ]
    },
@@ -54398,6 +55051,18 @@
     ]
    },
    {
+    "name": "Kaom's Roar",
+    "implicits": [],
+    "explicits": [],
+    "node": 60955,
+    "text": [
+     {
+      "en": "Allocates Kaom's Roar",
+      "ru": "Активирует Kaom's Roar"
+     }
+    ]
+   },
+   {
     "name": "Kept at Bay",
     "implicits": [],
     "explicits": [],
@@ -54418,6 +55083,18 @@
      {
       "en": "Allocates Killer Instinct",
       "ru": "Активирует Инстинкт убийцы"
+     }
+    ]
+   },
+   {
+    "name": "Kitava's Voracity",
+    "implicits": [],
+    "explicits": [],
+    "node": 5580,
+    "text": [
+     {
+      "en": "Allocates Kitava's Voracity",
+      "ru": "Активирует Kitava's Voracity"
      }
     ]
    },
@@ -54478,6 +55155,18 @@
      {
       "en": "Allocates Last Stand",
       "ru": "Активирует Последний рубеж"
+     }
+    ]
+   },
+   {
+    "name": "Lasting Anguish",
+    "implicits": [],
+    "explicits": [],
+    "node": 63365,
+    "text": [
+     {
+      "en": "Allocates Lasting Anguish",
+      "ru": "Активирует Lasting Anguish"
      }
     ]
    },
@@ -54562,18 +55251,6 @@
      {
       "en": "Allocates Lead by Example",
       "ru": "Активирует Подающий пример"
-     }
-    ]
-   },
-   {
-    "name": "Leaping Ambush",
-    "implicits": [],
-    "explicits": [],
-    "node": 8531,
-    "text": [
-     {
-      "en": "Allocates Leaping Ambush",
-      "ru": "Активирует Прыжок из засады"
      }
     ]
    },
@@ -54854,6 +55531,18 @@
     ]
    },
    {
+    "name": "Lunaris' Despair",
+    "implicits": [],
+    "explicits": [],
+    "node": 53835,
+    "text": [
+     {
+      "en": "Allocates Lunaris' Despair",
+      "ru": "Активирует Lunaris' Despair"
+     }
+    ]
+   },
+   {
     "name": "Lust for Power",
     "implicits": [],
     "explicits": [],
@@ -54922,18 +55611,6 @@
      {
       "en": "Allocates Maiming Strike",
       "ru": "Активирует Увечащий удар"
-     }
-    ]
-   },
-   {
-    "name": "Manifold Method",
-    "implicits": [],
-    "explicits": [],
-    "node": 37742,
-    "text": [
-     {
-      "en": "Allocates Manifold Method",
-      "ru": "Активирует Метод многообразия"
      }
     ]
    },
@@ -55082,6 +55759,18 @@
     ]
    },
    {
+    "name": "Mechanical Genius",
+    "implicits": [],
+    "explicits": [],
+    "node": 1403,
+    "text": [
+     {
+      "en": "Allocates Mechanical Genius",
+      "ru": "Активирует Mechanical Genius"
+     }
+    ]
+   },
+   {
     "name": "Melding",
     "implicits": [],
     "explicits": [],
@@ -55154,6 +55843,30 @@
     ]
    },
    {
+    "name": "Might of the Ossuary",
+    "implicits": [],
+    "explicits": [],
+    "node": 15287,
+    "text": [
+     {
+      "en": "Allocates Might of the Ossuary",
+      "ru": "Активирует Might of the Ossuary"
+     }
+    ]
+   },
+   {
+    "name": "Mighty Tower",
+    "implicits": [],
+    "explicits": [],
+    "node": 10500,
+    "text": [
+     {
+      "en": "Allocates Mighty Tower",
+      "ru": "Активирует Mighty Tower"
+     }
+    ]
+   },
+   {
     "name": "Mind Eraser",
     "implicits": [],
     "explicits": [],
@@ -55217,11 +55930,11 @@
     "name": "Momentum",
     "implicits": [],
     "explicits": [],
-    "node": 63579,
+    "node": 44765,
     "text": [
      {
       "en": "Allocates Momentum",
-      "ru": "Активирует Кураж"
+      "ru": "Активирует Momentum"
      }
     ]
    },
@@ -55346,6 +56059,18 @@
     ]
    },
    {
+    "name": "Necrolyte",
+    "implicits": [],
+    "explicits": [],
+    "node": 14799,
+    "text": [
+     {
+      "en": "Allocates Necrolyte",
+      "ru": "Активирует Necrolyte"
+     }
+    ]
+   },
+   {
     "name": "Necromantic Ward",
     "implicits": [],
     "explicits": [],
@@ -55354,6 +56079,18 @@
      {
       "en": "Allocates Necromantic Ward",
       "ru": "Активирует Некромантический барьер"
+     }
+    ]
+   },
+   {
+    "name": "Necrosectomy",
+    "implicits": [],
+    "explicits": [],
+    "node": 55982,
+    "text": [
+     {
+      "en": "Allocates Necrosectomy",
+      "ru": "Активирует Necrosectomy"
      }
     ]
    },
@@ -55382,6 +56119,18 @@
     ]
    },
    {
+    "name": "Ngamahu's Scorching",
+    "implicits": [],
+    "explicits": [],
+    "node": 24438,
+    "text": [
+     {
+      "en": "Allocates Ngamahu's Scorching",
+      "ru": "Активирует Ngamahu's Scorching"
+     }
+    ]
+   },
+   {
     "name": "Nimble Strength",
     "implicits": [],
     "explicits": [],
@@ -55390,6 +56139,18 @@
      {
       "en": "Allocates Nimble Strength",
       "ru": "Активирует Проворная сила"
+     }
+    ]
+   },
+   {
+    "name": "Non Lethal",
+    "implicits": [],
+    "explicits": [],
+    "node": 36630,
+    "text": [
+     {
+      "en": "Allocates Non Lethal",
+      "ru": "Активирует Non Lethal"
      }
     ]
    },
@@ -55414,6 +56175,18 @@
      {
       "en": "Allocates Nurturing Guardian",
       "ru": "Активирует Заботливый опекун"
+     }
+    ]
+   },
+   {
+    "name": "Oath of the Brotherhood",
+    "implicits": [],
+    "explicits": [],
+    "node": 20677,
+    "text": [
+     {
+      "en": "Allocates Oath of the Brotherhood",
+      "ru": "Активирует Oath of the Brotherhood"
      }
     ]
    },
@@ -55474,6 +56247,18 @@
      {
       "en": "Allocates One with the Storm",
       "ru": "Активирует Единство с бурей"
+     }
+    ]
+   },
+   {
+    "name": "Ossification",
+    "implicits": [],
+    "explicits": [],
+    "node": 58183,
+    "text": [
+     {
+      "en": "Allocates Ossification",
+      "ru": "Активирует Ossification"
      }
     ]
    },
@@ -55622,6 +56407,30 @@
     ]
    },
    {
+    "name": "Pefected Priming",
+    "implicits": [],
+    "explicits": [],
+    "node": 65256,
+    "text": [
+     {
+      "en": "Allocates Pefected Priming",
+      "ru": "Активирует Pefected Priming"
+     }
+    ]
+   },
+   {
+    "name": "Perandus Heirloom",
+    "implicits": [],
+    "explicits": [],
+    "node": 56366,
+    "text": [
+     {
+      "en": "Allocates Perandus Heirloom",
+      "ru": "Активирует Perandus Heirloom"
+     }
+    ]
+   },
+   {
     "name": "Perfect Opportunity",
     "implicits": [],
     "explicits": [],
@@ -55670,6 +56479,18 @@
     ]
    },
    {
+    "name": "Perpetual Motion",
+    "implicits": [],
+    "explicits": [],
+    "node": 15435,
+    "text": [
+     {
+      "en": "Allocates Perpetual Motion",
+      "ru": "Активирует Perpetual Motion"
+     }
+    ]
+   },
+   {
     "name": "Personal Touch",
     "implicits": [],
     "explicits": [],
@@ -55702,6 +56523,18 @@
      {
       "en": "Allocates Piercing Claw",
       "ru": "Активирует Пронзающий коготь"
+     }
+    ]
+   },
+   {
+    "name": "Piercing Ice",
+    "implicits": [],
+    "explicits": [],
+    "node": 9421,
+    "text": [
+     {
+      "en": "Allocates Piercing Ice",
+      "ru": "Активирует Piercing Ice"
      }
     ]
    },
@@ -55754,14 +56587,14 @@
     ]
    },
    {
-    "name": "Pinpoint Shot",
+    "name": "Planned Departure",
     "implicits": [],
     "explicits": [],
-    "node": 16816,
+    "node": 8531,
     "text": [
      {
-      "en": "Allocates Pinpoint Shot",
-      "ru": "Активирует Точечный выстрел"
+      "en": "Allocates Planned Departure",
+      "ru": "Активирует Planned Departure"
      }
     ]
    },
@@ -55826,6 +56659,18 @@
     ]
    },
    {
+    "name": "Potent Port",
+    "implicits": [],
+    "explicits": [],
+    "node": 28195,
+    "text": [
+     {
+      "en": "Allocates Potent Port",
+      "ru": "Активирует Potent Port"
+     }
+    ]
+   },
+   {
     "name": "Power Conduction",
     "implicits": [],
     "explicits": [],
@@ -55850,14 +56695,14 @@
     ]
    },
    {
-    "name": "Precise Invocations",
+    "name": "Practised Hunter",
     "implicits": [],
     "explicits": [],
-    "node": 49150,
+    "node": 42714,
     "text": [
      {
-      "en": "Allocates Precise Invocations",
-      "ru": "Активирует Точные Вызовы"
+      "en": "Allocates Practised Hunter",
+      "ru": "Активирует Practised Hunter"
      }
     ]
    },
@@ -55870,18 +56715,6 @@
      {
       "en": "Allocates Precise Point",
       "ru": "Активирует Точное место"
-     }
-    ]
-   },
-   {
-    "name": "Precise Volatility",
-    "implicits": [],
-    "explicits": [],
-    "node": 34425,
-    "text": [
-     {
-      "en": "Allocates Precise Volatility",
-      "ru": "Активирует Точная Нестабильность"
      }
     ]
    },
@@ -55934,14 +56767,14 @@
     ]
    },
    {
-    "name": "Pressure Points",
+    "name": "Press the Advantage",
     "implicits": [],
     "explicits": [],
-    "node": 28329,
+    "node": 45013,
     "text": [
      {
-      "en": "Allocates Pressure Points",
-      "ru": "Активирует Болевые точки"
+      "en": "Allocates Press the Advantage",
+      "ru": "Активирует Press the Advantage"
      }
     ]
    },
@@ -56102,6 +56935,30 @@
     ]
    },
    {
+    "name": "Prospero's Due",
+    "implicits": [],
+    "explicits": [],
+    "node": 14559,
+    "text": [
+     {
+      "en": "Allocates Prospero's Due",
+      "ru": "Активирует Prospero's Due"
+     }
+    ]
+   },
+   {
+    "name": "Prospero's Pact",
+    "implicits": [],
+    "explicits": [],
+    "node": 27417,
+    "text": [
+     {
+      "en": "Allocates Prospero's Pact",
+      "ru": "Активирует Prospero's Pact"
+     }
+    ]
+   },
+   {
     "name": "Protraction",
     "implicits": [],
     "explicits": [],
@@ -56138,30 +56995,6 @@
     ]
    },
    {
-    "name": "Puppet Master chance",
-    "implicits": [],
-    "explicits": [],
-    "node": 14258,
-    "text": [
-     {
-      "en": "Allocates Puppet Master chance",
-      "ru": "Активирует Шанс Кукловода"
-     }
-    ]
-   },
-   {
-    "name": "Puppet Master chance",
-    "implicits": [],
-    "explicits": [],
-    "node": 62210,
-    "text": [
-     {
-      "en": "Allocates Puppet Master chance",
-      "ru": "Активирует Шанс Кукловода"
-     }
-    ]
-   },
-   {
     "name": "Pure Chaos",
     "implicits": [],
     "explicits": [],
@@ -56182,18 +57015,6 @@
      {
       "en": "Allocates Pure Power",
       "ru": "Активирует Чистая мощь"
-     }
-    ]
-   },
-   {
-    "name": "Push the Advantage",
-    "implicits": [],
-    "explicits": [],
-    "node": 6229,
-    "text": [
-     {
-      "en": "Allocates Push the Advantage",
-      "ru": "Активирует Развитие преимущества"
      }
     ]
    },
@@ -56234,6 +57055,18 @@
     ]
    },
    {
+    "name": "Quick Sand",
+    "implicits": [],
+    "explicits": [],
+    "node": 42354,
+    "text": [
+     {
+      "en": "Allocates Quick Sand",
+      "ru": "Активирует Quick Sand"
+     }
+    ]
+   },
+   {
     "name": "Rallying Form",
     "implicits": [],
     "explicits": [],
@@ -56258,6 +57091,18 @@
     ]
    },
    {
+    "name": "Ramako's Solstice",
+    "implicits": [],
+    "explicits": [],
+    "node": 62609,
+    "text": [
+     {
+      "en": "Allocates Ramako's Solstice",
+      "ru": "Активирует Ramako's Solstice"
+     }
+    ]
+   },
+   {
     "name": "Rapid Reload",
     "implicits": [],
     "explicits": [],
@@ -56278,6 +57123,18 @@
      {
       "en": "Allocates Rapid Strike",
       "ru": "Активирует Стремительный удар"
+     }
+    ]
+   },
+   {
+    "name": "Rapier",
+    "implicits": [],
+    "explicits": [],
+    "node": 6229,
+    "text": [
+     {
+      "en": "Allocates Rapier",
+      "ru": "Активирует Rapier"
      }
     ]
    },
@@ -56314,6 +57171,30 @@
      {
       "en": "Allocates Reaching Strike",
       "ru": "Активирует Дальний удар"
+     }
+    ]
+   },
+   {
+    "name": "Readied Recovery",
+    "implicits": [],
+    "explicits": [],
+    "node": 8827,
+    "text": [
+     {
+      "en": "Allocates Readied Recovery",
+      "ru": "Активирует Readied Recovery"
+     }
+    ]
+   },
+   {
+    "name": "Ready to Strike",
+    "implicits": [],
+    "explicits": [],
+    "node": 52308,
+    "text": [
+     {
+      "en": "Allocates Ready to Strike",
+      "ru": "Активирует Ready to Strike"
      }
     ]
    },
@@ -56642,6 +57523,30 @@
     ]
    },
    {
+    "name": "Ripping Blade",
+    "implicits": [],
+    "explicits": [],
+    "node": 59263,
+    "text": [
+     {
+      "en": "Allocates Ripping Blade",
+      "ru": "Активирует Разрывающий клинок"
+     }
+    ]
+   },
+   {
+    "name": "Rivers of Blood",
+    "implicits": [],
+    "explicits": [],
+    "node": 665,
+    "text": [
+     {
+      "en": "Allocates Rivers of Blood",
+      "ru": "Активирует Rivers of Blood"
+     }
+    ]
+   },
+   {
     "name": "Roaring Cries",
     "implicits": [],
     "explicits": [],
@@ -56678,6 +57583,18 @@
     ]
    },
    {
+    "name": "Rongokurai's Grace",
+    "implicits": [],
+    "explicits": [],
+    "node": 25823,
+    "text": [
+     {
+      "en": "Allocates Rongokurai's Grace",
+      "ru": "Активирует Rongokurai's Grace"
+     }
+    ]
+   },
+   {
     "name": "Ruin",
     "implicits": [],
     "explicits": [],
@@ -56686,6 +57603,18 @@
      {
       "en": "Allocates Ruin",
       "ru": "Активирует Разрушение"
+     }
+    ]
+   },
+   {
+    "name": "Ruination",
+    "implicits": [],
+    "explicits": [],
+    "node": 35220,
+    "text": [
+     {
+      "en": "Allocates Ruination",
+      "ru": "Активирует Ruination"
      }
     ]
    },
@@ -56710,30 +57639,6 @@
      {
       "en": "Allocates Run and Gun",
       "ru": "Активирует Стрельба на бегу"
-     }
-    ]
-   },
-   {
-    "name": "Rupturing Pins",
-    "implicits": [],
-    "explicits": [],
-    "node": 7782,
-    "text": [
-     {
-      "en": "Allocates Rupturing Pins",
-      "ru": "Активирует Разрывающие колья"
-     }
-    ]
-   },
-   {
-    "name": "Rusted Pins",
-    "implicits": [],
-    "explicits": [],
-    "node": 9290,
-    "text": [
-     {
-      "en": "Allocates Rusted Pins",
-      "ru": "Активирует Ржавые колья"
      }
     ]
    },
@@ -56774,14 +57679,26 @@
     ]
    },
    {
-    "name": "Sanguine Tolerance",
+    "name": "Sanguine Rite",
     "implicits": [],
     "explicits": [],
-    "node": 4810,
+    "node": 61197,
     "text": [
      {
-      "en": "Allocates Sanguine Tolerance",
-      "ru": "Активирует Багровая выносливость"
+      "en": "Allocates Sanguine Rite",
+      "ru": "Активирует Sanguine Rite"
+     }
+    ]
+   },
+   {
+    "name": "Sanguinic Corruption",
+    "implicits": [],
+    "explicits": [],
+    "node": 55958,
+    "text": [
+     {
+      "en": "Allocates Sanguinic Corruption",
+      "ru": "Активирует Sanguinic Corruption"
      }
     ]
    },
@@ -56930,18 +57847,6 @@
     ]
    },
    {
-    "name": "Serrated Edges",
-    "implicits": [],
-    "explicits": [],
-    "node": 36085,
-    "text": [
-     {
-      "en": "Allocates Serrated Edges",
-      "ru": "Активирует Зазубренные края"
-     }
-    ]
-   },
-   {
     "name": "Shadow Dancing",
     "implicits": [],
     "explicits": [],
@@ -56954,18 +57859,6 @@
     ]
    },
    {
-    "name": "Sharp Sight",
-    "implicits": [],
-    "explicits": [],
-    "node": 53150,
-    "text": [
-     {
-      "en": "Allocates Sharp Sight",
-      "ru": "Активирует Острое зрение"
-     }
-    ]
-   },
-   {
     "name": "Sharpened Claw",
     "implicits": [],
     "explicits": [],
@@ -56974,6 +57867,18 @@
      {
       "en": "Allocates Sharpened Claw",
       "ru": "Активирует Острый коготь"
+     }
+    ]
+   },
+   {
+    "name": "Sharpened Storm",
+    "implicits": [],
+    "explicits": [],
+    "node": 62001,
+    "text": [
+     {
+      "en": "Allocates Sharpened Storm",
+      "ru": "Активирует Sharpened Storm"
      }
     ]
    },
@@ -57026,6 +57931,18 @@
     ]
    },
    {
+    "name": "Shattering Claws",
+    "implicits": [],
+    "explicits": [],
+    "node": 30395,
+    "text": [
+     {
+      "en": "Allocates Shattering Claws",
+      "ru": "Активирует Shattering Claws"
+     }
+    ]
+   },
+   {
     "name": "Shattering Daze",
     "implicits": [],
     "explicits": [],
@@ -57058,18 +57975,6 @@
      {
       "en": "Allocates Shield Expertise",
       "ru": "Активирует Эксперт по щитам"
-     }
-    ]
-   },
-   {
-    "name": "Shifted Strikes",
-    "implicits": [],
-    "explicits": [],
-    "node": 57617,
-    "text": [
-     {
-      "en": "Allocates Shifted Strikes",
-      "ru": "Активирует Превращённые удары"
      }
     ]
    },
@@ -57146,6 +58051,18 @@
     ]
    },
    {
+    "name": "Short Temper",
+    "implicits": [],
+    "explicits": [],
+    "node": 10201,
+    "text": [
+     {
+      "en": "Allocates Short Temper",
+      "ru": "Активирует Short Temper"
+     }
+    ]
+   },
+   {
     "name": "Shrapnel",
     "implicits": [],
     "explicits": [],
@@ -57158,18 +58075,6 @@
     ]
    },
    {
-    "name": "Shredding Contraptions",
-    "implicits": [],
-    "explicits": [],
-    "node": 14211,
-    "text": [
-     {
-      "en": "Allocates Shredding Contraptions",
-      "ru": "Активирует Кромсающие приспособления"
-     }
-    ]
-   },
-   {
     "name": "Shredding Force",
     "implicits": [],
     "explicits": [],
@@ -57178,6 +58083,18 @@
      {
       "en": "Allocates Shredding Force",
       "ru": "Активирует Дробящая сила"
+     }
+    ]
+   },
+   {
+    "name": "Shuriken ",
+    "implicits": [],
+    "explicits": [],
+    "node": 37742,
+    "text": [
+     {
+      "en": "Allocates Shuriken ",
+      "ru": "Активирует Shuriken "
      }
     ]
    },
@@ -57242,6 +58159,18 @@
     ]
    },
    {
+    "name": "Silent Steps",
+    "implicits": [],
+    "explicits": [],
+    "node": 13724,
+    "text": [
+     {
+      "en": "Allocates Silent Steps",
+      "ru": "Активирует Silent Steps"
+     }
+    ]
+   },
+   {
     "name": "Singular Purpose",
     "implicits": [],
     "explicits": [],
@@ -57286,6 +58215,18 @@
      {
       "en": "Allocates Skullcrusher",
       "ru": "Активирует Дробитель черепов"
+     }
+    ]
+   },
+   {
+    "name": "Slicing Stance",
+    "implicits": [],
+    "explicits": [],
+    "node": 33216,
+    "text": [
+     {
+      "en": "Allocates Slicing Stance",
+      "ru": "Активирует Slicing Stance"
      }
     ]
    },
@@ -57350,14 +58291,14 @@
     ]
    },
    {
-    "name": "Snowpiercer",
+    "name": "Solaris' Wrath",
     "implicits": [],
     "explicits": [],
-    "node": 9421,
+    "node": 29530,
     "text": [
      {
-      "en": "Allocates Snowpiercer",
-      "ru": "Активирует Снежный пронзатель"
+      "en": "Allocates Solaris' Wrath",
+      "ru": "Активирует Solaris' Wrath"
      }
     ]
    },
@@ -57394,6 +58335,18 @@
      {
       "en": "Allocates Specialised Shots",
       "ru": "Активирует Специализированные выстрелы"
+     }
+    ]
+   },
+   {
+    "name": "Specialty Sapper",
+    "implicits": [],
+    "explicits": [],
+    "node": 55114,
+    "text": [
+     {
+      "en": "Allocates Specialty Sapper",
+      "ru": "Активирует Specialty Sapper"
      }
     ]
    },
@@ -57506,14 +58459,14 @@
     ]
    },
    {
-    "name": "Spirit Bond",
+    "name": "Spirit of Daresso",
     "implicits": [],
     "explicits": [],
-    "node": 51105,
+    "node": 46565,
     "text": [
      {
-      "en": "Allocates Spirit Bond",
-      "ru": "Активирует Духовная связь"
+      "en": "Allocates Spirit of Daresso",
+      "ru": "Активирует Spirit of Daresso"
      }
     ]
    },
@@ -57550,18 +58503,6 @@
      {
       "en": "Allocates Spirit of the Wyvern",
       "ru": "Активирует Дух виверны"
-     }
-    ]
-   },
-   {
-    "name": "Splintering Force",
-    "implicits": [],
-    "explicits": [],
-    "node": 49088,
-    "text": [
-     {
-      "en": "Allocates Splintering Force",
-      "ru": "Активирует Разбивающая сила"
      }
     ]
    },
@@ -57638,6 +58579,30 @@
     ]
    },
    {
+    "name": "Spring Forest",
+    "implicits": [],
+    "explicits": [],
+    "node": 1594,
+    "text": [
+     {
+      "en": "Allocates Spring Forest",
+      "ru": "Активирует Spring Forest"
+     }
+    ]
+   },
+   {
+    "name": "Spring Well",
+    "implicits": [],
+    "explicits": [],
+    "node": 50362,
+    "text": [
+     {
+      "en": "Allocates Spring Well",
+      "ru": "Активирует Spring Well"
+     }
+    ]
+   },
+   {
     "name": "Stacking Toxins",
     "implicits": [],
     "explicits": [],
@@ -57698,18 +58663,6 @@
     ]
    },
    {
-    "name": "Stars Aligned",
-    "implicits": [],
-    "explicits": [],
-    "node": 2486,
-    "text": [
-     {
-      "en": "Allocates Stars Aligned",
-      "ru": "Активирует Парад звёзд"
-     }
-    ]
-   },
-   {
     "name": "Staunch Deflection",
     "implicits": [],
     "explicits": [],
@@ -57746,18 +58699,6 @@
     ]
    },
    {
-    "name": "Steady Footing",
-    "implicits": [],
-    "explicits": [],
-    "node": 47782,
-    "text": [
-     {
-      "en": "Allocates Steady Footing",
-      "ru": "Активирует Твёрдая походка"
-     }
-    ]
-   },
-   {
     "name": "Stigmata",
     "implicits": [],
     "explicits": [],
@@ -57778,6 +58719,30 @@
      {
       "en": "Allocates Stimulants",
       "ru": "Активирует Стимуляторы"
+     }
+    ]
+   },
+   {
+    "name": "Stomped",
+    "implicits": [],
+    "explicits": [],
+    "node": 64321,
+    "text": [
+     {
+      "en": "Allocates Stomped",
+      "ru": "Активирует Stomped"
+     }
+    ]
+   },
+   {
+    "name": "Stopping Power",
+    "implicits": [],
+    "explicits": [],
+    "node": 55449,
+    "text": [
+     {
+      "en": "Allocates Stopping Power",
+      "ru": "Активирует Stopping Power"
      }
     ]
    },
@@ -57878,6 +58843,42 @@
     ]
    },
    {
+    "name": "Straight Shot",
+    "implicits": [],
+    "explicits": [],
+    "node": 45777,
+    "text": [
+     {
+      "en": "Allocates Straight Shot",
+      "ru": "Активирует Straight Shot"
+     }
+    ]
+   },
+   {
+    "name": "Strike Fast",
+    "implicits": [],
+    "explicits": [],
+    "node": 63086,
+    "text": [
+     {
+      "en": "Allocates Strike Fast",
+      "ru": "Активирует Strike Fast"
+     }
+    ]
+   },
+   {
+    "name": "Strike True",
+    "implicits": [],
+    "explicits": [],
+    "node": 19183,
+    "text": [
+     {
+      "en": "Allocates Strike True",
+      "ru": "Активирует Strike True"
+     }
+    ]
+   },
+   {
     "name": "Strike True",
     "implicits": [],
     "explicits": [],
@@ -57902,6 +58903,18 @@
     ]
    },
    {
+    "name": "Strong Brew",
+    "implicits": [],
+    "explicits": [],
+    "node": 29274,
+    "text": [
+     {
+      "en": "Allocates Strong Brew",
+      "ru": "Активирует Strong Brew"
+     }
+    ]
+   },
+   {
     "name": "Strong Chin",
     "implicits": [],
     "explicits": [],
@@ -57910,18 +58923,6 @@
      {
       "en": "Allocates Strong Chin",
       "ru": "Активирует Властный подбородок"
-     }
-    ]
-   },
-   {
-    "name": "Struck Through",
-    "implicits": [],
-    "explicits": [],
-    "node": 39369,
-    "text": [
-     {
-      "en": "Allocates Struck Through",
-      "ru": "Активирует Удар насквозь"
      }
     ]
    },
@@ -57958,6 +58959,18 @@
      {
       "en": "Allocates Stylebender",
       "ru": "Активирует Стильный изгиб"
+     }
+    ]
+   },
+   {
+    "name": "Substitution",
+    "implicits": [],
+    "explicits": [],
+    "node": 44322,
+    "text": [
+     {
+      "en": "Allocates Substitution",
+      "ru": "Активирует Substitution"
      }
     ]
    },
@@ -58010,18 +59023,6 @@
     ]
    },
    {
-    "name": "Suffusion",
-    "implicits": [],
-    "explicits": [],
-    "node": 14383,
-    "text": [
-     {
-      "en": "Allocates Suffusion",
-      "ru": "Активирует Пропитка"
-     }
-    ]
-   },
-   {
     "name": "Sundering",
     "implicits": [],
     "explicits": [],
@@ -58030,18 +59031,6 @@
      {
       "en": "Allocates Sundering",
       "ru": "Активирует Разрезание"
-     }
-    ]
-   },
-   {
-    "name": "Supportive Ancestors",
-    "implicits": [],
-    "explicits": [],
-    "node": 19249,
-    "text": [
-     {
-      "en": "Allocates Supportive Ancestors",
-      "ru": "Активирует Благосклонные предки"
      }
     ]
    },
@@ -58066,6 +59055,18 @@
      {
       "en": "Allocates Surging Currents",
       "ru": "Активирует Бурлящие течения"
+     }
+    ]
+   },
+   {
+    "name": "Sweeping Flame",
+    "implicits": [],
+    "explicits": [],
+    "node": 19391,
+    "text": [
+     {
+      "en": "Allocates Sweeping Flame",
+      "ru": "Активирует Sweeping Flame"
      }
     ]
    },
@@ -58154,6 +59155,18 @@
     ]
    },
    {
+    "name": "Tasalio's Torrent",
+    "implicits": [],
+    "explicits": [],
+    "node": 43396,
+    "text": [
+     {
+      "en": "Allocates Tasalio's Torrent",
+      "ru": "Активирует Tasalio's Torrent"
+     }
+    ]
+   },
+   {
     "name": "Taste for Blood",
     "implicits": [],
     "explicits": [],
@@ -58174,6 +59187,42 @@
      {
       "en": "Allocates Taut Flesh",
       "ru": "Активирует Подтянутая плоть"
+     }
+    ]
+   },
+   {
+    "name": "Tawhoa's Cultivation",
+    "implicits": [],
+    "explicits": [],
+    "node": 18419,
+    "text": [
+     {
+      "en": "Allocates Tawhoa's Cultivation",
+      "ru": "Активирует Tawhoa's Cultivation"
+     }
+    ]
+   },
+   {
+    "name": "Tawhoa's Overgrowth",
+    "implicits": [],
+    "explicits": [],
+    "node": 23557,
+    "text": [
+     {
+      "en": "Allocates Tawhoa's Overgrowth",
+      "ru": "Активирует Tawhoa's Overgrowth"
+     }
+    ]
+   },
+   {
+    "name": "Tempered Chalice",
+    "implicits": [],
+    "explicits": [],
+    "node": 56156,
+    "text": [
+     {
+      "en": "Allocates Tempered Chalice",
+      "ru": "Активирует Tempered Chalice"
      }
     ]
    },
@@ -58234,18 +59283,6 @@
      {
       "en": "Allocates Thaumaturgic Generator",
       "ru": "Активирует Чародейный генератор"
-     }
-    ]
-   },
-   {
-    "name": "The Ancient Serpent",
-    "implicits": [],
-    "explicits": [],
-    "node": 4544,
-    "text": [
-     {
-      "en": "Allocates The Ancient Serpent",
-      "ru": "Активирует Древняя змея"
      }
     ]
    },
@@ -58466,18 +59503,6 @@
     ]
    },
    {
-    "name": "Thirsting Ally",
-    "implicits": [],
-    "explicits": [],
-    "node": 17600,
-    "text": [
-     {
-      "en": "Allocates Thirsting Ally",
-      "ru": "Активирует Жаждущий союзник"
-     }
-    ]
-   },
-   {
     "name": "Thornhide",
     "implicits": [],
     "explicits": [],
@@ -58486,18 +59511,6 @@
      {
       "en": "Allocates Thornhide",
       "ru": "Активирует Шипастая шкура"
-     }
-    ]
-   },
-   {
-    "name": "Thousand Cuts",
-    "implicits": [],
-    "explicits": [],
-    "node": 42714,
-    "text": [
-     {
-      "en": "Allocates Thousand Cuts",
-      "ru": "Активирует Тысяча порезов"
      }
     ]
    },
@@ -58526,6 +59539,18 @@
     ]
    },
    {
+    "name": "Thrill of the Hunt",
+    "implicits": [],
+    "explicits": [],
+    "node": 60034,
+    "text": [
+     {
+      "en": "Allocates Thrill of the Hunt",
+      "ru": "Активирует Thrill of the Hunt"
+     }
+    ]
+   },
+   {
     "name": "Throatseeker",
     "implicits": [],
     "explicits": [],
@@ -58534,6 +59559,18 @@
      {
       "en": "Allocates Throatseeker",
       "ru": "Активирует Горлодёр"
+     }
+    ]
+   },
+   {
+    "name": "Throne of Blades",
+    "implicits": [],
+    "explicits": [],
+    "node": 53600,
+    "text": [
+     {
+      "en": "Allocates Throne of Blades",
+      "ru": "Активирует Throne of Blades"
      }
     ]
    },
@@ -58598,6 +59635,18 @@
     ]
    },
    {
+    "name": "Torturer's Thrill",
+    "implicits": [],
+    "explicits": [],
+    "node": 18357,
+    "text": [
+     {
+      "en": "Allocates Torturer's Thrill",
+      "ru": "Активирует Torturer's Thrill"
+     }
+    ]
+   },
+   {
     "name": "Total Incineration",
     "implicits": [],
     "explicits": [],
@@ -58606,6 +59655,18 @@
      {
       "en": "Allocates Total Incineration",
       "ru": "Активирует Полное сжигание"
+     }
+    ]
+   },
+   {
+    "name": "Touch of the Grave",
+    "implicits": [],
+    "explicits": [],
+    "node": 7782,
+    "text": [
+     {
+      "en": "Allocates Touch of the Grave",
+      "ru": "Активирует Touch of the Grave"
      }
     ]
    },
@@ -58706,18 +59767,6 @@
     ]
    },
    {
-    "name": "True Strike",
-    "implicits": [],
-    "explicits": [],
-    "node": 61601,
-    "text": [
-     {
-      "en": "Allocates True Strike",
-      "ru": "Активирует Точный удар"
-     }
-    ]
-   },
-   {
     "name": "Tukohama's Brew",
     "implicits": [],
     "explicits": [],
@@ -58726,6 +59775,18 @@
      {
       "en": "Allocates Tukohama's Brew",
       "ru": "Активирует Отвар Тукохамы"
+     }
+    ]
+   },
+   {
+    "name": "Tukohama's Fury",
+    "implicits": [],
+    "explicits": [],
+    "node": 52348,
+    "text": [
+     {
+      "en": "Allocates Tukohama's Fury",
+      "ru": "Активирует Tukohama's Fury"
      }
     ]
    },
@@ -58797,18 +59858,6 @@
     "text": [
      {
       "en": "Allocates Unbreakable",
-      "ru": "Активирует Несломимый"
-     }
-    ]
-   },
-   {
-    "name": "Unbreaking",
-    "implicits": [],
-    "explicits": [],
-    "node": 53921,
-    "text": [
-     {
-      "en": "Allocates Unbreaking",
       "ru": "Активирует Несломимый"
      }
     ]
@@ -58934,18 +59983,6 @@
     ]
    },
    {
-    "name": "Unstable Bond",
-    "implicits": [],
-    "explicits": [],
-    "node": 18485,
-    "text": [
-     {
-      "en": "Allocates Unstable Bond",
-      "ru": "Активирует Неустойчивая связь"
-     }
-    ]
-   },
-   {
     "name": "Unstoppable Barrier",
     "implicits": [],
     "explicits": [],
@@ -59006,6 +60043,18 @@
     ]
    },
    {
+    "name": "Valako's Tempest",
+    "implicits": [],
+    "explicits": [],
+    "node": 19249,
+    "text": [
+     {
+      "en": "Allocates Valako's Tempest",
+      "ru": "Активирует Valako's Tempest"
+     }
+    ]
+   },
+   {
     "name": "Vale Shelter",
     "implicits": [],
     "explicits": [],
@@ -59014,6 +60063,54 @@
      {
       "en": "Allocates Vale Shelter",
       "ru": "Активирует Укрытие в долу"
+     }
+    ]
+   },
+   {
+    "name": "Vampiric Embrace",
+    "implicits": [],
+    "explicits": [],
+    "node": 49467,
+    "text": [
+     {
+      "en": "Allocates Vampiric Embrace",
+      "ru": "Активирует Vampiric Embrace"
+     }
+    ]
+   },
+   {
+    "name": "Vampiric Transfusion",
+    "implicits": [],
+    "explicits": [],
+    "node": 52880,
+    "text": [
+     {
+      "en": "Allocates Vampiric Transfusion",
+      "ru": "Активирует Vampiric Transfusion"
+     }
+    ]
+   },
+   {
+    "name": "Vastiri Storm",
+    "implicits": [],
+    "explicits": [],
+    "node": 40904,
+    "text": [
+     {
+      "en": "Allocates Vastiri Storm",
+      "ru": "Активирует Vastiri Storm"
+     }
+    ]
+   },
+   {
+    "name": "Veil Beyond Death",
+    "implicits": [],
+    "explicits": [],
+    "node": 36776,
+    "text": [
+     {
+      "en": "Allocates Veil Beyond Death",
+      "ru": "Активирует Veil Beyond Death"
      }
     ]
    },
@@ -59050,6 +60147,18 @@
      {
       "en": "Allocates Versatile Arms",
       "ru": "Активирует Универсальное оружие"
+     }
+    ]
+   },
+   {
+    "name": "Vial of Blood",
+    "implicits": [],
+    "explicits": [],
+    "node": 6475,
+    "text": [
+     {
+      "en": "Allocates Vial of Blood",
+      "ru": "Активирует Vial of Blood"
      }
     ]
    },
@@ -59098,6 +60207,30 @@
      {
       "en": "Allocates Vile Mending",
       "ru": "Активирует Нечистое исцеление"
+     }
+    ]
+   },
+   {
+    "name": "Viridi's Will",
+    "implicits": [],
+    "explicits": [],
+    "node": 24344,
+    "text": [
+     {
+      "en": "Allocates Viridi's Will",
+      "ru": "Активирует Viridi's Will"
+     }
+    ]
+   },
+   {
+    "name": "Vivisection",
+    "implicits": [],
+    "explicits": [],
+    "node": 31755,
+    "text": [
+     {
+      "en": "Allocates Vivisection",
+      "ru": "Активирует Vivisection"
      }
     ]
    },
@@ -59294,18 +60427,6 @@
     ]
    },
    {
-    "name": "Watchtowers",
-    "implicits": [],
-    "explicits": [],
-    "node": 5580,
-    "text": [
-     {
-      "en": "Allocates Watchtowers",
-      "ru": "Активирует Сторожевые башни"
-     }
-    ]
-   },
-   {
     "name": "Waters of Life",
     "implicits": [],
     "explicits": [],
@@ -59314,6 +60435,18 @@
      {
       "en": "Allocates Waters of Life",
       "ru": "Активирует Воды жизни"
+     }
+    ]
+   },
+   {
+    "name": "Weary Traveller",
+    "implicits": [],
+    "explicits": [],
+    "node": 26363,
+    "text": [
+     {
+      "en": "Allocates Weary Traveller",
+      "ru": "Активирует Weary Traveller"
      }
     ]
    },
@@ -59354,6 +60487,18 @@
     ]
    },
    {
+    "name": "Whispers from the Dark",
+    "implicits": [],
+    "explicits": [],
+    "node": 21877,
+    "text": [
+     {
+      "en": "Allocates Whispers from the Dark",
+      "ru": "Активирует Whispers from the Dark"
+     }
+    ]
+   },
+   {
     "name": "Wide Barrier",
     "implicits": [],
     "explicits": [],
@@ -59362,18 +60507,6 @@
      {
       "en": "Allocates Wide Barrier",
       "ru": "Активирует Широкий барьер"
-     }
-    ]
-   },
-   {
-    "name": "Widespread Coverage",
-    "implicits": [],
-    "explicits": [],
-    "node": 65256,
-    "text": [
-     {
-      "en": "Allocates Widespread Coverage",
-      "ru": "Активирует Широкое покрытие"
      }
     ]
    },
@@ -59402,14 +60535,14 @@
     ]
    },
    {
-    "name": "Wolf's Howl",
+    "name": "Wolf's Claw",
     "implicits": [],
     "explicits": [],
     "node": 57921,
     "text": [
      {
-      "en": "Allocates Wolf's Howl",
-      "ru": "Активирует Волчий вой"
+      "en": "Allocates Wolf's Claw",
+      "ru": "Активирует Wolf's Claw"
      }
     ]
    },
@@ -60231,24 +61364,6 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:CometPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Conductive Runes",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:ConductiveRunesPlayer",
       "values": [
        3
       ],
@@ -61162,24 +62277,6 @@
     ]
    },
    {
-    "name": "Fragments Of The Past",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:FragmentsOfThePastPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
     "name": "Freezing Mark",
     "implicits": [],
     "explicits": [
@@ -61959,24 +63056,6 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:LeapSlamPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Leylines",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:LeylinesPlayer",
       "values": [
        3
       ],
@@ -62805,24 +63884,6 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:RefutationPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Remnants of Kalguur",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:MetaRemnantsOfKalguurPlayer",
       "values": [
        3
       ],

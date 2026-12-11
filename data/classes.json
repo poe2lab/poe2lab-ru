@@ -56,6 +56,52 @@
   }
  },
  {
+  "id": "duelist",
+  "name": "Duelist",
+  "primary": [
+   "strength",
+   "dexterity"
+  ],
+  "base": {
+   "strength": 11,
+   "dexterity": 11,
+   "intelligence": 7,
+   "life": 16,
+   "mana": 30,
+   "unarmed_min_physical": 2,
+   "unarmed_max_physical": 6,
+   "unarmed_attack_time_ms": 606
+  },
+  "ascendancies": [
+   "Master at Arms",
+   "Knight"
+  ],
+  "nameRu": "Дуэлянт"
+ },
+ {
+  "id": "shadow",
+  "name": "Shadow",
+  "primary": [
+   "dexterity",
+   "intelligence"
+  ],
+  "base": {
+   "strength": 7,
+   "dexterity": 11,
+   "intelligence": 11,
+   "life": 16,
+   "mana": 30,
+   "unarmed_min_physical": 2,
+   "unarmed_max_physical": 5,
+   "unarmed_attack_time_ms": 606
+  },
+  "ascendancies": [
+   "Assassin",
+   "Infiltrator"
+  ],
+  "nameRu": "Бандит"
+ },
+ {
   "id": "warrior",
   "name": "Warrior",
   "primary": [

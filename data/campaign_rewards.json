@@ -1,5 +1,5 @@
 {
-  "gameVersion": "0.5",
+  "gameVersion": "1.0",
   "stages": [
     {
       "id": "act1",
@@ -34,18 +34,18 @@
       "resistPenalty": -30
     },
     {
-      "id": "interludes",
+      "id": "act5",
       "name": {
-        "ru": "Интерлюдии (обл. 54–59)",
-        "en": "Interludes (area 54–59)"
+        "ru": "Акт 5",
+        "en": "Act 5"
       },
       "resistPenalty": -40
     },
     {
-      "id": "interludes2",
+      "id": "act6",
       "name": {
-        "ru": "Интерлюдии (обл. 60–64)",
-        "en": "Interludes (area 60–64)"
+        "ru": "Акт 6",
+        "en": "Act 6"
       },
       "resistPenalty": -50
     },
@@ -626,7 +626,7 @@
     },
     {
       "id": "i_ozvin",
-      "stage": "interludes",
+      "stage": "act5",
       "source": {
         "ru": "Озвин",
         "en": "Ozvin"
@@ -643,11 +643,12 @@
         }
       ],
       "defaultOption": "points",
-      "verified": true
+      "verified": false,
+      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     },
     {
       "id": "i_kharian_pass",
-      "stage": "interludes",
+      "stage": "act5",
       "source": {
         "ru": "Харийский перевал",
         "en": "Khari Crossing"
@@ -670,11 +671,12 @@
         }
       ],
       "defaultOption": "main",
-      "verified": true
+      "verified": false,
+      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     },
     {
       "id": "i_akhi_anundr",
-      "stage": "interludes",
+      "stage": "act5",
       "source": {
         "ru": "Акхи и Анундр",
         "en": "Akhi and Anundr"
@@ -691,165 +693,12 @@
         }
       ],
       "defaultOption": "points",
-      "verified": true
-    },
-    {
-      "id": "i_kimah",
-      "stage": "interludes",
-      "source": {
-        "ru": "Кимах",
-        "en": "Kimah"
-      },
-      "options": [
-        {
-          "id": "res",
-          "name": {
-            "ru": "+5% ко всем стихийным сопротивлениям",
-            "en": "+5% to all Elemental Resistances"
-          },
-          "mods": [
-            {
-              "stat": "base_resist_all_elements_%",
-              "values": [
-                5
-              ]
-            }
-          ]
-        },
-        {
-          "id": "attr",
-          "name": {
-            "ru": "+5 ко всем характеристикам",
-            "en": "+5 to all Attributes"
-          },
-          "mods": [
-            {
-              "stat": "additional_all_attributes",
-              "values": [
-                5
-              ]
-            }
-          ]
-        },
-        {
-          "id": "cd",
-          "name": {
-            "ru": "+12% к скорости перезарядки умений",
-            "en": "12% increased Cooldown Recovery Rate"
-          },
-          "mods": [
-            {
-              "stat": "base_cooldown_speed_+%",
-              "values": [
-                12
-              ]
-            }
-          ]
-        },
-        {
-          "id": "ms",
-          "name": {
-            "ru": "+3% к скорости передвижения",
-            "en": "3% increased Movement Speed"
-          },
-          "mods": [
-            {
-              "stat": "base_movement_velocity_+%",
-              "values": [
-                3
-              ]
-            }
-          ]
-        },
-        {
-          "id": "presence",
-          "name": {
-            "ru": "+20% к области присутствия",
-            "en": "20% increased Presence Area"
-          },
-          "mods": [
-            {
-              "stat": "presence_area_+%",
-              "values": [
-                20
-              ]
-            }
-          ]
-        },
-        {
-          "id": "def",
-          "name": {
-            "ru": "+15% к глобальной защите",
-            "en": "15% increased Global Defences"
-          },
-          "mods": [
-            {
-              "stat": "global_armour_evasion_energy_shield_+%",
-              "values": [
-                15
-              ]
-            }
-          ]
-        },
-        {
-          "id": "exp",
-          "name": {
-            "ru": "+5% опыта (и все 6 штрафов)",
-            "en": "5% increased Experience (with all 6 penalties)"
-          },
-          "mods": [
-            {
-              "stat": "experience_gain_+%",
-              "values": [
-                5
-              ]
-            },
-            {
-              "stat": "base_resist_all_elements_%",
-              "values": [
-                -5
-              ]
-            },
-            {
-              "stat": "global_armour_evasion_energy_shield_+%",
-              "values": [
-                -15
-              ]
-            },
-            {
-              "stat": "all_attributes_+%",
-              "values": [
-                -5
-              ]
-            },
-            {
-              "stat": "base_movement_velocity_+%",
-              "values": [
-                -3
-              ]
-            },
-            {
-              "stat": "base_cooldown_speed_+%",
-              "values": [
-                -12
-              ]
-            },
-            {
-              "stat": "presence_area_+%",
-              "values": [
-                -20
-              ]
-            }
-          ]
-        }
-      ],
-      "defaultOption": "res",
-      "verified": true,
-      "note": "Опыт +5% идёт сразу со всеми штрафами: −5% стихийные резисты, −15% глобальная защита, −5% характеристики, −3% скорость, −12% перезарядка, −20% присутствие"
+      "verified": false,
+      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     },
     {
       "id": "i_lythara",
-      "stage": "interludes",
+      "stage": "act5",
       "source": {
         "ru": "Литара",
         "en": "Lythara"
@@ -872,11 +721,12 @@
         }
       ],
       "defaultOption": "main",
-      "verified": true
+      "verified": false,
+      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     },
     {
       "id": "i_yeti",
-      "stage": "interludes",
+      "stage": "act5",
       "source": {
         "ru": "Отвратительный Йети",
         "en": "Abominable Yeti"
@@ -893,11 +743,12 @@
         }
       ],
       "defaultOption": "points",
-      "verified": true
+      "verified": false,
+      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     },
     {
       "id": "i_tattoo_tawhoa",
-      "stage": "interludes",
+      "stage": "act5",
       "source": {
         "ru": "Испытание Тахоа (татуировка)",
         "en": "Tawhoa's Test (tattoo)"
@@ -935,11 +786,12 @@
         }
       ],
       "defaultOption": "lightning",
-      "verified": true
+      "verified": false,
+      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     },
     {
       "id": "i_tattoo_tasalio",
-      "stage": "interludes",
+      "stage": "act5",
       "source": {
         "ru": "Испытание Тасалио (татуировка)",
         "en": "Tasalio's Test (tattoo)"
@@ -977,11 +829,12 @@
         }
       ],
       "defaultOption": "cold",
-      "verified": true
+      "verified": false,
+      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     },
     {
       "id": "i_tattoo_ngamahu",
-      "stage": "interludes",
+      "stage": "act5",
       "source": {
         "ru": "Испытание Нгамаху (татуировка)",
         "en": "Ngamahu's Test (tattoo)"
@@ -1019,11 +872,12 @@
         }
       ],
       "defaultOption": "fire",
-      "verified": true
+      "verified": false,
+      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     },
     {
       "id": "i_hooded_one",
-      "stage": "interludes",
+      "stage": "act5",
       "source": {
         "ru": "Странник в капюшоне (все три части интерлюдии)",
         "en": "The Hooded One (all three interludes)"
@@ -1040,7 +894,8 @@
         }
       ],
       "defaultOption": "points",
-      "verified": true
+      "verified": false,
+      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     }
   ],
   "bonuses": [
