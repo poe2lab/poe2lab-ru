@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Мордобои (Facebreaker) — poe2lab</title>
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Мордобои — уникальный, Толстые рукавицы. Наносит от 8 до 12 физического урона, от +3 до +4 за каждое разбитое лицо босса; (30-50)% повышение скорости накопления шкалы оглушения; На 1% больше урона без оружия за каждые 5 силы; +0.3 м к дальности ударов ближнего боя без оружия" />
+    <link rel="canonical" href="https://poe2lab.net/items/unique-facebreaker" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/items/unique-facebreaker" />
+    <meta property="og:title" content="Мордобои (Facebreaker) — poe2lab" />
+    <meta property="og:description" content="Мордобои — уникальный, Толстые рукавицы. Наносит от 8 до 12 физического урона, от +3 до +4 за каждое разбитое лицо босса; (30-50)% повышение скорости накопления шкалы оглушения; На 1% больше урона без оружия за каждые 5 силы; +0.3 м к дальности ударов ближнего боя без оружия" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-CzsEowdp.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-r-H0S65z.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Мордобои</h1><p>Толстые рукавицы · Перчатки</p><ul><li>Броня: 15</li><li>Требуется: Уровень 1</li></ul><ul><li>Наносит от 8 до 12 физического урона, от +3 до +4 за каждое разбитое лицо босса</li><li>(30-50)% повышение скорости накопления шкалы оглушения</li><li>На 1% больше урона без оружия за каждые 5 силы</li><li>+0.3 м к дальности ударов ближнего боя без оружия</li><li>+1 к броне за единицу силы</li><li>Может атаковать как с одноручной булавой в руках, пока обе ваши руки свободны / Атаки без оружия, которые использовали бы урон взятой в руки одноручной булавы используют урон этого предмета</li></ul></section><section lang="en"><h1>Facebreaker</h1><p>Stocky Mitts · Gloves</p><ul><li>Armour: 15</li><li>Requires: Level 1</li></ul><ul><li>Has 8 to 12 Physical damage, +3 to +4 per Boss's Face Broken</li><li>(30-50)% increased Stun Buildup</li><li>1% more Unarmed Damage per 5 Strength</li><li>+0.3 metres to Melee Strike Range while Unarmed</li><li>+1 to Armour per Strength</li><li>Can Attack as though using a One Handed Mace while both of your hand slots are empty / Unarmed Attacks that would use an Equipped One Hand Mace's damage use this Item's damage</li></ul></section><p><a href="/items">База предметов / Item database</a> · <a href="/">Примерочная / Build planner</a></p></main></div>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+  </body>
+</html>

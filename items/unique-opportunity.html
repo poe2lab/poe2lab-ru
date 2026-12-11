@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Перспектива (Opportunity) — poe2lab</title>
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Перспектива — уникальный, Совершенный флакон жизни. Эффект не пропадает при полном восстановлении неудержанного здоровья; Нельзя использовать самостоятельно; Используется, когда вы используете умение в идеальный момент; Умения обладают на (80-120)% большим окном идеального момента во время действия " />
+    <link rel="canonical" href="https://poe2lab.net/items/unique-opportunity" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/items/unique-opportunity" />
+    <meta property="og:title" content="Перспектива (Opportunity) — poe2lab" />
+    <meta property="og:description" content="Перспектива — уникальный, Совершенный флакон жизни. Эффект не пропадает при полном восстановлении неудержанного здоровья; Нельзя использовать самостоятельно; Используется, когда вы используете умение в идеальный момент; Умения обладают на (80-120)% большим окном идеального момента во время действия " />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-CzsEowdp.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-r-H0S65z.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Перспектива</h1><p>Совершенный флакон жизни · Флакон жизни</p><ul><li>Требуется: Уровень 60</li></ul><ul><li>Эффект не пропадает при полном восстановлении неудержанного здоровья</li><li>Нельзя использовать самостоятельно</li><li>Используется, когда вы используете умение в идеальный момент</li><li>Умения обладают на (80-120)% большим окном идеального момента во время действия эффекта</li><li>(100-150)% увеличение объёма восстановления</li><li>(25-50)% снижение скорости восстановления</li><li>(50-75)% уменьшение количества используемых зарядов</li></ul></section><section lang="en"><h1>Opportunity</h1><p>Ultimate Life Flask · Life Flask</p><ul><li>Requires: Level 60</li></ul><ul><li>Effect is not removed when Unreserved Life is Filled</li><li>Cannot be Used manually</li><li>Used when you release a skill with Perfect Timing</li><li>Skills have (80-120)% longer Perfect Timing window during effect</li><li>(100-150)% increased Amount Recovered</li><li>(25-50)% reduced Recovery rate</li><li>(50-75)% reduced Charges per use</li></ul></section><p><a href="/items">База предметов / Item database</a> · <a href="/">Примерочная / Build planner</a></p></main></div>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+  </body>
+</html>

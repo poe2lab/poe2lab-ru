@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Шишак Эриана (Erian's Cobble) — poe2lab</title>
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Шишак Эриана — уникальный, Шлем с забралом. +(0-40) к броне; +(0-30) к уклонению; +(0-20) к максимуму энергетического щита; +(0-60) к меткости" />
+    <link rel="canonical" href="https://poe2lab.net/items/unique-erian_s_cobble" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/items/unique-erian_s_cobble" />
+    <meta property="og:title" content="Шишак Эриана (Erian's Cobble) — poe2lab" />
+    <meta property="og:description" content="Шишак Эриана — уникальный, Шлем с забралом. +(0-40) к броне; +(0-30) к уклонению; +(0-20) к максимуму энергетического щита; +(0-60) к меткости" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-CzsEowdp.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-r-H0S65z.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Шишак Эриана</h1><p>Шлем с забралом · Шлем</p><ul><li>Броня: 82</li><li>Уклонение: 64</li><li>Энергетический щит: 20</li><li>Требуется: Уровень 11, Сила 11, Ловкость 11</li></ul><ul><li>+(0-40) к броне</li><li>+(0-30) к уклонению</li><li>+(0-20) к максимуму энергетического щита</li><li>+(0-60) к меткости</li><li>+(0-30) к максимуму здоровья</li><li>+(0-20) к максимуму маны</li><li>(0-20)% повышение редкости найденных предметов</li><li>(0-30)% повышение шанса критического удара</li><li>+(0-10) к силе</li><li>+(0-10) к ловкости</li><li>+(0-10) к интеллекту</li><li>+(0-10)% к сопротивлению огню</li><li>+(0-10)% к сопротивлению холоду</li><li>+(0-10)% к сопротивлению молнии</li><li>Регенерация (0-6) здоровья в секунду</li></ul></section><section lang="en"><h1>Erian's Cobble</h1><p>Guarded Helm · Helmet</p><ul><li>Armour: 82</li><li>Evasion Rating: 64</li><li>Energy Shield: 20</li><li>Requires: Level 11, Str 11, Dex 11</li></ul><ul><li>+(0-40) to Armour</li><li>+(0-30) to Evasion Rating</li><li>+(0-20) to maximum Energy Shield</li><li>+(0-60) to Accuracy Rating</li><li>+(0-30) to maximum Life</li><li>+(0-20) to maximum Mana</li><li>(0-20)% increased Rarity of Items found</li><li>(0-30)% increased Critical Hit Chance</li><li>+(0-10) to Strength</li><li>+(0-10) to Dexterity</li><li>+(0-10) to Intelligence</li><li>+(0-10)% to Fire Resistance</li><li>+(0-10)% to Cold Resistance</li><li>+(0-10)% to Lightning Resistance</li><li>(0-6) Life Regeneration per second</li></ul></section><p><a href="/items">База предметов / Item database</a> · <a href="/">Примерочная / Build planner</a></p></main></div>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+  </body>
+</html>
