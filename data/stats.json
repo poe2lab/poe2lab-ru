@@ -15177,6 +15177,7 @@
   "group": "offence",
   "target": "ascendancy_tactician_suppressing_fire_hit_damage_immobilisation_multiplier",
   "kind": "more",
+  "textRu": "На #% больше накопление шкалы обездвиженности",
   "tags": [
    "fire"
   ]
