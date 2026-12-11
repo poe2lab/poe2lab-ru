@@ -128302,74 +128302,6 @@
   ]
  },
  {
-  "id": "EssenceSpellSkillLevel1H1",
-  "name": "of the Essence",
-  "generation": "suffix",
-  "group": "IncreaseSocketedGemLevel",
-  "type": "EssenceSpellSkillLevel",
-  "domain": "item",
-  "source": "essence",
-  "classes": [
-   "wand"
-  ],
-  "level": 72,
-  "mods": [
-   {
-    "stat": "spell_skill_gem_level_+",
-    "values": [
-     3
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "caster",
-   "gem"
-  ]
- },
- {
-  "id": "EssenceSpellSkillLevel2H1",
-  "name": "of the Essence",
-  "generation": "suffix",
-  "group": "IncreaseSocketedGemLevel",
-  "type": "EssenceSpellSkillLevel",
-  "domain": "item",
-  "source": "essence",
-  "classes": [
-   "staff"
-  ],
-  "level": 72,
-  "mods": [
-   {
-    "stat": "spell_skill_gem_level_+",
-    "values": [
-     5
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "caster",
-   "gem"
-  ]
- },
- {
   "id": "EssenceOnslaughtonKill1",
   "name": "of the Essence",
   "generation": "suffix",
@@ -129141,7 +129073,6 @@
   "domain": "item",
   "source": "essence",
   "classes": [
-   "shield",
    "buckler"
   ],
   "level": 13,
@@ -129405,42 +129336,6 @@
   ]
  },
  {
-  "id": "AlloyFlaskChargesPerSecond1",
-  "name": "of the Stars",
-  "generation": "suffix",
-  "group": "FlaskChargeGeneration",
-  "type": "AllFlaskChargeGeneration",
-  "domain": "item",
-  "source": "essence",
-  "classes": [
-   "belt"
-  ],
-  "level": 45,
-  "mods": [
-   {
-    "stat": "generate_x_charges_for_any_flask_per_minute",
-    "values": [
-     1
-    ],
-    "ranges": [
-     [
-      0.75,
-      1
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ]
- },
- {
   "id": "AlloyTotemPlacementSpeed1",
   "name": "of the Stars",
   "generation": "suffix",
@@ -129449,7 +129344,6 @@
   "domain": "item",
   "source": "essence",
   "classes": [
-   "shield",
    "buckler",
    "focus"
   ],
@@ -130053,7 +129947,6 @@
    "body_armour",
    "gloves",
    "boots",
-   "shield",
    "buckler",
    "focus"
   ],
@@ -130165,70 +130058,6 @@
   "tags": [
    "resource",
    "mana"
-  ]
- },
- {
-  "id": "AlloyAccuracyAttackSpeedHybrid1",
-  "name": "Verisium",
-  "generation": "prefix",
-  "group": "IncreasedAccuracy",
-  "type": "AccuracyAttackSpeedHybrid",
-  "domain": "item",
-  "source": "essence",
-  "classes": [
-   "one_hand_sword",
-   "one_hand_axe",
-   "one_hand_mace",
-   "two_hand_sword",
-   "two_hand_axe",
-   "two_hand_mace",
-   "spear",
-   "bow",
-   "warstaff",
-   "dagger",
-   "crossbow",
-   "flail",
-   "talisman"
-  ],
-  "level": 65,
-  "mods": [
-   {
-    "stat": "accuracy_rating",
-    "values": [
-     427
-    ],
-    "ranges": [
-     [
-      327,
-      427
-     ]
-    ]
-   },
-   {
-    "stat": "local_attack_speed_+%",
-    "values": [
-     8
-    ],
-    "ranges": [
-     [
-      5,
-      8
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "attack",
-   "speed"
   ]
  },
  {

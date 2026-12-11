@@ -310,12 +310,6 @@
     ]
    },
    {
-    "stat": "base_chance_to_not_consume_corpse_%",
-    "values": [
-     25
-    ]
-   },
-   {
     "stat": "base_mana_gained_on_enemy_death",
     "values": [
      10
@@ -356,6 +350,9 @@
   "sockets": [
    1,
    2
+  ],
+  "unparsed": [
+   "25% шанс при поглощении трупов не уничтожить их"
   ],
   "flavour": [
    "Его одного привечали в священных землях Титанов."
@@ -3674,7 +3671,7 @@
  },
  {
   "id": "unique-infernoclasp",
-  "name": "Infernoclasp",
+  "name": "Molten Tenet",
   "base": "Plate Belt",
   "itemClass": "belt",
   "rarity": "unique",
@@ -3761,7 +3758,7 @@
    "belt"
   ],
   "source": "pob",
-  "nameRu": "Адская пряжка",
+  "nameRu": "Литой догмат",
   "baseRu": "Ремень из пластин",
   "art": "Art/2DItems/Belts/Uniques/Infernoclasp"
  },
@@ -6362,7 +6359,7 @@
  },
  {
   "id": "unique-kingsguard",
-  "name": "Kingsguard",
+  "name": "The Biting Gale",
   "base": "Full Plate",
   "itemClass": "body_armour",
   "rarity": "unique",
@@ -6431,7 +6428,7 @@
    "armour"
   ],
   "source": "pob",
-  "nameRu": "Хранитель царей",
+  "nameRu": "Кусачий шквал",
   "baseRu": "Полные латы",
   "art": "Art/2DItems/Armours/BodyArmours/Uniques/Kingsguard",
   "sockets": [
@@ -7210,7 +7207,7 @@
   "source": "pob",
   "league": "Dawn of the Hunt",
   "nameRu": "Ярость Хайрри",
-  "baseRu": "Бригантный доспех",
+  "baseRu": "Украшенная куртка",
   "art": "Art/2DItems/Armours/BodyArmours/Uniques/HyrrisIre",
   "sockets": [
    2,
@@ -8647,7 +8644,7 @@
   "source": "pob",
   "league": "Dawn of the Hunt",
   "nameRu": "Шелка преклонения",
-  "baseRu": "Наряд просвещённого",
+  "baseRu": "Колдовские одежды",
   "art": "Art/2DItems/Armours/BodyArmours/Uniques/SilksOfVeneration",
   "sockets": [
    2,
@@ -8965,7 +8962,7 @@
   "source": "pob",
   "league": "Dawn of the Hunt",
   "nameRu": "Сила смерти",
-  "baseRu": "Окованное одеяние",
+  "baseRu": "Одеяние учёного",
   "art": "Art/2DItems/Armours/BodyArmours/Uniques/VisMortis",
   "sockets": [
    2,
@@ -9775,8 +9772,8 @@
    3
   ],
   "runeforge": {
-   "FourBodyStrDex3": [
-    "FourBodyStrDex3VerisiumUnique1"
+   "FourBodyStrDex7": [
+    "FourBodyStrDex7VerisiumUnique1"
    ]
   }
  },
@@ -10163,12 +10160,7 @@
   "sockets": [
    2,
    3
-  ],
-  "runeforge": {
-   "FourBodyStrDex5": [
-    "FourBodyStrDex5VerisiumUnique1"
-   ]
-  }
+  ]
  },
  {
   "id": "unique-the_sunken_vessel",
@@ -11514,7 +11506,7 @@
  },
  {
   "id": "unique-the_dancing_mirage",
-  "name": "The Dancing Mirage",
+  "name": "Vow of Naoma",
   "base": "Wayfarer Jacket",
   "itemClass": "body_armour",
   "rarity": "unique",
@@ -11573,7 +11565,7 @@
    "armour"
   ],
   "source": "pob",
-  "nameRu": "Танцующий мираж",
+  "nameRu": "Клятва Наомы",
   "baseRu": "Плащ путника",
   "art": "Art/2DItems/Armours/BodyArmours/Uniques/TheDancingMirage",
   "sockets": [
@@ -12216,12 +12208,7 @@
      "skill_cost_efficiency_+%_if_consumed_power_charge_recently"
     ]
    }
-  ],
-  "runeforge": {
-   "FourBodyDexInt6": [
-    "FourBodyDexInt6VerisiumUnique1"
-   ]
-  }
+  ]
  },
  {
   "id": "unique-morior_invictus",
@@ -12916,7 +12903,7 @@
     "nameRu": "Разложение",
     "description": {
      "en": "Consume a Corpse to create a cloud of flammable Poisonous gas. Any Burning effects or Detonator skills will explode the gas cloud, creating a fiery explosion.",
-     "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Любые эффекты горения или умения детонации взорвут облако огнём."
+     "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Эффекты подожжённой земли или умения детонации взорвут облако огнём."
     }
    }
   ],
@@ -13479,7 +13466,7 @@
   ],
   "source": "pob",
   "nameRu": "Громовая поступь",
-  "baseRu": "Сапоги со стальным носком",
+  "baseRu": "Клёпаные сапоги",
   "art": "Art/2DItems/Armours/Boots/Uniques/ThunderousSilence",
   "sockets": [
    1,
@@ -14511,8 +14498,8 @@
    2
   ],
   "runeforge": {
-   "FourBootsDexInt5": [
-    "FourBootsDexInt5VerisiumUnique1"
+   "FourBootsDexInt2": [
+    "FourBootsDexInt2VerisiumUnique1"
    ]
   }
  },
@@ -19293,28 +19280,6 @@
      }
     ]
    },
-   "local_base_physical_damage_reduction_rating": {
-    "from": [
-     [
-      15,
-      25
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "local_hand_wraps_evasion_rating_per_level",
-      "values": [
-       1
-      ]
-     },
-     {
-      "stat": "local_hand_wraps_energy_shield_per_level",
-      "values": [
-       1
-      ]
-     }
-    ]
-   },
    "base_maximum_life": {
     "from": [
      [
@@ -19390,6 +19355,15 @@
       ]
      }
     ]
+   },
+   "local_base_physical_damage_reduction_rating": {
+    "from": [
+     [
+      15,
+      25
+     ]
+    ],
+    "mods": []
    }
   },
   "runeforge": {
@@ -20721,28 +20695,6 @@
    2
   ],
   "handWraps": {
-   "local_base_evasion_rating": {
-    "from": [
-     [
-      15,
-      25
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "local_hand_wraps_evasion_rating_per_level",
-      "values": [
-       2
-      ]
-     },
-     {
-      "stat": "local_hand_wraps_energy_shield_per_level",
-      "values": [
-       1
-      ]
-     }
-    ]
-   },
    "attack_added_physical_damage": {
     "from": [
      [
@@ -20806,6 +20758,15 @@
       ]
      }
     ]
+   },
+   "local_base_evasion_rating": {
+    "from": [
+     [
+      15,
+      25
+     ]
+    ],
+    "mods": []
    }
   },
   "runeforge": {
@@ -21663,28 +21624,6 @@
    2
   ],
   "handWraps": {
-   "local_energy_shield": {
-    "from": [
-     [
-      20,
-      30
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "local_hand_wraps_evasion_rating_per_level",
-      "values": [
-       2
-      ]
-     },
-     {
-      "stat": "local_hand_wraps_energy_shield_per_level",
-      "values": [
-       1
-      ]
-     }
-    ]
-   },
    "spell_damage_+%": {
     "mods": [
      {
@@ -21732,6 +21671,15 @@
       ]
      }
     ]
+   },
+   "local_energy_shield": {
+    "from": [
+     [
+      20,
+      30
+     ]
+    ],
+    "mods": []
    }
   },
   "runeforge": {
@@ -22351,7 +22299,7 @@
   ],
   "source": "pob",
   "league": "Dawn of the Hunt",
-  "nameRu": "Хваты ночи",
+  "nameRu": "Ночная чешуя",
   "baseRu": "Перчатки с перламутром",
   "art": "Art/2DItems/Armours/Gloves/Uniques/Nightscale",
   "sockets": [
@@ -22379,7 +22327,8 @@
        ]
       ]
      }
-    ]
+    ],
+    "guess": true
    },
    "local_critical_strike_chance_+%": {
     "from": [
@@ -22417,7 +22366,8 @@
        15
       ]
      }
-    ]
+    ],
+    "guess": true
    },
    "base_cold_damage_resistance_%": {
     "from": [
@@ -22430,22 +22380,29 @@
      {
       "stat": "base_cold_damage_resistance_%",
       "values": [
-       30
+       25
       ],
       "ranges": [
        [
-        20,
-        30
+        15,
+        25
        ]
       ]
      },
      {
       "stat": "base_maximum_cold_damage_resistance_%",
       "values": [
-       2
+       3
+      ],
+      "ranges": [
+       [
+        2,
+        3
+       ]
       ]
      }
-    ]
+    ],
+    "guess": true
    },
    "mana_regeneration_rate_+%_if_crit_recently": {
     "mods": [
@@ -22650,7 +22607,7 @@
  },
  {
   "id": "unique-aerisvane_s_wings",
-  "name": "Aerisvane's Wings",
+  "name": "Pledge of Absolution",
   "base": "Burnished Gauntlets",
   "itemClass": "gloves",
   "rarity": "unique",
@@ -22712,7 +22669,7 @@
    "armour"
   ],
   "source": "pob",
-  "nameRu": "Крылья Эрисвейна",
+  "nameRu": "Обет прощения",
   "baseRu": "Полированные перчатки",
   "art": "Art/2DItems/Armours/Gloves/Uniques/AerisvanesWings",
   "sockets": [
@@ -22756,7 +22713,8 @@
        10
       ]
      }
-    ]
+    ],
+    "guess": true
    },
    "additional_intelligence": {
     "from": [
@@ -23761,22 +23719,6 @@
    2
   ],
   "handWraps": {
-   "local_energy_shield": {
-    "mods": [
-     {
-      "stat": "local_hand_wraps_evasion_rating_per_level",
-      "values": [
-       1
-      ]
-     },
-     {
-      "stat": "local_hand_wraps_energy_shield_per_level",
-      "values": [
-       1
-      ]
-     }
-    ]
-   },
    "additional_intelligence": {
     "from": [
      [
@@ -23858,6 +23800,9 @@
       ]
      }
     ]
+   },
+   "local_energy_shield": {
+    "mods": []
    }
   },
   "runeforge": {
@@ -24970,11 +24915,6 @@
      }
     ]
    }
-  },
-  "runeforge": {
-   "FourGlovesDexInt2": [
-    "FourGlovesDexInt2VerisiumUnique1"
-   ]
   }
  },
  {
@@ -26151,7 +26091,7 @@
  },
  {
   "id": "unique-horns_of_bynden",
-  "name": "Horns of Bynden",
+  "name": "Horns of Brynden",
   "base": "Rusted Greathelm",
   "itemClass": "helmet",
   "rarity": "unique",
@@ -26212,7 +26152,7 @@
    "armour"
   ],
   "source": "pob",
-  "nameRu": "Рога Биндена",
+  "nameRu": "Рога Бриндена",
   "baseRu": "Ржавый большой шлем",
   "art": "Art/2DItems/Armours/Helmets/Uniques/HornsOfBrynden",
   "sockets": [
@@ -26398,7 +26338,7 @@
   ],
   "source": "pob",
   "nameRu": "Вой Альфы",
-  "baseRu": "Защитный капюшон",
+  "baseRu": "Павлиний капюшон",
   "art": "Art/2DItems/Armours/Helmets/Uniques/AlphasHowl",
   "sockets": [
    1,
@@ -39670,7 +39610,7 @@
     "nameRu": "Волк азмири",
     "description": {
      "en": "Summons an ancient Reviving Azmerian Wolf that can howl, calling to spirits convening an Eternal Hunt on Command. It Maims when attacking foes, and can lunge to bite and inflict Bleeding, or howl to inspire nearby allies.",
-     "ru": "Призывает древнего возрождающегося волка азмири, способного по приказу издавать вой, взывающий к духам, которые собираются на Вечную Охоту. Волк изувечивает атакованных врагов и может совершать рывки, кусая и накладывая  кровотечение, или выть, вдохновляя союзников поблизости."
+     "ru": "Призывает древнего возрождающегося волка азмири, способного по приказу издавать вой, взывающий к духам, которые собираются на Вечную Охоту. Волк изувечивает атакованных врагов и может совершать рывки, кусая и накладывая кровотечение, или выть, вдохновляя союзников поблизости. Волк азмири может быть усилен положительным эффектом Лунного благословения."
     }
    }
   ]
@@ -40817,7 +40757,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -40996,7 +40936,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -41081,7 +41021,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -41173,7 +41113,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -41264,7 +41204,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -41355,7 +41295,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -41442,7 +41382,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -41546,7 +41486,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -44642,7 +44582,7 @@
     "nameRu": "Янтарный шквал",
     "description": {
      "en": "Conjure a blazing Ember that hovers above you. After a short duration, the Ember launches at an enemy, dealing Fire damage in an area on impact and prioritising the last enemy targeted. Recasting this spell resets the duration for all active Embers. Multiple Embers fired in the same Fusillade will attempt to target different enemies. Consumes a Lightning Infusion if possible to cause the entire Fusillade to create beams that Chain to enemies.",
-     "ru": "Герой сотворяет пылающий огонёк, зависающий в воздухе над ним. Спустя короткое время огонёк летит во врага, отдавая приоритет последнему выбранному противнику, и наносит урон от огня по области при попадании. Повторное сотворение этих чар сбрасывает длительность всех активных огоньков. Несколько огоньков, выпущенных за раз, будут стремиться поразить разных врагов. Поглощает насыщение молнией, если возможно, благодаря чему каждый уголь создаёт разряд, поражающий врагов по цепи уроном от молнии."
+     "ru": "Герой сотворяет пылающий уголёк, зависающий в воздухе над ним. Спустя короткое время уголёк летит во врага, отдавая приоритет последнему выбранному противнику, и наносит урон от огня по области при попадании. Повторное сотворение этих чар сбрасывает длительность всех активных угольков. Несколько угольков, выпущенных за раз, будут стремиться поразить разных врагов. Поглощает насыщение молнией, если возможно, благодаря чему каждый уголь создаёт разряд, поражающий врагов по цепи уроном от молнии."
     }
    }
   ]
@@ -45367,7 +45307,7 @@
   ],
   "source": "pob",
   "nameRu": "Рухнувший горизонт",
-  "baseRu": "Боевой посох змия",
+  "baseRu": "Извечный боевой посох",
   "art": "Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/CollapsingHorizon",
   "sockets": [
    2,
@@ -46842,7 +46782,7 @@
     "nameRu": "Хохочущие спутники",
     "description": {
      "en": "Activate to summon a cackle of Hyena Companions. The cackle is treated as a single Companion for effects that count or limit Companions, regardless of the number of Hyenas in the cackle. Hyenas whoop when they first appear, Hindering nearby enemies, and have a chance to Maim enemies they Hit.",
-     "ru": "При активации призывает стаю компаньонов-гиен. Стая считается одним компаньоном для эффектов, которые учитывают или ограничивают число компаньонов, независимо от количества гиен в стае. При первом появлении гиены воют, сковывая врагов поблизости, и могут изувечить врагов при ударе."
+     "ru": "При активации призывает стаю компаньонов-гиен. При первом появлении гиены воют, сковывая врагов поблизости, и могут изувечить врагов при ударе."
     }
    }
   ],
@@ -47243,7 +47183,7 @@
     "nameRu": "Разложение",
     "description": {
      "en": "Consume a Corpse to create a cloud of flammable Poisonous gas. Any Burning effects or Detonator skills will explode the gas cloud, creating a fiery explosion.",
-     "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Любые эффекты горения или умения детонации взорвут облако огнём."
+     "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Эффекты подожжённой земли или умения детонации взорвут облако огнём."
     }
    }
   ],
@@ -47754,7 +47694,7 @@
     "text": [
      {
       "en": "Passives in Radius of Arcane Archery can be Allocated without being connected to your tree",
-      "ru": "Пассивные умения в радиусе «Arcane Archery» могут быть выбраны без связи с остальным деревом"
+      "ru": "Пассивные умения в радиусе «Колдовская стрельба» могут быть выбраны без связи с остальным деревом"
      }
     ]
    },
@@ -47874,7 +47814,7 @@
     "text": [
      {
       "en": "Passives in Radius of Embrace the Night can be Allocated without being connected to your tree",
-      "ru": "Пассивные умения в радиусе «Embrace the Night» могут быть выбраны без связи с остальным деревом"
+      "ru": "Пассивные умения в радиусе «Объятия ночи» могут быть выбраны без связи с остальным деревом"
      }
     ]
    },
@@ -47886,7 +47826,7 @@
     "text": [
      {
       "en": "Passives in Radius of Emergency Aid can be Allocated without being connected to your tree",
-      "ru": "Пассивные умения в радиусе «Emergency Aid» могут быть выбраны без связи с остальным деревом"
+      "ru": "Пассивные умения в радиусе «Экстренная помощь» могут быть выбраны без связи с остальным деревом"
      }
     ]
    },
@@ -47958,7 +47898,7 @@
     "text": [
      {
       "en": "Passives in Radius of Indomitable Will can be Allocated without being connected to your tree",
-      "ru": "Пассивные умения в радиусе «Indomitable Will» могут быть выбраны без связи с остальным деревом"
+      "ru": "Пассивные умения в радиусе «Неукротимая воля» могут быть выбраны без связи с остальным деревом"
      }
     ]
    },
@@ -48102,7 +48042,7 @@
     "text": [
      {
       "en": "Passives in Radius of Trarthan Ingenuity can be Allocated without being connected to your tree",
-      "ru": "Пассивные умения в радиусе «Trarthan Ingenuity» могут быть выбраны без связи с остальным деревом"
+      "ru": "Пассивные умения в радиусе «Тератская находчивость» могут быть выбраны без связи с остальным деревом"
      }
     ]
    },
@@ -48174,7 +48114,7 @@
     "text": [
      {
       "en": "Passives in Radius of Withering Disintegration can be Allocated without being connected to your tree",
-      "ru": "Пассивные умения в радиусе «Withering Disintegration» могут быть выбраны без связи с остальным деревом"
+      "ru": "Пассивные умения в радиусе «Истощающее расщепление» могут быть выбраны без связи с остальным деревом"
      }
     ]
    },
@@ -48392,7 +48332,7 @@
     "text": [
      {
       "en": "Arcane Archery",
-      "ru": "Arcane Archery"
+      "ru": "Колдовская стрельба"
      }
     ]
    },
@@ -48522,7 +48462,7 @@
     "text": [
      {
       "en": "Embrace the Night",
-      "ru": "Embrace the Night"
+      "ru": "Объятия ночи"
      }
     ]
    },
@@ -48535,7 +48475,7 @@
     "text": [
      {
       "en": "Emergency Aid",
-      "ru": "Emergency Aid"
+      "ru": "Экстренная помощь"
      }
     ]
    },
@@ -48613,7 +48553,7 @@
     "text": [
      {
       "en": "Indomitable Will",
-      "ru": "Indomitable Will"
+      "ru": "Неукротимая воля"
      }
     ]
    },
@@ -48769,7 +48709,7 @@
     "text": [
      {
       "en": "Trarthan Ingenuity",
-      "ru": "Trarthan Ingenuity"
+      "ru": "Тератская находчивость"
      }
     ]
    },
@@ -48847,7 +48787,7 @@
     "text": [
      {
       "en": "Withering Disintegration",
-      "ru": "Withering Disintegration"
+      "ru": "Истощающее расщепление"
      }
     ]
    },
@@ -49106,7 +49046,7 @@
     "text": [
      {
       "en": "Allocates A Debt to Darkness",
-      "ru": "Активирует A Debt to Darkness"
+      "ru": "Активирует Долг перед тьмой"
      }
     ]
    },
@@ -49118,7 +49058,7 @@
     "text": [
      {
       "en": "Allocates A Thirst for More",
-      "ru": "Активирует A Thirst for More"
+      "ru": "Активирует Жажда большего"
      }
     ]
    },
@@ -49406,7 +49346,7 @@
     "text": [
      {
       "en": "Allocates Ancestral Blockade",
-      "ru": "Активирует Ancestral Blockade"
+      "ru": "Активирует Блокада предков"
      }
     ]
    },
@@ -49418,7 +49358,7 @@
     "text": [
      {
       "en": "Allocates Ancestral Boon",
-      "ru": "Активирует Ancestral Boon"
+      "ru": "Активирует Благодать предков"
      }
     ]
    },
@@ -49466,7 +49406,7 @@
     "text": [
      {
       "en": "Allocates Apostle of Decay",
-      "ru": "Активирует Apostle of Decay"
+      "ru": "Активирует Апостол тлена"
      }
     ]
    },
@@ -49586,7 +49526,7 @@
     "text": [
      {
       "en": "Allocates Armed Force",
-      "ru": "Активирует Armed Force"
+      "ru": "Активирует Вооружённая сила"
      }
     ]
    },
@@ -49598,7 +49538,7 @@
     "text": [
      {
       "en": "Allocates Arohongui's Crescent",
-      "ru": "Активирует Arohongui's Crescent"
+      "ru": "Активирует Полумесяц Арохонгуи"
      }
     ]
    },
@@ -49694,7 +49634,7 @@
     "text": [
      {
       "en": "Allocates Autumn Forest",
-      "ru": "Активирует Autumn Forest"
+      "ru": "Активирует Осенний лес"
      }
     ]
    },
@@ -49778,7 +49718,7 @@
     "text": [
      {
       "en": "Allocates Barbed Head",
-      "ru": "Активирует Barbed Head"
+      "ru": "Активирует Шипастый наконечник"
      }
     ]
    },
@@ -49826,7 +49766,7 @@
     "text": [
      {
       "en": "Allocates Battle Dance",
-      "ru": "Активирует Battle Dance"
+      "ru": "Активирует Танец битвы"
      }
     ]
    },
@@ -49946,7 +49886,7 @@
     "text": [
      {
       "en": "Allocates Blackfire Brew",
-      "ru": "Активирует Blackfire Brew"
+      "ru": "Активирует Варево чёрного огня"
      }
     ]
    },
@@ -50006,7 +49946,7 @@
     "text": [
      {
       "en": "Allocates Bladekeeper",
-      "ru": "Активирует Bladekeeper"
+      "ru": "Активирует Хранитель клинков"
      }
     ]
    },
@@ -50018,7 +49958,7 @@
     "text": [
      {
       "en": "Allocates Blademaster",
-      "ru": "Активирует Blademaster"
+      "ru": "Активирует Мастер клинка"
      }
     ]
    },
@@ -50066,7 +50006,7 @@
     "text": [
      {
       "en": "Allocates Blighted Barbs",
-      "ru": "Активирует Blighted Barbs"
+      "ru": "Активирует Заражённые шипы"
      }
     ]
    },
@@ -50078,7 +50018,7 @@
     "text": [
      {
       "en": "Allocates Blighted Blade",
-      "ru": "Активирует Blighted Blade"
+      "ru": "Активирует Заражённый клинок"
      }
     ]
    },
@@ -50102,7 +50042,7 @@
     "text": [
      {
       "en": "Allocates Blistering Sandstorm",
-      "ru": "Активирует Blistering Sandstorm"
+      "ru": "Активирует Жгучая песчаная буря"
      }
     ]
    },
@@ -50282,7 +50222,7 @@
     "text": [
      {
       "en": "Allocates Bone Armour",
-      "ru": "Активирует Bone Armour"
+      "ru": "Активирует Костяная броня"
      }
     ]
    },
@@ -50294,7 +50234,7 @@
     "text": [
      {
       "en": "Allocates Bone Spike",
-      "ru": "Активирует Bone Spike"
+      "ru": "Активирует Костяной шип"
      }
     ]
    },
@@ -50498,7 +50438,7 @@
     "text": [
      {
       "en": "Allocates Brother in Arms",
-      "ru": "Активирует Brother in Arms"
+      "ru": "Активирует Брат по оружию"
      }
     ]
    },
@@ -50642,7 +50582,7 @@
     "text": [
      {
       "en": "Allocates Careful Planning",
-      "ru": "Активирует Careful Planning"
+      "ru": "Активирует Тщательное планирование"
      }
     ]
    },
@@ -50666,7 +50606,7 @@
     "text": [
      {
       "en": "Allocates Cataclysm",
-      "ru": "Активирует Cataclysm"
+      "ru": "Активирует Катаклизм"
      }
     ]
    },
@@ -50690,7 +50630,7 @@
     "text": [
      {
       "en": "Allocates Catalytic Trigger",
-      "ru": "Активирует Catalytic Trigger"
+      "ru": "Активирует Каталитический взрыватель"
      }
     ]
    },
@@ -50714,7 +50654,7 @@
     "text": [
      {
       "en": "Allocates Celestial Concoction",
-      "ru": "Активирует Celestial Concoction"
+      "ru": "Активирует Небесная смесь"
      }
     ]
    },
@@ -50822,7 +50762,7 @@
     "text": [
      {
       "en": "Allocates Champion of Sarn",
-      "ru": "Активирует Champion of Sarn"
+      "ru": "Активирует Чемпион Сарна"
      }
     ]
    },
@@ -50834,7 +50774,7 @@
     "text": [
      {
       "en": "Allocates Champion of Theopolis",
-      "ru": "Активирует Champion of Theopolis"
+      "ru": "Активирует Чемпион Теополиса"
      }
     ]
    },
@@ -50966,7 +50906,7 @@
     "text": [
      {
       "en": "Allocates Coagulation",
-      "ru": "Активирует Coagulation"
+      "ru": "Активирует Коагуляция"
      }
     ]
    },
@@ -51014,7 +50954,7 @@
     "text": [
      {
       "en": "Allocates Colossal Shield",
-      "ru": "Активирует Colossal Shield"
+      "ru": "Активирует Щит колосса"
      }
     ]
    },
@@ -51038,7 +50978,7 @@
     "text": [
      {
       "en": "Allocates Combat Prowess",
-      "ru": "Активирует Combat Prowess"
+      "ru": "Активирует Боевая выучка"
      }
     ]
    },
@@ -51122,7 +51062,7 @@
     "text": [
      {
       "en": "Allocates Conjurer's Catalyst",
-      "ru": "Активирует Conjurer's Catalyst"
+      "ru": "Активирует Катализатор призывателя"
      }
     ]
    },
@@ -51134,7 +51074,7 @@
     "text": [
      {
       "en": "Allocates Conjurer's Cocktail",
-      "ru": "Активирует Conjurer's Cocktail"
+      "ru": "Активирует Коктейль призывателя"
      }
     ]
    },
@@ -51326,7 +51266,7 @@
     "text": [
      {
       "en": "Allocates Crushing Fear",
-      "ru": "Активирует Crushing Fear"
+      "ru": "Активирует Сокрушающий страх"
      }
     ]
    },
@@ -51362,7 +51302,7 @@
     "text": [
      {
       "en": "Allocates Crypt Acolyte",
-      "ru": "Активирует Crypt Acolyte"
+      "ru": "Активирует Служитель крипты"
      }
     ]
    },
@@ -51374,7 +51314,7 @@
     "text": [
      {
       "en": "Allocates Crypt Keeper",
-      "ru": "Активирует Crypt Keeper"
+      "ru": "Активирует Смотритель склепа"
      }
     ]
    },
@@ -51578,7 +51518,7 @@
     "text": [
      {
       "en": "Allocates Deceptive Coin",
-      "ru": "Активирует Deceptive Coin"
+      "ru": "Активирует Обманчивая монета"
      }
     ]
    },
@@ -51614,7 +51554,7 @@
     "text": [
      {
       "en": "Allocates Deep Chalice",
-      "ru": "Активирует Deep Chalice"
+      "ru": "Активирует Глубокий кубок"
      }
     ]
    },
@@ -51686,7 +51626,7 @@
     "text": [
      {
       "en": "Allocates Dekhara Swiftness",
-      "ru": "Активирует Dekhara Swiftness"
+      "ru": "Активирует Быстрота дехара"
      }
     ]
    },
@@ -51770,7 +51710,7 @@
     "text": [
      {
       "en": "Allocates Despoliation",
-      "ru": "Активирует Despoliation"
+      "ru": "Активирует Разорение"
      }
     ]
    },
@@ -51806,7 +51746,7 @@
     "text": [
      {
       "en": "Allocates Devastation",
-      "ru": "Активирует Devastation"
+      "ru": "Активирует Опустошение"
      }
     ]
    },
@@ -51890,7 +51830,7 @@
     "text": [
      {
       "en": "Allocates Dissimulation",
-      "ru": "Активирует Dissimulation"
+      "ru": "Активирует Притворство"
      }
     ]
    },
@@ -51914,7 +51854,7 @@
     "text": [
      {
       "en": "Allocates Distilled Power",
-      "ru": "Активирует Distilled Power"
+      "ru": "Активирует Очищенная мощь"
      }
     ]
    },
@@ -52406,7 +52346,7 @@
     "text": [
      {
       "en": "Allocates Emergency Cork",
-      "ru": "Активирует Emergency Cork"
+      "ru": "Активирует Запасная пробка"
      }
     ]
    },
@@ -52490,7 +52430,7 @@
     "text": [
      {
       "en": "Allocates Endless Dance",
-      "ru": "Активирует Endless Dance"
+      "ru": "Активирует Бесконечный танец"
      }
     ]
    },
@@ -52598,7 +52538,7 @@
     "text": [
      {
       "en": "Allocates Engineering Enigma",
-      "ru": "Активирует Engineering Enigma"
+      "ru": "Активирует Инженерная энигма"
      }
     ]
    },
@@ -52766,7 +52706,7 @@
     "text": [
      {
       "en": "Allocates Eternal Agony",
-      "ru": "Активирует Eternal Agony"
+      "ru": "Активирует Вечная агония"
      }
     ]
    },
@@ -52838,7 +52778,7 @@
     "text": [
      {
       "en": "Allocates Excruciation",
-      "ru": "Активирует Excruciation"
+      "ru": "Активирует Терзание"
      }
     ]
    },
@@ -52958,7 +52898,7 @@
     "text": [
      {
       "en": "Allocates Eye for Trouble",
-      "ru": "Активирует Eye for Trouble"
+      "ru": "Активирует Искатель неприятностей"
      }
     ]
    },
@@ -53102,7 +53042,7 @@
     "text": [
      {
       "en": "Allocates Festering Wounds",
-      "ru": "Активирует Festering Wounds"
+      "ru": "Активирует Гниющие раны"
      }
     ]
    },
@@ -53150,7 +53090,7 @@
     "text": [
      {
       "en": "Allocates Finish the Job",
-      "ru": "Активирует Finish the Job"
+      "ru": "Активирует Довершить дело"
      }
     ]
    },
@@ -53366,7 +53306,7 @@
     "text": [
      {
       "en": "Allocates For Battle",
-      "ru": "Активирует For Battle"
+      "ru": "Активирует За битву"
      }
     ]
    },
@@ -53378,7 +53318,7 @@
     "text": [
      {
       "en": "Allocates For Honour",
-      "ru": "Активирует For Honour"
+      "ru": "Активирует За честь"
      }
     ]
    },
@@ -53390,7 +53330,7 @@
     "text": [
      {
       "en": "Allocates For Justice",
-      "ru": "Активирует For Justice"
+      "ru": "Активирует За справедливость"
      }
     ]
    },
@@ -53402,7 +53342,7 @@
     "text": [
      {
       "en": "Allocates Forager",
-      "ru": "Активирует Forager"
+      "ru": "Активирует Фуражир"
      }
     ]
    },
@@ -53462,7 +53402,7 @@
     "text": [
      {
       "en": "Allocates Fortified Flask",
-      "ru": "Активирует Fortified Flask"
+      "ru": "Активирует Укреплённый флакон"
      }
     ]
    },
@@ -53606,7 +53546,7 @@
     "text": [
      {
       "en": "Allocates Fuel the Fight",
-      "ru": "Активирует Fuel the Fight"
+      "ru": "Активирует Пропитка"
      }
     ]
    },
@@ -53666,7 +53606,7 @@
     "text": [
      {
       "en": "Allocates Gelid Fangs",
-      "ru": "Активирует Gelid Fangs"
+      "ru": "Активирует Студёные когти"
      }
     ]
    },
@@ -53870,7 +53810,7 @@
     "text": [
      {
       "en": "Allocates Greatsword",
-      "ru": "Активирует Greatsword"
+      "ru": "Активирует Большой меч"
      }
     ]
    },
@@ -53930,7 +53870,7 @@
     "text": [
      {
       "en": "Allocates Grounded Chalice",
-      "ru": "Активирует Grounded Chalice"
+      "ru": "Активирует Заземлённый кубок"
      }
     ]
    },
@@ -54110,7 +54050,7 @@
     "text": [
      {
       "en": "Allocates Heart of the Brave",
-      "ru": "Активирует Heart of the Brave"
+      "ru": "Активирует Сердце храбрых"
      }
     ]
    },
@@ -54266,7 +54206,7 @@
     "text": [
      {
       "en": "Allocates Hidden Hand",
-      "ru": "Активирует Hidden Hand"
+      "ru": "Активирует Невидимая рука"
      }
     ]
    },
@@ -54326,7 +54266,7 @@
     "text": [
      {
       "en": "Allocates Hinekora's Fury",
-      "ru": "Активирует Hinekora's Fury"
+      "ru": "Активирует Гнев Хинекоры"
      }
     ]
    },
@@ -54338,7 +54278,7 @@
     "text": [
      {
       "en": "Allocates Hinekora's Protection",
-      "ru": "Активирует Hinekora's Protection"
+      "ru": "Активирует Защита Хинекоры"
      }
     ]
    },
@@ -54350,7 +54290,7 @@
     "text": [
      {
       "en": "Allocates Hoarfrost",
-      "ru": "Активирует Hoarfrost"
+      "ru": "Активирует Иней"
      }
     ]
    },
@@ -54374,7 +54314,7 @@
     "text": [
      {
       "en": "Allocates Honed Blade",
-      "ru": "Активирует Honed Blade"
+      "ru": "Активирует Острый клинок"
      }
     ]
    },
@@ -54518,7 +54458,7 @@
     "text": [
      {
       "en": "Allocates Ikiaho's Teachings",
-      "ru": "Активирует Ikiaho's Teachings"
+      "ru": "Активирует Учения Икиао"
      }
     ]
    },
@@ -54722,7 +54662,7 @@
     "text": [
      {
       "en": "Allocates Infused Edge",
-      "ru": "Активирует Infused Edge"
+      "ru": "Активирует Вымоченная кромка"
      }
     ]
    },
@@ -54866,7 +54806,7 @@
     "text": [
      {
       "en": "Allocates Instilled Venom",
-      "ru": "Активирует Instilled Venom"
+      "ru": "Активирует Влитый яд"
      }
     ]
    },
@@ -55058,7 +54998,7 @@
     "text": [
      {
       "en": "Allocates Kaom's Roar",
-      "ru": "Активирует Kaom's Roar"
+      "ru": "Активирует Рёв Каома"
      }
     ]
    },
@@ -55094,7 +55034,7 @@
     "text": [
      {
       "en": "Allocates Kitava's Voracity",
-      "ru": "Активирует Kitava's Voracity"
+      "ru": "Активирует Ненасытность Китавы"
      }
     ]
    },
@@ -55166,7 +55106,7 @@
     "text": [
      {
       "en": "Allocates Lasting Anguish",
-      "ru": "Активирует Lasting Anguish"
+      "ru": "Активирует Долгое мучение"
      }
     ]
    },
@@ -55538,7 +55478,7 @@
     "text": [
      {
       "en": "Allocates Lunaris' Despair",
-      "ru": "Активирует Lunaris' Despair"
+      "ru": "Активирует Отчаянье Лунарис"
      }
     ]
    },
@@ -55766,7 +55706,7 @@
     "text": [
      {
       "en": "Allocates Mechanical Genius",
-      "ru": "Активирует Mechanical Genius"
+      "ru": "Активирует Механический гений"
      }
     ]
    },
@@ -55850,7 +55790,7 @@
     "text": [
      {
       "en": "Allocates Might of the Ossuary",
-      "ru": "Активирует Might of the Ossuary"
+      "ru": "Активирует Могущество склепа"
      }
     ]
    },
@@ -55862,7 +55802,7 @@
     "text": [
      {
       "en": "Allocates Mighty Tower",
-      "ru": "Активирует Mighty Tower"
+      "ru": "Активирует Могучая башня"
      }
     ]
    },
@@ -55934,7 +55874,7 @@
     "text": [
      {
       "en": "Allocates Momentum",
-      "ru": "Активирует Momentum"
+      "ru": "Активирует Импульс"
      }
     ]
    },
@@ -56066,7 +56006,7 @@
     "text": [
      {
       "en": "Allocates Necrolyte",
-      "ru": "Активирует Necrolyte"
+      "ru": "Активирует Некролит"
      }
     ]
    },
@@ -56090,7 +56030,7 @@
     "text": [
      {
       "en": "Allocates Necrosectomy",
-      "ru": "Активирует Necrosectomy"
+      "ru": "Активирует Некрэктомия"
      }
     ]
    },
@@ -56126,7 +56066,7 @@
     "text": [
      {
       "en": "Allocates Ngamahu's Scorching",
-      "ru": "Активирует Ngamahu's Scorching"
+      "ru": "Активирует Опаление Нгамаху"
      }
     ]
    },
@@ -56150,7 +56090,7 @@
     "text": [
      {
       "en": "Allocates Non Lethal",
-      "ru": "Активирует Non Lethal"
+      "ru": "Активирует Несмертельность"
      }
     ]
    },
@@ -56186,7 +56126,7 @@
     "text": [
      {
       "en": "Allocates Oath of the Brotherhood",
-      "ru": "Активирует Oath of the Brotherhood"
+      "ru": "Активирует Клятва Братства"
      }
     ]
    },
@@ -56258,7 +56198,7 @@
     "text": [
      {
       "en": "Allocates Ossification",
-      "ru": "Активирует Ossification"
+      "ru": "Активирует Окостенение"
      }
     ]
    },
@@ -56414,7 +56354,7 @@
     "text": [
      {
       "en": "Allocates Pefected Priming",
-      "ru": "Активирует Pefected Priming"
+      "ru": "Активирует Идеальная подготовка"
      }
     ]
    },
@@ -56426,7 +56366,7 @@
     "text": [
      {
       "en": "Allocates Perandus Heirloom",
-      "ru": "Активирует Perandus Heirloom"
+      "ru": "Активирует Наследство Перандусов"
      }
     ]
    },
@@ -56486,7 +56426,7 @@
     "text": [
      {
       "en": "Allocates Perpetual Motion",
-      "ru": "Активирует Perpetual Motion"
+      "ru": "Активирует Вечное движение"
      }
     ]
    },
@@ -56534,7 +56474,7 @@
     "text": [
      {
       "en": "Allocates Piercing Ice",
-      "ru": "Активирует Piercing Ice"
+      "ru": "Активирует Пронзающий лёд"
      }
     ]
    },
@@ -56594,7 +56534,7 @@
     "text": [
      {
       "en": "Allocates Planned Departure",
-      "ru": "Активирует Planned Departure"
+      "ru": "Активирует Спланированный отход"
      }
     ]
    },
@@ -56666,7 +56606,7 @@
     "text": [
      {
       "en": "Allocates Potent Port",
-      "ru": "Активирует Potent Port"
+      "ru": "Активирует Крепкое пойло"
      }
     ]
    },
@@ -56702,7 +56642,7 @@
     "text": [
      {
       "en": "Allocates Practised Hunter",
-      "ru": "Активирует Practised Hunter"
+      "ru": "Активирует Умелый охотник"
      }
     ]
    },
@@ -56774,7 +56714,7 @@
     "text": [
      {
       "en": "Allocates Press the Advantage",
-      "ru": "Активирует Press the Advantage"
+      "ru": "Активирует Активное наступление"
      }
     ]
    },
@@ -56942,7 +56882,7 @@
     "text": [
      {
       "en": "Allocates Prospero's Due",
-      "ru": "Активирует Prospero's Due"
+      "ru": "Активирует Долг Просперо"
      }
     ]
    },
@@ -56954,7 +56894,7 @@
     "text": [
      {
       "en": "Allocates Prospero's Pact",
-      "ru": "Активирует Prospero's Pact"
+      "ru": "Активирует Пакт Просперо"
      }
     ]
    },
@@ -57062,7 +57002,7 @@
     "text": [
      {
       "en": "Allocates Quick Sand",
-      "ru": "Активирует Quick Sand"
+      "ru": "Активирует Стремительный песок"
      }
     ]
    },
@@ -57098,7 +57038,7 @@
     "text": [
      {
       "en": "Allocates Ramako's Solstice",
-      "ru": "Активирует Ramako's Solstice"
+      "ru": "Активирует Солнцестояние Рамако"
      }
     ]
    },
@@ -57134,7 +57074,7 @@
     "text": [
      {
       "en": "Allocates Rapier",
-      "ru": "Активирует Rapier"
+      "ru": "Активирует Рапира"
      }
     ]
    },
@@ -57182,7 +57122,7 @@
     "text": [
      {
       "en": "Allocates Readied Recovery",
-      "ru": "Активирует Readied Recovery"
+      "ru": "Активирует Подготовленное восстановление"
      }
     ]
    },
@@ -57194,7 +57134,7 @@
     "text": [
      {
       "en": "Allocates Ready to Strike",
-      "ru": "Активирует Ready to Strike"
+      "ru": "Активирует Готовность к удару"
      }
     ]
    },
@@ -57542,7 +57482,7 @@
     "text": [
      {
       "en": "Allocates Rivers of Blood",
-      "ru": "Активирует Rivers of Blood"
+      "ru": "Активирует Реки крови"
      }
     ]
    },
@@ -57590,7 +57530,7 @@
     "text": [
      {
       "en": "Allocates Rongokurai's Grace",
-      "ru": "Активирует Rongokurai's Grace"
+      "ru": "Активирует Милость Ронгокураи"
      }
     ]
    },
@@ -57614,7 +57554,7 @@
     "text": [
      {
       "en": "Allocates Ruination",
-      "ru": "Активирует Ruination"
+      "ru": "Активирует Разрушение"
      }
     ]
    },
@@ -57686,7 +57626,7 @@
     "text": [
      {
       "en": "Allocates Sanguine Rite",
-      "ru": "Активирует Sanguine Rite"
+      "ru": "Активирует Багровый ритуал"
      }
     ]
    },
@@ -57698,7 +57638,7 @@
     "text": [
      {
       "en": "Allocates Sanguinic Corruption",
-      "ru": "Активирует Sanguinic Corruption"
+      "ru": "Активирует Багровая порча"
      }
     ]
    },
@@ -57878,7 +57818,7 @@
     "text": [
      {
       "en": "Allocates Sharpened Storm",
-      "ru": "Активирует Sharpened Storm"
+      "ru": "Активирует Заострённая буря"
      }
     ]
    },
@@ -57938,7 +57878,7 @@
     "text": [
      {
       "en": "Allocates Shattering Claws",
-      "ru": "Активирует Shattering Claws"
+      "ru": "Активирует Разбивающие когти"
      }
     ]
    },
@@ -58058,7 +57998,7 @@
     "text": [
      {
       "en": "Allocates Short Temper",
-      "ru": "Активирует Short Temper"
+      "ru": "Активирует Горячий норов"
      }
     ]
    },
@@ -58094,7 +58034,7 @@
     "text": [
      {
       "en": "Allocates Shuriken ",
-      "ru": "Активирует Shuriken "
+      "ru": "Активирует Сюрикен"
      }
     ]
    },
@@ -58166,7 +58106,7 @@
     "text": [
      {
       "en": "Allocates Silent Steps",
-      "ru": "Активирует Silent Steps"
+      "ru": "Активирует Бесшумные шаги"
      }
     ]
    },
@@ -58226,7 +58166,7 @@
     "text": [
      {
       "en": "Allocates Slicing Stance",
-      "ru": "Активирует Slicing Stance"
+      "ru": "Активирует Режущая стойка"
      }
     ]
    },
@@ -58298,7 +58238,7 @@
     "text": [
      {
       "en": "Allocates Solaris' Wrath",
-      "ru": "Активирует Solaris' Wrath"
+      "ru": "Активирует Ярость Солярис"
      }
     ]
    },
@@ -58466,7 +58406,7 @@
     "text": [
      {
       "en": "Allocates Spirit of Daresso",
-      "ru": "Активирует Spirit of Daresso"
+      "ru": "Активирует Дух Дарессо"
      }
     ]
    },
@@ -58586,7 +58526,7 @@
     "text": [
      {
       "en": "Allocates Spring Forest",
-      "ru": "Активирует Spring Forest"
+      "ru": "Активирует Весенний лес"
      }
     ]
    },
@@ -58598,7 +58538,7 @@
     "text": [
      {
       "en": "Allocates Spring Well",
-      "ru": "Активирует Spring Well"
+      "ru": "Активирует Колодец к роднику"
      }
     ]
    },
@@ -58850,7 +58790,7 @@
     "text": [
      {
       "en": "Allocates Straight Shot",
-      "ru": "Активирует Straight Shot"
+      "ru": "Активирует Прямой выстрел"
      }
     ]
    },
@@ -58862,7 +58802,7 @@
     "text": [
      {
       "en": "Allocates Strike Fast",
-      "ru": "Активирует Strike Fast"
+      "ru": "Активирует Бей быстро"
      }
     ]
    },
@@ -58874,7 +58814,7 @@
     "text": [
      {
       "en": "Allocates Strike True",
-      "ru": "Активирует Strike True"
+      "ru": "Активирует Бей наверняка"
      }
     ]
    },
@@ -58910,7 +58850,7 @@
     "text": [
      {
       "en": "Allocates Strong Brew",
-      "ru": "Активирует Strong Brew"
+      "ru": "Активирует Крепкое варево"
      }
     ]
    },
@@ -58970,7 +58910,7 @@
     "text": [
      {
       "en": "Allocates Substitution",
-      "ru": "Активирует Substitution"
+      "ru": "Активирует Подстановка"
      }
     ]
    },
@@ -59066,7 +59006,7 @@
     "text": [
      {
       "en": "Allocates Sweeping Flame",
-      "ru": "Активирует Sweeping Flame"
+      "ru": "Активирует Пробивание сопротивления огню"
      }
     ]
    },
@@ -59162,7 +59102,7 @@
     "text": [
      {
       "en": "Allocates Tasalio's Torrent",
-      "ru": "Активирует Tasalio's Torrent"
+      "ru": "Активирует Поток Тасалио"
      }
     ]
    },
@@ -59198,7 +59138,7 @@
     "text": [
      {
       "en": "Allocates Tawhoa's Cultivation",
-      "ru": "Активирует Tawhoa's Cultivation"
+      "ru": "Активирует Возделывание Тахоа"
      }
     ]
    },
@@ -59210,7 +59150,7 @@
     "text": [
      {
       "en": "Allocates Tawhoa's Overgrowth",
-      "ru": "Активирует Tawhoa's Overgrowth"
+      "ru": "Активирует Заросли Тахоа"
      }
     ]
    },
@@ -59222,7 +59162,7 @@
     "text": [
      {
       "en": "Allocates Tempered Chalice",
-      "ru": "Активирует Tempered Chalice"
+      "ru": "Активирует Закалённый кубок"
      }
     ]
    },
@@ -59546,7 +59486,7 @@
     "text": [
      {
       "en": "Allocates Thrill of the Hunt",
-      "ru": "Активирует Thrill of the Hunt"
+      "ru": "Активирует Охотничий азарт"
      }
     ]
    },
@@ -59570,7 +59510,7 @@
     "text": [
      {
       "en": "Allocates Throne of Blades",
-      "ru": "Активирует Throne of Blades"
+      "ru": "Активирует Трон из клинков"
      }
     ]
    },
@@ -59642,7 +59582,7 @@
     "text": [
      {
       "en": "Allocates Torturer's Thrill",
-      "ru": "Активирует Torturer's Thrill"
+      "ru": "Активирует Азарт истязателя"
      }
     ]
    },
@@ -59666,7 +59606,7 @@
     "text": [
      {
       "en": "Allocates Touch of the Grave",
-      "ru": "Активирует Touch of the Grave"
+      "ru": "Активирует Касание могилы"
      }
     ]
    },
@@ -59786,7 +59726,7 @@
     "text": [
      {
       "en": "Allocates Tukohama's Fury",
-      "ru": "Активирует Tukohama's Fury"
+      "ru": "Активирует Ярость Тукохамы"
      }
     ]
    },
@@ -60026,7 +59966,7 @@
     "text": [
      {
       "en": "Allocates Utility Ordnance",
-      "ru": "Активирует Вспомогательный боеприпас"
+      "ru": "Активирует Вспомогательный боезапас"
      }
     ]
    },
@@ -60050,7 +59990,7 @@
     "text": [
      {
       "en": "Allocates Valako's Tempest",
-      "ru": "Активирует Valako's Tempest"
+      "ru": "Активирует Буря Валако"
      }
     ]
    },
@@ -60074,7 +60014,7 @@
     "text": [
      {
       "en": "Allocates Vampiric Embrace",
-      "ru": "Активирует Vampiric Embrace"
+      "ru": "Активирует Вампирские объятия"
      }
     ]
    },
@@ -60086,7 +60026,7 @@
     "text": [
      {
       "en": "Allocates Vampiric Transfusion",
-      "ru": "Активирует Vampiric Transfusion"
+      "ru": "Активирует Вампирское переливание"
      }
     ]
    },
@@ -60098,7 +60038,7 @@
     "text": [
      {
       "en": "Allocates Vastiri Storm",
-      "ru": "Активирует Vastiri Storm"
+      "ru": "Активирует Буря Вастири"
      }
     ]
    },
@@ -60110,7 +60050,7 @@
     "text": [
      {
       "en": "Allocates Veil Beyond Death",
-      "ru": "Активирует Veil Beyond Death"
+      "ru": "Активирует За вуалью смерти"
      }
     ]
    },
@@ -60158,7 +60098,7 @@
     "text": [
      {
       "en": "Allocates Vial of Blood",
-      "ru": "Активирует Vial of Blood"
+      "ru": "Активирует Сосуд крови"
      }
     ]
    },
@@ -60218,7 +60158,7 @@
     "text": [
      {
       "en": "Allocates Viridi's Will",
-      "ru": "Активирует Viridi's Will"
+      "ru": "Активирует Воля Вириди"
      }
     ]
    },
@@ -60230,7 +60170,7 @@
     "text": [
      {
       "en": "Allocates Vivisection",
-      "ru": "Активирует Vivisection"
+      "ru": "Активирует Вивисекция"
      }
     ]
    },
@@ -60446,7 +60386,7 @@
     "text": [
      {
       "en": "Allocates Weary Traveller",
-      "ru": "Активирует Weary Traveller"
+      "ru": "Активирует Усталый путник"
      }
     ]
    },
@@ -60494,7 +60434,7 @@
     "text": [
      {
       "en": "Allocates Whispers from the Dark",
-      "ru": "Активирует Whispers from the Dark"
+      "ru": "Активирует Шёпот из темноты"
      }
     ]
    },
@@ -60542,7 +60482,7 @@
     "text": [
      {
       "en": "Allocates Wolf's Claw",
-      "ru": "Активирует Wolf's Claw"
+      "ru": "Активирует Волчий коготь"
      }
     ]
    },
@@ -64226,6 +64166,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:WolfShredPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Shroud",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ShroudPlayer",
       "values": [
        3
       ],

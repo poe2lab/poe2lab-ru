@@ -76,7 +76,11 @@
    "Master at Arms",
    "Knight"
   ],
-  "nameRu": "Дуэлянт"
+  "nameRu": "Дуэлянт",
+  "ascendanciesRu": {
+   "Master at Arms": "Мастер оружия",
+   "Knight": "Рыцарь"
+  }
  },
  {
   "id": "shadow",
@@ -99,7 +103,11 @@
    "Assassin",
    "Infiltrator"
   ],
-  "nameRu": "Бандит"
+  "nameRu": "Тень",
+  "ascendanciesRu": {
+   "Assassin": "Убийца",
+   "Infiltrator": "Лазутчик"
+  }
  },
  {
   "id": "warrior",

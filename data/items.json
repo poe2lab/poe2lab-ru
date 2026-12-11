@@ -837,7 +837,7 @@
     "nameRu": "Собиратель осколков",
     "description": {
      "en": "While active, Consuming Freeze, Shock, Ignite, or Fully Broken Armour on an enemy reloads your Crossbow, restores one cooldown use for your Grenades and grants a Buff causing Crossbow Attacks to not consume bolts for a duration. This can only occur once every few seconds.",
-     "ru": "Пока умение активно, поглощение заморозки, шока, поджога или полностью разрушенной брони на враге перезаряжает самострел героя, восстанавливает один заряд гранат и дарует положительный эффект, благодаря которому атаки самострелом  временно не расходуют болты. Срабатывает не чаще одного раза в несколько секунд."
+     "ru": "Пока умение активно, поглощение заморозки, шока, поджога или полностью разрушенной брони на враге перезаряжает самострел героя, восстанавливает один заряд гранат и дарует положительный эффект, благодаря которому атаки самострелом временно не расходуют болты. Срабатывает не чаще одного раза в несколько секунд."
     }
    },
    {
@@ -891,7 +891,7 @@
     "nameRu": "Вестник крови",
     "description": {
      "en": "While active, killing an enemy with Blood Loss will cause a bloody explosion that deals Physical Attack damage to surrounding enemies. This damage is not based on your Weapon, but is partially based on their accumulated Blood Loss. The explosion destroys their Corpse if the enemy was Normal or Magic, and has a chance to Aggravate Bleeding.",
-     "ru": "Пока умение активно, убийство врага под действием кровопотери вызывает кровавый взрыв, наносящий физический урон от атак окружающим противникам. Этот урон не основывается на оружии героя, но частично основывается на накопленной кровопотере взорвавшегося врага. Взрыв уничтожает труп, если враг был обычным или волшебным, и имеет шанс усугубить кровотечение."
+     "ru": "Пока умение активно, кровотечение наносит дополнительный урон и убийство врага под действием кровопотери вызывает кровавый взрыв, наносящий физический урон от атак окружающим противникам. Этот урон не основывается на оружии героя, но частично основывается на накопленной кровопотере взорвавшегося врага."
     }
    },
    {
@@ -927,7 +927,7 @@
     "nameRu": "Тропа из кальтропов",
     "description": {
      "en": "While active, scatters caltrops in your wake when you dodge.",
-     "ru": "Пока активно, умение разбрасывает кальтропы рядом с вами, когда вы уворачиваетесь."
+     "ru": "Пока активно, умение разбрасывает кальтропы рядом с вами, когда вы уворачиваетесь или используете умение смещения."
     }
    },
    {
@@ -1013,7 +1013,7 @@
     "nameRu": "Волчья стая",
     "description": {
      "en": "Activate to summon a pack of Wolf Companions. The pack treated as a single Companion for effects that count or limit Companions, regardless of the number of Wolves in the pack.",
-     "ru": "При активации призывает стаю волков-компаньонов. Стая считается одним компаньоном для эффектов, которые учитывают или ограничивают число компаньонов, независимо от числа волков в стае."
+     "ru": "При активации призывает стаю компаньонов-волков."
     }
    },
    {
@@ -1058,7 +1058,7 @@
     "nameRu": "Призрачный лучник",
     "description": {
      "en": "While active, dodge rolling will create a Mirage that uses socketed ranged Attacks for a short duration, then vanish.",
-     "ru": "Пока умение активно, уворот кувырком создаёт призрака, который кратковременно использует размещённые атаки дальнего боя, а затем исчезает."
+     "ru": "Пока умение активно, уворот кувырком вызывает призрака, который кратковременно использует размещённые атаки снарядами, а затем исчезает."
     }
    },
    {
@@ -7658,7 +7658,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt09"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt09",
+  "runeforge": {
+   "FourBodyDexInt9": [
+    "FourBodyDexInt9Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStr11",
@@ -7688,7 +7693,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+  "runeforge": {
+   "FourBodyStr11": [
+    "FourBodyStr11Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrInt9",
@@ -7720,7 +7730,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr09"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr09",
+  "runeforge": {
+   "FourBodyStrInt9": [
+    "FourBodyStrInt9Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyInt11",
@@ -7750,7 +7765,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt11"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt11",
+  "runeforge": {
+   "FourBodyInt11": [
+    "FourBodyInt11Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrDex9",
@@ -7782,7 +7802,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+  "runeforge": {
+   "FourBodyStrDex9": [
+    "FourBodyStrDex9Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyDexInt9Verisium",
@@ -8001,7 +8026,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex01",
+  "runeforge": {
+   "FourBodyDex11": [
+    "FourBodyDex11Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStr6Cruel",
@@ -8479,7 +8509,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr10"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr10",
+  "runeforge": {
+   "FourBodyStrInt10": [
+    "FourBodyStrInt10Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyInt8VerisiumUnique1",
@@ -9021,7 +9056,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex01",
+  "runeforge": {
+   "FourBodyDex12": [
+    "FourBodyDex12Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyDexInt10",
@@ -9053,7 +9093,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10",
+  "runeforge": {
+   "FourBodyDexInt10": [
+    "FourBodyDexInt10Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyDex12Verisium",
@@ -9146,7 +9191,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+  "runeforge": {
+   "FourBodyStr12": [
+    "FourBodyStr12Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrDex10",
@@ -9178,7 +9228,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+  "runeforge": {
+   "FourBodyStrDex10": [
+    "FourBodyStrDex10Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyInt12",
@@ -9202,13 +9257,18 @@
   ],
   "dropLevel": 58,
   "source": "repoe",
-  "nameRu": "Окованное одеяние",
-  "baseRu": "Окованное одеяние",
+  "nameRu": "Одеяние учёного",
+  "baseRu": "Одеяние учёного",
   "sockets": [
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12",
+  "runeforge": {
+   "FourBodyInt12": [
+    "FourBodyInt12Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStr12Verisium",
@@ -9307,8 +9367,8 @@
   ],
   "dropLevel": 58,
   "source": "repoe",
-  "nameRu": "Руннокованое окованное одеяние",
-  "baseRu": "Руннокованое окованное одеяние",
+  "nameRu": "Руннокованое одеяние учёного",
+  "baseRu": "Руннокованое одеяние учёного",
   "sockets": [
    2,
    3
@@ -10221,7 +10281,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex13"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex13",
+  "runeforge": {
+   "FourBodyDex13": [
+    "FourBodyDex13Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStr13",
@@ -10251,7 +10316,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+  "runeforge": {
+   "FourBodyStr13": [
+    "FourBodyStr13Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrDexInt1",
@@ -10366,7 +10436,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt13"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt13",
+  "runeforge": {
+   "FourBodyInt13": [
+    "FourBodyInt13Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrDex11",
@@ -10411,7 +10486,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex11"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex11",
+  "runeforge": {
+   "FourBodyStrDex11": [
+    "FourBodyStrDex11Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrInt11",
@@ -10450,7 +10530,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr11"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr11",
+  "runeforge": {
+   "FourBodyStrInt11": [
+    "FourBodyStrInt11Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrDexInt3Verisium9",
@@ -11703,8 +11788,8 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Рунномастерское окованное одеяние",
-  "baseRu": "Рунномастерское окованное одеяние",
+  "nameRu": "Рунномастерское одеяние учёного",
+  "baseRu": "Рунномастерское одеяние учёного",
   "sockets": [
    2,
    3
@@ -12015,13 +12100,18 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Плащ мучителя",
-  "baseRu": "Плащ мучителя",
+  "nameRu": "Плащ сводящего счёты",
+  "baseRu": "Плащ сводящего счёты",
   "sockets": [
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt01",
+  "runeforge": {
+   "FourBodyDexInt11": [
+    "FourBodyDexInt11Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyInt3Endgame",
@@ -12136,7 +12226,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+  "runeforge": {
+   "FourBodyStr14": [
+    "FourBodyStr14Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrInt12",
@@ -12181,7 +12276,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr12"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr12",
+  "runeforge": {
+   "FourBodyStrInt12": [
+    "FourBodyStrInt12Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyDexInt12",
@@ -12220,13 +12320,18 @@
   ],
   "dropLevel": 68,
   "source": "repoe",
-  "nameRu": "Одеяние праведника",
-  "baseRu": "Одеяние праведника",
+  "nameRu": "Облачение теней",
+  "baseRu": "Облачение теней",
   "sockets": [
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt01",
+  "runeforge": {
+   "FourBodyDexInt12": [
+    "FourBodyDexInt12Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyInt14",
@@ -12263,13 +12368,18 @@
   ],
   "dropLevel": 68,
   "source": "repoe",
-  "nameRu": "Наряд просвещённого",
-  "baseRu": "Наряд просвещённого",
+  "nameRu": "Колдовские одежды",
+  "baseRu": "Колдовские одежды",
   "sockets": [
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt01",
+  "runeforge": {
+   "FourBodyInt14": [
+    "FourBodyInt14Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyDex14",
@@ -12306,13 +12416,18 @@
   ],
   "dropLevel": 68,
   "source": "repoe",
-  "nameRu": "Кольчужная куртка",
-  "baseRu": "Кольчужная куртка",
+  "nameRu": "Куртка с ремнями",
+  "baseRu": "Куртка с ремнями",
   "sockets": [
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex01",
+  "runeforge": {
+   "FourBodyDex14": [
+    "FourBodyDex14Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStr14Verisium",
@@ -12484,8 +12599,8 @@
   ],
   "dropLevel": 68,
   "source": "repoe",
-  "nameRu": "Руннокованый наряд просвещённого",
-  "baseRu": "Руннокованый наряд просвещённого",
+  "nameRu": "Руннокованые колдовские одежды",
+  "baseRu": "Руннокованые колдовские одежды",
   "sockets": [
    2,
    3
@@ -12528,8 +12643,8 @@
   ],
   "dropLevel": 68,
   "source": "repoe",
-  "nameRu": "Руннокованая кольчужная куртка",
-  "baseRu": "Руннокованая кольчужная куртка",
+  "nameRu": "Руннокованая куртка с ремнями",
+  "baseRu": "Руннокованая куртка с ремнями",
   "sockets": [
    2,
    3
@@ -12714,7 +12829,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex12a"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex12a",
+  "runeforge": {
+   "FourBodyStrDex12a": [
+    "FourBodyStrDex12aVerisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrDex12b",
@@ -12759,7 +12879,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex12b"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex12b",
+  "runeforge": {
+   "FourBodyStrDex12b": [
+    "FourBodyStrDex12bVerisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrDex12c",
@@ -12804,7 +12929,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex12c"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex12c",
+  "runeforge": {
+   "FourBodyStrDex12c": [
+    "FourBodyStrDex12cVerisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrIntUnique2",
@@ -14007,7 +14137,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+  "runeforge": {
+   "FourBodyStr15": [
+    "FourBodyStr15Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyInt15",
@@ -14044,13 +14179,18 @@
   ],
   "dropLevel": 73,
   "source": "repoe",
-  "nameRu": "Колдовские одежды",
-  "baseRu": "Колдовские одежды",
+  "nameRu": "Наряд просвещённого",
+  "baseRu": "Наряд просвещённого",
   "sockets": [
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt01",
+  "runeforge": {
+   "FourBodyInt15": [
+    "FourBodyInt15Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyDex15",
@@ -14087,13 +14227,18 @@
   ],
   "dropLevel": 73,
   "source": "repoe",
-  "nameRu": "Бригантный доспех",
-  "baseRu": "Бригантный доспех",
+  "nameRu": "Украшенная куртка",
+  "baseRu": "Украшенная куртка",
   "sockets": [
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex01",
+  "runeforge": {
+   "FourBodyDex15": [
+    "FourBodyDex15Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyDexInt13",
@@ -14132,7 +14277,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt01",
+  "runeforge": {
+   "FourBodyDexInt13": [
+    "FourBodyDexInt13Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStr15Verisium",
@@ -14214,8 +14364,8 @@
   ],
   "dropLevel": 73,
   "source": "repoe",
-  "nameRu": "Руннокованые колдовские одежды",
-  "baseRu": "Руннокованые колдовские одежды",
+  "nameRu": "Руннокованый наряд просвещённого",
+  "baseRu": "Руннокованый наряд просвещённого",
   "sockets": [
    2,
    3
@@ -14258,8 +14408,8 @@
   ],
   "dropLevel": 73,
   "source": "repoe",
-  "nameRu": "Руннокованый бригантный доспех",
-  "baseRu": "Руннокованый бригантный доспех",
+  "nameRu": "Руннокованая украшенная куртка",
+  "baseRu": "Руннокованая украшенная куртка",
   "sockets": [
    2,
    3
@@ -14442,7 +14592,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+  "runeforge": {
+   "FourBodyStrDex13": [
+    "FourBodyStrDex13Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrInt13",
@@ -14474,7 +14629,12 @@
    2,
    3
   ],
-  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr13"
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr13",
+  "runeforge": {
+   "FourBodyStrInt13": [
+    "FourBodyStrInt13Verisium"
+   ]
+  }
  },
  {
   "id": "FourBodyStrDex6Endgame",
@@ -14889,8 +15049,8 @@
   ],
   "dropLevel": 75,
   "source": "repoe",
-  "nameRu": "Рунномастерский наряд просвещённого",
-  "baseRu": "Рунномастерский наряд просвещённого",
+  "nameRu": "Рунномастерские колдовские одежды",
+  "baseRu": "Рунномастерские колдовские одежды",
   "sockets": [
    2,
    3
@@ -15497,8 +15657,8 @@
   ],
   "dropLevel": 80,
   "source": "repoe",
-  "nameRu": "Рунномастерский бригантный доспех",
-  "baseRu": "Рунномастерский бригантный доспех",
+  "nameRu": "Рунномастерская украшенная куртка",
+  "baseRu": "Рунномастерская украшенная куртка",
   "sockets": [
    2,
    3
@@ -16966,8 +17126,8 @@
   ],
   "dropLevel": 28,
   "source": "repoe",
-  "nameRu": "Руннокованые сапоги со стальным носком",
-  "baseRu": "Руннокованые сапоги со стальным носком",
+  "nameRu": "Руннокованые клёпаные сапоги",
+  "baseRu": "Руннокованые клёпаные сапоги",
   "sockets": [
    1,
    2
@@ -16997,8 +17157,8 @@
   ],
   "dropLevel": 28,
   "source": "repoe",
-  "nameRu": "Сапоги со стальным носком",
-  "baseRu": "Сапоги со стальным носком",
+  "nameRu": "Клёпаные сапоги",
+  "baseRu": "Клёпаные сапоги",
   "sockets": [
    1,
    2
@@ -18125,8 +18285,8 @@
   ],
   "dropLevel": 40,
   "source": "repoe",
-  "nameRu": "Рунномастерские сапоги со стальным носком",
-  "baseRu": "Рунномастерские сапоги со стальным носком",
+  "nameRu": "Рунномастерские клёпаные сапоги",
+  "baseRu": "Рунномастерские клёпаные сапоги",
   "sockets": [
    1,
    2
@@ -19001,7 +19161,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex01"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex01",
+  "runeforge": {
+   "FourBootsStrDex5": [
+    "FourBootsStrDex5Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsStrInt5",
@@ -19033,7 +19198,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01",
+  "runeforge": {
+   "FourBootsStrInt5": [
+    "FourBootsStrInt5Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsDex7",
@@ -19063,7 +19233,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDex01"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDex01",
+  "runeforge": {
+   "FourBootsDex7": [
+    "FourBootsDex7Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsStr7",
@@ -19093,7 +19268,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStr01"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStr01",
+  "runeforge": {
+   "FourBootsStr7": [
+    "FourBootsStr7Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsStrDex5Verisium",
@@ -19312,7 +19492,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+  "runeforge": {
+   "FourBootsInt7": [
+    "FourBootsInt7Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsDexInt5",
@@ -19344,7 +19529,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+  "runeforge": {
+   "FourBootsDexInt5": [
+    "FourBootsDexInt5Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsStr4Cruel",
@@ -20091,7 +20281,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+  "runeforge": {
+   "FourBootsDexInt6": [
+    "FourBootsDexInt6Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsStrDex6",
@@ -20123,7 +20318,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex06"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex06",
+  "runeforge": {
+   "FourBootsStrDex6": [
+    "FourBootsStrDex6Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsInt2Endgame",
@@ -20258,7 +20458,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+  "runeforge": {
+   "FourBootsInt8": [
+    "FourBootsInt8Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsDex8",
@@ -20288,7 +20493,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDex01"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDex01",
+  "runeforge": {
+   "FourBootsDex8": [
+    "FourBootsDex8Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsStrInt1Endgame",
@@ -20391,7 +20601,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01",
+  "runeforge": {
+   "FourBootsStrInt6": [
+    "FourBootsStrInt6Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsDexInt6Verisium",
@@ -20980,7 +21195,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStr08"
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStr08",
+  "runeforge": {
+   "FourBootsStr8": [
+    "FourBootsStr8Verisium"
+   ]
+  }
  },
  {
   "id": "FourBootsStrDex1Endgame",
@@ -22998,8 +23218,8 @@
   ],
   "dropLevel": 52,
   "source": "repoe",
-  "nameRu": "Большой лук",
-  "baseRu": "Большой лук",
+  "nameRu": "Лук с двойными плечами",
+  "baseRu": "Лук с двойными плечами",
   "sockets": [
    2,
    3
@@ -23288,8 +23508,8 @@
   ],
   "dropLevel": 56,
   "source": "repoe",
-  "nameRu": "Лук с двойными плечами",
-  "baseRu": "Лук с двойными плечами",
+  "nameRu": "Большой лук",
+  "baseRu": "Большой лук",
   "sockets": [
    2,
    3
@@ -23769,7 +23989,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -23819,7 +24039,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -23866,7 +24086,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -23911,7 +24131,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -23961,7 +24181,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -24013,7 +24233,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24058,7 +24278,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -24110,7 +24330,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24155,7 +24375,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -24207,7 +24427,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24254,7 +24474,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24299,7 +24519,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -24349,7 +24569,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -24401,7 +24621,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24448,7 +24668,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24495,7 +24715,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24542,7 +24762,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24589,7 +24809,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24634,7 +24854,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -24686,7 +24906,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24733,7 +24953,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24780,7 +25000,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24825,7 +25045,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -24874,7 +25094,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24921,7 +25141,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -24965,7 +25185,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25010,7 +25230,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -25062,7 +25282,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25106,7 +25326,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25150,10 +25370,15 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldDex11": [
+    "FourShieldDex11Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldDex11Verisium",
@@ -25195,7 +25420,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25241,7 +25466,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25285,7 +25510,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -25334,10 +25559,15 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldDex12": [
+    "FourShieldDex12Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldDex12Verisium",
@@ -25379,7 +25609,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25425,7 +25655,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25469,7 +25699,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -25520,7 +25750,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25566,7 +25796,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25610,7 +25840,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -25661,7 +25891,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25705,10 +25935,15 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldDex13": [
+    "FourShieldDex13Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldDex3Endgame",
@@ -25749,7 +25984,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -25799,7 +26034,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25845,7 +26080,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -25936,7 +26171,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -25987,7 +26222,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -26031,7 +26266,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -26082,7 +26317,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -26127,7 +26362,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ],
@@ -26179,7 +26414,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -29036,8 +29271,8 @@
   ],
   "dropLevel": 49,
   "source": "repoe",
-  "nameRu": "Нож крис",
-  "baseRu": "Нож крис",
+  "nameRu": "Фантомный крис",
+  "baseRu": "Фантомный крис",
   "sockets": [
    1,
    2
@@ -29110,8 +29345,8 @@
   ],
   "dropLevel": 56,
   "source": "repoe",
-  "nameRu": "Колдовской кортик",
-  "baseRu": "Колдовской кортик",
+  "nameRu": "Заряженный кортик",
+  "baseRu": "Заряженный кортик",
   "sockets": [
    1,
    2
@@ -30646,13 +30881,18 @@
   ],
   "dropLevel": 52,
   "source": "repoe",
-  "nameRu": "Изящный фокус",
-  "baseRu": "Изящный фокус",
+  "nameRu": "Гармоничный фокус",
+  "baseRu": "Гармоничный фокус",
   "sockets": [
    1,
    2
   ],
-  "art": "Art/2DItems/Offhand/Foci/Basetypes/Focus01"
+  "art": "Art/2DItems/Offhand/Foci/Basetypes/Focus01",
+  "runeforge": {
+   "FourFocus11": [
+    "FourFocus11Verisium"
+   ]
+  }
  },
  {
   "id": "FourFocus11Verisium",
@@ -30807,13 +31047,18 @@
   ],
   "dropLevel": 57,
   "source": "repoe",
-  "nameRu": "Гармоничный фокус",
-  "baseRu": "Гармоничный фокус",
+  "nameRu": "Сияющий фокус",
+  "baseRu": "Сияющий фокус",
   "sockets": [
    1,
    2
   ],
-  "art": "Art/2DItems/Offhand/Foci/Basetypes/Focus01"
+  "art": "Art/2DItems/Offhand/Foci/Basetypes/Focus01",
+  "runeforge": {
+   "FourFocus12": [
+    "FourFocus12Verisium"
+   ]
+  }
  },
  {
   "id": "FourFocus12Verisium",
@@ -31037,13 +31282,18 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Фокус волшебника",
-  "baseRu": "Фокус волшебника",
+  "nameRu": "Фокус оракула",
+  "baseRu": "Фокус оракула",
   "sockets": [
    1,
    2
   ],
-  "art": "Art/2DItems/Offhand/Foci/Basetypes/Focus01"
+  "art": "Art/2DItems/Offhand/Foci/Basetypes/Focus01",
+  "runeforge": {
+   "FourFocus13": [
+    "FourFocus13Verisium"
+   ]
+  }
  },
  {
   "id": "FourFocus3EndgameVerisium",
@@ -34644,7 +34894,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01",
+  "runeforge": {
+   "FourGlovesStrDex5": [
+    "FourGlovesStrDex5Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesInt7",
@@ -34674,7 +34929,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07",
+  "runeforge": {
+   "FourGlovesInt7": [
+    "FourGlovesInt7Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesDexInt5",
@@ -34706,7 +34966,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01",
+  "runeforge": {
+   "FourGlovesDexInt5": [
+    "FourGlovesDexInt5Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesDex7",
@@ -34736,7 +35001,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex07"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex07",
+  "runeforge": {
+   "FourGlovesDex7": [
+    "FourGlovesDex7Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesStrInt5",
@@ -34768,7 +35038,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png",
+  "runeforge": {
+   "FourGlovesStrInt5": [
+    "FourGlovesStrInt5Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesStrDex5Verisium",
@@ -35053,7 +35328,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr07"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr07",
+  "runeforge": {
+   "FourGlovesStr7": [
+    "FourGlovesStr7Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesStr4Cruel",
@@ -36005,7 +36285,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt01"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt01",
+  "runeforge": {
+   "FourGlovesInt8": [
+    "FourGlovesInt8Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesStrInt1Endgame",
@@ -36072,7 +36357,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex01"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex01",
+  "runeforge": {
+   "FourGlovesDex8": [
+    "FourGlovesDex8Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesStrDexInt1",
@@ -36130,13 +36420,18 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Величественные рукавицы",
-  "baseRu": "Величественные рукавицы",
+  "nameRu": "Рукавицы разрушителя",
+  "baseRu": "Рукавицы разрушителя",
   "sockets": [
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01",
+  "runeforge": {
+   "FourGlovesStr8": [
+    "FourGlovesStr8Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesInt2Endgame",
@@ -36238,7 +36533,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01",
+  "runeforge": {
+   "FourGlovesStrDex6": [
+    "FourGlovesStrDex6Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesInt8Verisium",
@@ -36396,8 +36696,8 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Руннокованые величественные рукавицы",
-  "baseRu": "Руннокованые величественные рукавицы",
+  "nameRu": "Руннокованые рукавицы разрушителя",
+  "baseRu": "Руннокованые рукавицы разрушителя",
   "sockets": [
    1,
    2
@@ -36796,7 +37096,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01",
+  "runeforge": {
+   "FourGlovesStrInt6": [
+    "FourGlovesStrInt6Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesDex2Endgame",
@@ -36933,7 +37238,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01"
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01",
+  "runeforge": {
+   "FourGlovesDexInt6": [
+    "FourGlovesDexInt6Verisium"
+   ]
+  }
  },
  {
   "id": "FourGlovesDexInt1Endgame",
@@ -40590,8 +40900,8 @@
   ],
   "dropLevel": 38,
   "source": "repoe",
-  "nameRu": "Руннокованый вышитый капюшон",
-  "baseRu": "Руннокованый вышитый капюшон",
+  "nameRu": "Рунномастерский вышитый капюшон",
+  "baseRu": "Рунномастерский вышитый капюшон",
   "sockets": [
    1,
    2
@@ -42739,7 +43049,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07",
+  "runeforge": {
+   "FourHelmetStrDex7": [
+    "FourHelmetStrDex7Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetStrInt7",
@@ -42771,7 +43086,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07",
+  "runeforge": {
+   "FourHelmetStrInt7": [
+    "FourHelmetStrInt7Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetInt9",
@@ -42801,7 +43121,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01",
+  "runeforge": {
+   "FourHelmetInt9": [
+    "FourHelmetInt9Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetStrDex7Verisium",
@@ -43055,7 +43380,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr09"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr09",
+  "runeforge": {
+   "FourHelmetStr9": [
+    "FourHelmetStr9Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetDexInt7",
@@ -43087,7 +43417,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt07"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt07",
+  "runeforge": {
+   "FourHelmetDexInt7": [
+    "FourHelmetDexInt7Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetDex9",
@@ -43117,7 +43452,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex09"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex09",
+  "runeforge": {
+   "FourHelmetDex9": [
+    "FourHelmetDex9Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetStrDex4Cruel",
@@ -43930,7 +44270,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex10"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex10",
+  "runeforge": {
+   "FourHelmetDex10": [
+    "FourHelmetDex10Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetDex10Verisium",
@@ -44023,7 +44368,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr10"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr10",
+  "runeforge": {
+   "FourHelmetStr10": [
+    "FourHelmetStr10Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetStr10Verisium",
@@ -44115,7 +44465,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt10"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt10",
+  "runeforge": {
+   "FourHelmetInt10": [
+    "FourHelmetInt10Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetDexInt5Cruel",
@@ -44593,7 +44948,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr08"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr08",
+  "runeforge": {
+   "FourHelmetStrInt8": [
+    "FourHelmetStrInt8Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetDex11",
@@ -44617,13 +44977,18 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Защитный капюшон",
-  "baseRu": "Защитный капюшон",
+  "nameRu": "Павлиний капюшон",
+  "baseRu": "Павлиний капюшон",
   "sockets": [
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01",
+  "runeforge": {
+   "FourHelmetDex11": [
+    "FourHelmetDex11Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetDexInt2Endgame",
@@ -44692,7 +45057,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt08"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt08",
+  "runeforge": {
+   "FourHelmetDexInt8": [
+    "FourHelmetDexInt8Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetStrInt2Endgame",
@@ -44761,7 +45131,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex08"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex08",
+  "runeforge": {
+   "FourHelmetStrDex8": [
+    "FourHelmetStrDex8Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetStrDexInt1",
@@ -44825,7 +45200,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr11"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr11",
+  "runeforge": {
+   "FourHelmetStr11": [
+    "FourHelmetStr11Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetInt11",
@@ -44855,7 +45235,12 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt11"
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt11",
+  "runeforge": {
+   "FourHelmetInt11": [
+    "FourHelmetInt11Verisium"
+   ]
+  }
  },
  {
   "id": "FourHelmetStrInt8Verisium",
@@ -44912,8 +45297,8 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Руннокованый защитный капюшон",
-  "baseRu": "Руннокованый защитный капюшон",
+  "nameRu": "Руннокованый павлиний капюшон",
+  "baseRu": "Руннокованый павлиний капюшон",
   "sockets": [
    1,
    2
@@ -45338,8 +45723,8 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Рунномастерский защитный капюшон",
-  "baseRu": "Рунномастерский защитный капюшон",
+  "nameRu": "Рунномастерский павлиний капюшон",
+  "baseRu": "Рунномастерский павлиний капюшон",
   "sockets": [
    1,
    2
@@ -50463,8 +50848,8 @@
   ],
   "dropLevel": 11,
   "source": "repoe",
-  "nameRu": "Клинок-кровопийца",
-  "baseRu": "Клинок-кровопийца",
+  "nameRu": "Алтарный меч",
+  "baseRu": "Алтарный меч",
   "sockets": [
    1,
    2
@@ -50615,8 +51000,8 @@
   ],
   "dropLevel": 33,
   "source": "repoe",
-  "nameRu": "Фальшион",
-  "baseRu": "Фальшион",
+  "nameRu": "Клинок бойни",
+  "baseRu": "Клинок бойни",
   "sockets": [
    1,
    2
@@ -50764,8 +51149,8 @@
   ],
   "dropLevel": 52,
   "source": "repoe",
-  "nameRu": "Мессер",
-  "baseRu": "Мессер",
+  "nameRu": "Копис",
+  "baseRu": "Копис",
   "sockets": [
    1,
    2
@@ -50838,8 +51223,8 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Тёмный клинок",
-  "baseRu": "Тёмный клинок",
+  "nameRu": "Фальшион",
+  "baseRu": "Фальшион",
   "sockets": [
    1,
    2
@@ -52738,8 +53123,8 @@
   ],
   "dropLevel": 58,
   "source": "repoe",
-  "nameRu": "Скипетр благочестия",
-  "baseRu": "Скипетр благочестия",
+  "nameRu": "Скипетр времени",
+  "baseRu": "Скипетр времени",
   "sockets": [
    1,
    2
@@ -56458,7 +56843,12 @@
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldStrDex9": [
+    "FourShieldStrDex9Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldStr11",
@@ -56501,7 +56891,12 @@
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldStr11": [
+    "FourShieldStr11Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldStrDex9Verisium",
@@ -56681,7 +57076,12 @@
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldStrInt9": [
+    "FourShieldStrInt9Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldStr6Cruel",
@@ -57014,7 +57414,12 @@
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldStrDex10": [
+    "FourShieldStrDex10Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldStrInt10",
@@ -57059,7 +57464,12 @@
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldStrInt10": [
+    "FourShieldStrInt10Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldStrDex10Verisium",
@@ -57193,7 +57603,12 @@
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldStr12": [
+    "FourShieldStr12Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldStr12Verisium",
@@ -57900,7 +58315,12 @@
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldStr13": [
+    "FourShieldStr13Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldStrInt11",
@@ -57945,7 +58365,12 @@
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldStrInt11": [
+    "FourShieldStrInt11Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldStrDex11",
@@ -57990,7 +58415,12 @@
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
     }
    }
-  ]
+  ],
+  "runeforge": {
+   "FourShieldStrDex11": [
+    "FourShieldStrDex11Verisium"
+   ]
+  }
  },
  {
   "id": "FourShieldStrInt2Endgame",
@@ -58603,7 +59033,7 @@
     "nameRu": "Парирование",
     "description": {
      "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
     }
    }
   ]
@@ -61558,8 +61988,8 @@
   ],
   "dropLevel": 11,
   "source": "repoe",
-  "nameRu": "Посох сприггана",
-  "baseRu": "Посох сприггана",
+  "nameRu": "Посох друида",
+  "baseRu": "Посох друида",
   "sockets": [
    2,
    3
@@ -61696,7 +62126,7 @@
     "nameRu": "Разрыв души",
     "description": {
      "en": "Fire a Piercing Projectile that seeks out enemies. Enemies hit are inflicted with a Debuff that Hinders them and deals Chaos damage over time for a short duration.",
-     "ru": "Герой выпускает пронзающий снаряд, выискивающий врагов. На поражённых противников накладывается отрицательный эффект, который сковывает их и кратковременно наносит постепенный урон хаосом."
+     "ru": "Герой выпускает пронзающий снаряд, выискивающий врагов. На поражённых противников накладывается отрицательный эффект, кратковременно наносящий постепенный урон хаосом. Снимает Разложение с врага, после чего наносит резко увеличенный урон. "
     }
    }
   ]
@@ -65874,8 +66304,8 @@
   ],
   "dropLevel": 6,
   "source": "repoe",
-  "nameRu": "Железный большой меч",
-  "baseRu": "Железный большой меч",
+  "nameRu": "Меч-бастард",
+  "baseRu": "Меч-бастард",
   "sockets": [
    2,
    3
@@ -65912,8 +66342,8 @@
   ],
   "dropLevel": 11,
   "source": "repoe",
-  "nameRu": "Освящённый клеймор",
-  "baseRu": "Освящённый клеймор",
+  "nameRu": "Длинный меч-кровопийца",
+  "baseRu": "Длинный меч-кровопийца",
   "sockets": [
    2,
    3
@@ -65950,8 +66380,8 @@
   ],
   "dropLevel": 16,
   "source": "repoe",
-  "nameRu": "Широкий большой меч",
-  "baseRu": "Широкий большой меч",
+  "nameRu": "Волнообразный длинный меч",
+  "baseRu": "Волнообразный длинный меч",
   "sockets": [
    2,
    3
@@ -65988,8 +66418,8 @@
   ],
   "dropLevel": 22,
   "source": "repoe",
-  "nameRu": "Фламберг",
-  "baseRu": "Фламберг",
+  "nameRu": "Ритуальный меч",
+  "baseRu": "Ритуальный меч",
   "sockets": [
    2,
    3
@@ -66026,8 +66456,8 @@
   ],
   "dropLevel": 28,
   "source": "repoe",
-  "nameRu": "Изогнутый длинный меч",
-  "baseRu": "Изогнутый длинный меч",
+  "nameRu": "Изогнутый клинок",
+  "baseRu": "Изогнутый клинок",
   "sockets": [
    2,
    3
@@ -66064,8 +66494,8 @@
   ],
   "dropLevel": 33,
   "source": "repoe",
-  "nameRu": "Каменный большой меч",
-  "baseRu": "Каменный большой меч",
+  "nameRu": "Расцвеченный длинный меч",
+  "baseRu": "Расцвеченный длинный меч",
   "sockets": [
    2,
    3
@@ -66102,8 +66532,8 @@
   ],
   "dropLevel": 36,
   "source": "repoe",
-  "nameRu": "Большой меч из обсидиана",
-  "baseRu": "Большой меч из обсидиана",
+  "nameRu": "Зазубренный клинок",
+  "baseRu": "Зазубренный клинок",
   "sockets": [
    2,
    3
@@ -66176,8 +66606,8 @@
   ],
   "dropLevel": 49,
   "source": "repoe",
-  "nameRu": "Древний тяжёлый меч",
-  "baseRu": "Древний тяжёлый меч",
+  "nameRu": "Меч вождя",
+  "baseRu": "Меч вождя",
   "sockets": [
    2,
    3
@@ -66213,8 +66643,8 @@
   ],
   "dropLevel": 52,
   "source": "repoe",
-  "nameRu": "Тяжёлый меч с навершием",
-  "baseRu": "Тяжёлый меч с навершием",
+  "nameRu": "Клеймор",
+  "baseRu": "Клеймор",
   "sockets": [
    2,
    3
@@ -66250,8 +66680,8 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
-  "nameRu": "Царский длинный меч",
-  "baseRu": "Царский длинный меч",
+  "nameRu": "Сумеречный длинный меч",
+  "baseRu": "Сумеречный длинный меч",
   "sockets": [
    2,
    3
@@ -66287,8 +66717,8 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Сверхтяжёлый меч",
-  "baseRu": "Сверхтяжёлый меч",
+  "nameRu": "Монтанте",
+  "baseRu": "Монтанте",
   "sockets": [
    2,
    3
@@ -66570,7 +67000,7 @@
     "nameRu": "Разложение",
     "description": {
      "en": "Consume a Corpse to create a cloud of flammable Poisonous gas. Any Burning effects or Detonator skills will explode the gas cloud, creating a fiery explosion.",
-     "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Любые эффекты горения или умения детонации взорвут облако огнём."
+     "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Эффекты подожжённой земли или умения детонации взорвут облако огнём."
     }
    }
   ]
@@ -66613,7 +67043,7 @@
     "nameRu": "Обескровливание",
     "description": {
      "en": "Expel your own blood as Chaining blood tendrils in a cone in front of you. Enemies Hit by the tendrils take Physical damage and are inflicted with Bleeding.",
-     "ru": "Герой выпускает собственную кровь в виде наносящих удар по цепи кровавых побегов в конусе перед собой. Поражённые побегами враги получают физический урон и кровотечение."
+     "ru": "Герой выпускает собственную кровь в виде наносящих удар по цепи кровавых побегов в конусе перед собой. Поражённые побегами враги получают физический урон и на них накладывается Осквернённая кровь."
     }
    }
   ]
@@ -68263,8 +68693,8 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Боевой посох змия",
-  "baseRu": "Боевой посох змия",
+  "nameRu": "Извечный боевой посох",
+  "baseRu": "Извечный боевой посох",
   "sockets": [
    2,
    3

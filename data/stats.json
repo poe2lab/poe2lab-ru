@@ -294,7 +294,7 @@
   "group": "defence",
   "target": "maximum_block_%_if_blocked_with_active_block_recently",
   "kind": "flat",
-  "textRu": "+#% к максимуму шанса блока, если недавно вы блркировали удар с поднятым щитом"
+  "textRu": "+#% к максимуму шанса блока, если недавно вы блркировали удар блокирующим умением"
  },
  {
   "id": "additive_modifiers_to_life_regeneration_also_apply_to_mana_regeneration_rate",
@@ -317,8 +317,7 @@
   "text": "Gain additional Ailment Threshold equal to #% of maximum Energy Shield",
   "group": "defence",
   "target": "ailment_threshold_+_from_%_maximum_energy_shield",
-  "kind": "flat",
-  "textRu": "Дарует дополнительный порог состояний в размере #% от максимума энергетического щита"
+  "kind": "flat"
  },
  {
   "id": "ailment_threshold_+_from_lowest_of_base_boots_evasion_rating_and_armour",
@@ -1382,7 +1381,7 @@
   "group": "defence",
   "target": "block_%_damage_taken_while_active_blocking",
   "kind": "flat",
-  "textRu": "Вы получаете #% урона от заблокированных ударов при поднятом щите"
+  "textRu": "Вы получаете +#% урона от заблокированных ударов при блоке"
  },
  {
   "id": "block_chance_+%",
@@ -2197,7 +2196,8 @@
   "text": "#% more Energy Shield Recharge Rate while on Low Energy Shield",
   "group": "defence",
   "target": "djinn_ascendancy_energy_shield_recharge_rate_+%_final_on_low_energy_shield",
-  "kind": "increased"
+  "kind": "increased",
+  "textRu": "На #% больше скорости перезарядки энергетического щита при малом количестве энергетического щита"
  },
  {
   "id": "double_armour_effect",
@@ -2483,7 +2483,7 @@
   "group": "defence",
   "target": "energy_shield_recharge_start_when_minions_reform",
   "kind": "flag",
-  "textRu": "Ваша перезарядка энергетического щита начинается, когда преобразуются ваши приспешники"
+  "textRu": "Ваша перезарядка энергетического щита начинается, когда ваши приспешники возрождаются по таймеру"
  },
  {
   "id": "energy_shield_recharge_starts_after_spending_2000_mana_every_2_seconds",
@@ -2498,7 +2498,8 @@
   "text": "-# second to base Energy Shield Recharge delay",
   "group": "defence",
   "target": "energy_shield_recharge_starts_X_ms_sooner",
-  "kind": "flat"
+  "kind": "flat",
+  "textRu": "-# секунда к задержке перезарядки энергетического щита"
  },
  {
   "id": "energy_shield_recharges_on_kill_%",
@@ -3143,7 +3144,7 @@
   "group": "defence",
   "target": "ignite_proliferation_radius_15",
   "kind": "flag",
-  "textRu": "Накладываемые поджоги распространяются на других врагов, находящихся в радиусе 1.5 м в течение 1 секунды"
+  "textRu": "Накладываемые поджоги распространяются / на других врагов, находящихся в радиусе 1.5 м в течение 0.5 секунды"
  },
  {
   "id": "ignore_armour_movement_penalties",
@@ -3339,7 +3340,7 @@
   "group": "defence",
   "target": "life_leech_also_recovers_based_on_lightning_damage",
   "kind": "flag",
-  "textRu": "Похищение восстанавливает здоровье в зависимости как от вашего физического урона, так и от вашего урона от молнии",
+  "textRu": "Восстановление от похищения здоровья зависит от вашего урона от молнии помимо физического урона",
   "tags": [
    "lightning"
   ]
@@ -3637,8 +3638,7 @@
   "text": "#% of maximum Life Regenerated per second per Fragile Regrowth",
   "group": "defence",
   "target": "life_regeneration_rate_per_minute_%_per_fragile_regrowth",
-  "kind": "flat",
-  "textRu": "Регенерация #% здоровья в секунду за каждый эффект Хрупкого восстановления"
+  "kind": "flat"
  },
  {
   "id": "life_regeneration_rate_per_minute_%_when_on_low_life",
@@ -3933,8 +3933,7 @@
   "text": "#% increased Mana Regeneration Rate per Fragile Regrowth",
   "group": "defence",
   "target": "mana_regeneration_rate_+%_per_fragile_regrowth",
-  "kind": "increased",
-  "textRu": "#% повышение скорости регенерации маны за заряд Хрупкого восстановления"
+  "kind": "increased"
  },
  {
   "id": "mana_regeneration_rate_+%_while_moving",
@@ -4525,7 +4524,7 @@
   "group": "defence",
   "target": "physical_hit_and_dot_damage_%_taken_as_lightning_while_active_blocking",
   "kind": "flat",
-  "textRu": "#% получаемого физического урона становится уроном от молнии, пока поднят ваш щит",
+  "textRu": "#% получаемого физического урона становится уроном от молнии при блокировании",
   "tags": [
    "lightning",
    "physical"
@@ -4671,8 +4670,7 @@
   "text": "Every 4 seconds, Recover 1 Life for every # Life Recovery per second from Regeneration",
   "group": "defence",
   "target": "recover_1_life_per_x_life_regeneration_per_minute_every_4_seconds",
-  "kind": "flat",
-  "textRu": "Каждые 4 секунды восстанавливает 1 здоровья за каждые # восстановления здоровья в секунду от регенерации"
+  "kind": "flat"
  },
  {
   "id": "recover_life_%_on_enemy_death_in_presence",
@@ -4856,7 +4854,8 @@
   "text": "Sacrificing Energy Shield does not interrupt Recharge",
   "group": "defence",
   "target": "sacrificing_energy_shield_does_not_interrupt_recharge",
-  "kind": "flag"
+  "kind": "flag",
+  "textRu": "Жертвование энергетического щита не прекращает его перезарядку"
  },
  {
   "id": "shatter_on_kill_if_fully_broken_armour",
@@ -4946,7 +4945,7 @@
   "group": "defence",
   "target": "spell_critical_strike_chance_+%_per_100_max_life_with_non_channelling_skills",
   "kind": "increased",
-  "textRu": "#% увеличение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья",
+  "textRu": "#% увеличение шанса критического удара чарами неподдерживаемыми умениями за каждые 100 максимума здоровья",
   "tags": [
    "spell"
   ]
@@ -5001,7 +5000,7 @@
   "group": "defence",
   "target": "spell_damage_+%_per_100_max_life_with_non_channelling_skills",
   "kind": "increased",
-  "textRu": "#% увеличение урона неподдерживаемыми чарами за каждые 100 максимума здоровья",
+  "textRu": "#% увеличение урона от чар неподдерживаемыми умениями за каждые 100 максимума здоровья",
   "tags": [
    "spell"
   ]
@@ -5012,7 +5011,7 @@
   "group": "defence",
   "target": "spell_damage_+%_per_100_max_mana_with_non_channelling_skills",
   "kind": "increased",
-  "textRu": "Не-поддерживаемые чары наносят увеличенный на #% урон за каждые 100 максимума маны",
+  "textRu": "#% увеличение урона от чар неподдерживаемыми умениями за каждые 100 максимума здоровья",
   "tags": [
    "spell"
   ]
@@ -5148,8 +5147,7 @@
   "text": "Gain additional Stun Threshold equal to #% of maximum Energy Shield",
   "group": "defence",
   "target": "stun_threshold_+_from_%_maximum_energy_shield",
-  "kind": "flat",
-  "textRu": "Дарует дополнительный порог оглушения в размере #% от максимума энергетического щита"
+  "kind": "flat"
  },
  {
   "id": "stun_threshold_+_from_lowest_of_base_helmet_evasion_rating_and_armour",
@@ -5287,8 +5285,7 @@
   "text": "Inflict Corrupted Blood for # seconds on Block, dealing #% of / your maximum Life as Physical damage per second",
   "group": "defence",
   "target": "unique_blood_barrier_applies_x_stacks_of_corrupted_blood_on_block",
-  "kind": "flat",
-  "textRu": "Накладывает заряд оскверненной крови на # секунд(-ы) при блоке, нанося #% от вашего максимума здоровья в виде физического урона в секунду"
+  "kind": "flat"
  },
  {
   "id": "unique_blood_price_enemies_in_presence_have_at_least_%_life_reserved",
@@ -5588,7 +5585,7 @@
   "group": "local",
   "target": "%_chance_to_gain_flask_charge_on_kill",
   "kind": "flat",
-  "textRu": "#% шанс получить заряд, когда вы убиваете врага",
+  "textRu": "#% шанс получить заряд когда вы убиваете врага",
   "local": true
  },
  {
@@ -5684,7 +5681,7 @@
   "group": "local",
   "target": "attack_chain_chance",
   "kind": "flat",
-  "textRu": "#% шанс нанести дополнительный удар по цепи",
+  "textRu": "Атаки снарядами с #% шансом могут нанести удар по цепи",
   "local": true,
   "tags": [
    "attack"
@@ -5696,7 +5693,7 @@
   "group": "local",
   "target": "charm_slots",
   "kind": "flat",
-  "textRu": "+# ячейка для оберегов",
+  "textRu": "+# к ячейкам для оберегов",
   "local": true
  },
  {
@@ -6204,7 +6201,7 @@
   "group": "local",
   "target": "cold_penetration",
   "kind": "flat",
-  "textRu": "Атаки этим оружием пробивают #% сопротивления холоду",
+  "textRu": "Удары этим оружием пробивают #% сопротивления холоду",
   "local": true,
   "tags": [
    "cold"
@@ -6447,7 +6444,7 @@
   "group": "local",
   "target": "fire_penetration",
   "kind": "flat",
-  "textRu": "Атаки этим оружием пробивают #% сопротивления огню",
+  "textRu": "Удары этим оружием пробивают #% сопротивления огню",
   "local": true,
   "tags": [
    "fire"
@@ -6786,6 +6783,7 @@
   "group": "local",
   "target": "flask_ward_regeneration_per_minute_%_during_flask_effect",
   "kind": "flat",
+  "textRu": "Регенерирует #% от максимума рунического барьера в секунду во время действия эффекта",
   "local": true
  },
  {
@@ -6830,7 +6828,6 @@
   "group": "local",
   "target": "hand_wraps_energy_shield_per_level",
   "kind": "flat",
-  "textRu": "+# к максимуму энергетического щита за каждый уровень игрока",
   "local": true
  },
  {
@@ -6839,7 +6836,6 @@
   "group": "local",
   "target": "hand_wraps_evasion_rating_per_level",
   "kind": "flat",
-  "textRu": "+# к уклонению за каждый уровень игрока",
   "local": true
  },
  {
@@ -6848,7 +6844,6 @@
   "group": "local",
   "target": "hand_wraps_ward_per_level",
   "kind": "flat",
-  "textRu": "Получает +# к максимуму рунического барьера за уровень игрока",
   "local": true
  },
  {
@@ -6875,7 +6870,7 @@
   "group": "local",
   "target": "hits_with_this_weapon_ignore_poison_limit",
   "kind": "flag",
-  "textRu": "На цель в одно и тоже время может действовать любое количество отравлений от этого оружия",
+  "textRu": "Накладываемый этим оружием яд становится некротическим",
   "local": true
  },
  {
@@ -6884,7 +6879,6 @@
   "group": "local",
   "target": "idols_gain_additional_socketable_mods",
   "kind": "flag",
-  "textRu": "Размещенные в этом предмете идолы получают преимущества от своих связанных свойств",
   "local": true
  },
  {
@@ -7229,7 +7223,7 @@
   "group": "local",
   "target": "lightning_penetration",
   "kind": "flat",
-  "textRu": "Атаки этим оружием пробивают #% сопротивления молнии",
+  "textRu": "Удары этим оружием пробивают #% сопротивления молнии",
   "local": true,
   "tags": [
    "lightning"
@@ -7262,10 +7256,10 @@
   "group": "local",
   "target": "max_charges",
   "kind": "increased",
-  "textRu": "#% увеличение зарядов",
+  "textRu": "#% увеличение максимума зарядов",
   "local": true,
   "textNegative": "#% reduced Charges",
-  "textNegativeRu": "#% уменьшение зарядов"
+  "textNegativeRu": "#% уменьшение максимума зарядов"
  },
  {
   "id": "local_maximum_added_cold_damage_equal_to_total_monster_power_of_enemies_hit_in_past_20_seconds_up_to_X",
@@ -7571,7 +7565,7 @@
   "group": "local",
   "target": "shield_double_stun_threshold_while_active_blocking",
   "kind": "flag",
-  "textRu": "Удвоение порога оглушения при поднятом щите",
+  "textRu": "Удвоение порога оглушения при блокировании",
   "local": true
  },
  {
@@ -7706,6 +7700,7 @@
   "group": "local",
   "target": "unique_flask_gain_%_of_current_ward_as_guard_when_flask_effect_ends",
   "kind": "flat",
+  "textRu": "Дарует оборону в размере текущего значения рунического барьера на # секунд(-ы) по окончанию эффекта",
   "local": true
  },
  {
@@ -8030,7 +8025,7 @@
   "group": "misc",
   "target": "ballista_totems_allowed",
   "kind": "flat",
-  "textRu": "+# к максимальному количеству призванных тотемов-баллист"
+  "textRu": "+# к лимиту тотемов-баллист"
  },
  {
   "id": "additional_combo_gain_chance_%",
@@ -8257,7 +8252,7 @@
   "group": "misc",
   "target": "ancestral_boosted_area_of_effect",
   "kind": "increased",
-  "textRu": "#% увеличение области действия усиленных предками атак"
+  "textRu": "#% увеличение области действия подпитанных предками атак"
  },
  {
   "id": "ancestral_slam_every_other_slam",
@@ -8265,7 +8260,7 @@
   "group": "misc",
   "target": "ancestral_slam_every_other_slam",
   "kind": "flag",
-  "textRu": "Каждое второе используемое вами мощное умение усиливается предками"
+  "textRu": "Каждое второе используемое вами мощное умение подпитывается предками"
  },
  {
   "id": "ancestral_slam_strike_every_other_strike_or_slam_while_shapeshifted",
@@ -8273,7 +8268,7 @@
   "group": "misc",
   "target": "ancestral_slam_strike_every_other_strike_or_slam_while_shapeshifted",
   "kind": "flag",
-  "textRu": "Каждое второе используемое вами будучи превращенными умение мощных ударов усиливается предками / Каждое второе используемое вами будучи превращенными умение ударов усиливается предками"
+  "textRu": "Каждое второе используемое вами будучи превращенными умение мощных ударов подпитывается предками / Каждое второе используемое вами будучи превращенными умение ударов подпитывается предками"
  },
  {
   "id": "apply_anaemia_magnitude_on_hit",
@@ -8281,7 +8276,7 @@
   "group": "misc",
   "target": "apply_anaemia_magnitude_on_hit",
   "kind": "flat",
-  "textRu": "Накладывает Анемию при нанесении удара / Позволяет наложить на врагов +# отрицательных эффектов оскверненной крови"
+  "textRu": "Накладывает анемию при нанесении удара, увеличивая дополнительную потерю здоровья от оскверненной крови на #%"
  },
  {
   "id": "apply_ancients_challenge_in_front_facing_radius_on_raise_shield",
@@ -8429,7 +8424,8 @@
   "text": "Enemies in your Presence are Slowed by #%",
   "group": "misc",
   "target": "ascendancy_chronomancer_apex_of_the_moment_base_slow_aura_value",
-  "kind": "flat"
+  "kind": "flat",
+  "textRu": "Враги в вашем присутствии  замедляются на #%"
  },
  {
   "id": "ascendancy_disconnected_passives_can_be_allocated_around_allocated_keystones",
@@ -8510,6 +8506,7 @@
   "group": "misc",
   "target": "ascendancy_spell_deja_vu_skill_echo_chance",
   "kind": "flat",
+  "textRu": "Каскадные чары с #% шансом могут отразиться эхом",
   "tags": [
    "spell"
   ]
@@ -8569,7 +8566,7 @@
   "group": "misc",
   "target": "attack_consume_endurance_charge_to_always_crit",
   "kind": "flag",
-  "textRu": "Атаки поглощают заряд выносливости для нанесения критического удара",
+  "textRu": "Наносящие урон атаки, которые еще не поглощали заряды выносливости, поглотят заряды выносливости, если это возможно, и нанесут критический удар",
   "tags": [
    "attack"
   ]
@@ -8646,16 +8643,14 @@
   "text": "+# to maximum Valour",
   "group": "misc",
   "target": "banner_resource_maximum",
-  "kind": "flat",
-  "textRu": "+# к максимуму доблести"
+  "kind": "flat"
  },
  {
   "id": "banners_always_have_max_valour",
   "text": "Banners always have maximum Valour",
   "group": "misc",
   "target": "banners_always_have_max_valour",
-  "kind": "flag",
-  "textRu": "Знамёна всегда получают максимум доблести"
+  "kind": "flag"
  },
  {
   "id": "banners_gain_X_glory_per_second",
@@ -8810,14 +8805,6 @@
   "target": "chance_to_inflict_bleeding",
   "kind": "flat",
   "textRu": "#% шанс наложить кровотечение при нанесении удара"
- },
- {
-  "id": "base_chance_to_not_consume_corpse_%",
-  "text": "#% chance to not destroy Corpses when Consuming Corpses",
-  "group": "misc",
-  "target": "chance_to_not_consume_corpse",
-  "kind": "flat",
-  "textRu": "#% шанс при поглощении трупов не уничтожить их"
  },
  {
   "id": "base_chance_to_poison_on_hit_%",
@@ -9228,7 +9215,7 @@
   "group": "misc",
   "target": "bloodlust_reveal_weakness",
   "kind": "flag",
-  "textRu": "Выявляет уязвимости у редких или уникальных врагов"
+  "textRu": "Выявляет уязвимости на редких и уникальных врагах"
  },
  {
   "id": "bow_attacks_have_culling_strike",
@@ -9474,7 +9461,8 @@
   "text": "When collecting an Elemental Infusion, gain another different Elemental Infusion",
   "group": "misc",
   "target": "chance_%_for_extra_infusion_on_infused_remnant_pickup",
-  "kind": "flag"
+  "kind": "flag",
+  "textRu": "При получении стихийного насыщения дарует дополнительное стихийное насыщение другого типа"
  },
  {
   "id": "chance_%_for_plants_to_overgrow_when_entering_your_presence",
@@ -10103,8 +10091,7 @@
   "text": "#% increased Culling Strike Threshold",
   "group": "misc",
   "target": "culling_strike_threshold",
-  "kind": "increased",
-  "textRu": "#% увеличение порога Добивания"
+  "kind": "increased"
  },
  {
   "id": "culling_strike_threshold_+%_if_culled_recently",
@@ -10689,8 +10676,7 @@
   "text": "Enemies are Intimidated for # seconds when you Immobilise them",
   "group": "misc",
   "target": "enemies_intimidated_x_seconds_when_pinned_heavy_stunned_frozen_or_electrocuted",
-  "kind": "flat",
-  "textRu": "Враги устрашаются на # секунд(-ы), когда вы их обездвиживаете"
+  "kind": "flat"
  },
  {
   "id": "enemies_killed_while_afflicted_by_abyssal_wasting_grant_+%_flask_charges",
@@ -10877,7 +10863,7 @@
   "group": "misc",
   "target": "faster_poison",
   "kind": "flat",
-  "textRu": "Наложенный вами яд наносит урон на #% быстрее"
+  "textRu": "Наложенные вами яды наносят урон на #% быстрее"
  },
  {
   "id": "fissure_skills_limit_+",
@@ -10986,8 +10972,7 @@
   "text": "Skills gain 1 Glory every # second for each Rare or Unique monster in your Presence",
   "group": "misc",
   "target": "gain_1_glory_every_X_seconds_per_rare_unique_monster_in_presence",
-  "kind": "flat",
-  "textRu": "Умения получают 1 Славы каждую # секунду за каждого редкого или уникального монстра в вашем присутствии"
+  "kind": "flat"
  },
  {
   "id": "gain_1_random_charge_on_reaching_maximum_rage_no_more_than_once_every_X_ms",
@@ -11512,7 +11497,7 @@
   "group": "misc",
   "target": "grenade_skill_duration",
   "kind": "increased",
-  "textRu": "#% увеличение времени действия гранат"
+  "textRu": "#% увеличение длительности эффекта умения для умений гранат"
  },
  {
   "id": "guard_gained_+%",
@@ -11873,7 +11858,7 @@
   "group": "misc",
   "target": "impale_magnitude",
   "kind": "increased",
-  "textRu": "#% увеличение силы Прокола"
+  "textRu": "#% увеличение силы прокола"
  },
  {
   "id": "inflict_cold_exposure_on_ignite",
@@ -12191,7 +12176,7 @@
   "group": "misc",
   "target": "keystone_hex_master",
   "kind": "flag",
-  "textRu": "Чародей"
+  "textRu": "Шёпот рока"
  },
  {
   "id": "keystone_hollow_palm_technique",
@@ -12367,8 +12352,7 @@
   "text": "Lose all Fragile Regrowth when Hit",
   "group": "misc",
   "target": "lose_all_fragile_regrowth_when_hit",
-  "kind": "flag",
-  "textRu": "Вы теряете все эффекты Хрупкого восстановления при получении удара"
+  "kind": "flag"
  },
  {
   "id": "lose_all_power_charges_on_reaching_maximum_power_charges",
@@ -12587,7 +12571,6 @@
   "group": "misc",
   "target": "melee_attack_skills_additional_totems_allowed",
   "kind": "flat",
-  "textRu": "Умения атак ближнего боя имеют +# к максимальному количеству призываемых тотемов",
   "tags": [
    "attack",
    "melee"
@@ -12819,7 +12802,7 @@
   "group": "misc",
   "target": "next_attack_is_ancestrally_boosted_for_x_seconds_on_heavy_stunning_unique_or_rare_enemy",
   "kind": "flat",
-  "textRu": "Следующая примененная вами атака в течение # секунд после сильного оглушения редкого или уникального врага усиливается предками",
+  "textRu": "Следующая примененная вами атака в течение # секунд после сильного оглушения редкого или уникального врага подпитывается предками",
   "tags": [
    "attack"
   ]
@@ -12838,7 +12821,7 @@
   "group": "misc",
   "target": "no_movement_penalty_while_shield_is_raised",
   "kind": "flag",
-  "textRu": "Не имеет штрафа скорости передвижения при поднятом щите"
+  "textRu": "Не имеет штрафа скорости передвижения от блокирующих умений"
  },
  {
   "id": "non_damaging_ailment_effect_+%",
@@ -13099,7 +13082,7 @@
   "group": "misc",
   "target": "passive_notable_kaomsblessing_fire_spells_ancestral_boosted_when_you_warcry",
   "kind": "flag",
-  "textRu": "Следующие чары огня, сотворяемые вами после использования боевого клича, усиливаются предками",
+  "textRu": "Следующие чары огня, сотворяемые вами после использования боевого клича, подпитываются предками",
   "tags": [
    "fire"
   ]
@@ -13811,7 +13794,7 @@
   "group": "misc",
   "target": "spell_impale_magnitude",
   "kind": "increased",
-  "textRu": "#% увеличение силы накладываемых чарами Проколов",
+  "textRu": "#% увеличение силы накладываемых чарами проколов",
   "tags": [
    "spell"
   ]
@@ -13822,7 +13805,6 @@
   "group": "misc",
   "target": "spell_skills_additional_totems_allowed",
   "kind": "flat",
-  "textRu": "Умения чар имеют +# к максимальному количеству призываемых тотемов",
   "tags": [
    "spell"
   ]
@@ -14282,8 +14264,7 @@
   "text": "Enemies in your Presence count as having double Power",
   "group": "misc",
   "target": "unique_redblade_banner_enemies_in_presence_monster_power",
-  "kind": "flag",
-  "textRu": "Враги в вашем присутствии считаются имеющими двойной уровень угрозы"
+  "kind": "flag"
  },
  {
   "id": "unique_replica_volkuurs_guidance_ignite_duration_+%_final",
@@ -14299,7 +14280,7 @@
   "group": "misc",
   "target": "unique_shield_window_of_paradise_apply_elemental_exposure_while_raised",
   "kind": "flag",
-  "textRu": "Накладывает восприимчивость к стихиям на врагов на расстоянии 3 м перед вами на 4 секунды каждые 0.25 секунды, если поднят",
+  "textRu": "Накладывает восприимчивость к стихиям на врагов на расстоянии 3 м перед вами / на 4 секунды каждые 0.25 секунды, если поднят",
   "tags": [
    "elemental"
   ]
@@ -14319,7 +14300,8 @@
   "text": "Grants Unravelling",
   "group": "misc",
   "target": "unravelling_cycling_buff_every_x_ms",
-  "kind": "flag"
+  "kind": "flag",
+  "textRu": "Дарует Бесконтрольность"
  },
  {
   "id": "unveiled_mod_effect_+%",
@@ -14492,8 +14474,7 @@
   "text": "Wind Skills which can be boosted by Elemental Ground Surfaces can be boosted by multiple Elemental Ground Surfaces",
   "group": "misc",
   "target": "wind_skills_can_be_empowered_by_multiple_elements",
-  "kind": "flag",
-  "textRu": "Умения ветра, усиливающиеся стихийной землей могут быть усилены несколькими эффектами стихийной земли"
+  "kind": "flag"
  },
  {
   "id": "wind_skills_count_as_empowered_by_chilled_ground+wind_skills_count_as_empowered_by_ignited_ground+wind_skills_count_as_empowered_by_shocked_ground",
@@ -14509,7 +14490,7 @@
   "group": "misc",
   "target": "wind_skills_count_as_empowered_by_chilled_ground",
   "kind": "flag",
-  "textRu": "Умения ветра, усиливающиеся стихийной землей, / считаются усиленными подожженной землей"
+  "textRu": "Умения ветра, подпитывающиеся стихийной землей, / считаются подпитанными подожженной землей"
  },
  {
   "id": "wind_skills_count_as_empowered_by_chilled_ground+wind_skills_count_as_empowered_by_ignited_ground+wind_skills_count_as_empowered_by_shocked_ground@2",
@@ -14517,7 +14498,7 @@
   "group": "misc",
   "target": "wind_skills_count_as_empowered_by_chilled_ground",
   "kind": "flag",
-  "textRu": "Умения ветра, усиливающиеся стихийной землей, / считаются усиленными заряженной землей"
+  "textRu": "Умения ветра, подпитывающиеся стихийной землей, / считаются подпитанными заряженной землей"
  },
  {
   "id": "wind_skills_count_as_empowered_by_chilled_ground+wind_skills_count_as_empowered_by_ignited_ground+wind_skills_count_as_empowered_by_shocked_ground@6",
@@ -14525,7 +14506,7 @@
   "group": "misc",
   "target": "wind_skills_count_as_empowered_by_chilled_ground",
   "kind": "flag",
-  "textRu": "Умения ветра, усиливающиеся стихийной землей, / считаются усиленными подожженной, заряженной и замерзшей землей"
+  "textRu": "Умения ветра, подпитывающиеся стихийной землей, / считаются подпитанными подожженной, заряженной и замерзшей землей"
  },
  {
   "id": "wither_inflicted_also_does_fire",
@@ -14533,7 +14514,6 @@
   "group": "misc",
   "target": "wither_inflicted_also_does_fire",
   "kind": "flag",
-  "textRu": "Накладываемое вами Истощение также увеличивает получаемый урон от огня",
   "tags": [
    "fire"
   ]
@@ -14586,7 +14566,7 @@
   "group": "misc",
   "target": "your_mace_slam_aftershock_chance",
   "kind": "flat",
-  "textRu": "Используемые вами умения мощных ударов булавами с #% шансом могут вызвать дополнительную остаточную волну"
+  "textRu": "#% превосходящего шанса для используемых вами умений мощных ударов для булав вызвать остаточную волну"
  },
  {
   "id": "your_shield_skills_are_disabled",
@@ -14602,15 +14582,14 @@
   "group": "misc",
   "target": "your_slam_aftershock_chance",
   "kind": "flat",
-  "textRu": "Используемые вами умения мощных ударов с #% шансом могут вызвать дополнительную остаточную волну"
+  "textRu": "#% у превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну"
  },
  {
   "id": "your_slam_aftershock_chance_%@1",
   "text": "Slam Skills you use yourself cause an additional Aftershock",
   "group": "misc",
   "target": "your_slam_aftershock_chance",
-  "kind": "flag",
-  "textRu": "Используемые вами умения мощных ударов вызывают дополнительную остаточную волну"
+  "kind": "flag"
  },
  {
   "id": "%_attack_damage_per_glory_consumed_for_6_seconds_up_to_100",
@@ -14665,8 +14644,7 @@
   "text": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting",
   "group": "offence",
   "target": "accuracy_rating_+%_vs_abyssal_wasting_afflicted",
-  "kind": "increased",
-  "textRu": "#% увеличение меткости против врагов под действием Истощения Бездны"
+  "kind": "increased"
  },
  {
   "id": "accuracy_rating_+%_while_moving",
@@ -15072,7 +15050,7 @@
   "group": "offence",
   "target": "ancestral_boosted_attack_damage",
   "kind": "increased",
-  "textRu": "Усиленные предками атаки наносят увеличенный на #% урон",
+  "textRu": "Подпитанные предками атаки наносят увеличенный на #% урон",
   "tags": [
    "attack"
   ]
@@ -15158,6 +15136,7 @@
   "group": "offence",
   "target": "ascendancy_druid_shaman_elemental_damage_taken_+%_final_per_matching_adaptation",
   "kind": "increased",
+  "textRu": "На #% меньше получаемого урона от каждого типа стихии, соответствующей адаптации",
   "tags": [
    "elemental"
   ]
@@ -15893,8 +15872,7 @@
   "text": "#% chance to Pierce an Enemy",
   "group": "offence",
   "target": "chance_to_pierce",
-  "kind": "flat",
-  "textRu": "#% шанс пронзить врага"
+  "kind": "flat"
  },
  {
   "id": "base_chaos_damage_can_electrocute",
@@ -16267,7 +16245,7 @@
   "group": "offence",
   "target": "chance_to_fire_1_additional_projectile_%_with_rollover_with_bow_attacks",
   "kind": "flat",
-  "textRu": "+#% к превосходящему шансу выпустить дополнительную стрелу",
+  "textRu": "Атаки луком с +#% превосходящим шансом могут выпустить дополнительный снаряд",
   "tags": [
    "fire",
    "projectile",
@@ -16742,16 +16720,14 @@
   "text": "Critical Hits inflict Impale",
   "group": "offence",
   "target": "critical_hits_always_apply_impale",
-  "kind": "flag",
-  "textRu": "Критические удары накладывают Прокол"
+  "kind": "flag"
  },
  {
   "id": "critical_hits_cannot_consume_impale",
   "text": "Critical Hits cannot Extract Impale",
   "group": "offence",
   "target": "critical_hits_cannot_consume_impale",
-  "kind": "flag",
-  "textRu": "Критические удары не могут поглощать проколы"
+  "kind": "flag"
  },
  {
   "id": "critical_strike_chance_+%",
@@ -17591,7 +17567,6 @@
   "group": "offence",
   "target": "empowered_attack_physical_damage_%_to_gain_as_fire",
   "kind": "flat",
-  "textRu": "Улучшенные атаки наносят #% от физического урона в виде дополнительного урона от огня",
   "tags": [
    "fire",
    "physical",
@@ -17939,6 +17914,7 @@
   "group": "offence",
   "target": "gain_X_adaptation_matching_type_when_hit_by_elemental_damage",
   "kind": "flag",
+  "textRu": "Вы получаете заряд адаптации к максимальному типу стихийного урона от каждого полученного вами удара",
   "tags": [
    "elemental"
   ]
@@ -18144,7 +18120,7 @@
   "group": "offence",
   "target": "hit_damage_+%_vs_unique_enemies",
   "kind": "increased",
-  "textRu": "#% увеличение урона от ударов по уникальным врагам"
+  "textRu": "#% увеличение урона ударами по уникальным врагам"
  },
  {
   "id": "hit_damage_electrocute_multiplier_+%",
@@ -18291,7 +18267,6 @@
   "group": "offence",
   "target": "invocation_spell_damage",
   "kind": "increased",
-  "textRu": "Вызываемые чары наносят увеличенный на #% урон",
   "tags": [
    "spell"
   ]
@@ -19849,7 +19824,6 @@
   "group": "offence",
   "target": "overkill_damage_%_as_physical_to_nearby_enemies",
   "kind": "flat",
-  "textRu": "Наносит #% от избыточного урона врагам в радиусе 2 м от убитого врага",
   "tags": [
    "physical"
   ]
@@ -22011,7 +21985,7 @@
  {
   "id": "unique_jewel_specific_skill_level_+:GalvanicShardsAmmoPlayer",
   "text": "+# to Level of all Galvanic Shards Skills",
-  "textRu": "+# к уровню всех умений Электризующие осколки",
+  "textRu": "+# к уровню всех умений Электровспышечные осколки",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"
@@ -22115,7 +22089,7 @@
  {
   "id": "unique_jewel_specific_skill_level_+:HazardousHoldoutPlayer",
   "text": "+# to Level of all Kinetic Bash Skills",
-  "textRu": "+# к уровню всех умений Кинетический удар",
+  "textRu": "+# к уровню всех умений Kinetic Bash",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"
@@ -22851,7 +22825,7 @@
  {
   "id": "unique_jewel_specific_skill_level_+:ShockburstRoundsAmmoPlayer",
   "text": "+# to Level of all Shockburst Rounds Skills",
-  "textRu": "+# к уровню всех умений Электровспышечные снаряды",
+  "textRu": "+# к уровню всех умений Электризующие снаряды",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"
@@ -22876,6 +22850,14 @@
   "id": "unique_jewel_specific_skill_level_+:ShockwaveTotemPlayer",
   "text": "+# to Level of all Shockwave Totem Skills",
   "textRu": "+# к уровню всех умений Сотрясающий тотем",
+  "group": "offence",
+  "target": "skill_level",
+  "kind": "flat"
+ },
+ {
+  "id": "unique_jewel_specific_skill_level_+:ShroudPlayer",
+  "text": "+# to Level of all Shroud Skills",
+  "textRu": "+# к уровню всех умений Покров",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"
@@ -23624,7 +23606,8 @@
   "text": "Companions gain added Attack damage equal to #% of your main hand Weapon's damage",
   "group": "offence",
   "target": "weapon_damage_%_granted_to_companions",
-  "kind": "flat"
+  "kind": "flat",
+  "textRu": "Компаньоны наносят дополнительный урон атаками в размере #% от урона оружием в вашей правой руке"
  },
  {
   "id": "weapon_damage_+%_per_10_str",
