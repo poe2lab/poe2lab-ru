@@ -2734,6 +2734,17 @@
   ]
  },
  {
+  "id": "explode_cursed_enemies_for_25%_life_as_physical_on_kill_chance_%+allies_in_presence_have_explode_cursed_enemies_for_25%_life_as_physical_on_kill_chance_%@2",
+  "text": "Cursed Enemies Killed by you, or by Allies in your Presence, have a #% chance to Explode, dealing a quarter of their maximum Life as Physical Damage",
+  "group": "defence",
+  "target": "explode_cursed_enemies_for_25%_life_as_physical_on_kill_chance",
+  "kind": "flat",
+  "textRu": "Убитые вами или союзниками проклятые враги в вашем присутствии с #% шансом могут взорваться, нанеся четверть от их максимума здоровья в виде физического урона",
+  "tags": [
+   "physical"
+  ]
+ },
+ {
   "id": "explode_enemies_for_10%_life_as_fire_on_kill_with_empowered_attacks_chance_%",
   "text": "Enemies you kill with Empowered Attacks have a #% chance to Explode, dealing a tenth of their maximum Life as Fire Damage",
   "group": "defence",
@@ -8458,6 +8469,20 @@
   "textRu": "Базовый тип одеваемых вами перчаток меняется на каменные кулаки, а / их добавленные свойства заменяются на более мощные похожие свойства"
  },
  {
+  "id": "ascendancy_lich_consume_power_for_apparition",
+  "text": "Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition",
+  "group": "misc",
+  "target": "ascendancy_lich_consume_power_for_apparition",
+  "kind": "flag"
+ },
+ {
+  "id": "ascendancy_lich_skeletons_are_buffs_instead_of_minions",
+  "text": "Skeletal Minions you would create instead grant you Umbral Souls for each Minion you would have created",
+  "group": "misc",
+  "target": "ascendancy_lich_skeletons_are_buffs_instead_of_minions",
+  "kind": "flag"
+ },
+ {
   "id": "ascendancy_non_unique_jewel_radius_+%",
   "text": "Non-Unique Time-Lost Jewels have #% increased radius",
   "group": "misc",
@@ -12305,6 +12330,13 @@
   "textRu": "#% похищения применяется мгновенно"
  },
  {
+  "id": "lich_offering_effect_+%_per_enemy_power",
+  "text": "Offerings created by Culling Enemies have #% increased Effect per Power of Culled Enemy",
+  "group": "misc",
+  "target": "lich_offering_effect_+%_per_enemy_power",
+  "kind": "increased"
+ },
+ {
   "id": "light_radius_+%",
   "text": "#% increased Light Radius",
   "group": "misc",
@@ -12917,12 +12949,26 @@
   "textNegativeRu": "#% уменьшение длительности умений подношений"
  },
  {
+  "id": "offering_skill_target_cullable_enemies_instead",
+  "text": "Your Offerings can target Enemies in Culling range",
+  "group": "misc",
+  "target": "offering_skill_target_cullable_enemies_instead",
+  "kind": "flag"
+ },
+ {
   "id": "offering_spells_effect_+%",
   "text": "Offering Skills have #% increased Buff effect",
   "group": "misc",
   "target": "offering_spells_effect",
   "kind": "increased",
   "textRu": "#% усиление эффекта Подношений"
+ },
+ {
+  "id": "offerings_only_buff_you",
+  "text": "Your Offerings affect you instead of your Minions",
+  "group": "misc",
+  "target": "offerings_only_buff_you",
+  "kind": "flag"
  },
  {
   "id": "on_banner_expiry_recover_%_of_required_glory",
