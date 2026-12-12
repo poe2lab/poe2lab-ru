@@ -626,8 +626,29 @@
       "verified": true
     },
     {
-      "id": "i_ozvin",
+      "id": "a5_theatre_of_flesh",
       "stage": "act5",
+      "source": {
+        "ru": "Театр плоти (Книга специализации)",
+        "en": "Theatre of Flesh (Book of Specialisation)"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивных умений для набора оружия",
+            "en": "+2 Weapon Set Passive Skill Points"
+          },
+          "mods": [],
+          "weaponSetPoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
+      "id": "i_ozvin",
+      "stage": "act6",
       "source": {
         "ru": "Озвин",
         "en": "Ozvin"
@@ -651,8 +672,8 @@
       "id": "i_kharian_pass",
       "stage": "act5",
       "source": {
-        "ru": "Харийский перевал",
-        "en": "Khari Crossing"
+        "ru": "Водяное колесо (Загадочный флакон)",
+        "en": "Water wheel (mysterious vial)"
       },
       "options": [
         {
@@ -672,12 +693,11 @@
         }
       ],
       "defaultOption": "main",
-      "verified": false,
-      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
+      "verified": true
     },
     {
       "id": "i_akhi_anundr",
-      "stage": "act5",
+      "stage": "act6",
       "source": {
         "ru": "Акхи и Анундр",
         "en": "Akhi and Anundr"
@@ -701,8 +721,8 @@
       "id": "i_lythara",
       "stage": "act5",
       "source": {
-        "ru": "Литара",
-        "en": "Lythara"
+        "ru": "Источник скверны (Череп с кристальной коркой)",
+        "en": "Source of the corruption (crystal-crusted skull)"
       },
       "options": [
         {
@@ -722,12 +742,11 @@
         }
       ],
       "defaultOption": "main",
-      "verified": false,
-      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
+      "verified": true
     },
     {
       "id": "i_yeti",
-      "stage": "act5",
+      "stage": "act6",
       "source": {
         "ru": "Отвратительный Йети",
         "en": "Abominable Yeti"
@@ -787,8 +806,7 @@
         }
       ],
       "defaultOption": "lightning",
-      "verified": false,
-      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
+      "verified": true
     },
     {
       "id": "i_tattoo_tasalio",
@@ -830,8 +848,7 @@
         }
       ],
       "defaultOption": "cold",
-      "verified": false,
-      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
+      "verified": true
     },
     {
       "id": "i_tattoo_ngamahu",
@@ -873,12 +890,11 @@
         }
       ],
       "defaultOption": "fire",
-      "verified": false,
-      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
+      "verified": true
     },
     {
       "id": "i_hooded_one",
-      "stage": "act5",
+      "stage": "act6",
       "source": {
         "ru": "Странник в капюшоне (все три части интерлюдии)",
         "en": "The Hooded One (all three interludes)"
