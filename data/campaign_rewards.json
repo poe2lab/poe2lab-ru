@@ -47,7 +47,7 @@
         "ru": "Акт 6",
         "en": "Act 6"
       },
-      "resistPenalty": -50
+      "resistPenalty": -40
     },
     {
       "id": "endgame",
@@ -55,7 +55,7 @@
         "ru": "Эндгейм (атлас)",
         "en": "Endgame (Atlas)"
       },
-      "resistPenalty": -60
+      "resistPenalty": -50
     }
   ],
   "rewards": [
@@ -668,26 +668,46 @@
       "verified": true
     },
     {
-      "id": "i_ozvin",
+      "id": "a6_shattered_church",
       "stage": "act6",
       "source": {
-        "ru": "Озвин",
-        "en": "Ozvin"
+        "ru": "Церковь расколотых (Книга специализации)",
+        "en": "Church of the Shattered (Book of Specialisation)"
       },
       "options": [
         {
           "id": "points",
           "name": {
-            "ru": "+2 очка пассивного дерева",
-            "en": "+2 passive skill points"
+            "ru": "+2 очка пассивных умений для набора оружия",
+            "en": "+2 Weapon Set Passive Skill Points"
           },
           "mods": [],
-          "passivePoints": 2
+          "weaponSetPoints": 2
         }
       ],
       "defaultOption": "points",
-      "verified": false,
-      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
+      "verified": true
+    },
+    {
+      "id": "a6_beast",
+      "stage": "act6",
+      "source": {
+        "ru": "Зверь (Книга специализации)",
+        "en": "The Beast (Book of Specialisation)"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивных умений для набора оружия",
+            "en": "+2 Weapon Set Passive Skill Points"
+          },
+          "mods": [],
+          "weaponSetPoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
     },
     {
       "id": "i_kharian_pass",
@@ -717,28 +737,6 @@
       "verified": true
     },
     {
-      "id": "i_akhi_anundr",
-      "stage": "act6",
-      "source": {
-        "ru": "Акхи и Анундр",
-        "en": "Akhi and Anundr"
-      },
-      "options": [
-        {
-          "id": "points",
-          "name": {
-            "ru": "+2 очка пассивного дерева",
-            "en": "+2 passive skill points"
-          },
-          "mods": [],
-          "passivePoints": 2
-        }
-      ],
-      "defaultOption": "points",
-      "verified": false,
-      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
-    },
-    {
       "id": "i_lythara",
       "stage": "act5",
       "source": {
@@ -764,28 +762,6 @@
       ],
       "defaultOption": "main",
       "verified": true
-    },
-    {
-      "id": "i_yeti",
-      "stage": "act6",
-      "source": {
-        "ru": "Отвратительный Йети",
-        "en": "Abominable Yeti"
-      },
-      "options": [
-        {
-          "id": "points",
-          "name": {
-            "ru": "+2 очка пассивного дерева",
-            "en": "+2 passive skill points"
-          },
-          "mods": [],
-          "passivePoints": 2
-        }
-      ],
-      "defaultOption": "points",
-      "verified": false,
-      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     },
     {
       "id": "i_tattoo_tawhoa",
@@ -912,28 +888,6 @@
       ],
       "defaultOption": "fire",
       "verified": true
-    },
-    {
-      "id": "i_hooded_one",
-      "stage": "act6",
-      "source": {
-        "ru": "Странник в капюшоне (все три части интерлюдии)",
-        "en": "The Hooded One (all three interludes)"
-      },
-      "options": [
-        {
-          "id": "points",
-          "name": {
-            "ru": "+2 очка пассивного дерева",
-            "en": "+2 passive skill points"
-          },
-          "mods": [],
-          "passivePoints": 2
-        }
-      ],
-      "defaultOption": "points",
-      "verified": false,
-      "note": "Было в интерлюдиях (0.5); в 1.0 интерлюдии убраны — где эта награда теперь, не сверено"
     }
   ],
   "bonuses": [
