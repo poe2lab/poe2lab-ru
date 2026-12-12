@@ -18414,7 +18414,15 @@
     "mods": [
      {
       "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-      "values": []
+      "values": [
+       10
+      ],
+      "ranges": [
+       [
+        5,
+        10
+       ]
+      ]
      }
     ],
     "groups": [
@@ -21372,7 +21380,20 @@
     ]
    },
    "chance_to_ignite_is_doubled": {
-    "mods": []
+    "mods": [
+     {
+      "stat": "ignites_and_chill_apply_elemental_resistance_+",
+      "values": [
+       -25
+      ],
+      "ranges": [
+       [
+        -25,
+        -15
+       ]
+      ]
+     }
+    ]
    }
   },
   "runeforge": {
@@ -72326,7 +72347,15 @@
     "explicits": [
      {
       "stat": "body_armour_+%",
-      "values": [],
+      "values": [
+       60
+      ],
+      "ranges": [
+       [
+        40,
+        60
+       ]
+      ],
       "ctags": [
        "defences",
        "unveiled_mod",
@@ -72615,7 +72644,15 @@
     "explicits": [
      {
       "stat": "body_armour_evasion_rating_+%",
-      "values": [],
+      "values": [
+       60
+      ],
+      "ranges": [
+       [
+        40,
+        60
+       ]
+      ],
       "ctags": [
        "defences",
        "unveiled_mod",

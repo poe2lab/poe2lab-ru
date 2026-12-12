@@ -23977,7 +23977,9 @@
    },
    {
     "stat": "local_maximum_quality_+",
-    "values": []
+    "values": [
+     20
+    ]
    }
   ],
   "explicits": [],
@@ -24256,7 +24258,9 @@
    },
    {
     "stat": "local_maximum_quality_+",
-    "values": []
+    "values": [
+     20
+    ]
    }
   ],
   "explicits": [],
@@ -53911,7 +53915,9 @@
   "implicits": [
    {
     "stat": "local_maximum_quality_+",
-    "values": []
+    "values": [
+     20
+    ]
    }
   ],
   "explicits": [],
@@ -54084,7 +54090,9 @@
   "implicits": [
    {
     "stat": "local_maximum_quality_+",
-    "values": []
+    "values": [
+     25
+    ]
    }
   ],
   "explicits": [],

@@ -22972,7 +22972,15 @@
   "mods": [
    {
     "stat": "body_armour_+%",
-    "values": []
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      35,
+      50
+     ]
+    ]
    }
   ],
   "spawnTags": [
@@ -37493,7 +37501,15 @@
   "mods": [
    {
     "stat": "damage_+%_with_bow_skills",
-    "values": []
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      11,
+      20
+     ]
+    ]
    }
   ],
   "spawnTags": [
@@ -37524,7 +37540,15 @@
   "mods": [
    {
     "stat": "damage_+%_with_bow_skills",
-    "values": []
+    "values": [
+     25
+    ],
+    "ranges": [
+     [
+      21,
+      25
+     ]
+    ]
    }
   ],
   "spawnTags": [
@@ -37555,7 +37579,15 @@
   "mods": [
    {
     "stat": "damage_+%_with_bow_skills",
-    "values": []
+    "values": [
+     30
+    ],
+    "ranges": [
+     [
+      26,
+      30
+     ]
+    ]
    }
   ],
   "spawnTags": [
@@ -37586,7 +37618,15 @@
   "mods": [
    {
     "stat": "damage_+%_with_bow_skills",
-    "values": []
+    "values": [
+     35
+    ],
+    "ranges": [
+     [
+      31,
+      35
+     ]
+    ]
    }
   ],
   "spawnTags": [
@@ -37617,7 +37657,15 @@
   "mods": [
    {
     "stat": "damage_+%_with_bow_skills",
-    "values": []
+    "values": [
+     40
+    ],
+    "ranges": [
+     [
+      36,
+      40
+     ]
+    ]
    }
   ],
   "spawnTags": [
@@ -37648,7 +37696,15 @@
   "mods": [
    {
     "stat": "damage_+%_with_bow_skills",
-    "values": []
+    "values": [
+     45
+    ],
+    "ranges": [
+     [
+      41,
+      45
+     ]
+    ]
    }
   ],
   "spawnTags": [
@@ -46621,7 +46677,15 @@
   "mods": [
    {
     "stat": "body_armour_evasion_rating_+%",
-    "values": []
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      35,
+      50
+     ]
+    ]
    }
   ],
   "spawnTags": [
@@ -60289,7 +60353,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     3
+    ]
    }
   ],
   "spawnTags": [
@@ -60314,7 +60380,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     3
+    ]
    }
   ],
   "spawnTags": [
@@ -60339,7 +60407,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     3
+    ]
    }
   ],
   "spawnTags": [
@@ -60364,7 +60434,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     3
+    ]
    }
   ],
   "spawnTags": [
@@ -60389,7 +60461,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     3
+    ]
    }
   ],
   "spawnTags": [
@@ -60414,7 +60488,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     3
+    ]
    }
   ],
   "spawnTags": [
@@ -60439,7 +60515,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     4
+    ]
    }
   ],
   "spawnTags": [
@@ -60464,7 +60542,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     4
+    ]
    }
   ],
   "spawnTags": [
@@ -60489,7 +60569,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     4
+    ]
    }
   ],
   "spawnTags": [
@@ -60514,7 +60596,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     4
+    ]
    }
   ],
   "spawnTags": [
@@ -60539,7 +60623,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     4
+    ]
    }
   ],
   "spawnTags": [
@@ -60564,7 +60650,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     4
+    ]
    }
   ],
   "spawnTags": [
@@ -60589,7 +60677,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     5
+    ]
    }
   ],
   "spawnTags": [
@@ -60614,7 +60704,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     5
+    ]
    }
   ],
   "spawnTags": [
@@ -60639,7 +60731,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     5
+    ]
    }
   ],
   "spawnTags": [
@@ -60664,7 +60758,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     5
+    ]
    }
   ],
   "spawnTags": [
@@ -60689,7 +60785,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     5
+    ]
    }
   ],
   "spawnTags": [
@@ -60714,7 +60812,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     5
+    ]
    }
   ],
   "spawnTags": [
@@ -60739,7 +60839,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     6
+    ]
    }
   ],
   "spawnTags": [
@@ -60764,7 +60866,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     6
+    ]
    }
   ],
   "spawnTags": [
@@ -60789,7 +60893,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     6
+    ]
    }
   ],
   "spawnTags": [
@@ -60814,7 +60920,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     6
+    ]
    }
   ],
   "spawnTags": [
@@ -60839,7 +60947,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     6
+    ]
    }
   ],
   "spawnTags": [
@@ -60864,7 +60974,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     6
+    ]
    }
   ],
   "spawnTags": [
@@ -60889,7 +61001,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     7
+    ]
    }
   ],
   "spawnTags": [
@@ -60914,7 +61028,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     7
+    ]
    }
   ],
   "spawnTags": [
@@ -60939,7 +61055,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     7
+    ]
    }
   ],
   "spawnTags": [
@@ -60964,7 +61082,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     7
+    ]
    }
   ],
   "spawnTags": [
@@ -60989,7 +61109,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     7
+    ]
    }
   ],
   "spawnTags": [
@@ -61014,7 +61136,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     7
+    ]
    }
   ],
   "spawnTags": [
@@ -61039,7 +61163,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     8
+    ]
    }
   ],
   "spawnTags": [
@@ -61064,7 +61190,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     8
+    ]
    }
   ],
   "spawnTags": [
@@ -61089,7 +61217,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     8
+    ]
    }
   ],
   "spawnTags": [
@@ -61114,7 +61244,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     8
+    ]
    }
   ],
   "spawnTags": [
@@ -61139,7 +61271,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     8
+    ]
    }
   ],
   "spawnTags": [
@@ -61164,7 +61298,9 @@
   "mods": [
    {
     "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-    "values": []
+    "values": [
+     8
+    ]
    }
   ],
   "spawnTags": [
@@ -127841,7 +127977,9 @@
   "mods": [
    {
     "stat": "local_maximum_quality_+",
-    "values": []
+    "values": [
+     20
+    ]
    }
   ],
   "spawnTags": [

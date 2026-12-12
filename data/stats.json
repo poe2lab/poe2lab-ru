@@ -506,6 +506,14 @@
   "textRu": "#% увеличение брони, если недавно вы поглощали заряд выносливости"
  },
  {
+  "id": "armour_+%_if_have_been_hit_recently",
+  "text": "#% increased Armour if you have been Hit Recently",
+  "group": "defence",
+  "target": "armour_+%_if_have_been_hit_recently",
+  "kind": "increased",
+  "textRu": "#% увеличение брони, если недавно вы получали удар"
+ },
+ {
   "id": "armour_+%_if_hit_enemy_with_melee_attack_recently",
   "text": "#% increased Armour if you've Hit an Enemy with a Melee Attack Recently",
   "group": "defence",
@@ -524,6 +532,14 @@
   "target": "armour_+%_if_not_dodge_rolled_recently",
   "kind": "increased",
   "textRu": "#% увеличение брони, если недавно вы не совершали кувырок"
+ },
+ {
+  "id": "armour_+%_if_you_havent_been_hit_recently",
+  "text": "#% increased Armour if you haven't been Hit Recently",
+  "group": "defence",
+  "target": "armour_+%_if_you_havent_been_hit_recently",
+  "kind": "increased",
+  "textRu": "#% увеличение брони, если недавно вы не получали удар"
  },
  {
   "id": "armour_+%_per_rage",
@@ -1588,19 +1604,19 @@
  },
  {
   "id": "body_armour_+%",
-  "text": "{}% increased Armour from Equipped Body Armour",
+  "text": "#% increased Armour from Equipped Body Armour",
   "group": "defence",
   "target": "body_armour",
-  "kind": "flag",
-  "textRu": "{}% увеличение брони от надетого нательного доспеха"
+  "kind": "increased",
+  "textRu": "#% увеличение брони от надетого нательного доспеха"
  },
  {
   "id": "body_armour_evasion_rating_+%",
-  "text": "{}% increased Evasion Rating from Equipped Body Armour",
+  "text": "#% increased Evasion Rating from Equipped Body Armour",
   "group": "defence",
   "target": "body_armour_evasion_rating",
-  "kind": "flag",
-  "textRu": "{}% увеличение уклонения от вашего нательного доспеха"
+  "kind": "increased",
+  "textRu": "#% увеличение уклонения от вашего нательного доспеха"
  },
  {
   "id": "body_armour_grants_armour_%_applies_to_fire_cold_lightning_damage",
@@ -2311,11 +2327,11 @@
  },
  {
   "id": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-  "text": "{}% of Damage Taken Recouped as Life, Mana and Energy Shield",
+  "text": "#% of Damage Taken Recouped as Life, Mana and Energy Shield",
   "group": "defence",
   "target": "damage_taken_goes_to_life_mana_es_over_4_seconds",
-  "kind": "flag",
-  "textRu": "{}% полученного урона восполняется в виде здоровья, маны и энергетического щита"
+  "kind": "flat",
+  "textRu": "#% полученного урона восполняется в виде здоровья, маны и энергетического щита"
  },
  {
   "id": "damage_taken_goes_to_life_over_4_seconds_%",
@@ -2492,6 +2508,16 @@
   "tags": [
    "elemental"
   ]
+ },
+ {
+  "id": "enemies_cursed_by_you_have_life_regeneration_rate_+%",
+  "text": "Targets Cursed by you have #% increased Life Regeneration Rate",
+  "group": "defence",
+  "target": "enemies_cursed_by_you_have_life_regeneration_rate",
+  "kind": "increased",
+  "textRu": "#% повышение скорости регенерации здоровья проклятых вами целей",
+  "textNegative": "Targets Cursed by you have #% reduced Life Regeneration Rate",
+  "textNegativeRu": "#% снижение скорости регенерации здоровья проклятых вами целей"
  },
  {
   "id": "enemies_dying_while_afflicted_by_abyssal_wasting_have_x%_chance_to_explode_on_death_for_10%_of_maximum_life",
@@ -8085,11 +8111,11 @@
  },
  {
   "id": "local_maximum_quality_+",
-  "text": "{:+d}% to Maximum Quality",
+  "text": "+#% to Maximum Quality",
   "group": "local",
   "target": "maximum_quality",
-  "kind": "flag",
-  "textRu": "{:+d}% к максимальному качеству",
+  "kind": "flat",
+  "textRu": "+#% к максимальному качеству",
   "local": true
  },
  {
@@ -14545,6 +14571,14 @@
   "textRu": "Все бонусы от надетого амулета применяются к вашим приспешникам вместо вас"
  },
  {
+  "id": "minions_have_%_chance_to_inflict_wither_on_hit",
+  "text": "Minions have #% chance to inflict Withered on Hit",
+  "group": "misc",
+  "target": "minions_have_%_chance_to_inflict_wither_on_hit",
+  "kind": "flat",
+  "textRu": "Приспешники с #% шансом могут наложить Истощение при нанесении удара"
+ },
+ {
   "id": "minions_have_unholy_might",
   "text": "Minions have Unholy Might",
   "group": "misc",
@@ -19757,11 +19791,11 @@
  },
  {
   "id": "damage_+%_with_bow_skills",
-  "text": "{}% increased Damage with Bow Skills",
+  "text": "#% increased Damage with Bow Skills",
   "group": "offence",
   "target": "bow_damage",
-  "kind": "flag",
-  "textRu": "{}% увеличение урона умениями лука",
+  "kind": "increased",
+  "textRu": "#% увеличение урона умениями лука",
   "tags": [
    "bow"
   ]
@@ -21361,6 +21395,19 @@
   "textRu": "+# к уровню всех камней умений ближнего боя",
   "tags": [
    "melee"
+  ]
+ },
+ {
+  "id": "melee_strike_range_+_if_youve_dealt_projectile_attack_hit_recently",
+  "text": "+# metres to Melee Strike Range if you've dealt a Projectile Attack Hit in the past eight seconds",
+  "group": "offence",
+  "target": "melee_strike_range_+_if_youve_dealt_projectile_attack_hit_recently",
+  "kind": "flat",
+  "textRu": "+# м к дальности ударов в ближнем бою, если за последние восемь секунд вы наносили удар снарядами атак",
+  "tags": [
+   "attack",
+   "melee",
+   "projectile"
   ]
  },
  {
@@ -28332,11 +28379,11 @@
  },
  {
   "id": "ignites_and_chill_apply_elemental_resistance_+",
-  "text": "Enemies Ignited or Chilled by you have {:+d}% to Elemental Resistances",
+  "text": "Enemies Ignited or Chilled by you have +#% to Elemental Resistances",
   "group": "resistances",
   "target": "ignites_and_chill_apply_elemental_resistance",
-  "kind": "flag",
-  "textRu": "Подожженные или охлажденные вами враги имеют {:+d}% к стихийным сопротивлениям",
+  "kind": "flat",
+  "textRu": "Подожженные или охлажденные вами враги имеют +#% к стихийным сопротивлениям",
   "tags": [
    "elemental"
   ]
@@ -28631,6 +28678,19 @@
   "textRu": "Сопротивления приспешников равны вашим",
   "tags": [
    "minion"
+  ]
+ },
+ {
+  "id": "modifiers_to_fire_resistance_also_apply_to_cold_lightning_resistance_at_%_value",
+  "text": "Modifiers to Fire Resistance also grant Cold and Lightning Resistance at #% of their value",
+  "group": "resistances",
+  "target": "modifiers_to_fire_resistance_also_apply_to_cold_lightning_resistance_at_%_value",
+  "kind": "flat",
+  "textRu": "Свойства  сопротивления огню также даруют сопротивление холоду и молнии в размере #% от их значения",
+  "tags": [
+   "fire",
+   "cold",
+   "lightning"
   ]
  },
  {
