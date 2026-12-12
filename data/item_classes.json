@@ -153,6 +153,15 @@
   "twoHanded": true
  },
  {
+  "id": "trap_tool",
+  "name": "Trap",
+  "slots": [
+   "weapon"
+  ],
+  "category": "weapon",
+  "twoHanded": true
+ },
+ {
   "id": "shield",
   "name": "Shield",
   "slots": [

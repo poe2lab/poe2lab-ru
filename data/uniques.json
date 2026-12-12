@@ -419,6 +419,7 @@
    "str_dex_armour",
    "str_dex_shield",
    "karui_basetype",
+   "targe",
    "shield",
    "armour"
   ],
@@ -762,12 +763,6 @@
     "stat": "damage_+%_while_leeching",
     "values": [
      50
-    ],
-    "ranges": [
-     [
-      25,
-      50
-     ]
     ],
     "ctags": [
      "damage"
@@ -1477,12 +1472,12 @@
    {
     "stat": "accuracy_rating",
     "values": [
-     600
+     1000
     ],
     "ranges": [
      [
-      300,
-      600
+      500,
+      1000
      ]
     ],
     "ctags": [
@@ -1492,12 +1487,12 @@
    {
     "stat": "base_evasion_rating",
     "values": [
-     600
+     1000
     ],
     "ranges": [
      [
-      300,
-      600
+      500,
+      1000
      ]
     ],
     "ctags": [
@@ -1712,7 +1707,7 @@
     "values": []
    },
    {
-    "stat": "recover_1_life_per_x_life_regeneration_per_minute_every_4_seconds",
+    "stat": "recover_4_life_per_x_life_regeneration_per_minute_every_4_seconds",
     "values": [
      0.2
     ]
@@ -1793,7 +1788,7 @@
    {
     "stat": "maximum_divinity_+%_per_equipped_corrupted_item",
     "values": [
-     -20
+     -50
     ]
    },
    {
@@ -1865,7 +1860,7 @@
     ],
     "ranges": [
      [
-      25,
+      30,
       35
      ]
     ]
@@ -2039,12 +2034,12 @@
    {
     "stat": "generate_x_charges_for_life_flasks_per_minute",
     "values": [
-     0.25
+     0.5
     ],
     "ranges": [
      [
-      0.17,
-      0.25
+      0.3,
+      0.5
      ]
     ],
     "ctags": [
@@ -2092,13 +2087,7 @@
    {
     "stat": "skill_speed_+%",
     "values": [
-     30
-    ],
-    "ranges": [
-     [
-      15,
-      30
-     ]
+     10
     ],
     "ctags": [
      "speed"
@@ -2107,12 +2096,12 @@
    {
     "stat": "critical_strike_chance_+%",
     "values": [
-     30
+     15
     ],
     "ranges": [
      [
-      20,
-      30
+      12,
+      15
      ]
     ],
     "ctags": [
@@ -2122,7 +2111,7 @@
    {
     "stat": "base_resist_all_elements_%",
     "values": [
-     -30
+     -10
     ],
     "ctags": [
      "cold_resistance",
@@ -2139,12 +2128,12 @@
    {
     "stat": "damage_+%",
     "values": [
-     50
+     30
     ],
     "ranges": [
      [
-      30,
-      50
+      20,
+      30
      ]
     ],
     "ctags": [
@@ -2454,7 +2443,7 @@
     ],
     "ranges": [
      [
-      5,
+      10,
       15
      ]
     ],
@@ -2844,12 +2833,6 @@
     ]
    },
    {
-    "stat": "num_charm_slots@1",
-    "values": [
-     2
-    ]
-   },
-   {
     "stat": "additional_dexterity",
     "values": [
      25
@@ -2859,6 +2842,12 @@
       15,
       25
      ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots@1",
+    "values": [
+     2
     ]
    },
    {
@@ -3076,7 +3065,7 @@
   "base": "Utility Belt",
   "itemClass": "belt",
   "rarity": "unique",
-  "levelReq": 55,
+  "levelReq": 54,
   "req": {},
   "properties": {},
   "implicits": [
@@ -3315,7 +3304,7 @@
   "base": "Fine Belt",
   "itemClass": "belt",
   "rarity": "unique",
-  "levelReq": 62,
+  "levelReq": 61,
   "req": {},
   "properties": {},
   "implicits": [
@@ -3334,7 +3323,13 @@
    {
     "stat": "generate_x_charges_for_any_flask_per_minute",
     "values": [
-     0.17
+     0.33
+    ],
+    "ranges": [
+     [
+      0.25,
+      0.33
+     ]
     ]
    }
   ],
@@ -3595,18 +3590,6 @@
   "properties": {},
   "implicits": [
    {
-    "stat": "stun_threshold_+%",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
-    ]
-   },
-   {
     "stat": "local_charm_slots",
     "values": [
      3
@@ -3615,6 +3598,18 @@
      [
       1,
       3
+     ]
+    ]
+   },
+   {
+    "stat": "stun_threshold_+%",
+    "values": [
+     30
+    ],
+    "ranges": [
+     [
+      20,
+      30
      ]
     ]
    }
@@ -3635,24 +3630,24 @@
    {
     "stat": "additional_strength",
     "values": [
-     40
+     20
     ],
     "ranges": [
      [
-      20,
-      40
+      10,
+      20
      ]
     ]
    },
    {
     "stat": "additional_dexterity",
     "values": [
-     40
+     20
     ],
     "ranges": [
      [
-      20,
-      40
+      10,
+      20
      ]
     ]
    },
@@ -3748,7 +3743,7 @@
     ],
     "ranges": [
      [
-      30,
+      25,
       50
      ]
     ]
@@ -3768,7 +3763,7 @@
   "base": "Utility Belt",
   "itemClass": "belt",
   "rarity": "unique",
-  "levelReq": 55,
+  "levelReq": 54,
   "req": {},
   "properties": {},
   "implicits": [
@@ -3860,18 +3855,6 @@
   "properties": {},
   "implicits": [
    {
-    "stat": "flask_mana_to_recover_+%",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
-    ]
-   },
-   {
     "stat": "local_charm_slots",
     "values": [
      3
@@ -3882,43 +3865,55 @@
       3
      ]
     ]
+   },
+   {
+    "stat": "flask_mana_to_recover_+%",
+    "values": [
+     40
+    ],
+    "ranges": [
+     [
+      30,
+      40
+     ]
+    ]
    }
   ],
   "explicits": [
    {
     "stat": "flask_life_recovery_rate_+%",
     "values": [
-     -25
-    ],
-    "ranges": [
-     [
-      -25,
-      -25
-     ]
+     -50
     ]
    },
    {
     "stat": "flask_mana_recovery_rate_+%",
     "values": [
-     -25
-    ],
-    "ranges": [
-     [
-      -25,
-      -25
-     ]
+     -50
     ]
    },
    {
     "stat": "generate_x_charges_for_life_flasks_per_minute",
     "values": [
-     0.25
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
     ]
    },
    {
     "stat": "generate_x_charges_for_mana_flasks_per_minute",
     "values": [
-     0.25
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
     ]
    }
   ],
@@ -3936,7 +3931,7 @@
   "base": "Utility Belt",
   "itemClass": "belt",
   "rarity": "unique",
-  "levelReq": 55,
+  "levelReq": 54,
   "req": {},
   "properties": {},
   "implicits": [
@@ -4304,18 +4299,6 @@
   "properties": {},
   "implicits": [
    {
-    "stat": "flask_life_to_recover_+%",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
-    ]
-   },
-   {
     "stat": "local_charm_slots",
     "values": [
      3
@@ -4324,6 +4307,18 @@
      [
       1,
       3
+     ]
+    ]
+   },
+   {
+    "stat": "flask_life_to_recover_+%",
+    "values": [
+     40
+    ],
+    "ranges": [
+     [
+      30,
+      40
      ]
     ]
    }
@@ -4344,12 +4339,12 @@
    {
     "stat": "base_cold_damage_resistance_%",
     "values": [
-     15
+     45
     ],
     "ranges": [
      [
-      10,
-      15
+      30,
+      45
      ]
     ]
    },
@@ -4385,18 +4380,6 @@
   "properties": {},
   "implicits": [
    {
-    "stat": "flask_life_to_recover_+%",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
-    ]
-   },
-   {
     "stat": "local_charm_slots",
     "values": [
      3
@@ -4405,6 +4388,18 @@
      [
       1,
       3
+     ]
+    ]
+   },
+   {
+    "stat": "flask_life_to_recover_+%",
+    "values": [
+     40
+    ],
+    "ranges": [
+     [
+      30,
+      40
      ]
     ]
    }
@@ -4425,12 +4420,12 @@
    {
     "stat": "base_resist_all_elements_%",
     "values": [
-     10
+     15
     ],
     "ranges": [
      [
-      5,
-      10
+      10,
+      15
      ]
     ]
    },
@@ -4524,13 +4519,7 @@
    {
     "stat": "unique_ryslathas_coil_minimum_physical_attack_damage_+%_final",
     "values": [
-     -40
-    ],
-    "ranges": [
-     [
-      -40,
-      -30
-     ]
+     -30
     ]
    }
   ],
@@ -4548,7 +4537,7 @@
   "base": "Fine Belt",
   "itemClass": "belt",
   "rarity": "unique",
-  "levelReq": 62,
+  "levelReq": 61,
   "req": {},
   "properties": {},
   "implicits": [
@@ -4567,7 +4556,13 @@
    {
     "stat": "generate_x_charges_for_any_flask_per_minute",
     "values": [
-     0.17
+     0.33
+    ],
+    "ranges": [
+     [
+      0.25,
+      0.33
+     ]
     ]
    }
   ],
@@ -4751,7 +4746,7 @@
      "life_regeneration_per_minute_per_maximum_energy_shield",
      "missing_life_%_gained_as_life_before_hit",
      "regenerate_energy_shield_instead_of_life",
-     "recover_1_life_per_x_life_regeneration_per_minute_every_4_seconds",
+     "recover_4_life_per_x_life_regeneration_per_minute_every_4_seconds",
      "allies_in_presence_life_regeneration_rate_per_minute_equal_to_their_maximum_life_%",
      "life_degeneration_%_per_minute_not_in_grace",
      "life_regeneration_rate_per_minute_%_while_surrounded",
@@ -4812,18 +4807,6 @@
   "properties": {},
   "implicits": [
    {
-    "stat": "flask_mana_to_recover_+%",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
-    ]
-   },
-   {
     "stat": "local_charm_slots",
     "values": [
      3
@@ -4832,6 +4815,18 @@
      [
       1,
       3
+     ]
+    ]
+   },
+   {
+    "stat": "flask_mana_to_recover_+%",
+    "values": [
+     40
+    ],
+    "ranges": [
+     [
+      30,
+      40
      ]
     ]
    }
@@ -4914,18 +4909,6 @@
   "properties": {},
   "implicits": [
    {
-    "stat": "stun_threshold_+%",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
-    ]
-   },
-   {
     "stat": "local_charm_slots",
     "values": [
      3
@@ -4934,6 +4917,18 @@
      [
       1,
       3
+     ]
+    ]
+   },
+   {
+    "stat": "stun_threshold_+%",
+    "values": [
+     30
+    ],
+    "ranges": [
+     [
+      20,
+      30
      ]
     ]
    }
@@ -5020,18 +5015,6 @@
   "properties": {},
   "implicits": [
    {
-    "stat": "stun_threshold_+%",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
-    ]
-   },
-   {
     "stat": "local_charm_slots",
     "values": [
      3
@@ -5040,6 +5023,18 @@
      [
       1,
       3
+     ]
+    ]
+   },
+   {
+    "stat": "stun_threshold_+%",
+    "values": [
+     30
+    ],
+    "ranges": [
+     [
+      20,
+      30
      ]
     ]
    }
@@ -5168,6 +5163,8 @@
      "FlaskChargeGeneration"
     ],
     "conflicts": [
+     "unique_local_flask_uses_no_charges",
+     "unique_local_flask_gain_x_charges_for_each_%_of_maximum_life_spent_on_upfront_skill_costs",
      "generate_x_charges_for_any_flask_per_minute",
      "generate_x_charges_for_life_flasks_per_minute",
      "generate_x_charges_for_mana_flasks_per_minute",
@@ -5613,7 +5610,8 @@
      "local_soul_core_gain_benefits_from_helmet_as_well",
      "local_soul_core_gain_benefits_from_gloves_as_well",
      "local_soul_core_gain_benefits_from_boots_as_well",
-     "local_soul_core_gain_benefits_from_shield_as_well"
+     "local_soul_core_gain_benefits_from_shield_as_well",
+     "local_soul_core_gain_benefits_from_sceptre_as_well"
     ]
    },
    {
@@ -5631,7 +5629,8 @@
      "local_soul_core_gain_benefits_from_helmet_as_well",
      "local_soul_core_gain_benefits_from_gloves_as_well",
      "local_soul_core_gain_benefits_from_boots_as_well",
-     "local_soul_core_gain_benefits_from_shield_as_well"
+     "local_soul_core_gain_benefits_from_shield_as_well",
+     "local_soul_core_gain_benefits_from_sceptre_as_well"
     ]
    },
    {
@@ -5649,7 +5648,8 @@
      "local_soul_core_gain_benefits_from_helmet_as_well",
      "local_soul_core_gain_benefits_from_gloves_as_well",
      "local_soul_core_gain_benefits_from_boots_as_well",
-     "local_soul_core_gain_benefits_from_shield_as_well"
+     "local_soul_core_gain_benefits_from_shield_as_well",
+     "local_soul_core_gain_benefits_from_sceptre_as_well"
     ]
    }
   ],
@@ -5851,7 +5851,20 @@
   "properties": {
    "armour": 446
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "local_%_of_item_armour_granted_to_allies_in_presence",
+    "values": [
+     15
+    ],
+    "ranges": [
+     [
+      10,
+      15
+     ]
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_physical_damage_reduction_rating_+%",
@@ -5868,12 +5881,12 @@
    {
     "stat": "additional_maximum_all_elemental_resistances_%",
     "values": [
-     -5
+     -10
     ],
     "ranges": [
      [
-      -5,
-      -1
+      -10,
+      -5
      ]
     ]
    },
@@ -5896,6 +5909,7 @@
   ],
   "tags": [
    "str_armour",
+   "oriath_basetype",
    "body_armour",
    "armour"
   ],
@@ -5996,21 +6010,19 @@
   "base": "Revered Vestments",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "str": 67,
-   "int": 67
+   "str": 62,
+   "int": 62
   },
   "properties": {
-   "armour": 273,
-   "energy_shield": 76
+   "armour": 257,
+   "energy_shield": 72
   },
   "implicits": [
    {
-    "stat": "additional_maximum_all_elemental_resistances_%",
-    "values": [
-     1
-    ]
+    "stat": "immune_to_curses",
+    "values": []
    }
   ],
   "explicits": [
@@ -6067,6 +6079,7 @@
   ],
   "tags": [
    "str_int_armour",
+   "thebeast_basetype",
    "body_armour",
    "armour"
   ],
@@ -6305,7 +6318,7 @@
   "base": "Conqueror Plate",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 68,
+  "levelReq": 67,
   "req": {
    "str": 121
   },
@@ -6314,16 +6327,8 @@
   },
   "implicits": [
    {
-    "stat": "stun_threshold_+%",
-    "values": [
-     40
-    ],
-    "ranges": [
-     [
-      30,
-      40
-     ]
-    ]
+    "stat": "intimidate_enemies_for_X_seconds_when_they_hit_you",
+    "values": []
    }
   ],
   "explicits": [
@@ -6399,12 +6404,12 @@
    {
     "stat": "base_resist_all_elements_%",
     "values": [
-     10
+     15
     ],
     "ranges": [
      [
-      5,
-      10
+      10,
+      15
      ]
     ]
    },
@@ -6695,14 +6700,19 @@
   "base": "Exquisite Vest",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "dex": 121
+   "dex": 113
   },
   "properties": {
-   "evasion": 451
+   "evasion": 425
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "ignore_armour_movement_penalties",
+    "values": []
+   }
+  ],
   "explicits": [
    {
     "stat": "local_evasion_rating_+%",
@@ -6749,6 +6759,7 @@
   ],
   "tags": [
    "dex_armour",
+   "thebeast_basetype",
    "body_armour",
    "armour"
   ],
@@ -6940,7 +6951,7 @@
    {
     "stat": "gain_x_rage_when_taken_crit",
     "values": [
-     10
+     30
     ]
    }
   ],
@@ -7010,22 +7021,6 @@
     ]
    },
    {
-    "stat": "life_regeneration_rate_per_minute_%_per_fragile_regrowth",
-    "values": [
-     0.5
-    ]
-   },
-   {
-    "stat": "mana_regeneration_rate_+%_per_fragile_regrowth",
-    "values": [
-     10
-    ]
-   },
-   {
-    "stat": "lose_all_fragile_regrowth_when_hit",
-    "values": []
-   },
-   {
     "stat": "gain_x_fragile_regrowth_per_second",
     "values": [
      1
@@ -7070,12 +7065,12 @@
    {
     "stat": "local_base_evasion_rating",
     "values": [
-     70
+     120
     ],
     "ranges": [
      [
-      50,
-      70
+      80,
+      120
      ]
     ]
    },
@@ -7094,7 +7089,7 @@
    {
     "stat": "movement_velocity_+%_when_on_full_life",
     "values": [
-     10
+     20
     ]
    },
    {
@@ -7127,7 +7122,7 @@
  {
   "id": "unique-hyrri_s_ire",
   "name": "Hyrri's Ire",
-  "base": "Armoured Vest",
+  "base": "Adorned Coat",
   "itemClass": "body_armour",
   "rarity": "unique",
   "levelReq": 73,
@@ -7139,16 +7134,8 @@
   },
   "implicits": [
    {
-    "stat": "ailment_threshold_+%",
-    "values": [
-     40
-    ],
-    "ranges": [
-     [
-      30,
-      40
-     ]
-    ]
+    "stat": "immune_to_bleeding",
+    "values": []
    }
   ],
   "explicits": [
@@ -7261,12 +7248,12 @@
    {
     "stat": "base_chaos_damage_resistance_%",
     "values": [
-     23
+     31
     ],
     "ranges": [
      [
       17,
-      23
+      31
      ]
     ]
    },
@@ -7374,8 +7361,8 @@
      "PoisonDamage"
     ],
     "conflicts": [
-     "poison_as_though_dealing_X_damage_on_block",
      "number_of_additional_poison_stacks",
+     "poison_as_though_dealing_X_damage_on_block",
      "local_hits_with_this_weapon_ignore_poison_limit",
      "dummy_stat_display_nothing"
     ]
@@ -7648,14 +7635,14 @@
   ],
   "grants": [
    {
-    "name": "Blink",
+    "name": "Sand Blink",
     "level": 20,
     "levelMin": 1,
-    "skill": "BlinkReservationPlayer",
-    "nameRu": "Скачок",
+    "skill": "BlinkSandPlayer",
+    "nameRu": "Песчаный скачок",
     "description": {
-     "en": "While active, replaces your dodge roll with a short-cooldown Spell that allows you to tunnel through space, instantly reappearing a medium distance away.",
-     "ru": "Пока активно, умение заменяет уворот кувырком на быстро перезаряжаемые чары, которые позволяют герою проходить сквозь пространство, мгновенно возникая на среднем расстоянии от исходной точки."
+     "en": "While active, replaces your dodge roll with a short-cooldown Spell that lets you harness the sands of time, tunneling through space and instantly reappearing a medium distance away. Has multiple cooldown uses.",
+     "ru": "Пока активно, умение заменяет уворот кувырком на быстро перезаряжаемые чары, которые позволяют герою овладеть песками времени и проходить сквозь пространство, мгновенно возникая на среднем расстоянии от исходной точки. Имеет несколько зарядов."
     }
    }
   ],
@@ -7671,14 +7658,27 @@
   "base": "Strider Vest",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 52,
+  "levelReq": 54,
   "req": {
-   "dex": 83
+   "dex": 86
   },
   "properties": {
-   "evasion": 366
+   "evasion": 379
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "mark_effect_+%",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      15,
+      20
+     ]
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_evasion_rating_+%",
@@ -7717,7 +7717,7 @@
     ]
    },
    {
-    "stat": "self_poison_duration_+%",
+    "stat": "self_bleed_duration_+%",
     "values": [
      -60
     ],
@@ -7729,7 +7729,7 @@
     ]
    },
    {
-    "stat": "self_bleed_duration_+%",
+    "stat": "self_poison_duration_+%",
     "values": [
      -60
     ],
@@ -7747,6 +7747,7 @@
   ],
   "tags": [
    "dex_armour",
+   "oriath_basetype",
    "body_armour",
    "armour"
   ],
@@ -7919,14 +7920,27 @@
   "base": "Havoc Raiment",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "int": 121
+   "int": 113
   },
   "properties": {
-   "energy_shield": 138
+   "energy_shield": 131
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "offering_spells_effect_+%",
+    "values": [
+     30
+    ],
+    "ranges": [
+     [
+      20,
+      30
+     ]
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_energy_shield_+%",
@@ -7973,6 +7987,7 @@
   ],
   "tags": [
    "int_armour",
+   "thebeast_basetype",
    "body_armour",
    "armour"
   ],
@@ -8561,7 +8576,7 @@
   "base": "Enlightened Robe",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 68,
+  "levelReq": 73,
   "req": {
    "int": 121
   },
@@ -8570,14 +8585,14 @@
   },
   "implicits": [
    {
-    "stat": "mana_regeneration_rate_+%",
+    "stat": "arcane_surge_effect_on_self_+%",
     "values": [
-     50
+     35
     ],
     "ranges": [
      [
-      40,
-      50
+      25,
+      35
      ]
     ]
    }
@@ -8644,7 +8659,7 @@
   "source": "pob",
   "league": "Dawn of the Hunt",
   "nameRu": "Шелка преклонения",
-  "baseRu": "Колдовские одежды",
+  "baseRu": "Наряд просвещённого",
   "art": "Art/2DItems/Armours/BodyArmours/Uniques/SilksOfVeneration",
   "sockets": [
    2,
@@ -8907,7 +8922,7 @@
  {
   "id": "unique-vis_mortis",
   "name": "Vis Mortis",
-  "base": "Plated Raiment",
+  "base": "Scholar's Raiment",
   "itemClass": "body_armour",
   "rarity": "unique",
   "levelReq": 58,
@@ -8956,6 +8971,7 @@
   ],
   "tags": [
    "int_armour",
+   "oriath_basetype",
    "body_armour",
    "armour"
   ],
@@ -9324,25 +9340,25 @@
   "base": "Heroic Armour",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "str": 67,
-   "dex": 67
+   "str": 62,
+   "dex": 62
   },
   "properties": {
-   "armour": 273,
-   "evasion": 248
+   "armour": 257,
+   "evasion": 234
   },
   "implicits": [
    {
-    "stat": "base_maximum_life",
+    "stat": "banner_aura_effect_+%",
     "values": [
-     80
+     20
     ],
     "ranges": [
      [
-      60,
-      80
+      12,
+      20
      ]
     ]
    }
@@ -9379,6 +9395,7 @@
   ],
   "tags": [
    "str_dex_armour",
+   "thebeast_basetype",
    "body_armour",
    "armour"
   ],
@@ -9421,7 +9438,7 @@
     "skill": "HeraldOfThunderPlayer",
     "nameRu": "Вестник грома",
     "description": {
-     "en": "While active, killing Shocked enemies with a non-Herald Attack Hit will cause subsequent Attack Hits to release lightning bolts which dealAttack damage to all surrounding enemies.",
+     "en": "While active, killing Shocked enemies with a non-Herald Attack Hit will cause subsequent Attack Hits to release lightning bolts which deal Attack damage to all surrounding enemies.",
      "ru": "Пока умение активно, убийство врагов под действием шока ударом атакой не от Вестников заставит последующие удары атаками выпускать разряды молнии, которые наносят урон от атак всем окружающим противникам."
     }
    }
@@ -9610,26 +9627,39 @@
   "base": "Lamellar Mail",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 52,
+  "levelReq": 54,
   "req": {
-   "str": 46,
-   "dex": 46
+   "str": 48,
+   "dex": 48
   },
   "properties": {
-   "armour": 222,
-   "evasion": 201
+   "armour": 230,
+   "evasion": 208
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "base_cooldown_speed_+%",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      15,
+      20
+     ]
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_armour_and_evasion_+%",
     "values": [
-     200
+     125
     ],
     "ranges": [
      [
-      100,
-      200
+      90,
+      125
      ]
     ]
    },
@@ -9668,20 +9698,11 @@
       12
      ]
     ]
-   },
-   {
-    "stat": "banner_resource_maximum_+",
-    "values": [
-     -20
-    ]
-   },
-   {
-    "stat": "banners_always_have_max_valour",
-    "values": []
    }
   ],
   "tags": [
    "str_dex_armour",
+   "oriath_basetype",
    "body_armour",
    "armour"
   ],
@@ -9693,6 +9714,10 @@
   "sockets": [
    2,
    3
+  ],
+  "unparsed": [
+   "UniqueMaximumValour1",
+   "UniqueValourAlwaysMaximum1"
   ]
  },
  {
@@ -9727,13 +9752,7 @@
    {
     "stat": "additional_strength",
     "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
+     100
     ]
    },
    {
@@ -10115,12 +10134,12 @@
    {
     "stat": "local_armour_and_evasion_+%",
     "values": [
-     300
+     260
     ],
     "ranges": [
      [
       200,
-      300
+      260
      ]
     ]
    },
@@ -10139,7 +10158,7 @@
    {
     "stat": "base_chaos_damage_resistance_%",
     "values": [
-     -17
+     17
     ]
    },
    {
@@ -10160,7 +10179,12 @@
   "sockets": [
    2,
    3
-  ]
+  ],
+  "runeforge": {
+   "FourBodyStrDexUnique1": [
+    "FourBodyStrDex5VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-the_sunken_vessel",
@@ -10344,14 +10368,14 @@
   "base": "Gilded Vestments",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 52,
+  "levelReq": 54,
   "req": {
-   "str": 46,
-   "int": 46
+   "str": 48,
+   "int": 48
   },
   "properties": {
-   "armour": 222,
-   "energy_shield": 63
+   "armour": 230,
+   "energy_shield": 65
   },
   "implicits": [],
   "explicits": [
@@ -10380,10 +10404,6 @@
     ]
    },
    {
-    "stat": "life_leech_can_overcap_life",
-    "values": []
-   },
-   {
     "stat": "self_bleed_duration_+%",
     "values": [
      -60
@@ -10394,10 +10414,15 @@
       -40
      ]
     ]
+   },
+   {
+    "stat": "life_leech_can_overcap_life",
+    "values": []
    }
   ],
   "tags": [
    "str_int_armour",
+   "oriath_basetype",
    "body_armour",
    "armour"
   ],
@@ -10435,12 +10460,12 @@
    {
     "stat": "local_armour_and_energy_shield_+%",
     "values": [
-     300
+     200
     ],
     "ranges": [
      [
-      200,
-      300
+      100,
+      200
      ]
     ]
    },
@@ -10546,12 +10571,12 @@
    {
     "stat": "base_resist_all_elements_%",
     "values": [
-     15
+     20
     ],
     "ranges": [
      [
-      5,
-      15
+      10,
+      20
      ]
     ]
    },
@@ -10630,12 +10655,12 @@
    {
     "stat": "unique_body_armour_life_flask_life_recovery_+%_final",
     "values": [
-     -60
+     -70
     ],
     "ranges": [
      [
-      -60,
-      -40
+      -70,
+      -60
      ]
     ]
    }
@@ -10723,13 +10748,7 @@
    {
     "stat": "base_cold_damage_resistance_%",
     "values": [
-     40
-    ],
-    "ranges": [
-     [
-      30,
-      40
-     ]
+     75
     ]
    },
    {
@@ -10819,6 +10838,18 @@
     ]
    },
    {
+    "stat": "self_bleed_duration_+%",
+    "values": [
+     -50
+    ],
+    "ranges": [
+     [
+      -50,
+      -30
+     ]
+    ]
+   },
+   {
     "stat": "base_self_ignite_duration_-%",
     "values": [
      50
@@ -10834,18 +10865,6 @@
     "stat": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
     "values": [
      1
-    ]
-   },
-   {
-    "stat": "self_bleed_duration_+%",
-    "values": [
-     -50
-    ],
-    "ranges": [
-     [
-      -50,
-      -30
-     ]
     ]
    }
   ],
@@ -10876,7 +10895,7 @@
   "base": "Corvus Mantle",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 68,
+  "levelReq": 67,
   "req": {
    "str": 67,
    "int": 67
@@ -10887,14 +10906,14 @@
   },
   "implicits": [
    {
-    "stat": "base_spirit",
+    "stat": "temporary_minion_limit_+",
     "values": [
-     30
+     2
     ],
     "ranges": [
      [
-      20,
-      30
+      1,
+      2
      ]
     ]
    }
@@ -11134,8 +11153,8 @@
     ],
     "conflicts": [
      "base_spirit_from_equipment",
-     "base_spirit",
      "spirit_+%",
+     "base_spirit",
      "spirit_does_not_exist",
      "spirit_+_if_at_least_200_strength",
      "spirit_+_if_at_least_200_intelligence",
@@ -11352,12 +11371,12 @@
    {
     "stat": "local_evasion_and_energy_shield_+%",
     "values": [
-     50
+     150
     ],
     "ranges": [
      [
-      30,
-      50
+      100,
+      150
      ]
     ]
    },
@@ -11374,10 +11393,6 @@
     ]
    },
    {
-    "stat": "aggravate_inflicted_bleeding",
-    "values": []
-   },
-   {
     "stat": "self_bleed_duration_+%",
     "values": [
      -60
@@ -11388,6 +11403,10 @@
       -40
      ]
     ]
+   },
+   {
+    "stat": "aggravate_inflicted_bleeding",
+    "values": []
    }
   ],
   "tags": [
@@ -11422,17 +11441,10 @@
    "int": 67
   },
   "properties": {
-   "evasion": 248,
-   "energy_shield": 76
+   "evasion": 285,
+   "energy_shield": 87
   },
-  "implicits": [
-   {
-    "stat": "base_movement_velocity_+%",
-    "values": [
-     5
-    ]
-   }
-  ],
+  "implicits": [],
   "explicits": [
    {
     "stat": "local_evasion_and_energy_shield_+%",
@@ -11536,12 +11548,12 @@
    {
     "stat": "base_lightning_damage_resistance_%",
     "values": [
-     20
+     30
     ],
     "ranges": [
      [
-      10,
-      20
+      20,
+      30
      ]
     ]
    },
@@ -11596,26 +11608,14 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "+_deflection_rating_per_50_missing_maximum_energy_shield",
-    "values": [
-     100
-    ],
-    "ranges": [
-     [
-      70,
-      100
-     ]
-    ]
-   },
-   {
     "stat": "local_evasion_and_energy_shield_+%",
     "values": [
-     300
+     200
     ],
     "ranges": [
      [
-      200,
-      300
+      150,
+      200
      ]
     ]
    },
@@ -11628,6 +11628,18 @@
      [
       20,
       30
+     ]
+    ]
+   },
+   {
+    "stat": "+_deflection_rating_per_50_missing_maximum_energy_shield",
+    "values": [
+     100
+    ],
+    "ranges": [
+     [
+      70,
+      100
      ]
     ]
    },
@@ -11707,7 +11719,7 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "local_evasion_rating_+%",
+    "stat": "local_evasion_and_energy_shield_+%",
     "values": [
      150
     ],
@@ -11866,10 +11878,10 @@
     "conflicts": [
      "local_physical_damage_reduction_rating_+%",
      "local_evasion_rating_+%",
+     "local_evasion_and_energy_shield_+%",
      "local_energy_shield_+%",
      "local_armour_and_evasion_+%",
      "local_armour_and_energy_shield_+%",
-     "local_evasion_and_energy_shield_+%",
      "local_armour_and_evasion_and_energy_shield_+%"
     ]
    },
@@ -12046,12 +12058,12 @@
    {
     "stat": "local_evasion_and_energy_shield_+%",
     "values": [
-     80
+     270
     ],
     "ranges": [
      [
-      60,
-      80
+      210,
+      270
      ]
     ]
    },
@@ -12208,7 +12220,12 @@
      "skill_cost_efficiency_+%_if_consumed_power_charge_recently"
     ]
    }
-  ]
+  ],
+  "runeforge": {
+   "FourBodyDexInt11": [
+    "FourBodyDexInt11VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-morior_invictus",
@@ -12732,6 +12749,8 @@
      "keystone_blood_magic+dummy_stat_display_nothing",
      "keystone_blood_magic",
      "dummy_stat_display_nothing",
+     "keystone_crimson_assault",
+     "keystone_avatar_of_fire",
      "keystone_vaal_pact",
      "keystone_eldritch_battery",
      "keystone_giants_blood",
@@ -12741,6 +12760,12 @@
      "keystone_everlasting_sacrifice",
      "local_vivisection_random_keystone_index",
      "keystone_zealots_oath",
+     "keystone_wayfarer",
+     "keystone_feral",
+     "keystone_chaos_incarnate+play_makoto_chaos_slash_effects_on_strikes",
+     "keystone_chaos_incarnate",
+     "play_makoto_chaos_slash_effects_on_strikes",
+     "keystone_hex_master",
      "keystone_acrobatics+dummy_stat_display_nothing+dummy_stat_display_nothing",
      "keystone_acrobatics",
      "keystone_conduit",
@@ -12748,6 +12773,7 @@
      "keystone_minion_instability",
      "resolute_technique",
      "keystone_point_blank",
+     "keystone_trarthan_rebellion_technique",
      "keystone_eternal_youth"
     ]
    }
@@ -12902,7 +12928,7 @@
     "skill": "CorpseCloudPlayer",
     "nameRu": "Разложение",
     "description": {
-     "en": "Consume a Corpse to create a cloud of flammable Poisonous gas. Any Burning effects or Detonator skills will explode the gas cloud, creating a fiery explosion.",
+     "en": "Consume a Corpse to create a cloud of flammable gas that inflicts Necrotic Poison on enemies within it. Detonator Skills will explode the gas cloud, creating a fiery blast.",
      "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Эффекты подожжённой земли или умения детонации взорвут облако огнём."
     }
    }
@@ -12931,7 +12957,7 @@
    {
     "stat": "base_movement_velocity_+%",
     "values": [
-     10
+     15
     ]
    },
    {
@@ -13085,7 +13111,7 @@
    {
     "stat": "base_movement_velocity_+%",
     "values": [
-     15
+     20
     ]
    },
    {
@@ -13107,7 +13133,7 @@
     ]
    },
    {
-    "stat": "overkill_damage_%_as_physical_to_nearby_enemies",
+    "stat": "overkill_damage_%_to_nearby_enemies",
     "values": [
      30
     ]
@@ -13397,39 +13423,39 @@
  {
   "id": "unique-thunderstep",
   "name": "Thunderstep",
-  "base": "Steeltoe Boots",
+  "base": "Studded Boots",
   "itemClass": "boots",
   "rarity": "unique",
-  "levelReq": 28,
+  "levelReq": 54,
   "req": {
-   "dex": 39
+   "dex": 72
   },
   "properties": {
-   "evasion": 102
+   "evasion": 186
   },
   "implicits": [],
   "explicits": [
    {
     "stat": "base_movement_velocity_+%",
     "values": [
-     20
+     25
     ],
     "ranges": [
      [
-      10,
-      20
+      15,
+      25
      ]
     ]
    },
    {
     "stat": "local_evasion_rating_+%",
     "values": [
-     60
+     100
     ],
     "ranges": [
      [
-      40,
-      60
+      80,
+      100
      ]
     ]
    },
@@ -13460,7 +13486,6 @@
   ],
   "tags": [
    "dex_armour",
-   "maraketh_basetype",
    "boots",
    "armour"
   ],
@@ -13725,7 +13750,7 @@
     ],
     "ranges": [
      [
-      10,
+      15,
       20
      ]
     ]
@@ -14438,26 +14463,26 @@
   "base": "Velour Shoes",
   "itemClass": "boots",
   "rarity": "unique",
-  "levelReq": 52,
+  "levelReq": 54,
   "req": {
-   "dex": 38,
-   "int": 38
+   "dex": 40,
+   "int": 40
   },
   "properties": {
-   "evasion": 99,
-   "energy_shield": 31
+   "evasion": 102,
+   "energy_shield": 32
   },
   "implicits": [],
   "explicits": [
    {
     "stat": "base_movement_velocity_+%",
     "values": [
-     30
+     20
     ],
     "ranges": [
      [
-      20,
-      30
+      15,
+      20
      ]
     ]
    },
@@ -14486,6 +14511,7 @@
   ],
   "tags": [
    "dex_int_armour",
+   "oriath_basetype",
    "boots",
    "armour"
   ],
@@ -14755,12 +14781,6 @@
     "stat": "base_movement_velocity_+%",
     "values": [
      30
-    ],
-    "ranges": [
-     [
-      15,
-      30
-     ]
     ]
    },
    {
@@ -15002,17 +15022,17 @@
   },
   "properties": {
    "physical_damage": [
-    39,
-    72
+    31,
+    57
    ],
-   "attack_speed": 1.1,
+   "attack_speed": 1.15,
    "crit_chance": 5
   },
   "implicits": [
    {
-    "stat": "projectile_attack_range_+%",
+    "stat": "bow_rain_skills_number_of_arrows_+%",
     "values": [
-     -50
+     50
     ]
    }
   ],
@@ -15037,24 +15057,24 @@
    {
     "stat": "ignite_chance_+%",
     "values": [
-     50
+     300
     ],
     "ranges": [
      [
-      30,
-      50
+      200,
+      300
      ]
     ]
    },
    {
     "stat": "base_ignite_effect_+%",
     "values": [
-     20
+     100
     ],
     "ranges": [
      [
-      10,
-      20
+      75,
+      100
      ]
     ]
    },
@@ -15352,19 +15372,26 @@
   "base": "Heavy Bow",
   "itemClass": "bow",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "dex": 114
+   "dex": 108
   },
   "properties": {
    "physical_damage": [
     45,
     75
    ],
-   "attack_speed": 1.2,
+   "attack_speed": 1.15,
    "crit_chance": 5
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "number_of_marks_allowed_per_type",
+    "values": [
+     1
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_physical_damage_+%+local_weapon_no_physical_damage@3",
@@ -15728,11 +15755,11 @@
   },
   "properties": {
    "physical_damage": [
-    47,
-    79
+    45,
+    75
    ],
    "attack_speed": 1.2,
-   "crit_chance": 5
+   "crit_chance": 6.5
   },
   "implicits": [],
   "explicits": [
@@ -15754,6 +15781,12 @@
     ]
    },
    {
+    "stat": "non_skill_base_lightning_damage_%_to_convert_to_chaos",
+    "values": [
+     100
+    ]
+   },
+   {
     "stat": "local_attack_speed_+%",
     "values": [
      15
@@ -15763,12 +15796,6 @@
       10,
       15
      ]
-    ]
-   },
-   {
-    "stat": "non_skill_base_lightning_damage_%_to_convert_to_chaos",
-    "values": [
-     100
     ]
    },
    {
@@ -15859,15 +15886,15 @@
   },
   "properties": {
    "physical_damage": [
-    9,
-    37
+    10,
+    39
    ],
-   "attack_speed": 1.6,
+   "attack_speed": 1.55,
    "crit_chance": 5
   },
   "implicits": [
    {
-    "stat": "base_number_of_crossbow_bolts+quality_display_base_number_of_crossbow_bolts_is_gem",
+    "stat": "rain_skills_fire_X_additional_projectiles",
     "values": []
    }
   ],
@@ -15970,20 +15997,33 @@
   "base": "Desolate Crossbow",
   "itemClass": "crossbow",
   "rarity": "unique",
-  "levelReq": 77,
+  "levelReq": 75,
   "req": {
    "str": 89,
    "dex": 89
   },
   "properties": {
    "physical_damage": [
-    33,
-    132
+    28,
+    113
    ],
-   "attack_speed": 1.6,
+   "attack_speed": 1.55,
    "crit_chance": 5
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "base_cooldown_speed_+%",
+    "values": [
+     25
+    ],
+    "ranges": [
+     [
+      15,
+      25
+     ]
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_physical_damage_+%+local_weapon_no_physical_damage@3",
@@ -16092,8 +16132,8 @@
   "req": {},
   "properties": {
    "physical_damage": [
-    7,
-    12
+    6,
+    11
    ],
    "attack_speed": 1.6,
    "crit_chance": 5
@@ -16176,15 +16216,15 @@
   "base": "Tense Crossbow",
   "itemClass": "crossbow",
   "rarity": "unique",
-  "levelReq": 4,
+  "levelReq": 5,
   "req": {
-   "str": 8,
-   "dex": 8
+   "str": 9,
+   "dex": 9
   },
   "properties": {
    "physical_damage": [
-    8,
-    15
+    9,
+    16
    ],
    "attack_speed": 1.6,
    "crit_chance": 5
@@ -16274,18 +16314,30 @@
   "rarity": "unique",
   "levelReq": 65,
   "req": {
-   "str": 114,
-   "dex": 63
+   "str": 104,
+   "dex": 52
   },
   "properties": {
    "physical_damage": [
-    58,
-    134
+    53,
+    123
    ],
    "attack_speed": 1.4,
    "crit_chance": 5
   },
   "implicits": [
+   {
+    "stat": "grenade_skill_cooldown_speed_+%",
+    "values": [
+     35
+    ],
+    "ranges": [
+     [
+      25,
+      35
+     ]
+    ]
+   },
    {
     "stat": "local_crossbow_no_ammo_skills_and_give_alternate_grenade_default_attack",
     "values": []
@@ -16319,6 +16371,18 @@
       -20
      ]
     ]
+   },
+   {
+    "stat": "gain_stack_of_disorderly_conduct_every_x_grenade_skills_used",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
    }
   ],
   "tags": [
@@ -16337,10 +16401,6 @@
   "sockets": [
    2,
    3
-  ],
-  "unparsed": [
-   "Gain 1 Explosive Rhythm every (2-3) times you use a Grenade Skill",
-   "Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds"
   ]
  },
  {
@@ -16766,12 +16826,12 @@
    {
     "stat": "charm_recover_life_equal_to_x%_of_mana_flask_recovery_amount",
     "values": [
-     20
+     60
     ],
     "ranges": [
      [
-      15,
-      20
+      40,
+      60
      ]
     ]
    },
@@ -17187,9 +17247,15 @@
       ]
      },
      {
-      "stat": "maximum_energy_shield_+%",
+      "stat": "energy_shield_recharge_rate_+%",
       "values": [
-       60
+       25
+      ]
+     },
+     {
+      "stat": "damage_+%",
+      "values": [
+       30
       ]
      }
     ]
@@ -17213,12 +17279,22 @@
     ],
     "effect": [
      {
-      "stat": "all_damage_can_poison",
-      "values": []
+      "stat": "non_skill_base_all_damage_%_to_gain_as_chaos",
+      "values": [
+       20
+      ]
      },
      {
-      "stat": "global_poison_on_hit",
-      "values": []
+      "stat": "base_poison_effect_+%",
+      "values": [
+       50
+      ]
+     },
+     {
+      "stat": "damage_+%",
+      "values": [
+       30
+      ]
      }
     ]
    },
@@ -17241,13 +17317,21 @@
     ],
     "effect": [
      {
-      "stat": "all_damage_can_chill",
-      "values": []
+      "stat": "base_chaos_damage_resistance_%",
+      "values": [
+       23
+      ]
      },
      {
-      "stat": "hit_damage_freeze_multiplier_+%",
+      "stat": "base_maximum_chaos_damage_resistance_%",
       "values": [
-       60
+       3
+      ]
+     },
+     {
+      "stat": "minion_damage_+%",
+      "values": [
+       30
       ]
      }
     ]
@@ -17271,12 +17355,6 @@
     ],
     "effect": [
      {
-      "stat": "maximum_life_+%",
-      "values": [
-       20
-      ]
-     },
-     {
       "stat": "hit_damage_stun_multiplier_+%",
       "values": [
        60
@@ -17286,6 +17364,18 @@
       "stat": "stun_threshold_+%",
       "values": [
        60
+      ]
+     },
+     {
+      "stat": "life_regeneration_rate_+%",
+      "values": [
+       30
+      ]
+     },
+     {
+      "stat": "base_damage_taken_+%",
+      "values": [
+       -8
       ]
      }
     ]
@@ -17309,14 +17399,22 @@
     ],
     "effect": [
      {
-      "stat": "non_skill_base_all_damage_%_to_gain_as_fire",
+      "stat": "non_skill_base_all_damage_%_to_gain_as_physical",
       "values": [
        20
       ]
      },
      {
-      "stat": "global_bleed_on_hit",
-      "values": []
+      "stat": "base_bleeding_effect_+%",
+      "values": [
+       50
+      ]
+     },
+     {
+      "stat": "base_damage_taken_+%",
+      "values": [
+       -8
+      ]
      }
     ]
    },
@@ -17355,6 +17453,12 @@
       "values": [
        60
       ]
+     },
+     {
+      "stat": "base_damage_taken_+%",
+      "values": [
+       -8
+      ]
      }
     ]
    },
@@ -17377,13 +17481,19 @@
     ],
     "effect": [
      {
-      "stat": "maim_on_hit_%",
+      "stat": "armour_break_damage_%_dealt_as_armour_break",
       "values": [
-       50
+       3
       ]
      },
      {
-      "stat": "armour_break_damage_%_dealt_as_armour_break",
+      "stat": "base_movement_velocity_+%",
+      "values": [
+       5
+      ]
+     },
+     {
+      "stat": "skill_speed_+%",
       "values": [
        10
       ]
@@ -17415,9 +17525,21 @@
       ]
      },
      {
-      "stat": "base_resist_all_elements_%",
+      "stat": "additional_maximum_all_elemental_resistances_%",
       "values": [
-       30
+       3
+      ]
+     },
+     {
+      "stat": "base_movement_velocity_+%",
+      "values": [
+       5
+      ]
+     },
+     {
+      "stat": "skill_speed_+%",
+      "values": [
+       10
       ]
      }
     ]
@@ -17449,7 +17571,19 @@
      {
       "stat": "critical_strike_chance_+%",
       "values": [
-       100
+       30
+      ]
+     },
+     {
+      "stat": "skill_speed_+%",
+      "values": [
+       10
+      ]
+     },
+     {
+      "stat": "base_movement_velocity_+%",
+      "values": [
+       5
       ]
      }
     ]
@@ -18280,15 +18414,7 @@
     "mods": [
      {
       "stat": "damage_taken_goes_to_life_mana_es_over_4_seconds_%",
-      "values": [
-       10
-      ],
-      "ranges": [
-       [
-        5,
-        10
-       ]
-      ]
+      "values": []
      }
     ],
     "groups": [
@@ -18676,11 +18802,7 @@
     ]
    },
    {
-    "stat": "critical_hits_always_apply_impale",
-    "values": []
-   },
-   {
-    "stat": "critical_hits_cannot_consume_impale",
+    "stat": "inflict_impale_X_times_on_critical_hit",
     "values": []
    },
    {
@@ -18715,6 +18837,9 @@
   "sockets": [
    1,
    2
+  ],
+  "unparsed": [
+   "UniqueCriticalsCannotConsumeImpale1"
   ],
   "handWraps": {
    "local_physical_damage_reduction_rating_+%": {
@@ -18761,27 +18886,11 @@
      }
     ]
    },
-   "critical_hits_always_apply_impale": {
+   "inflict_impale_X_times_on_critical_hit": {
     "mods": [
      {
       "stat": "deal_thorns_damage_on_melee_crit",
       "values": []
-     }
-    ]
-   },
-   "critical_hits_cannot_consume_impale": {
-    "mods": [
-     {
-      "stat": "base_thorns_critical_strike_multiplier_+",
-      "values": [
-       35
-      ],
-      "ranges": [
-       [
-        25,
-        35
-       ]
-      ]
      }
     ]
    },
@@ -19378,12 +19487,12 @@
   "base": "Titan Mitts",
   "itemClass": "gloves",
   "rarity": "unique",
-  "levelReq": 52,
+  "levelReq": 54,
   "req": {
-   "str": 64
+   "str": 67
   },
   "properties": {
-   "armour": 132
+   "armour": 137
   },
   "implicits": [],
   "explicits": [
@@ -19442,6 +19551,7 @@
   ],
   "tags": [
    "str_armour",
+   "oriath_basetype",
    "gloves",
    "armour"
   ],
@@ -19472,28 +19582,6 @@
        [
         15,
         20
-       ]
-      ]
-     }
-    ]
-   },
-   "additional_strength": {
-    "from": [
-     [
-      20,
-      30
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "attack_area_of_effect_+%",
-      "values": [
-       24
-      ],
-      "ranges": [
-       [
-        18,
-        24
        ]
       ]
      }
@@ -19534,6 +19622,28 @@
      {
       "stat": "enemy_knockback_direction_is_reversed",
       "values": []
+     }
+    ]
+   },
+   "additional_strength": {
+    "from": [
+     [
+      20,
+      30
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "attack_area_of_effect_+%",
+      "values": [
+       19
+      ],
+      "ranges": [
+       [
+        18,
+        24
+       ]
+      ]
      }
     ]
    }
@@ -19696,28 +19806,6 @@
      }
     ]
    },
-   "additional_strength": {
-    "from": [
-     [
-      15,
-      20
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "attack_area_of_effect_+%",
-      "values": [
-       20
-      ],
-      "ranges": [
-       [
-        15,
-        20
-       ]
-      ]
-     }
-    ]
-   },
    "hit_damage_stun_multiplier_+%": {
     "from": [
      [
@@ -19745,6 +19833,28 @@
      {
       "stat": "keystone_hollow_palm_technique",
       "values": []
+     }
+    ]
+   },
+   "additional_strength": {
+    "from": [
+     [
+      15,
+      20
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "attack_area_of_effect_+%",
+      "values": [
+       20
+      ],
+      "ranges": [
+       [
+        15,
+        20
+       ]
+      ]
      }
     ]
    }
@@ -19976,10 +20086,10 @@
   "rarity": "unique",
   "levelReq": 65,
   "req": {
-   "dex": 80
+   "dex": 76
   },
   "properties": {
-   "evasion": 148
+   "evasion": 139
   },
   "implicits": [],
   "explicits": [
@@ -20047,6 +20157,7 @@
   ],
   "tags": [
    "dex_armour",
+   "thebeast_basetype",
    "gloves",
    "armour"
   ],
@@ -20225,12 +20336,12 @@
    {
     "stat": "additional_intelligence",
     "values": [
-     10
+     25
     ],
     "ranges": [
      [
-      5,
-      10
+      15,
+      25
      ]
     ]
    },
@@ -20324,7 +20435,8 @@
      "ManaCostEfficiency"
     ],
     "conflicts": [
-     "base_mana_cost_efficiency_+%"
+     "base_mana_cost_efficiency_+%",
+     "base_mana_cost_efficiency_+%_of_curse_skills"
     ]
    },
    {
@@ -20390,8 +20502,8 @@
    "additional_intelligence": {
     "from": [
      [
-      5,
-      10
+      15,
+      25
      ]
     ],
     "mods": [
@@ -20593,12 +20705,12 @@
      }
     ]
    },
-   "critical_strike_multiplier_is_250": {
+   "critical_strike_chance_cannot_be_rerolled": {
     "mods": [
      {
       "stat": "attack_crit_chance_override_%",
       "values": [
-       40
+       34
       ],
       "ranges": [
        [
@@ -20609,7 +20721,7 @@
      }
     ]
    },
-   "critical_strike_chance_cannot_be_rerolled": {
+   "critical_strike_multiplier_is_250": {
     "mods": []
    }
   },
@@ -21072,12 +21184,12 @@
    {
     "stat": "fire_damage_+%",
     "values": [
-     40
+     50
     ],
     "ranges": [
      [
-      20,
-      40
+      30,
+      50
      ]
     ]
    },
@@ -21162,8 +21274,8 @@
    "fire_damage_+%": {
     "from": [
      [
-      20,
-      40
+      30,
+      50
      ]
     ],
     "mods": [
@@ -21260,20 +21372,7 @@
     ]
    },
    "chance_to_ignite_is_doubled": {
-    "mods": [
-     {
-      "stat": "ignites_and_chill_apply_elemental_resistance_+",
-      "values": [
-       -25
-      ],
-      "ranges": [
-       [
-        -25,
-        -15
-       ]
-      ]
-     }
-    ]
+    "mods": []
    }
   },
   "runeforge": {
@@ -21694,13 +21793,13 @@
   "base": "Furtive Wraps",
   "itemClass": "gloves",
   "rarity": "unique",
-  "levelReq": 52,
+  "levelReq": 54,
   "req": {
-   "dex": 36,
-   "int": 36
+   "dex": 37,
+   "int": 37
   },
   "properties": {
-   "evasion": 66,
+   "evasion": 68,
    "energy_shield": 21
   },
   "implicits": [],
@@ -21765,6 +21864,7 @@
   ],
   "tags": [
    "dex_int_armour",
+   "oriath_basetype",
    "gloves",
    "armour"
   ],
@@ -22049,12 +22149,12 @@
   "base": "Embroidered Gloves",
   "itemClass": "gloves",
   "rarity": "unique",
-  "levelReq": 52,
+  "levelReq": 54,
   "req": {
-   "int": 64
+   "int": 67
   },
   "properties": {
-   "energy_shield": 38
+   "energy_shield": 39
   },
   "implicits": [],
   "explicits": [
@@ -22107,6 +22207,7 @@
   ],
   "tags": [
    "int_armour",
+   "oriath_basetype",
    "gloves",
    "armour"
   ],
@@ -22247,12 +22348,12 @@
    {
     "stat": "local_critical_strike_chance_+%",
     "values": [
-     50
+     40
     ],
     "ranges": [
      [
       30,
-      50
+      40
      ]
     ]
    },
@@ -22283,7 +22384,7 @@
    {
     "stat": "mana_regeneration_rate_+%_if_crit_recently",
     "values": [
-     150
+     100
     ]
    },
    {
@@ -22334,7 +22435,7 @@
     "from": [
      [
       30,
-      50
+      40
      ]
     ],
     "mods": [
@@ -22378,26 +22479,14 @@
     ],
     "mods": [
      {
-      "stat": "base_cold_damage_resistance_%",
+      "stat": "non_skill_base_fire_damage_%_to_gain_as_lightning",
       "values": [
-       25
+       20
       ],
       "ranges": [
        [
-        15,
-        25
-       ]
-      ]
-     },
-     {
-      "stat": "base_maximum_cold_damage_resistance_%",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        2,
-        3
+        10,
+        20
        ]
       ]
      }
@@ -22409,13 +22498,7 @@
      {
       "stat": "mana_leech_amount_+%_if_crit_recently",
       "values": [
-       150
-      ],
-      "ranges": [
-       [
-        100,
-        150
-       ]
+       100
       ]
      }
     ]
@@ -22449,18 +22532,6 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "non_skill_base_elemental_damage_%_to_gain_as_cold",
-    "values": [
-     10
-    ],
-    "ranges": [
-     [
-      5,
-      10
-     ]
-    ]
-   },
-   {
     "stat": "non_skill_base_elemental_damage_%_to_gain_as_fire",
     "values": [
      10
@@ -22485,9 +22556,15 @@
     ]
    },
    {
-    "stat": "non_skill_base_elemental_damage_%_to_convert_to_cold",
+    "stat": "non_skill_base_elemental_damage_%_to_gain_as_cold",
     "values": [
-     33
+     10
+    ],
+    "ranges": [
+     [
+      5,
+      10
+     ]
     ]
    },
    {
@@ -22498,6 +22575,12 @@
    },
    {
     "stat": "non_skill_base_elemental_damage_%_to_convert_to_lightning",
+    "values": [
+     33
+    ]
+   },
+   {
+    "stat": "non_skill_base_elemental_damage_%_to_convert_to_cold",
     "values": [
      33
     ]
@@ -22518,28 +22601,6 @@
    2
   ],
   "handWraps": {
-   "non_skill_base_elemental_damage_%_to_gain_as_cold": {
-    "from": [
-     [
-      5,
-      10
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "non_skill_base_cold_damage_%_to_gain_as_physical",
-      "values": [
-       15
-      ],
-      "ranges": [
-       [
-        6,
-        15
-       ]
-      ]
-     }
-    ]
-   },
    "non_skill_base_elemental_damage_%_to_gain_as_fire": {
     "from": [
      [
@@ -22584,6 +22645,28 @@
      }
     ]
    },
+   "non_skill_base_elemental_damage_%_to_gain_as_cold": {
+    "from": [
+     [
+      5,
+      10
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "non_skill_base_cold_damage_%_to_gain_as_physical",
+      "values": [
+       15
+      ],
+      "ranges": [
+       [
+        6,
+        15
+       ]
+      ]
+     }
+    ]
+   },
    "non_skill_base_elemental_damage_%_to_convert_to_fire": {
     "mods": [
      {
@@ -22592,10 +22675,10 @@
      }
     ]
    },
-   "non_skill_base_elemental_damage_%_to_convert_to_cold": {
+   "non_skill_base_elemental_damage_%_to_convert_to_lightning": {
     "mods": []
    },
-   "non_skill_base_elemental_damage_%_to_convert_to_lightning": {
+   "non_skill_base_elemental_damage_%_to_convert_to_cold": {
     "mods": []
    }
   },
@@ -22611,38 +22694,38 @@
   "base": "Burnished Gauntlets",
   "itemClass": "gloves",
   "rarity": "unique",
-  "levelReq": 52,
+  "levelReq": 54,
   "req": {
-   "str": 36,
-   "dex": 36
+   "str": 37,
+   "dex": 37
   },
   "properties": {
-   "armour": 73,
-   "evasion": 66
+   "armour": 75,
+   "evasion": 68
   },
   "implicits": [],
   "explicits": [
    {
     "stat": "local_armour_and_evasion_+%",
     "values": [
-     70
+     120
     ],
     "ranges": [
      [
-      50,
-      70
+      80,
+      120
      ]
     ]
    },
    {
     "stat": "local_attack_speed_+%",
     "values": [
-     10
+     14
     ],
     "ranges": [
      [
-      5,
-      10
+      8,
+      14
      ]
     ]
    },
@@ -22665,6 +22748,7 @@
   ],
   "tags": [
    "str_dex_armour",
+   "oriath_basetype",
    "gloves",
    "armour"
   ],
@@ -22680,8 +22764,8 @@
    "local_armour_and_evasion_+%": {
     "from": [
      [
-      50,
-      70
+      80,
+      120
      ]
     ],
     "mods": [
@@ -22702,8 +22786,8 @@
    "local_attack_speed_+%": {
     "from": [
      [
-      5,
-      10
+      8,
+      14
      ]
     ],
     "mods": [
@@ -22713,8 +22797,7 @@
        10
       ]
      }
-    ],
-    "guess": true
+    ]
    },
    "additional_intelligence": {
     "from": [
@@ -22883,14 +22966,14 @@
   "base": "Ornate Gauntlets",
   "itemClass": "gloves",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "str": 44,
-   "dex": 44
+   "str": 42,
+   "dex": 42
   },
   "properties": {
-   "armour": 89,
-   "evasion": 81
+   "armour": 84,
+   "evasion": 77
   },
   "implicits": [],
   "explicits": [
@@ -22949,6 +23032,7 @@
   ],
   "tags": [
    "str_dex_armour",
+   "thebeast_basetype",
    "gloves",
    "armour"
   ],
@@ -23447,6 +23531,12 @@
     ]
    },
    {
+    "stat": "non_skill_base_fire_damage_%_to_convert_to_lightning",
+    "values": [
+     100
+    ]
+   },
+   {
     "stat": "local_attack_speed_+%",
     "values": [
      10
@@ -23493,12 +23583,6 @@
       50
      ]
     ]
-   },
-   {
-    "stat": "non_skill_base_fire_damage_%_to_convert_to_lightning",
-    "values": [
-     100
-    ]
    }
   ],
   "tags": [
@@ -23535,6 +23619,16 @@
         10,
         15
        ]
+      ]
+     }
+    ]
+   },
+   "non_skill_base_fire_damage_%_to_convert_to_lightning": {
+    "mods": [
+     {
+      "stat": "non_skill_base_lightning_damage_%_to_convert_to_cold",
+      "values": [
+       100
       ]
      }
     ]
@@ -23620,16 +23714,6 @@
       ]
      }
     ]
-   },
-   "non_skill_base_fire_damage_%_to_convert_to_lightning": {
-    "mods": [
-     {
-      "stat": "non_skill_base_lightning_damage_%_to_convert_to_cold",
-      "values": [
-       100
-      ]
-     }
-    ]
    }
   },
   "runeforge": {
@@ -23662,6 +23746,12 @@
     ]
    },
    {
+    "stat": "non_skill_base_fire_damage_%_to_convert_to_cold",
+    "values": [
+     100
+    ]
+   },
+   {
     "stat": "additional_intelligence",
     "values": [
      20
@@ -23676,31 +23766,25 @@
    {
     "stat": "base_fire_damage_resistance_%",
     "values": [
-     15
+     30
     ],
     "ranges": [
      [
-      5,
-      15
+      20,
+      30
      ]
     ]
    },
    {
     "stat": "base_cold_damage_resistance_%",
     "values": [
-     15
+     30
     ],
     "ranges": [
      [
-      5,
-      15
+      20,
+      30
      ]
-    ]
-   },
-   {
-    "stat": "non_skill_base_fire_damage_%_to_convert_to_cold",
-    "values": [
-     100
     ]
    }
   ],
@@ -23719,6 +23803,16 @@
    2
   ],
   "handWraps": {
+   "non_skill_base_fire_damage_%_to_convert_to_cold": {
+    "mods": [
+     {
+      "stat": "non_skill_base_fire_damage_%_to_convert_to_lightning",
+      "values": [
+       100
+      ]
+     }
+    ]
+   },
    "additional_intelligence": {
     "from": [
      [
@@ -23741,39 +23835,11 @@
      }
     ]
    },
-   "base_fire_damage_resistance_%": {
-    "from": [
-     [
-      5,
-      15
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "base_fire_damage_resistance_%",
-      "values": [
-       15
-      ],
-      "ranges": [
-       [
-        5,
-        15
-       ]
-      ]
-     },
-     {
-      "stat": "base_maximum_fire_damage_resistance_%",
-      "values": [
-       1
-      ]
-     }
-    ]
-   },
    "base_cold_damage_resistance_%": {
     "from": [
      [
-      5,
-      15
+      20,
+      30
      ]
     ],
     "mods": [
@@ -23791,17 +23857,35 @@
      }
     ]
    },
-   "non_skill_base_fire_damage_%_to_convert_to_cold": {
+   "local_energy_shield": {
     "mods": [
      {
-      "stat": "non_skill_base_fire_damage_%_to_convert_to_lightning",
+      "stat": "base_maximum_fire_damage_resistance_%",
       "values": [
-       100
+       1
+      ]
+     },
+     {
+      "stat": "base_fire_damage_resistance_%",
+      "values": [
+       14
+      ],
+      "ranges": [
+       [
+        5,
+        15
+       ]
       ]
      }
     ]
    },
-   "local_energy_shield": {
+   "base_fire_damage_resistance_%": {
+    "from": [
+     [
+      20,
+      30
+     ]
+    ],
     "mods": []
    }
   },
@@ -24317,6 +24401,7 @@
      "CurseEffectiveness"
     ],
     "conflicts": [
+     "mark_effect_+%",
      "curse_effect_+%"
     ]
    },
@@ -24340,6 +24425,7 @@
      "FreezeDuration"
     ],
     "conflicts": [
+     "unique_dagger_freeze_duration_+%_final",
      "chill_and_freeze_duration_+%",
      "freeze_duration_+%"
     ]
@@ -24365,8 +24451,10 @@
     ],
     "conflicts": [
      "base_ignite_effect_+%",
+     "local_ignite_effect_+%",
      "ignite_effect_on_self_+%",
-     "ignite_effect_+%_against_frozen_enemies"
+     "ignite_effect_+%_against_frozen_enemies",
+     "ignites_you_inflict_deal_damage_+%_faster_per_ignite_inflicted_recently_up_to_200%"
     ]
    },
    {
@@ -24610,7 +24698,32 @@
   "sockets": [
    1,
    2
-  ]
+  ],
+  "handWraps": {
+   "local_energy_shield": {
+    "from": [
+     [
+      30,
+      50
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "local_hand_wraps_evasion_rating_per_2_levels",
+      "values": [
+       0
+      ]
+     },
+     {
+      "stat": "local_hand_wraps_energy_shield_per_2_levels",
+      "values": [
+       3
+      ]
+     }
+    ],
+    "guess": true
+   }
+  }
  },
  {
   "id": "unique-hand_of_wisdom_and_action",
@@ -24774,24 +24887,24 @@
    {
     "stat": "local_evasion_and_energy_shield_+%",
     "values": [
-     60
+     100
     ],
     "ranges": [
      [
-      30,
-      60
+      70,
+      100
      ]
     ]
    },
    {
     "stat": "base_maximum_life",
     "values": [
-     50
+     90
     ],
     "ranges": [
      [
-      30,
-      50
+      60,
+      90
      ]
     ]
    },
@@ -24831,33 +24944,11 @@
    2
   ],
   "handWraps": {
-   "local_evasion_and_energy_shield_+%": {
-    "from": [
-     [
-      30,
-      60
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "local_ward",
-      "values": [
-       50
-      ],
-      "ranges": [
-       [
-        30,
-        50
-       ]
-      ]
-     }
-    ]
-   },
    "base_maximum_life": {
     "from": [
      [
-      30,
-      50
+      60,
+      90
      ]
     ],
     "mods": [
@@ -24914,7 +25005,34 @@
       "values": []
      }
     ]
+   },
+   "local_evasion_and_energy_shield_+%": {
+    "from": [
+     [
+      70,
+      100
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "local_ward",
+      "values": [
+       44
+      ],
+      "ranges": [
+       [
+        30,
+        50
+       ]
+      ]
+     }
+    ]
    }
+  },
+  "runeforge": {
+   "FourGlovesDexInt4": [
+    "FourGlovesDexInt4VerisiumUnique1"
+   ]
   }
  },
  {
@@ -24963,6 +25081,10 @@
     "values": []
    },
    {
+    "stat": "all_damage_can_poison",
+    "values": []
+   },
+   {
     "stat": "base_chance_to_poison_on_hit_%",
     "values": [
      30
@@ -24973,10 +25095,6 @@
       30
      ]
     ]
-   },
-   {
-    "stat": "all_damage_can_poison",
-    "values": []
    }
   ],
   "tags": [
@@ -25008,6 +25126,7 @@
      "GlobalDamageTypeGemLevel"
     ],
     "conflicts": [
+     "physical_skill_gem_level_+",
      "fire_skill_gem_level_+",
      "lightning_skill_gem_level_+",
      "elemental_skill_gem_level_+",
@@ -25059,7 +25178,8 @@
      "PoisonEffect"
     ],
     "conflicts": [
-     "base_poison_effect_+%"
+     "base_poison_effect_+%",
+     "poison_effect_+%_per_shade_you_have"
     ]
    },
    {
@@ -25128,20 +25248,6 @@
      }
     ]
    },
-   "base_chance_to_poison_on_hit_%": {
-    "from": [
-     [
-      20,
-      30
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "poison_on_critical_strike",
-      "values": []
-     }
-    ]
-   },
    "all_damage_can_poison": {
     "mods": [
      {
@@ -25155,6 +25261,20 @@
         40
        ]
       ]
+     }
+    ]
+   },
+   "base_chance_to_poison_on_hit_%": {
+    "from": [
+     [
+      20,
+      30
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "poison_on_critical_strike",
+      "values": []
      }
     ]
    }
@@ -25171,14 +25291,14 @@
   "base": "Utility Wraps",
   "itemClass": "gloves",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "dex": 44,
-   "int": 44
+   "dex": 42,
+   "int": 42
   },
   "properties": {
-   "evasion": 81,
-   "energy_shield": 25
+   "evasion": 77,
+   "energy_shield": 24
   },
   "implicits": [],
   "explicits": [
@@ -25250,6 +25370,7 @@
   ],
   "tags": [
    "dex_int_armour",
+   "thebeast_basetype",
    "gloves",
    "armour"
   ],
@@ -25670,12 +25791,12 @@
    {
     "stat": "local_physical_damage_reduction_rating_+%",
     "values": [
-     120
+     100
     ],
     "ranges": [
      [
       80,
-      120
+      100
      ]
     ]
    },
@@ -25841,15 +25962,16 @@
     ],
     "conflicts": [
      "cold_spell_skill_gem_level_+",
+     "chaos_spell_skill_gem_level_+",
+     "physical_spell_skill_gem_level_+",
      "spell_skill_gem_level_+",
+     "fire_spell_skill_gem_level_+",
      "minion_skill_gem_level_+",
      "melee_skill_gem_level_+",
      "projectile_skill_gem_level_+",
      "all_skill_gem_level_+",
-     "fire_spell_skill_gem_level_+",
      "lightning_spell_skill_gem_level_+",
-     "chaos_spell_skill_gem_level_+",
-     "physical_spell_skill_gem_level_+"
+     "sword_skill_gem_level_+"
     ]
    },
    {
@@ -26055,12 +26177,12 @@
    {
     "stat": "base_skill_area_of_effect_+%",
     "values": [
-     20
+     25
     ],
     "ranges": [
      [
-      10,
-      20
+      15,
+      25
      ]
     ]
    },
@@ -26284,15 +26406,15 @@
  {
   "id": "unique-alpha_s_howl",
   "name": "Alpha's Howl",
-  "base": "Armoured Cap",
+  "base": "Plumed Cap",
   "itemClass": "helmet",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "dex": 91
+   "dex": 86
   },
   "properties": {
-   "evasion": 296
+   "evasion": 279
   },
   "implicits": [],
   "explicits": [
@@ -26311,7 +26433,7 @@
    {
     "stat": "base_spirit",
     "values": [
-     100
+     60
     ]
    },
    {
@@ -26333,6 +26455,7 @@
   ],
   "tags": [
    "dex_armour",
+   "thebeast_basetype",
    "helmet",
    "armour"
   ],
@@ -26558,7 +26681,7 @@
      "life_regeneration_per_minute_per_maximum_energy_shield",
      "missing_life_%_gained_as_life_before_hit",
      "regenerate_energy_shield_instead_of_life",
-     "recover_1_life_per_x_life_regeneration_per_minute_every_4_seconds",
+     "recover_4_life_per_x_life_regeneration_per_minute_every_4_seconds",
      "allies_in_presence_life_regeneration_rate_per_minute_equal_to_their_maximum_life_%",
      "life_degeneration_%_per_minute_not_in_grace",
      "life_regeneration_rate_per_minute_%_while_surrounded",
@@ -26659,13 +26782,7 @@
     ]
    },
    {
-    "stat": "generate_x_charges_for_charms_per_minute",
-    "values": [
-     1
-    ]
-   },
-   {
-    "stat": "local_additional_charm_slots",
+    "stat": "num_charm_slots",
     "values": [
      2
     ],
@@ -26674,6 +26791,12 @@
       1,
       2
      ]
+    ]
+   },
+   {
+    "stat": "generate_x_charges_for_charms_per_minute",
+    "values": [
+     1
     ]
    }
   ],
@@ -26769,12 +26892,12 @@
   "base": "Velvet Cap",
   "itemClass": "helmet",
   "rarity": "unique",
-  "levelReq": 52,
+  "levelReq": 54,
   "req": {
-   "dex": 74
+   "dex": 77
   },
   "properties": {
-   "evasion": 240
+   "evasion": 248
   },
   "implicits": [],
   "explicits": [
@@ -26788,6 +26911,12 @@
       50,
       70
      ]
+    ]
+   },
+   {
+    "stat": "non_skill_cold_damage_%_to_gain_as_fire_per_1%_chill_effect_on_enemy",
+    "values": [
+     1
     ]
    },
    {
@@ -26825,16 +26954,11 @@
       30
      ]
     ]
-   },
-   {
-    "stat": "non_skill_cold_damage_%_to_gain_as_fire_per_1%_chill_effect_on_enemy",
-    "values": [
-     1
-    ]
    }
   ],
   "tags": [
    "dex_armour",
+   "thebeast_basetype",
    "helmet",
    "armour"
   ],
@@ -26941,12 +27065,12 @@
   "base": "Covert Hood",
   "itemClass": "helmet",
   "rarity": "unique",
-  "levelReq": 56,
+  "levelReq": 57,
   "req": {
-   "dex": 79
+   "dex": 81
   },
   "properties": {
-   "evasion": 257
+   "evasion": 261
   },
   "implicits": [],
   "explicits": [
@@ -26987,7 +27111,7 @@
     ]
    },
    {
-    "stat": "culling_strike_threshold_+%",
+    "stat": "base_culling_strike_threshold_+%",
     "values": [
      100
     ]
@@ -26995,6 +27119,7 @@
   ],
   "tags": [
    "dex_armour",
+   "thebeast_basetype",
    "helmet",
    "armour"
   ],
@@ -27042,12 +27167,12 @@
    {
     "stat": "base_fire_damage_resistance_%",
     "values": [
-     25
+     35
     ],
     "ranges": [
      [
-      15,
-      25
+      25,
+      35
      ]
     ]
    },
@@ -27646,12 +27771,12 @@
   "base": "Magus Tiara",
   "itemClass": "helmet",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "int": 91
+   "int": 86
   },
   "properties": {
-   "energy_shield": 90
+   "energy_shield": 86
   },
   "implicits": [],
   "explicits": [
@@ -27710,6 +27835,7 @@
   ],
   "tags": [
    "int_armour",
+   "thebeast_basetype",
    "helmet",
    "armour"
   ],
@@ -28223,14 +28349,14 @@
   "base": "Decorated Helm",
   "itemClass": "helmet",
   "rarity": "unique",
-  "levelReq": 52,
+  "levelReq": 54,
   "req": {
-   "str": 41,
-   "dex": 41
+   "str": 42,
+   "dex": 42
   },
   "properties": {
-   "armour": 146,
-   "evasion": 132
+   "armour": 151,
+   "evasion": 137
   },
   "implicits": [],
   "explicits": [
@@ -28291,6 +28417,7 @@
   ],
   "tags": [
    "str_dex_armour",
+   "oriath_basetype",
    "helmet",
    "armour"
   ],
@@ -29128,10 +29255,10 @@
     "conflicts": [
      "local_physical_damage_reduction_rating_+%",
      "local_evasion_rating_+%",
+     "local_evasion_and_energy_shield_+%",
      "local_energy_shield_+%",
      "local_armour_and_evasion_+%",
      "local_armour_and_energy_shield_+%",
-     "local_evasion_and_energy_shield_+%",
      "local_armour_and_evasion_and_energy_shield_+%"
     ]
    },
@@ -30290,14 +30417,14 @@
   "base": "Death Mask",
   "itemClass": "helmet",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "dex": 50,
-   "int": 50
+   "dex": 48,
+   "int": 48
   },
   "properties": {
-   "evasion": 163,
-   "energy_shield": 50
+   "evasion": 153,
+   "energy_shield": 47
   },
   "implicits": [],
   "explicits": [
@@ -30358,6 +30485,7 @@
   ],
   "tags": [
    "dex_int_armour",
+   "thebeast_basetype",
    "helmet",
    "armour"
   ],
@@ -30596,7 +30724,8 @@
      "ManaCostEfficiency"
     ],
     "conflicts": [
-     "base_mana_cost_efficiency_+%"
+     "base_mana_cost_efficiency_+%",
+     "base_mana_cost_efficiency_+%_of_curse_skills"
     ]
    },
    {
@@ -30643,6 +30772,7 @@
      "GlobalDamageTypeGemLevel"
     ],
     "conflicts": [
+     "physical_skill_gem_level_+",
      "fire_skill_gem_level_+",
      "lightning_skill_gem_level_+",
      "elemental_skill_gem_level_+",
@@ -30755,12 +30885,12 @@
    {
     "stat": "local_unique_jewel_passive_jewel_socket_mod_effect_+%_with_corrupted_magic_jewel_socketed",
     "values": [
-     150
+     127
     ],
     "ranges": [
      [
-      0,
-      150
+      13,
+      127
      ]
     ]
    }
@@ -30811,12 +30941,12 @@
      {
       "stat": "local_unique_jewel_passive_jewel_socket_mod_effect_+%_with_corrupted_rare_jewel_socketed",
       "values": [
-       75
+       29
       ],
       "ranges": [
        [
-        0,
-        75
+        3,
+        29
        ]
       ],
       "ctags": [
@@ -31701,13 +31831,26 @@
   },
   "properties": {
    "physical_damage": [
-    33,
-    49
+    34,
+    51
    ],
-   "attack_speed": 1.45,
+   "attack_speed": 1.35,
    "crit_chance": 6.5
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "local_chance_%_to_inflict_sundered_armour_on_hit",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      15,
+      20
+     ]
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_%_chance_to_trigger_molten_shower_on_hit_with_this_weapon_per_25_strength",
@@ -31900,10 +32043,10 @@
   },
   "properties": {
    "physical_damage": [
-    11,
-    17
+    12,
+    18
    ],
-   "attack_speed": 1.55,
+   "attack_speed": 1.45,
    "crit_chance": 5
   },
   "implicits": [],
@@ -31990,8 +32133,8 @@
   },
   "properties": {
    "physical_damage": [
-    77,
-    105
+    71,
+    96
    ],
    "attack_speed": 1.1,
    "crit_chance": 5
@@ -32052,7 +32195,7 @@
     ]
    },
    {
-    "stat": "local_always_heavy_stun_on_full_life",
+    "stat": "local_always_heavy_stun_on_opening_strike",
     "values": []
    }
   ],
@@ -32079,14 +32222,14 @@
   "base": "Torment Club",
   "itemClass": "one_hand_mace",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "str": 114
+   "str": 108
   },
   "properties": {
    "physical_damage": [
-    44,
-    73
+    41,
+    69
    ],
    "attack_speed": 1.45,
    "crit_chance": 5
@@ -32143,6 +32286,7 @@
    }
   ],
   "tags": [
+   "thebeast_basetype",
    "mace",
    "one_hand_weapon",
    "onehand",
@@ -32190,13 +32334,26 @@
   },
   "properties": {
    "physical_damage": [
-    28,
-    38
+    26,
+    35
    ],
-   "attack_speed": 1.45,
+   "attack_speed": 1.4,
    "crit_chance": 5
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "local_apply_X_armour_break_on_hit",
+    "values": [
+     25
+    ],
+    "ranges": [
+     [
+      15,
+      25
+     ]
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_added_physical_damage",
@@ -32278,14 +32435,14 @@
   "base": "Torment Club",
   "itemClass": "one_hand_mace",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "str": 114
+   "str": 108
   },
   "properties": {
    "physical_damage": [
-    44,
-    73
+    41,
+    69
    ],
    "attack_speed": 1.45,
    "crit_chance": 5
@@ -32341,6 +32498,7 @@
    }
   ],
   "tags": [
+   "thebeast_basetype",
    "mace",
    "one_hand_weapon",
    "onehand",
@@ -32374,10 +32532,10 @@
   },
   "properties": {
    "physical_damage": [
-    45,
-    67
+    48,
+    72
    ],
-   "attack_speed": 1.55,
+   "attack_speed": 1.45,
    "crit_chance": 5
   },
   "implicits": [],
@@ -32476,10 +32634,10 @@
   },
   "properties": {
    "physical_damage": [
-    18,
-    24
+    19,
+    25
    ],
-   "attack_speed": 1.45,
+   "attack_speed": 1.4,
    "crit_chance": 7
   },
   "implicits": [
@@ -32571,13 +32729,26 @@
   },
   "properties": {
    "physical_damage": [
-    33,
-    69
+    35,
+    73
    ],
-   "attack_speed": 1.4,
+   "attack_speed": 1.35,
    "crit_chance": 5
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "empowered_slam_aftershock_chance_%",
+    "values": [
+     25
+    ],
+    "ranges": [
+     [
+      20,
+      25
+     ]
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_added_cold_damage",
@@ -32663,12 +32834,19 @@
   "properties": {
    "physical_damage": [
     15,
-    24
+    25
    ],
-   "attack_speed": 1.45,
+   "attack_speed": 1.4,
    "crit_chance": 5
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "local_+%_weapon_range",
+    "values": [
+     25
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_added_physical_damage",
@@ -32752,7 +32930,7 @@
     11,
     18
    ],
-   "attack_speed": 1.45,
+   "attack_speed": 1.4,
    "crit_chance": 5
   },
   "implicits": [],
@@ -32860,10 +33038,10 @@
   },
   "properties": {
    "physical_damage": [
-    32,
-    48
+    28,
+    42
    ],
-   "attack_speed": 1.1,
+   "attack_speed": 1.15,
    "crit_chance": 5
   },
   "implicits": [],
@@ -32938,8 +33116,8 @@
   },
   "properties": {
    "physical_damage": [
-    58,
-    78
+    53,
+    72
    ],
    "attack_speed": 1.1,
    "crit_chance": 5
@@ -33037,8 +33215,8 @@
   },
   "properties": {
    "physical_damage": [
-    36,
-    49
+    35,
+    48
    ],
    "attack_speed": 1.05,
    "crit_chance": 5
@@ -33122,16 +33300,16 @@
   "base": "Giant Maul",
   "itemClass": "two_hand_mace",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "str": 114
+   "str": 108
   },
   "properties": {
    "physical_damage": [
-    96,
-    144
+    104,
+    156
    ],
-   "attack_speed": 1.1,
+   "attack_speed": 1,
    "crit_chance": 5
   },
   "implicits": [],
@@ -33172,6 +33350,7 @@
    }
   ],
   "tags": [
+   "thebeast_basetype",
    "mace",
    "two_hand_weapon",
    "twohand",
@@ -33197,10 +33376,10 @@
   "req": {},
   "properties": {
    "physical_damage": [
-    13,
-    18
+    11,
+    15
    ],
-   "attack_speed": 1.1,
+   "attack_speed": 1.2,
    "crit_chance": 5
   },
   "implicits": [],
@@ -33281,10 +33460,10 @@
   },
   "properties": {
    "physical_damage": [
-    16,
-    30
+    14,
+    25
    ],
-   "attack_speed": 1,
+   "attack_speed": 1.05,
    "crit_chance": 5
   },
   "implicits": [
@@ -33339,7 +33518,7 @@
     ]
    },
    {
-    "stat": "your_slam_aftershock_chance_%@1",
+    "stat": "unique_hrimnors_hymn_slams_you_use_+1_aftershock",
     "values": []
    }
   ],
@@ -33379,8 +33558,8 @@
   },
   "properties": {
    "physical_damage": [
-    62,
-    75
+    56,
+    69
    ],
    "attack_speed": 1.1,
    "crit_chance": 8
@@ -33491,6 +33670,7 @@
      "AftershockChance"
     ],
     "conflicts": [
+     "unique_hrimnors_hymn_slams_you_use_+1_aftershock",
      "your_slam_aftershock_chance_%"
     ]
    },
@@ -33542,6 +33722,9 @@
      "PhysicalDamage"
     ],
     "conflicts": [
+     "allies_in_presence_attack_added_physical_damage",
+     "allies_in_presence_attack_minimum_added_physical_damage",
+     "allies_in_presence_attack_maximum_added_physical_damage",
      "attack_added_physical_damage",
      "attack_minimum_added_physical_damage",
      "attack_maximum_added_physical_damage",
@@ -33556,6 +33739,8 @@
      "attack_added_physical_damage_per_25_strength",
      "attack_minimum_added_physical_damage_per_25_strength",
      "attack_maximum_added_physical_damage_per_25_strength",
+     "non_skill_base_all_damage_%_to_gain_as_physical_if_used_from_readied",
+     "attack_spend_x%_maximum_ward_for_added_physical_damage",
      "non_skill_base_all_damage_%_to_gain_as_physical"
     ]
    }
@@ -33709,8 +33894,8 @@
   },
   "properties": {
    "physical_damage": [
-    68,
-    102
+    62,
+    93
    ],
    "attack_speed": 1.1,
    "crit_chance": 6.5
@@ -33720,12 +33905,12 @@
    {
     "stat": "local_physical_damage_+%+local_weapon_no_physical_damage@3",
     "values": [
-     150
+     180
     ],
     "ranges": [
      [
-      120,
-      150
+      140,
+      180
      ]
     ]
    },
@@ -33804,8 +33989,8 @@
   },
   "properties": {
    "physical_damage": [
-    74,
-    154
+    68,
+    141
    ],
    "attack_speed": 1.2,
    "crit_chance": 5
@@ -33950,10 +34135,10 @@
   },
   "properties": {
    "physical_damage": [
-    26,
-    35
+    22,
+    30
    ],
-   "attack_speed": 1.05,
+   "attack_speed": 1.1,
    "crit_chance": 5
   },
   "implicits": [
@@ -34042,8 +34227,8 @@
   },
   "properties": {
    "physical_damage": [
-    35,
-    72
+    32,
+    66
    ],
    "attack_speed": 1.2,
    "crit_chance": 5
@@ -34210,7 +34395,7 @@
   "base": "Visceral Quiver",
   "itemClass": "quiver",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {},
   "properties": {},
   "implicits": [
@@ -34229,18 +34414,6 @@
   ],
   "explicits": [
    {
-    "stat": "local_attack_speed_+%",
-    "values": [
-     -15
-    ],
-    "ranges": [
-     [
-      -15,
-      -10
-     ]
-    ]
-   },
-   {
     "stat": "non_skill_base_physical_damage_%_to_gain_as_chaos_with_attacks",
     "values": [
      20
@@ -34249,6 +34422,18 @@
      [
       10,
       20
+     ]
+    ]
+   },
+   {
+    "stat": "local_attack_speed_+%",
+    "values": [
+     -15
+    ],
+    "ranges": [
+     [
+      -15,
+      -10
      ]
     ]
    },
@@ -34392,7 +34577,7 @@
   "base": "Penetrating Quiver",
   "itemClass": "quiver",
   "rarity": "unique",
-  "levelReq": 55,
+  "levelReq": 54,
   "req": {},
   "properties": {},
   "implicits": [
@@ -34645,14 +34830,14 @@
   "properties": {},
   "implicits": [
    {
-    "stat": "chance_to_poison_on_hit_with_attacks_%",
+    "stat": "base_poison_effect_+%",
     "values": [
-     30
+     25
     ],
     "ranges": [
      [
-      20,
-      30
+      15,
+      25
      ]
     ]
    }
@@ -34732,7 +34917,7 @@
     "skill": "ExplodingPoisonToadPlayer",
     "nameRu": "Взрывная болотная жаба",
     "description": {
-     "en": "This skill creates a toad that jumps around briefly, the toad then explodes, dealing Attack damage in an area and inflicting Poison.  Damage you deal with this skill is not based on your Weapon.",
+     "en": "This skill creates a toad that jumps around briefly, the toad then explodes, dealing Attack damage in an area and inflicting Poison. Damage you deal with this skill is not based on your Weapon.",
      "ru": "Умение создаёт жабу, которая недолго прыгает вокруг и затем взрывается, нанося урон от атак по области и накладывая отравление. Наносимый этим умением урон не основывается на оружии героя."
     }
    }
@@ -35385,7 +35570,7 @@
     ]
    },
    {
-    "stat": "wither_inflicted_also_does_fire",
+    "stat": "wither_inflicted_also_does_fire_hits",
     "values": [],
     "ctags": [
      "elemental",
@@ -35774,7 +35959,7 @@
      5
     ],
     "ctags": [
-     "mutatedunique_vaal"
+     "soul_entrapment_soul"
     ]
    },
    {
@@ -35828,6 +36013,19 @@
   ],
   "explicits": [
    {
+    "stat": "non_skill_base_lightning_damage_%_to_convert_to_cold",
+    "values": [
+     100
+    ],
+    "ctags": [
+     "elemental_damage",
+     "damage",
+     "elemental",
+     "cold",
+     "lightning"
+    ]
+   },
+   {
     "stat": "additional_intelligence",
     "values": [
      20
@@ -35873,19 +36071,6 @@
      "elemental",
      "cold",
      "ailment"
-    ]
-   },
-   {
-    "stat": "non_skill_base_lightning_damage_%_to_convert_to_cold",
-    "values": [
-     100
-    ],
-    "ctags": [
-     "elemental_damage",
-     "damage",
-     "elemental",
-     "cold",
-     "lightning"
     ]
    }
   ],
@@ -36659,17 +36844,16 @@
    {
     "stat": "generate_x_charges_for_mana_flasks_per_minute",
     "values": [
-     0.25
+     0.5
     ],
     "ranges": [
      [
-      0.17,
-      0.25
+      0.3,
+      0.5
      ]
     ],
     "ctags": [
-     "flask",
-     "unveiled_mod"
+     "soul_entrapment_soul"
     ]
    },
    {
@@ -36900,12 +37084,12 @@
    {
     "stat": "base_poison_effect_+%",
     "values": [
-     25
+     35
     ],
     "ranges": [
      [
-      15,
-      25
+      25,
+      35
      ]
     ],
     "ctags": [
@@ -37053,16 +37237,6 @@
   ],
   "explicits": [
    {
-    "stat": "maximum_life_+%",
-    "values": [
-     -20
-    ],
-    "ctags": [
-     "resource",
-     "life"
-    ]
-   },
-   {
     "stat": "non_skill_base_all_damage_%_to_gain_as_chaos",
     "values": [
      40
@@ -37077,6 +37251,16 @@
      "chaos_damage",
      "damage",
      "chaos"
+    ]
+   },
+   {
+    "stat": "maximum_life_+%",
+    "values": [
+     -20
+    ],
+    "ctags": [
+     "resource",
+     "life"
     ]
    },
    {
@@ -37127,6 +37311,15 @@
   ],
   "explicits": [
    {
+    "stat": "non_skill_base_elemental_damage_%_to_convert_to_chaos",
+    "values": [
+     100
+    ],
+    "ctags": [
+     "chaos"
+    ]
+   },
+   {
     "stat": "base_chaos_damage_resistance_%",
     "values": [
      23
@@ -37141,12 +37334,6 @@
      "chaos_resistance",
      "chaos",
      "resistance"
-    ]
-   },
-   {
-    "stat": "non_skill_base_elemental_damage_%_to_convert_to_chaos",
-    "values": [
-     100
     ]
    }
   ],
@@ -37322,7 +37509,10 @@
    },
    {
     "stat": "chills_from_your_hits_cause_shattering",
-    "values": []
+    "values": [],
+    "ctags": [
+     "soul_entrapment_soul"
+    ]
    }
   ],
   "tags": [
@@ -37527,12 +37717,12 @@
    {
     "stat": "spell_critical_strike_chance_+%",
     "values": [
-     50
+     40
     ],
     "ranges": [
      [
-      30,
-      50
+      25,
+      40
      ]
     ],
     "ctags": [
@@ -37824,7 +38014,8 @@
      "ManaCostEfficiency"
     ],
     "conflicts": [
-     "base_mana_cost_efficiency_+%"
+     "base_mana_cost_efficiency_+%",
+     "base_mana_cost_efficiency_+%_of_curse_skills"
     ]
    },
    {
@@ -37976,13 +38167,6 @@
      "cold",
      "lightning"
     ]
-   },
-   {
-    "stat": "wind_skills_can_be_empowered_by_multiple_elements",
-    "values": [],
-    "ctags": [
-     "elemental"
-    ]
    }
   ],
   "tags": [
@@ -37994,8 +38178,10 @@
   "baseRu": "Радужное кольцо",
   "art": "Art/2DItems/Rings/Uniques/TheTaming",
   "unparsed": [
-   "Wind Skills which can be boosted by Elemental Ground Surfaces count",
-   "as being boosted by Ignited, Shocked, and Chilled Ground"
+   "Wind Skills which can be boosted by Elemental Ground Surfaces have:",
+   "(25-50)% chance to count as being boosted by Ignited Ground,",
+   "(25-50)% chance to count as being boosted by Shocked Ground,",
+   "(25-50)% chance to count as being boosted by Chilled Ground"
   ]
  },
  {
@@ -38273,24 +38459,6 @@
     ]
    },
    {
-    "stat": "all_damage_taken_chills_you_while_bleeding",
-    "values": [],
-    "ctags": [
-     "elemental",
-     "cold",
-     "ailment"
-    ]
-   },
-   {
-    "stat": "all_damage_to_bleeding_enemies_contributes_to_chill",
-    "values": [],
-    "ctags": [
-     "elemental",
-     "cold",
-     "ailment"
-    ]
-   },
-   {
     "stat": "base_chance_to_inflict_bleeding_%",
     "values": [
      20
@@ -38326,6 +38494,24 @@
      "damage",
      "physical",
      "attack",
+     "ailment"
+    ]
+   },
+   {
+    "stat": "all_damage_taken_chills_you_while_bleeding",
+    "values": [],
+    "ctags": [
+     "elemental",
+     "cold",
+     "ailment"
+    ]
+   },
+   {
+    "stat": "all_damage_to_bleeding_enemies_contributes_to_chill",
+    "values": [],
+    "ctags": [
+     "elemental",
+     "cold",
      "ailment"
     ]
    }
@@ -38628,6 +38814,12 @@
     ]
    },
    {
+    "stat": "non_skill_base_cold_damage_%_to_convert_to_lightning",
+    "values": [
+     100
+    ]
+   },
+   {
     "stat": "additional_dexterity",
     "values": [
      20
@@ -38657,12 +38849,6 @@
      "resource",
      "mana"
     ]
-   },
-   {
-    "stat": "non_skill_base_cold_damage_%_to_convert_to_lightning",
-    "values": [
-     100
-    ]
    }
   ],
   "tags": [
@@ -38686,6 +38872,12 @@
   },
   "implicits": [],
   "explicits": [
+   {
+    "stat": "non_skill_base_all_damage_%_to_gain_as_chaos_per_active_undead_minion",
+    "values": [
+     5
+    ]
+   },
    {
     "stat": "base_maximum_mana",
     "values": [
@@ -38720,12 +38912,6 @@
       10,
       30
      ]
-    ]
-   },
-   {
-    "stat": "non_skill_base_all_damage_%_to_gain_as_chaos_per_active_undead_minion",
-    "values": [
-     5
     ]
    }
   ],
@@ -39342,6 +39528,12 @@
   "implicits": [],
   "explicits": [
    {
+    "stat": "non_skill_base_all_damage_%_to_gain_as_chaos",
+    "values": [
+     27
+    ]
+   },
+   {
     "stat": "allies_in_presence_attack_added_chaos_damage",
     "values": [
      17,
@@ -39386,12 +39578,6 @@
       -13,
       -13
      ]
-    ]
-   },
-   {
-    "stat": "non_skill_base_all_damage_%_to_gain_as_chaos",
-    "values": [
-     27
     ]
    },
    {
@@ -39609,7 +39795,7 @@
     "skill": "SummonAzmerianWolfPlayer",
     "nameRu": "Волк азмири",
     "description": {
-     "en": "Summons an ancient Reviving Azmerian Wolf that can howl, calling to spirits convening an Eternal Hunt on Command. It Maims when attacking foes, and can lunge to bite and inflict Bleeding, or howl to inspire nearby allies.",
+     "en": "Summons an ancient Reviving Azmerian Wolf that can howl, calling to spirits convening an Eternal Hunt on Command. It Maims when attacking foes, and can lunge to bite and inflict Bleeding, or howl to inspire nearby allies. Azmerian Wolf can be Buffed by Lunar Blessing.",
      "ru": "Призывает древнего возрождающегося волка азмири, способного по приказу издавать вой, взывающий к духам, которые собираются на Вечную Охоту. Волк изувечивает атакованных врагов и может совершать рывки, кусая и накладывая кровотечение, или выть, вдохновляя союзников поблизости. Волк азмири может быть усилен положительным эффектом Лунного благословения."
     }
    }
@@ -39621,12 +39807,12 @@
   "base": "Blacksteel Tower Shield",
   "itemClass": "shield",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "str": 91
+   "str": 86
   },
   "properties": {
-   "armour": 203,
+   "armour": 192,
    "block": 26
   },
   "implicits": [],
@@ -39641,6 +39827,12 @@
       100,
       150
      ]
+    ]
+   },
+   {
+    "stat": "non_skill_all_damage_%_to_gain_as_fire_+_per_1%_attack_block_chance",
+    "values": [
+     1
     ]
    },
    {
@@ -39678,17 +39870,12 @@
       200
      ]
     ]
-   },
-   {
-    "stat": "non_skill_all_damage_%_to_gain_as_fire_+_per_1%_attack_block_chance",
-    "values": [
-     1
-    ]
    }
   ],
   "tags": [
    "str_armour",
    "str_shield",
+   "thebeast_basetype",
    "shield",
    "armour"
   ],
@@ -39700,17 +39887,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStr13": [
@@ -39793,17 +39969,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStr1": [
@@ -39895,17 +40060,6 @@
    1,
    2
   ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
-  ],
   "runeforge": {
    "FourShieldStr3": [
     "FourShieldStr3VerisiumUnique1"
@@ -39977,17 +40131,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStr6": [
@@ -40093,17 +40236,6 @@
    1,
    2
   ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
-  ],
   "runeforge": {
    "FourShieldStrUnique1": [
     "FourShieldStrUnique1VerisiumUnique1"
@@ -40129,24 +40261,24 @@
    {
     "stat": "local_block_chance_+%",
     "values": [
-     15
+     30
     ],
     "ranges": [
      [
-      10,
-      15
+      20,
+      30
      ]
     ]
    },
    {
     "stat": "local_physical_damage_reduction_rating_+%",
     "values": [
-     100
+     120
     ],
     "ranges": [
      [
-      60,
-      100
+      80,
+      120
      ]
     ]
    },
@@ -40173,10 +40305,6 @@
       150
      ]
     ]
-   },
-   {
-    "stat": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
-    "values": []
    }
   ],
   "tags": [
@@ -40195,16 +40323,8 @@
    1,
    2
   ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
+  "unparsed": [
+   "UniqueEnemiesInPresenceMonsterPower1"
   ],
   "runeforge": {
    "FourShieldStr7": [
@@ -40285,17 +40405,6 @@
    1,
    2
   ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
-  ],
   "runeforge": {
    "FourShieldStr8Endgame": [
     "FourShieldStr8EndgameVerisiumUnique1"
@@ -40375,15 +40484,6 @@
    2
   ],
   "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   },
    {
     "name": "Cast on Block",
     "level": 20,
@@ -40471,17 +40571,6 @@
    1,
    2
   ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
-  ],
   "runeforge": {
    "FourShieldStr5": [
     "FourShieldStr5VerisiumUnique1"
@@ -40560,17 +40649,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStr4": [
@@ -40656,17 +40734,6 @@
    1,
    2
   ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
-  ],
   "runeforge": {
    "FourShieldStr2": [
     "FourShieldStr2VerisiumUnique1"
@@ -40726,10 +40793,9 @@
     ]
    },
    {
-    "stat": "unique_blood_barrier_applies_x_stacks_of_corrupted_blood_on_block+unique_blood_barrier_corrupted_blood_duration_ms+unique_blood_barrier_corrupted_blood_base_physical_damage_per_minute_as_%_of_maximum_life@1",
+    "stat": "apply_%_of_maximum_life_as_corrupted_blood_on_block",
     "values": [
-     5,
-     50
+     200
     ]
    }
   ],
@@ -40749,17 +40815,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Parry",
-    "skill": "ParryPlayer",
-    "nameRu": "Парирование",
-    "description": {
-     "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
-    }
-   }
   ],
   "cultivate": [
    {
@@ -40784,7 +40839,8 @@
     "conflicts": [
      "stun_threshold_+%",
      "local_shield_double_stun_threshold_while_active_blocking",
-     "stun_threshold_+%_per_rage"
+     "stun_threshold_+%_per_rage",
+     "stun_threshold_+%_while_channelling"
     ]
    },
    {
@@ -40929,17 +40985,6 @@
    1,
    2
   ],
-  "grants": [
-   {
-    "name": "Parry",
-    "skill": "ParryPlayer",
-    "nameRu": "Парирование",
-    "description": {
-     "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
-    }
-   }
-  ],
   "runeforge": {
    "FourShieldDex11": [
     "FourShieldDex11VerisiumUnique1"
@@ -41013,17 +41058,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Parry",
-    "skill": "ParryPlayer",
-    "nameRu": "Парирование",
-    "description": {
-     "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldDex1": [
@@ -41106,17 +41140,6 @@
    1,
    2
   ],
-  "grants": [
-   {
-    "name": "Parry",
-    "skill": "ParryPlayer",
-    "nameRu": "Парирование",
-    "description": {
-     "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
-    }
-   }
-  ],
   "runeforge": {
    "FourShieldDex5": [
     "FourShieldDex5VerisiumUnique1"
@@ -41196,17 +41219,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Parry",
-    "skill": "ParryPlayer",
-    "nameRu": "Парирование",
-    "description": {
-     "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldDex2": [
@@ -41288,17 +41300,6 @@
    1,
    2
   ],
-  "grants": [
-   {
-    "name": "Parry",
-    "skill": "ParryPlayer",
-    "nameRu": "Парирование",
-    "description": {
-     "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
-    }
-   }
-  ],
   "runeforge": {
    "FourShieldDex3": [
     "FourShieldDex3VerisiumUnique1"
@@ -41375,17 +41376,6 @@
    1,
    2
   ],
-  "grants": [
-   {
-    "name": "Parry",
-    "skill": "ParryPlayer",
-    "nameRu": "Парирование",
-    "description": {
-     "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
-    }
-   }
-  ],
   "runeforge": {
    "FourShieldDex6": [
     "FourShieldDex6VerisiumUnique1"
@@ -41398,12 +41388,12 @@
   "base": "Array Buckler",
   "itemClass": "buckler",
   "rarity": "unique",
-  "levelReq": 55,
+  "levelReq": 59,
   "req": {
-   "dex": 78
+   "dex": 83
   },
   "properties": {
-   "evasion": 126,
+   "evasion": 135,
    "block": 20
   },
   "implicits": [],
@@ -41451,14 +41441,14 @@
    {
     "stat": "cold_skill_gem_level_+",
     "values": [
-     2
+     1
     ],
     "opt": 6
    },
    {
     "stat": "lightning_skill_gem_level_+",
     "values": [
-     3
+     2
     ],
     "opt": 6
    }
@@ -41466,6 +41456,7 @@
   "tags": [
    "dex_armour",
    "dex_shield",
+   "oriath_basetype",
    "buckler",
    "shield",
    "armour"
@@ -41478,17 +41469,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Parry",
-    "skill": "ParryPlayer",
-    "nameRu": "Парирование",
-    "description": {
-     "en": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
-    }
-   }
   ],
   "options": [
    {
@@ -41654,13 +41634,13 @@
      {
       "stat": "cold_skill_gem_level_+",
       "values": [
-       2
+       1
       ]
      },
      {
       "stat": "lightning_skill_gem_level_+",
       "values": [
-       3
+       2
       ]
      }
     ],
@@ -41679,13 +41659,13 @@
      {
       "stat": "cold_skill_gem_level_+",
       "values": [
-       3
+       2
       ]
      },
      {
       "stat": "lightning_skill_gem_level_+",
       "values": [
-       2
+       1
       ]
      }
     ],
@@ -41710,7 +41690,7 @@
      {
       "stat": "lightning_skill_gem_level_+",
       "values": [
-       3
+       1
       ]
      }
     ],
@@ -41723,13 +41703,13 @@
      {
       "stat": "fire_skill_gem_level_+",
       "values": [
-       2
+       1
       ]
      },
      {
       "stat": "cold_skill_gem_level_+",
       "values": [
-       3
+       2
       ]
      },
      {
@@ -41748,7 +41728,7 @@
      {
       "stat": "fire_skill_gem_level_+",
       "values": [
-       3
+       2
       ]
      },
      {
@@ -41760,7 +41740,7 @@
      {
       "stat": "lightning_skill_gem_level_+",
       "values": [
-       2
+       1
       ]
      }
     ],
@@ -41773,19 +41753,19 @@
      {
       "stat": "fire_skill_gem_level_+",
       "values": [
-       3
+       1
       ]
      },
      {
       "stat": "cold_skill_gem_level_+",
       "values": [
-       2
+       1
       ]
      },
      {
       "stat": "lightning_skill_gem_level_+",
       "values": [
-       1
+       2
       ]
      }
     ],
@@ -41882,6 +41862,7 @@
    "str_dex_armour",
    "str_dex_shield",
    "ezomyte_basetype",
+   "targe",
    "shield",
    "armour"
   ],
@@ -41892,17 +41873,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStrDex1": [
@@ -41985,6 +41955,7 @@
    "str_dex_armour",
    "str_dex_shield",
    "maraketh_basetype",
+   "targe",
    "shield",
    "armour"
   ],
@@ -41995,17 +41966,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStrDex4": [
@@ -42076,6 +42036,7 @@
    "str_dex_armour",
    "str_dex_shield",
    "ezomyte_basetype",
+   "targe",
    "shield",
    "armour"
   ],
@@ -42086,17 +42047,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ]
  },
  {
@@ -42159,6 +42109,7 @@
    "str_int_armour",
    "str_int_shield",
    "ezomyte_basetype",
+   "crest",
    "shield",
    "armour"
   ],
@@ -42169,17 +42120,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStrInt1": [
@@ -42258,6 +42198,7 @@
    "str_int_armour",
    "str_int_shield",
    "maraketh_basetype",
+   "crest",
    "shield",
    "armour"
   ],
@@ -42268,17 +42209,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStrInt4": [
@@ -42337,6 +42267,7 @@
    "str_int_armour",
    "str_int_shield",
    "vaal_basetype",
+   "crest",
    "shield",
    "armour"
   ],
@@ -42347,17 +42278,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "cultivate": [
    {
@@ -42405,6 +42325,8 @@
     ],
     "conflicts": [
      "armour_%_applies_to_fire_cold_lightning_damage",
+     "x%_of_armour_applies_to_elemental_damage_per_5%_chance_to_deflect_each_hit",
+     "base_armour_%_applies_to_fire_damage",
      "current_energy_shield_%_as_elemental_damage_reduction"
     ]
    }
@@ -42475,6 +42397,7 @@
    "str_int_armour",
    "str_int_shield",
    "ezomyte_basetype",
+   "crest",
    "shield",
    "armour"
   ],
@@ -42485,17 +42408,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStrInt2": [
@@ -42574,6 +42486,7 @@
    "str_int_armour",
    "str_int_shield",
    "vaal_basetype",
+   "crest",
    "shield",
    "armour"
   ],
@@ -42585,17 +42498,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStrInt2Endgame": [
@@ -42662,27 +42564,17 @@
    "str_int_armour",
    "str_int_shield",
    "vaal_basetype",
+   "crest",
    "shield",
    "armour"
   ],
   "source": "pob",
   "nameRu": "Возрождение Феникса",
   "baseRu": "Гербовый щит знамения",
-  "art": "Art/2DItems/Offhand/Shields/Crest06",
+  "art": "Art/2DItems/Offhand/Shields/Uniques/RisenPhoenix",
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "cultivate": [
    {
@@ -42738,6 +42630,7 @@
      "GlobalDamageTypeGemLevel"
     ],
     "conflicts": [
+     "physical_skill_gem_level_+",
      "fire_skill_gem_level_+",
      "lightning_skill_gem_level_+",
      "elemental_skill_gem_level_+",
@@ -42833,6 +42726,7 @@
    "str_int_armour",
    "str_int_shield",
    "maraketh_basetype",
+   "crest",
    "shield",
    "armour"
   ],
@@ -42843,17 +42737,6 @@
   "sockets": [
    1,
    2
-  ],
-  "grants": [
-   {
-    "name": "Raise Shield",
-    "skill": "ShieldBlockPlayer",
-    "nameRu": "Поднять щит",
-    "description": {
-     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
-     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
-    }
-   }
   ],
   "runeforge": {
    "FourShieldStrInt3": [
@@ -42874,13 +42757,18 @@
   },
   "properties": {
    "physical_damage": [
-    30,
-    89
+    24,
+    71
    ],
    "attack_speed": 1.55,
    "crit_chance": 5
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "repeat_last_step_of_combo_attack",
+    "values": []
+   }
+  ],
   "explicits": [
    {
     "stat": "local_physical_damage_+%+local_weapon_no_physical_damage@3",
@@ -42958,6 +42846,7 @@
    }
   ],
   "tags": [
+   "maraketh_basetype",
    "spear",
    "one_hand_weapon",
    "onehand",
@@ -43043,11 +42932,11 @@
      "local_weapon_roll_crits_twice",
      "critical_strike_chance_+%",
      "local_critical_strike_chance",
+     "local_critical_strike_chance_+%",
      "allies_in_presence_critical_strike_chance_+%",
      "projectiles_crit_chance_+%_for_each_time_they_have_pierced",
      "override_weapon_base_critical_strike_chance",
      "local_weapon_base_crit_chance_permyriad_override",
-     "local_critical_strike_chance_+%",
      "critical_strike_chance_against_enemies_on_full_life_+%",
      "critical_strike_chance_+%_per_endurance_charge",
      "critical_strike_chance_+%_per_frenzy_charge"
@@ -43071,6 +42960,9 @@
     ],
     "groups": [
      "TreatResistsAsInverted"
+    ],
+    "conflicts": [
+     "treat_frozen_enemy_monster_resistances_as_inverted"
     ]
    },
    {
@@ -43236,7 +43128,7 @@
     16,
     27
    ],
-   "attack_speed": 1.6,
+   "attack_speed": 1.55,
    "crit_chance": 5
   },
   "implicits": [
@@ -43378,12 +43270,12 @@
    {
     "stat": "local_physical_damage_+%+local_weapon_no_physical_damage@3",
     "values": [
-     250
+     150
     ],
     "ranges": [
      [
-      150,
-      250
+      100,
+      150
      ]
     ]
    },
@@ -43407,12 +43299,12 @@
    {
     "stat": "local_critical_strike_chance",
     "values": [
-     8
+     7
     ],
     "ranges": [
      [
-      5,
-      8
+      3,
+      7
      ]
     ]
    },
@@ -43426,6 +43318,7 @@
    }
   ],
   "tags": [
+   "vaal_basetype",
    "spear",
    "one_hand_weapon",
    "onehand",
@@ -43617,6 +43510,7 @@
      "enemies_in_presence_have_exposure+exposure_art_variation",
      "enemies_in_presence_have_exposure",
      "exposure_art_variation",
+     "local_inflict_exposure_on_hit_%_chance",
      "base_inflict_cold_exposure_on_hit_%_chance"
     ]
    },
@@ -43683,6 +43577,7 @@
      "GlobalDamageTypeGemLevel"
     ],
     "conflicts": [
+     "physical_skill_gem_level_+",
      "fire_skill_gem_level_+",
      "lightning_skill_gem_level_+",
      "elemental_skill_gem_level_+",
@@ -43702,11 +43597,13 @@
      "CullingStrike"
     ],
     "conflicts": [
+     "local_culling_strike_vs_unique_enemy",
      "local_culling_strike",
      "culling_strike_enemies_on_block",
      "local_cull_frozen_enemies_on_hit",
      "kill_enemy_on_hit_if_under_10%_life",
-     "culling_strike_threshold_+%"
+     "base_culling_strike_threshold_+%",
+     "culling_strike_threshold_+%_vs_rare_or_unique_monsters"
     ]
    }
   ],
@@ -43817,9 +43714,9 @@
   "properties": {
    "physical_damage": [
     12,
-    22
+    23
    ],
-   "attack_speed": 1.7,
+   "attack_speed": 1.6,
    "crit_chance": 5
   },
   "implicits": [],
@@ -43913,20 +43810,25 @@
   "base": "Helix Spear",
   "itemClass": "spear",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "str": 36,
-   "dex": 89
+   "str": 34,
+   "dex": 84
   },
   "properties": {
    "physical_damage": [
-    37,
-    68
+    38,
+    71
    ],
-   "attack_speed": 1.6,
+   "attack_speed": 1.45,
    "crit_chance": 5
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "physical_damage_is_lucky",
+    "values": []
+   }
+  ],
   "explicits": [
    {
     "stat": "local_attack_speed_+%",
@@ -43981,6 +43883,7 @@
    }
   ],
   "tags": [
+   "thebeast_basetype",
    "spear",
    "one_hand_weapon",
    "onehand",
@@ -44031,13 +43934,18 @@
   },
   "properties": {
    "physical_damage": [
-    13,
-    38
+    12,
+    35
    ],
    "attack_speed": 1.55,
    "crit_chance": 5
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "repeat_last_step_of_combo_attack",
+    "values": []
+   }
+  ],
   "explicits": [
    {
     "stat": "local_added_physical_damage",
@@ -44059,12 +43967,12 @@
    {
     "stat": "local_critical_strike_chance",
     "values": [
-     8
+     6
     ],
     "ranges": [
      [
-      5,
-      8
+      4,
+      6
      ]
     ]
    },
@@ -44439,6 +44347,12 @@
   "implicits": [],
   "explicits": [
    {
+    "stat": "non_skill_all_damage_%_to_gain_as_chaos_per_3_life_cost",
+    "values": [
+     1
+    ]
+   },
+   {
     "stat": "base_cast_speed_+%",
     "values": [
      30
@@ -44453,12 +44367,6 @@
    {
     "stat": "base_skill_cost_life_instead_of_mana_%@1",
     "values": []
-   },
-   {
-    "stat": "non_skill_all_damage_%_to_gain_as_chaos_per_3_life_cost",
-    "values": [
-     1
-    ]
    }
   ],
   "tags": [
@@ -44782,7 +44690,7 @@
   ],
   "grants": [
    {
-    "name": "Spiraling Conspiracy",
+    "name": "Spiralling Conspiracy",
     "level": 20,
     "levelMin": 1,
     "skill": "SummonSpiralingConspiracyPlayer",
@@ -45246,33 +45154,38 @@
  {
   "id": "unique-collapsing_horizon",
   "name": "Collapsing Horizon",
-  "base": "Wyrm Quarterstaff",
+  "base": "Aeonic Quarterstaff",
   "itemClass": "warstaff",
   "rarity": "unique",
-  "levelReq": 65,
+  "levelReq": 61,
   "req": {
-   "dex": 89,
-   "int": 36
+   "dex": 84,
+   "int": 34
   },
   "properties": {
    "physical_damage": [
-    57,
-    94
+    49,
+    82
    ],
-   "attack_speed": 1.4,
+   "attack_speed": 1.3,
    "crit_chance": 10
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "number_of_additional_curses_allowed@1",
+    "values": []
+   }
+  ],
   "explicits": [
    {
     "stat": "local_critical_strike_chance",
     "values": [
-     10
+     6
     ],
     "ranges": [
      [
-      5,
-      10
+      3,
+      6
      ]
     ]
    },
@@ -45300,6 +45213,7 @@
    }
   ],
   "tags": [
+   "thebeast_basetype",
    "warstaff",
    "two_hand_weapon",
    "twohand",
@@ -45327,8 +45241,8 @@
   },
   "properties": {
    "physical_damage": [
-    51,
-    85
+    47,
+    78
    ],
    "attack_speed": 1.4,
    "crit_chance": 10
@@ -45439,13 +45353,20 @@
   },
   "properties": {
    "physical_damage": [
-    19,
-    39
+    18,
+    38
    ],
-   "attack_speed": 1.5,
+   "attack_speed": 1.4,
    "crit_chance": 10
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "freeze_consumptions_+",
+    "values": [
+     1
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_added_cold_damage",
@@ -45556,10 +45477,10 @@
   },
   "properties": {
    "physical_damage": [
-    28,
-    51
+    27,
+    49
    ],
-   "attack_speed": 1.4,
+   "attack_speed": 1.35,
    "crit_chance": 10
   },
   "implicits": [],
@@ -45655,10 +45576,10 @@
   },
   "properties": {
    "physical_damage": [
-    9,
-    18
+    8,
+    17
    ],
-   "attack_speed": 1.4,
+   "attack_speed": 1.35,
    "crit_chance": 10
   },
   "implicits": [
@@ -45729,8 +45650,8 @@
     16,
     26
    ],
-   "attack_speed": 1.4,
-   "crit_chance": 12
+   "attack_speed": 1.3,
+   "crit_chance": 13
   },
   "implicits": [],
   "explicits": [
@@ -45770,7 +45691,13 @@
    {
     "stat": "base_fire_damage_resistance_%",
     "values": [
-     20
+     30
+    ],
+    "ranges": [
+     [
+      20,
+      30
+     ]
     ]
    },
    {
@@ -45927,14 +45854,14 @@
     "opt": 9
    },
    {
-    "stat": "base_chance_to_inflict_bleeding_%",
+    "stat": "hit_damage_pin_multiplier_+%",
     "values": [
-     30
+     50
     ],
     "ranges": [
      [
-      20,
-      30
+      40,
+      50
      ]
     ],
     "opt": 9
@@ -46182,14 +46109,14 @@
       ]
      },
      {
-      "stat": "base_chance_to_inflict_bleeding_%",
+      "stat": "hit_damage_pin_multiplier_+%",
       "values": [
-       30
+       50
       ],
       "ranges": [
        [
-        20,
-        30
+        40,
+        50
        ]
       ]
      }
@@ -46265,8 +46192,8 @@
   "req": {},
   "properties": {
    "physical_damage": [
-    9,
-    15
+    8,
+    13
    ],
    "attack_speed": 1.25,
    "crit_chance": 8
@@ -46359,7 +46286,7 @@
   "properties": {
    "physical_damage": [
     43,
-    71
+    72
    ],
    "attack_speed": 1.25,
    "crit_chance": 8
@@ -46461,11 +46388,11 @@
      "local_weapon_roll_crits_twice",
      "critical_strike_chance_+%",
      "local_critical_strike_chance",
+     "local_critical_strike_chance_+%",
      "allies_in_presence_critical_strike_chance_+%",
      "projectiles_crit_chance_+%_for_each_time_they_have_pierced",
      "override_weapon_base_critical_strike_chance",
      "local_weapon_base_crit_chance_permyriad_override",
-     "local_critical_strike_chance_+%",
      "critical_strike_chance_against_enemies_on_full_life_+%",
      "critical_strike_chance_+%_per_endurance_charge",
      "critical_strike_chance_+%_per_frenzy_charge"
@@ -46477,17 +46404,17 @@
      {
       "stat": "local_added_physical_damage",
       "values": [
-       73,
-       91
+       47,
+       61
       ],
       "ranges": [
        [
-        65,
-        73
+        41,
+        47
        ],
        [
-        83,
-        91
+        53,
+        61
        ]
       ]
      }
@@ -46496,6 +46423,9 @@
      "PhysicalDamage"
     ],
     "conflicts": [
+     "allies_in_presence_attack_added_physical_damage",
+     "allies_in_presence_attack_minimum_added_physical_damage",
+     "allies_in_presence_attack_maximum_added_physical_damage",
      "attack_added_physical_damage",
      "attack_minimum_added_physical_damage",
      "attack_maximum_added_physical_damage",
@@ -46510,6 +46440,8 @@
      "attack_added_physical_damage_per_25_strength",
      "attack_minimum_added_physical_damage_per_25_strength",
      "attack_maximum_added_physical_damage_per_25_strength",
+     "non_skill_base_all_damage_%_to_gain_as_physical_if_used_from_readied",
+     "attack_spend_x%_maximum_ward_for_added_physical_damage",
      "non_skill_base_all_damage_%_to_gain_as_physical"
     ]
    },
@@ -46553,8 +46485,8 @@
   },
   "properties": {
    "physical_damage": [
-    72,
-    150
+    74,
+    153
    ],
    "attack_speed": 1.2,
    "crit_chance": 8
@@ -46592,6 +46524,12 @@
     ]
    },
    {
+    "stat": "non_skill_physical_damage_%_to_convert_to_fire_with_bear_skills",
+    "values": [
+     80
+    ]
+   },
+   {
     "stat": "local_attack_speed_+%",
     "values": [
      -20
@@ -46613,12 +46551,6 @@
       30,
       40
      ]
-    ]
-   },
-   {
-    "stat": "non_skill_physical_damage_%_to_convert_to_fire_with_bear_skills",
-    "values": [
-     80
     ]
    },
    {
@@ -46681,10 +46613,10 @@
   },
   "properties": {
    "physical_damage": [
-    20,
-    34
+    22,
+    37
    ],
-   "attack_speed": 1.25,
+   "attack_speed": 1.2,
    "crit_chance": 8
   },
   "implicits": [
@@ -46781,7 +46713,7 @@
     "skill": "HyenaCacklePlayer",
     "nameRu": "Хохочущие спутники",
     "description": {
-     "en": "Activate to summon a cackle of Hyena Companions. The cackle is treated as a single Companion for effects that count or limit Companions, regardless of the number of Hyenas in the cackle. Hyenas whoop when they first appear, Hindering nearby enemies, and have a chance to Maim enemies they Hit.",
+     "en": "Activate to summon a Pack of Hyena Companions. Hyenas whoop when they first appear, Hindering nearby enemies, and have a chance to Maim enemies they Hit.",
      "ru": "При активации призывает стаю компаньонов-гиен. При первом появлении гиены воют, сковывая врагов поблизости, и могут изувечить врагов при ударе."
     }
    }
@@ -46853,16 +46785,8 @@
     ]
    },
    {
-    "stat": "local_chance_to_bleed_on_hit_%",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
-    ]
+    "stat": "local_chance_to_bleed_on_hit_50%",
+    "values": []
    },
    {
     "stat": "x%_damage_taken_recouped_as_life_per_5_rage",
@@ -46922,8 +46846,8 @@
   },
   "properties": {
    "physical_damage": [
-    71,
-    107
+    65,
+    98
    ],
    "attack_speed": 1.1,
    "crit_chance": 5
@@ -47182,7 +47106,7 @@
     "skill": "CorpseCloudPlayer",
     "nameRu": "Разложение",
     "description": {
-     "en": "Consume a Corpse to create a cloud of flammable Poisonous gas. Any Burning effects or Detonator skills will explode the gas cloud, creating a fiery explosion.",
+     "en": "Consume a Corpse to create a cloud of flammable gas that inflicts Necrotic Poison on enemies within it. Detonator Skills will explode the gas cloud, creating a fiery blast.",
      "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Эффекты подожжённой земли или умения детонации взорвут облако огнём."
     }
    }
@@ -47347,6 +47271,30 @@
   "implicits": [],
   "explicits": [
    {
+    "stat": "spells_gain_%_of_damage_as_extra_chaos_per_curse_on_target",
+    "values": [
+     31
+    ],
+    "ranges": [
+     [
+      23,
+      31
+     ]
+    ]
+   },
+   {
+    "stat": "spells_gain_%_of_damage_as_extra_phys_per_curse_on_target",
+    "values": [
+     31
+    ],
+    "ranges": [
+     [
+      23,
+      31
+     ]
+    ]
+   },
+   {
     "stat": "spell_damage_+%",
     "values": [
      113
@@ -47377,30 +47325,6 @@
    {
     "stat": "curse_ignores_curse_limit",
     "values": []
-   },
-   {
-    "stat": "spells_gain_%_of_damage_as_extra_chaos_per_curse_on_target",
-    "values": [
-     31
-    ],
-    "ranges": [
-     [
-      23,
-      31
-     ]
-    ]
-   },
-   {
-    "stat": "spells_gain_%_of_damage_as_extra_phys_per_curse_on_target",
-    "values": [
-     31
-    ],
-    "ranges": [
-     [
-      23,
-      31
-     ]
-    ]
    }
   ],
   "tags": [
@@ -47450,7 +47374,7 @@
    {
     "stat": "local_rune_effect_+%",
     "values": [
-     200
+     100
     ]
    }
   ],
@@ -60556,7 +60480,7 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "unique_jewel_specific_skill_level_+:AlchemistsBoonPlayer",
+    "stat": "unique_jewel_specific_skill_level_+:TriggeredAcceleratedGrowthOnDrenchPlayer",
     "values": [
      3
     ],
@@ -60578,6 +60502,24 @@
   ],
   "source": "game",
   "options": [
+   {
+    "name": "Accelerated Growth",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredAcceleratedGrowthOnDrenchPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
    {
     "name": "Alchemist's Boon",
     "implicits": [],
@@ -60620,6 +60562,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:AncestralWarriorTotemPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Anchor Drop",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:AnchorDropPlayer",
       "values": [
        3
       ],
@@ -60687,6 +60647,24 @@
     ]
    },
    {
+    "name": "Arcane Parry",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ArcaneParryPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Archmage",
     "implicits": [],
     "explicits": [
@@ -60710,6 +60688,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:ArcticArmourPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Arctic Cyclone",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ArcticCyclonePlayer",
       "values": [
        3
       ],
@@ -60903,6 +60899,24 @@
     ]
    },
    {
+    "name": "Batwing Brume",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:BatwingBrumePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Berserk",
     "implicits": [],
     "explicits": [
@@ -60957,11 +60971,101 @@
     ]
    },
    {
+    "name": "Blade Conduit",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:BladeConduitPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Blade of Night",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:BladeOfNightPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Blade Plunge",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:BladePlungePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Blade Vortex",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:BladeVortexPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Blasphemy",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:BlasphemyPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Blazing Vortex",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:BlazingVortexPlayer",
       "values": [
        3
       ],
@@ -61011,11 +61115,65 @@
     ]
    },
    {
+    "name": "Blood Nova",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredBloodNovaFromLifeFlaskPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Blood Rage",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:BloodRagePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Bloodhound's Mark",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:BloodhoundsMarkPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Bloodied Blade",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ChannelledBloodiedBladePlayer",
       "values": [
        3
       ],
@@ -61065,11 +61223,47 @@
     ]
    },
    {
+    "name": "Bone Shrapnel",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredBoneShrapnelOnPinPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Boneshatter",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:BoneshatterPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Bonespear Field",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:BonespearFieldPlayer",
       "values": [
        3
       ],
@@ -61124,6 +61318,60 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:BriarpatchPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Bunkerbuster",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:BunkerbusterPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Buried Blade",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredBuriedBladeFromFrenzyChargePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Candlemaker's Incinerate",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:CandlemakersIncineratePlayer",
       "values": [
        3
       ],
@@ -61227,6 +61475,24 @@
     ]
    },
    {
+    "name": "Charged Slash",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ChargedSlashPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Charged Staff",
     "implicits": [],
     "explicits": [
@@ -61263,11 +61529,65 @@
     ]
    },
    {
+    "name": "Cloak of Darkness",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:CloakOfDarknessPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Cluster Grenade",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:ClusterGrenadePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Cluster Trap",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ClusterTrapThrowPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Cobra Lash",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:CobraLashPlayer",
       "values": [
        3
       ],
@@ -61317,6 +61637,24 @@
     ]
    },
    {
+    "name": "Concussive Trap",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ConcussiveTrapThrowPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Contagion",
     "implicits": [],
     "explicits": [
@@ -61335,11 +61673,47 @@
     ]
    },
    {
+    "name": "Contingency Plan",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ContingencyPlanPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Convalescence",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:ConvalescencePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Crater",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredCraterFromEnduranceChargePlayer",
       "values": [
        3
       ],
@@ -61394,6 +61768,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:CullTheWeakPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Cyclone",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:CyclonePlayer",
       "values": [
        3
       ],
@@ -61466,6 +61858,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:DespairPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Detonate",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:DetonatePlayer",
       "values": [
        3
       ],
@@ -61587,11 +61997,47 @@
     ]
    },
    {
+    "name": "Duplicity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:DuplicityPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Earthquake",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:EarthquakePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Earthrend",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:EarthrendPlayer",
       "values": [
        3
       ],
@@ -61623,6 +62069,42 @@
     ]
    },
    {
+    "name": "Echoing Strikes",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:EchoingStrikesPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Eclipse",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:EclipsePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Electrocuting Arrow",
     "implicits": [],
     "explicits": [
@@ -61641,11 +62123,47 @@
     ]
    },
    {
+    "name": "Electrocution Trap",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ElectrocutionTrapThrowPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Elemental Conflux",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:ElementalConfluxPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Elemental Discharge",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredElementalDischargeOnConsumeIgnitePlayer",
       "values": [
        3
       ],
@@ -61767,6 +62285,42 @@
     ]
    },
    {
+    "name": "Engage",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:EngagePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Engulf in Darkness",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:EngulfedInDarknessFromHitWithChaosSkillsPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Entangle",
     "implicits": [],
     "explicits": [
@@ -61844,6 +62398,60 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:EternalRagePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Eternal Screams",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:EternalScreamsPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Ethereal Knives",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:EtherealKnivesPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Eviscerate",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:EvisceratePlayer",
       "values": [
        3
       ],
@@ -61965,6 +62573,24 @@
     ]
    },
    {
+    "name": "Fangs of Agnar",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:FangsOfAgnarDividePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Fangs of Frost",
     "implicits": [],
     "explicits": [
@@ -62006,6 +62632,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:FerociousRoarMetaPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Fire Trap",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:FireTrapThrowPlayer",
       "values": [
        3
       ],
@@ -62145,6 +62789,24 @@
     ]
    },
    {
+    "name": "Flesh Chunks",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredFleshChunksOnKillPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Flicker Strike",
     "implicits": [],
     "explicits": [
@@ -62240,6 +62902,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:FreezingSalvoPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Freezing Trap",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:FreezingTrapThrowPlayer",
       "values": [
        3
       ],
@@ -62397,11 +63077,11 @@
     ]
    },
    {
-    "name": "Galvanic Shards",
+    "name": "Galvanic Rounds",
     "implicits": [],
     "explicits": [
      {
-      "stat": "unique_jewel_specific_skill_level_+:GalvanicShardsAmmoPlayer",
+      "stat": "unique_jewel_specific_skill_level_+:GalvanicRoundsAmmoPlayer",
       "values": [
        3
       ],
@@ -62487,6 +63167,24 @@
     ]
    },
    {
+    "name": "Geyser",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:GeyserPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Ghost Dance",
     "implicits": [],
     "explicits": [
@@ -62559,6 +63257,42 @@
     ]
    },
    {
+    "name": "Gladiator's Prowess",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:GladiatorsProwessPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Grim Bargain",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:GrimBargainPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Grim Feast",
     "implicits": [],
     "explicits": [
@@ -62582,6 +63316,42 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:GrimPillarsPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Guillotine",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:GuillotineDropPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Haemorrhage",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:HaemorrhagePlayer",
       "values": [
        3
       ],
@@ -62793,6 +63563,24 @@
     ]
    },
    {
+    "name": "Ice Fragments",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredIceFragmentsOnHitPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Ice Nova",
     "implicits": [],
     "explicits": [
@@ -62883,6 +63671,24 @@
     ]
    },
    {
+    "name": "Impaling Blade",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredImpalingBladeOnStunPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Incendiary Shot",
     "implicits": [],
     "explicits": [
@@ -62937,11 +63743,65 @@
     ]
    },
    {
+    "name": "Infernal Step",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:InfernalStepPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Intimidate",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:IntimidatePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Iron Ward",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:IronWardPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Jagged Edge",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:JaggedEdgePlayer",
       "values": [
        3
       ],
@@ -62973,11 +63833,11 @@
     ]
    },
    {
-    "name": "Kinetic Bash",
+    "name": "Kinetic Overload",
     "implicits": [],
     "explicits": [
      {
-      "stat": "unique_jewel_specific_skill_level_+:HazardousHoldoutPlayer",
+      "stat": "unique_jewel_specific_skill_level_+:KineticOverloadPlayer",
       "values": [
        3
       ],
@@ -63297,24 +64157,6 @@
     ]
    },
    {
-    "name": "Mirage Archer",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:MetaMirageArcherPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
     "name": "Molten Blast",
     "implicits": [],
     "explicits": [
@@ -63333,11 +64175,101 @@
     ]
    },
    {
+    "name": "Molten Forge",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:MoltenForgeFallPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Moonbeams",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredMoonbeamFromPowerChargePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Mortar Cannon",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:MetaMortarCannonPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Mountain's Wake",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredMountainsWakePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Nightmare",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:NightmarePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Null Trap",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:NullTrapThrowPlayer",
       "values": [
        3
       ],
@@ -63441,6 +64373,42 @@
     ]
    },
    {
+    "name": "Perfect Draw",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:PerfectDrawPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Perfect Squall",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:PerfectSquallPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Perfect Strike",
     "implicits": [],
     "explicits": [
@@ -63459,11 +64427,47 @@
     ]
    },
    {
+    "name": "Perforate",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:PerforatePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Permafrost Bolts",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:PermafrostBoltsAmmoPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Pestilent Volley",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:PestilentVolleyPlayer",
       "values": [
        3
       ],
@@ -63500,6 +64504,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:PlasmaBlastAmmoPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Poison Trap",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:PoisonTrapThrowPlayer",
       "values": [
        3
       ],
@@ -63603,6 +64625,24 @@
     ]
    },
    {
+    "name": "Projected Mirage",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:MetaMirageArcherPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Punch",
     "implicits": [],
     "explicits": [
@@ -63680,6 +64720,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:RainOfBladesPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Rain of Steel",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:RainOfSteelPlayer",
       "values": [
        3
       ],
@@ -63819,6 +64877,24 @@
     ]
    },
    {
+    "name": "Redirection",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:RedirectionPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Refutation",
     "implicits": [],
     "explicits": [
@@ -63842,6 +64918,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:WyvernRendPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Rending Dash",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:RendingDashPlayer",
       "values": [
        3
       ],
@@ -63981,6 +65075,42 @@
     ]
    },
    {
+    "name": "Sand Scour",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ChannelledSandScourPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Sandblast",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:SandblastPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Savage Fury",
     "implicits": [],
     "explicits": [
@@ -64017,11 +65147,83 @@
     ]
    },
    {
+    "name": "Scrap Collector",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ScrapCollectorPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Seething Metal",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:SeethingMetalReservationPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Seismic Cry",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:SeismicCryPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Shadow Assault",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ShadowAssaultPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Shadow Extraction",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ShadowExtractionPlayer",
       "values": [
        3
       ],
@@ -64107,11 +65309,29 @@
     ]
    },
    {
-    "name": "Shockburst Rounds",
+    "name": "Shock and Awe",
     "implicits": [],
     "explicits": [
      {
-      "stat": "unique_jewel_specific_skill_level_+:ShockburstRoundsAmmoPlayer",
+      "stat": "unique_jewel_specific_skill_level_+:ShockAndAwePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Shockburst Shards",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ShockburstShardsAmmoPlayer",
       "values": [
        3
       ],
@@ -64220,6 +65440,42 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:SiegeCascadeAmmoPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Siege of Sands",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:SiegeOfSandsPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Siege of Time",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:SiegeOfTimePlayer",
       "values": [
        3
       ],
@@ -64395,11 +65651,47 @@
     ]
    },
    {
+    "name": "Skewer",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:SkewerPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Skyfall",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:SkyfallPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Slicing Winds",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:SlicingWindsPlayer",
       "values": [
        3
       ],
@@ -64490,6 +65782,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:NightfallSoaringMidnightPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Soul Extraction",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:SoulExtractionPlayer",
       "values": [
        3
       ],
@@ -64629,6 +65939,24 @@
     ]
    },
    {
+    "name": "Spirits of Solerai",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:SpiritsOfSoleraiPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Staggering Palm",
     "implicits": [],
     "explicits": [
@@ -64652,6 +65980,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:StampedePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Storm Caster",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ByrnabasTornadoColdPlayer",
       "values": [
        3
       ],
@@ -64737,6 +66083,24 @@
     ]
    },
    {
+    "name": "Stormhunt",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:StormhuntPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Sunder",
     "implicits": [],
     "explicits": [
@@ -64809,6 +66173,42 @@
     ]
    },
    {
+    "name": "Tasalio's Charge",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TasaliosChargePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Tear Through Reality",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TearThroughRealityPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Tempest Bell",
     "implicits": [],
     "explicits": [
@@ -64868,6 +66268,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:ThrashingVinesPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Thunderous Impact",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredThunderousImpactPlayer",
       "values": [
        3
       ],
@@ -64994,6 +66412,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:ToxicGrowthPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Toxic Pustules",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:TriggeredToxicPustuleOnPoisonPlayer",
       "values": [
        3
       ],
@@ -65156,6 +66592,42 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:VineArrowPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Viper Strike",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:ViperStrikePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Viper's Bite",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:VipersBitePlayer",
       "values": [
        3
       ],
@@ -65349,11 +66821,47 @@
     ]
    },
    {
+    "name": "Weaver's Trap",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:WeaverTrapThrowPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Whirling Assault",
     "implicits": [],
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:WhirlingAssaultPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Whirling Blades",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:WhirlingBladesPlayer",
       "values": [
        3
       ],
@@ -65390,6 +66898,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:WhirlwindLancePlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Whispers of the Damned",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:WhispersOfTheDamnedPlayer",
       "values": [
        3
       ],
@@ -65498,6 +67024,24 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:WolfPackPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Worldcutter",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:WorldcutterPlayer",
       "values": [
        3
       ],
@@ -65977,12 +67521,12 @@
      {
       "stat": "base_spirit",
       "values": [
-       12
+       8
       ],
       "ranges": [
        [
-        8,
-        12
+        6,
+        8
        ]
       ],
       "radius": "notable"
@@ -66504,12 +68048,12 @@
      {
       "stat": "base_spirit",
       "values": [
-       12
+       8
       ],
       "ranges": [
        [
-        8,
-        12
+        6,
+        8
        ]
       ],
       "radius": "small"
@@ -66774,6 +68318,24 @@
       ],
       "ctags": [
        "attack"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PassageUniqueAmanamuAbyssalWastingReducesFireRes",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "abyssal_wasting_fire_resistance_%@1",
+      "values": [
+       -15
+      ],
+      "ranges": [
+       [
+        -15,
+        -10
+       ]
       ]
      }
     ]
@@ -67199,8 +68761,7 @@
        ]
       ],
       "ctags": [
-       "unveiled_mod",
-       "heart_unique_jewel_prefix"
+       "soul_entrapment_soul"
       ]
      }
     ]
@@ -67286,7 +68847,7 @@
     "implicits": [],
     "explicits": [
      {
-      "stat": "accuracy_rating_+%_vs_abyssal_wasting_afflicted",
+      "stat": "accuracy_rating_+%",
       "values": [
        40
       ],
@@ -67295,6 +68856,9 @@
         30,
         40
        ]
+      ],
+      "ctags": [
+       "attack"
       ]
      }
     ]
@@ -67351,6 +68915,24 @@
       "values": [],
       "ctags": [
        "elemental"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PassageUniqueKurgalAbyssalWastingReducesColdRes",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "abyssal_wasting_cold_resistance_%@1",
+      "values": [
+       -15
+      ],
+      "ranges": [
+       [
+        -15,
+        -10
+       ]
       ]
      }
     ]
@@ -67505,6 +69087,9 @@
         3,
         5
        ]
+      ],
+      "ctags": [
+       "mutatedunique_vaal"
       ]
      }
     ]
@@ -67995,6 +69580,24 @@
        [
         20,
         30
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PassageUniqueUlamanAbyssalWastingReducesLightningRes",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "abyssal_wasting_lightning_resistance_%@1",
+      "values": [
+       -15
+      ],
+      "ranges": [
+       [
+        -15,
+        -10
        ]
       ]
      }
@@ -69041,7 +70644,7 @@
     "implicits": [],
     "explicits": [
      {
-      "stat": "wither_inflicted_also_does_fire",
+      "stat": "wither_inflicted_also_does_fire_hits",
       "values": []
      }
     ],
@@ -70068,6 +71671,17 @@
     "group": 1
    },
    {
+    "name": "UniqueLoreweaveOriginalSin2",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "enemies_in_presence_have_no_chaos_resistance",
+      "values": []
+     }
+    ],
+    "group": 1
+   },
+   {
     "name": "UniqueLoreweavePerandusSeal1",
     "implicits": [],
     "explicits": [
@@ -70409,12 +72023,12 @@
     "implicits": [],
     "explicits": [
      {
-      "stat": "wind_skills_count_as_empowered_by_chilled_ground+wind_skills_count_as_empowered_by_ignited_ground+wind_skills_count_as_empowered_by_shocked_ground@6",
-      "values": []
-     },
-     {
-      "stat": "wind_skills_can_be_empowered_by_multiple_elements",
-      "values": []
+      "stat": "wind_skills_count_as_empowered_by_ignited_ground_chance_%+wind_skills_count_as_empowered_by_shocked_ground_chance_%+wind_skills_count_as_empowered_by_chilled_ground_chance_%@6",
+      "values": [
+       33,
+       33,
+       33
+      ]
      }
     ],
     "group": 1
@@ -70505,6 +72119,17 @@
     "explicits": [
      {
       "stat": "all_damage_taken_chills_you_while_bleeding",
+      "values": []
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "UniqueLoreweaveVenopuncture3",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "shatter_on_kill_vs_bleeding_enemies",
       "values": []
      }
     ],
@@ -70612,13 +72237,12 @@
     ],
     "opt": 35,
     "ctags": [
-     "unveiled_mod",
-     "heart_unique_jewel_suffix",
+     "soul_entrapment_soul",
      "ailment"
     ]
    },
    {
-    "stat": "ailment_threshold_+_from_%_maximum_energy_shield",
+    "stat": "add_%_maximum_energy_shield_to_ailment_threshold",
     "values": [
      10
     ],
@@ -70702,15 +72326,7 @@
     "explicits": [
      {
       "stat": "body_armour_+%",
-      "values": [
-       60
-      ],
-      "ranges": [
-       [
-        40,
-        60
-       ]
-      ],
+      "values": [],
       "ctags": [
        "defences",
        "unveiled_mod",
@@ -70823,7 +72439,7 @@
     "implicits": [],
     "explicits": [
      {
-      "stat": "culling_strike_threshold_+%",
+      "stat": "base_culling_strike_threshold_+%",
       "values": [
        25
       ],
@@ -70999,15 +72615,7 @@
     "explicits": [
      {
       "stat": "body_armour_evasion_rating_+%",
-      "values": [
-       60
-      ],
-      "ranges": [
-       [
-        40,
-        60
-       ]
-      ],
+      "values": [],
       "ctags": [
        "defences",
        "unveiled_mod",
@@ -71419,8 +73027,7 @@
        ]
       ],
       "ctags": [
-       "unveiled_mod",
-       "heart_unique_jewel_prefix"
+       "soul_entrapment_soul"
       ]
      }
     ],
@@ -71512,8 +73119,7 @@
        ]
       ],
       "ctags": [
-       "unveiled_mod",
-       "heart_unique_jewel_suffix",
+       "soul_entrapment_soul",
        "ailment"
       ]
      }
@@ -71525,7 +73131,7 @@
     "implicits": [],
     "explicits": [
      {
-      "stat": "ailment_threshold_+_from_%_maximum_energy_shield",
+      "stat": "add_%_maximum_energy_shield_to_ailment_threshold",
       "values": [
        10
       ],
@@ -71886,8 +73492,7 @@
        ]
       ],
       "ctags": [
-       "unveiled_mod",
-       "heart_unique_jewel_suffix"
+       "soul_entrapment_soul"
       ]
      }
     ],
@@ -72260,8 +73865,7 @@
        ]
       ],
       "ctags": [
-       "unveiled_mod",
-       "heart_unique_jewel_prefix"
+       "soul_entrapment_soul"
       ]
      }
     ],
@@ -72366,7 +73970,7 @@
     "implicits": [],
     "explicits": [
      {
-      "stat": "stun_threshold_+_from_%_maximum_energy_shield",
+      "stat": "add_%_maximum_energy_shield_to_stun_threshold",
       "values": [
        10
       ],
