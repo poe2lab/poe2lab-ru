@@ -647,6 +647,27 @@
       "verified": true
     },
     {
+      "id": "a5_trax",
+      "stage": "act5",
+      "source": {
+        "ru": "Тракс (Книга специализации)",
+        "en": "Trax (Book of Specialisation)"
+      },
+      "options": [
+        {
+          "id": "points",
+          "name": {
+            "ru": "+2 очка пассивных умений для набора оружия",
+            "en": "+2 Weapon Set Passive Skill Points"
+          },
+          "mods": [],
+          "weaponSetPoints": 2
+        }
+      ],
+      "defaultOption": "points",
+      "verified": true
+    },
+    {
       "id": "i_ozvin",
       "stage": "act6",
       "source": {
