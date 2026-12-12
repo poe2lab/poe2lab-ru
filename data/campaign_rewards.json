@@ -512,8 +512,8 @@
         {
           "id": "defences",
           "name": {
-            "ru": "+30% к броне, уклонению и ЭЩ",
-            "en": "30% increased Global Defences"
+            "ru": "Урок Каома: +30% к броне, уклонению и ЭЩ",
+            "en": "Kaom's Lesson: 30% increased Global Defences"
           },
           "mods": [
             {
@@ -527,8 +527,8 @@
         {
           "id": "trio",
           "name": {
-            "ru": "15% брони против стихий, отклонение 12% от уклонения, ЭЩ на 12% быстрее",
-            "en": "15% Armour vs Elemental, Deflection 12% of Evasion, 12% faster ES recharge start"
+            "ru": "Урок Ракиаты: 15% брони против стихий, отклонение 12% от уклонения, ЭЩ на 12% быстрее",
+            "en": "Rakiata's Lesson: 15% Armour vs Elemental, Deflection 12% of Evasion, 12% faster ES recharge start"
           },
           "mods": [
             {
@@ -553,7 +553,8 @@
         }
       ],
       "defaultOption": "defences",
-      "verified": true
+      "verified": true,
+      "note": "Оба варианта сверены по скринам Дмитрия (1.0, 2026-12-12)"
     },
     {
       "id": "a4_white_yama",
@@ -748,7 +749,7 @@
     },
     {
       "id": "i_tattoo_tawhoa",
-      "stage": "act5",
+      "stage": "act4",
       "source": {
         "ru": "Испытание Тахоа (татуировка)",
         "en": "Tawhoa's Test (tattoo)"
@@ -791,7 +792,7 @@
     },
     {
       "id": "i_tattoo_tasalio",
-      "stage": "act5",
+      "stage": "act4",
       "source": {
         "ru": "Испытание Тасалио (татуировка)",
         "en": "Tasalio's Test (tattoo)"
@@ -834,7 +835,7 @@
     },
     {
       "id": "i_tattoo_ngamahu",
-      "stage": "act5",
+      "stage": "act4",
       "source": {
         "ru": "Испытание Нгамаху (татуировка)",
         "en": "Ngamahu's Test (tattoo)"
