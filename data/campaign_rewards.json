@@ -47,7 +47,7 @@
         "ru": "Акт 6",
         "en": "Act 6"
       },
-      "resistPenalty": -40
+      "resistPenalty": -50
     },
     {
       "id": "endgame",
@@ -55,7 +55,7 @@
         "ru": "Эндгейм (атлас)",
         "en": "Endgame (Atlas)"
       },
-      "resistPenalty": -50
+      "resistPenalty": -60
     }
   ],
   "rewards": [
