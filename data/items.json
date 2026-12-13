@@ -54261,7 +54261,18 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01"
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre01",
+  "grants": [
+   {
+    "name": "Skeletal Warrior",
+    "skill": "SummonSkeletalWarriorsPlayer",
+    "nameRu": "Приспешник скелет-воин",
+    "description": {
+     "en": "Activate to summon Reviving Skeletal Warriors.",
+     "ru": "При активации призывает возрождающихся скелетов-воинов."
+    }
+   }
+  ]
  },
  {
   "id": "FourSceptre2",
@@ -54330,7 +54341,18 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre03"
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre03",
+  "grants": [
+   {
+    "name": "Skeletal Warrior",
+    "skill": "SummonSkeletalWarriorsPlayer",
+    "nameRu": "Приспешник скелет-воин",
+    "description": {
+     "en": "Activate to summon Reviving Skeletal Warriors.",
+     "ru": "При активации призывает возрождающихся скелетов-воинов."
+    }
+   }
+  ]
  },
  {
   "id": "FourSceptre4",
@@ -54400,7 +54422,18 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre05"
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre05",
+  "grants": [
+   {
+    "name": "Skeletal Warrior",
+    "skill": "SummonSkeletalWarriorsPlayer",
+    "nameRu": "Приспешник скелет-воин",
+    "description": {
+     "en": "Activate to summon Reviving Skeletal Warriors.",
+     "ru": "При активации призывает возрождающихся скелетов-воинов."
+    }
+   }
+  ]
  },
  {
   "id": "FourSceptre6a",
@@ -54596,7 +54629,18 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre07"
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre07",
+  "grants": [
+   {
+    "name": "Skeletal Warrior",
+    "skill": "SummonSkeletalWarriorsPlayer",
+    "nameRu": "Приспешник скелет-воин",
+    "description": {
+     "en": "Activate to summon Reviving Skeletal Warriors.",
+     "ru": "При активации призывает возрождающихся скелетов-воинов."
+    }
+   }
+  ]
  },
  {
   "id": "FourSceptre8",
@@ -54667,7 +54711,18 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre09"
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre09",
+  "grants": [
+   {
+    "name": "Skeletal Warrior",
+    "skill": "SummonSkeletalWarriorsPlayer",
+    "nameRu": "Приспешник скелет-воин",
+    "description": {
+     "en": "Activate to summon Reviving Skeletal Warriors.",
+     "ru": "При активации призывает возрождающихся скелетов-воинов."
+    }
+   }
+  ]
  },
  {
   "id": "FourSceptre10",
@@ -54737,7 +54792,18 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre11"
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre11",
+  "grants": [
+   {
+    "name": "Skeletal Warrior",
+    "skill": "SummonSkeletalWarriorsPlayer",
+    "nameRu": "Приспешник скелет-воин",
+    "description": {
+     "en": "Activate to summon Reviving Skeletal Warriors.",
+     "ru": "При активации призывает возрождающихся скелетов-воинов."
+    }
+   }
+  ]
  },
  {
   "id": "FourSceptre12",
@@ -54806,7 +54872,18 @@
    1,
    2
   ],
-  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre13"
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Basetypes/Sceptre13",
+  "grants": [
+   {
+    "name": "Skeletal Warrior",
+    "skill": "SummonSkeletalWarriorsPlayer",
+    "nameRu": "Приспешник скелет-воин",
+    "description": {
+     "en": "Activate to summon Reviving Skeletal Warriors.",
+     "ru": "При активации призывает возрождающихся скелетов-воинов."
+    }
+   }
+  ]
  },
  {
   "id": "FourShieldStrInt1",
