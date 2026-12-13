@@ -363,6 +363,7 @@
   "name": "Eyes of the Runefather",
   "base": "Venerable Defender",
   "itemClass": "shield",
+  "subClass": "targe",
   "rarity": "unique",
   "levelReq": 62,
   "req": {
@@ -39827,6 +39828,7 @@
   "name": "Chernobog's Pillar",
   "base": "Blacksteel Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 61,
   "req": {
@@ -39920,6 +39922,7 @@
   "name": "Dionadair",
   "base": "Splintered Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 1,
   "req": {},
@@ -40002,6 +40005,7 @@
   "name": "Doomgate",
   "base": "Braced Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 12,
   "req": {
@@ -40092,6 +40096,7 @@
   "name": "Lycosidae",
   "base": "Rampart Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 28,
   "req": {
@@ -40164,6 +40169,7 @@
   "name": "Nightfall",
   "base": "Fortress Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 70,
   "req": {
@@ -40268,6 +40274,7 @@
   "name": "Redblade Banner",
   "base": "Heraldric Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 33,
   "req": {
@@ -40358,6 +40365,7 @@
   "name": "The Surrender",
   "base": "Vaal Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 75,
   "req": {
@@ -40437,6 +40445,7 @@
   "name": "Svalinn",
   "base": "Crucible Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 60,
   "req": {
@@ -40531,6 +40540,7 @@
   "name": "The Wailing Wall",
   "base": "Effigial Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 21,
   "req": {
@@ -40603,6 +40613,7 @@
   "name": "Window to Paradise",
   "base": "Barricade Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 16,
   "req": {
@@ -40682,6 +40693,7 @@
   "name": "Wulfsbane",
   "base": "Painted Tower Shield",
   "itemClass": "shield",
+  "subClass": "tower_shield",
   "rarity": "unique",
   "levelReq": 6,
   "req": {
@@ -41808,6 +41820,7 @@
   "name": "Arvil's Wheel",
   "base": "Hardwood Targe",
   "itemClass": "shield",
+  "subClass": "targe",
   "rarity": "unique",
   "levelReq": 1,
   "req": {},
@@ -41906,6 +41919,7 @@
   "name": "Feathered Fortress",
   "base": "Crescent Targe",
   "itemClass": "shield",
+  "subClass": "targe",
   "rarity": "unique",
   "levelReq": 26,
   "req": {
@@ -41999,6 +42013,7 @@
   "name": "Merit of Service",
   "base": "Pelage Targe",
   "itemClass": "shield",
+  "subClass": "targe",
   "rarity": "unique",
   "levelReq": 8,
   "req": {
@@ -42075,6 +42090,7 @@
   "name": "Alkem Eira",
   "base": "Blazon Crest Shield",
   "itemClass": "shield",
+  "subClass": "crest_shield",
   "rarity": "unique",
   "levelReq": 1,
   "req": {},
@@ -42153,6 +42169,7 @@
   "name": "Crest of Ardura",
   "base": "Jingling Crest Shield",
   "itemClass": "shield",
+  "subClass": "crest_shield",
   "rarity": "unique",
   "levelReq": 28,
   "req": {
@@ -42242,6 +42259,7 @@
   "name": "Mahuxotl's Machination",
   "base": "Omen Crest Shield",
   "itemClass": "shield",
+  "subClass": "crest_shield",
   "rarity": "unique",
   "levelReq": 48,
   "req": {
@@ -42358,6 +42376,7 @@
   "name": "Oaksworn",
   "base": "Sigil Crest Shield",
   "itemClass": "shield",
+  "subClass": "crest_shield",
   "rarity": "unique",
   "levelReq": 7,
   "req": {
@@ -42441,6 +42460,7 @@
   "name": "Prism Guardian",
   "base": "Sectarian Crest Shield",
   "itemClass": "shield",
+  "subClass": "crest_shield",
   "rarity": "unique",
   "levelReq": 33,
   "req": {
@@ -42531,6 +42551,7 @@
   "name": "Rise of the Phoenix",
   "base": "Omen Crest Shield",
   "itemClass": "shield",
+  "subClass": "crest_shield",
   "rarity": "unique",
   "levelReq": 36,
   "req": {
@@ -42685,6 +42706,7 @@
   "name": "Saffell's Frame",
   "base": "Emblem Crest Shield",
   "itemClass": "shield",
+  "subClass": "crest_shield",
   "rarity": "unique",
   "levelReq": 16,
   "req": {

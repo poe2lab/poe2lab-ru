@@ -167,7 +167,24 @@
   "slots": [
    "offhand"
   ],
-  "category": "armour"
+  "category": "armour",
+  "subs": [
+   {
+    "id": "tower_shield",
+    "name": "Tower Shields",
+    "nameRu": "Ростовые щиты"
+   },
+   {
+    "id": "crest_shield",
+    "name": "Crest Shields",
+    "nameRu": "Гербовые щиты"
+   },
+   {
+    "id": "targe",
+    "name": "Targes",
+    "nameRu": "Тарджеты"
+   }
+  ]
  },
  {
   "id": "buckler",

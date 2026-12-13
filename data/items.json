@@ -54833,6 +54833,7 @@
   ],
   "dropLevel": 1,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит",
   "baseRu": "Гербовый щит",
   "sockets": [
@@ -54865,6 +54866,7 @@
   ],
   "dropLevel": 1,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Золотой щит",
   "baseRu": "Золотой щит",
   "sockets": [
@@ -54898,6 +54900,7 @@
   ],
   "dropLevel": 1,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Тарджет из твёрдой древесины",
   "baseRu": "Тарджет из твёрдой древесины",
   "sockets": [
@@ -54938,6 +54941,7 @@
   ],
   "dropLevel": 1,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит",
   "baseRu": "Руннокованый гербовый щит",
   "sockets": [
@@ -54973,6 +54977,7 @@
   ],
   "dropLevel": 1,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый тарджет из твёрдой древесины",
   "baseRu": "Руннокованый тарджет из твёрдой древесины",
   "sockets": [
@@ -55006,6 +55011,7 @@
   ],
   "dropLevel": 1,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый обшарпанный ростовой щит",
   "baseRu": "Руннокованый обшарпанный ростовой щит",
   "sockets": [
@@ -55037,6 +55043,7 @@
   ],
   "dropLevel": 1,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Обшарпанный ростовой щит",
   "baseRu": "Обшарпанный ростовой щит",
   "sockets": [
@@ -55075,6 +55082,7 @@
   ],
   "dropLevel": 6,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Расписной ростовой щит",
   "baseRu": "Расписной ростовой щит",
   "sockets": [
@@ -55115,6 +55123,7 @@
   ],
   "dropLevel": 6,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый расписной ростовой щит",
   "baseRu": "Руннокованый расписной ростовой щит",
   "sockets": [
@@ -55153,6 +55162,7 @@
   ],
   "dropLevel": 7,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит с символикой",
   "baseRu": "Руннокованый гербовый щит с символикой",
   "sockets": [
@@ -55189,6 +55199,7 @@
   ],
   "dropLevel": 7,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит с символикой",
   "baseRu": "Гербовый щит с символикой",
   "sockets": [
@@ -55230,6 +55241,7 @@
   ],
   "dropLevel": 8,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Отделанный мехом тарджет",
   "baseRu": "Отделанный мехом тарджет",
   "sockets": [
@@ -55273,6 +55285,7 @@
   ],
   "dropLevel": 8,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый отделанный мехом тарджет",
   "baseRu": "Руннокованый отделанный мехом тарджет",
   "sockets": [
@@ -55306,6 +55319,7 @@
   ],
   "dropLevel": 12,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Окованный ростовой щит",
   "baseRu": "Окованный ростовой щит",
   "sockets": [
@@ -55346,6 +55360,7 @@
   ],
   "dropLevel": 12,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый окованный ростовой щит",
   "baseRu": "Руннокованый окованный ростовой щит",
   "sockets": [
@@ -55388,6 +55403,7 @@
   ],
   "dropLevel": 15,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Золотое пламя",
   "baseRu": "Золотое пламя",
   "uniqueOnly": true,
@@ -55422,6 +55438,7 @@
   ],
   "dropLevel": 16,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Баррикадный ростовой щит",
   "baseRu": "Баррикадный ростовой щит",
   "sockets": [
@@ -55463,6 +55480,7 @@
   ],
   "dropLevel": 16,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит с эмблемой",
   "baseRu": "Гербовый щит с эмблемой",
   "sockets": [
@@ -55503,6 +55521,7 @@
   ],
   "dropLevel": 16,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый баррикадный ростовой щит",
   "baseRu": "Руннокованый баррикадный ростовой щит",
   "sockets": [
@@ -55541,6 +55560,7 @@
   ],
   "dropLevel": 16,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит с эмблемой",
   "baseRu": "Руннокованый гербовый щит с эмблемой",
   "sockets": [
@@ -55579,6 +55599,7 @@
   ],
   "dropLevel": 16,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый тарджет с заклёпками",
   "baseRu": "Руннокованый тарджет с заклёпками",
   "sockets": [
@@ -55615,6 +55636,7 @@
   ],
   "dropLevel": 16,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Тарджет с заклёпками",
   "baseRu": "Тарджет с заклёпками",
   "sockets": [
@@ -55653,6 +55675,7 @@
   ],
   "dropLevel": 21,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Тотемный ростовой щит",
   "baseRu": "Тотемный ростовой щит",
   "sockets": [
@@ -55693,6 +55716,7 @@
   ],
   "dropLevel": 21,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый тотемный ростовой щит",
   "baseRu": "Руннокованый тотемный ростовой щит",
   "sockets": [
@@ -55729,6 +55753,7 @@
   ],
   "dropLevel": 26,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Тарджет с полумесяцем",
   "baseRu": "Тарджет с полумесяцем",
   "sockets": [
@@ -55772,6 +55797,7 @@
   ],
   "dropLevel": 26,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый тарджет с полумесяцем",
   "baseRu": "Руннокованый тарджет с полумесяцем",
   "sockets": [
@@ -55808,6 +55834,7 @@
   ],
   "dropLevel": 28,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Звенящий гербовый щит",
   "baseRu": "Звенящий гербовый щит",
   "sockets": [
@@ -55846,6 +55873,7 @@
   ],
   "dropLevel": 28,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Бастионный ростовой щит",
   "baseRu": "Бастионный ростовой щит",
   "sockets": [
@@ -55889,6 +55917,7 @@
   ],
   "dropLevel": 28,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый звенящий гербовый щит",
   "baseRu": "Руннокованый звенящий гербовый щит",
   "sockets": [
@@ -55924,6 +55953,7 @@
   ],
   "dropLevel": 28,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый бастионный ростовой щит",
   "baseRu": "Руннокованый бастионный ростовой щит",
   "sockets": [
@@ -55960,6 +55990,7 @@
   ],
   "dropLevel": 33,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Рельефный тарджет",
   "baseRu": "Рельефный тарджет",
   "sockets": [
@@ -55998,6 +56029,7 @@
   ],
   "dropLevel": 33,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Геральдический ростовой щит",
   "baseRu": "Геральдический ростовой щит",
   "sockets": [
@@ -56041,6 +56073,7 @@
   ],
   "dropLevel": 33,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый рельефный тарджет",
   "baseRu": "Руннокованый рельефный тарджет",
   "sockets": [
@@ -56076,6 +56109,7 @@
   ],
   "dropLevel": 33,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый геральдический ростовой щит",
   "baseRu": "Руннокованый геральдический ростовой щит",
   "sockets": [
@@ -56114,6 +56148,7 @@
   ],
   "dropLevel": 33,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит сектанта",
   "baseRu": "Руннокованый гербовый щит сектанта",
   "sockets": [
@@ -56150,6 +56185,7 @@
   ],
   "dropLevel": 33,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит сектанта",
   "baseRu": "Гербовый щит сектанта",
   "sockets": [
@@ -56191,6 +56227,7 @@
   ],
   "dropLevel": 36,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит знамения",
   "baseRu": "Гербовый щит знамения",
   "sockets": [
@@ -56234,6 +56271,7 @@
   ],
   "dropLevel": 36,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит знамения",
   "baseRu": "Руннокованый гербовый щит знамения",
   "sockets": [
@@ -56269,6 +56307,7 @@
   ],
   "dropLevel": 36,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый каменный ростовой щит",
   "baseRu": "Руннокованый каменный ростовой щит",
   "sockets": [
@@ -56302,6 +56341,7 @@
   ],
   "dropLevel": 36,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Каменный ростовой щит",
   "baseRu": "Каменный ростовой щит",
   "sockets": [
@@ -56343,6 +56383,7 @@
   ],
   "dropLevel": 37,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Украшенный перьями тарджет",
   "baseRu": "Украшенный перьями тарджет",
   "sockets": [
@@ -56386,6 +56427,7 @@
   ],
   "dropLevel": 37,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый украшенный перьями тарджет",
   "baseRu": "Руннокованый украшенный перьями тарджет",
   "sockets": [
@@ -56421,6 +56463,7 @@
   ],
   "dropLevel": 38,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский баррикадный ростовой щит",
   "baseRu": "Рунномастерский баррикадный ростовой щит",
   "sockets": [
@@ -56456,6 +56499,7 @@
   ],
   "dropLevel": 38,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский окованный ростовой щит",
   "baseRu": "Рунномастерский окованный ростовой щит",
   "sockets": [
@@ -56494,6 +56538,7 @@
   ],
   "dropLevel": 38,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Рунномастерский тарджет с полумесяцем",
   "baseRu": "Рунномастерский тарджет с полумесяцем",
   "sockets": [
@@ -56528,6 +56573,7 @@
   ],
   "dropLevel": 38,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский тотемный ростовой щит",
   "baseRu": "Рунномастерский тотемный ростовой щит",
   "sockets": [
@@ -56566,6 +56612,7 @@
   ],
   "dropLevel": 38,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Рунномастерский гербовый щит с эмблемой",
   "baseRu": "Рунномастерский гербовый щит с эмблемой",
   "sockets": [
@@ -56604,6 +56651,7 @@
   ],
   "dropLevel": 38,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Рунномастерский тарджет из твёрдой древесины",
   "baseRu": "Рунномастерский тарджет из твёрдой древесины",
   "sockets": [
@@ -56642,6 +56690,7 @@
   ],
   "dropLevel": 38,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Рунномастерский звенящий гербовый щит",
   "baseRu": "Рунномастерский звенящий гербовый щит",
   "sockets": [
@@ -56677,6 +56726,7 @@
   ],
   "dropLevel": 38,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский расписной ростовой щит",
   "baseRu": "Рунномастерский расписной ростовой щит",
   "sockets": [
@@ -56712,6 +56762,7 @@
   ],
   "dropLevel": 38,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский обшарпанный ростовой щит",
   "baseRu": "Рунномастерский обшарпанный ростовой щит",
   "sockets": [
@@ -56750,6 +56801,7 @@
   ],
   "dropLevel": 40,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Рунномастерский гербовый щит",
   "baseRu": "Рунномастерский гербовый щит",
   "sockets": [
@@ -56785,6 +56837,7 @@
   ],
   "dropLevel": 40,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский бастионный ростовой щит",
   "baseRu": "Рунномастерский бастионный ростовой щит",
   "sockets": [
@@ -56823,6 +56876,7 @@
   ],
   "dropLevel": 40,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Рунномастерский гербовый щит с символикой",
   "baseRu": "Рунномастерский гербовый щит с символикой",
   "sockets": [
@@ -56855,6 +56909,7 @@
   ],
   "dropLevel": 45,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Старый ростовой щит",
   "baseRu": "Старый ростовой щит",
   "sockets": [
@@ -56888,6 +56943,7 @@
   ],
   "dropLevel": 45,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Закалённый ростовой щит",
   "baseRu": "Закалённый ростовой щит",
   "sockets": [
@@ -56928,6 +56984,7 @@
   ],
   "dropLevel": 45,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Тарджет из железного дерева",
   "baseRu": "Тарджет из железного дерева",
   "sockets": [
@@ -56963,6 +57020,7 @@
   ],
   "dropLevel": 45,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Крашеный гербовый щит",
   "baseRu": "Крашеный гербовый щит",
   "sockets": [
@@ -56998,6 +57056,7 @@
   ],
   "dropLevel": 45,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый закалённый ростовой щит",
   "baseRu": "Руннокованый закалённый ростовой щит",
   "sockets": [
@@ -57036,6 +57095,7 @@
   ],
   "dropLevel": 45,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый неуступчивый гербовый щит",
   "baseRu": "Руннокованый неуступчивый гербовый щит",
   "sockets": [
@@ -57072,6 +57132,7 @@
   ],
   "dropLevel": 45,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Многослойный тарджет",
   "baseRu": "Многослойный тарджет",
   "sockets": [
@@ -57113,6 +57174,7 @@
   ],
   "dropLevel": 45,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Неуступчивый гербовый щит",
   "baseRu": "Неуступчивый гербовый щит",
   "sockets": [
@@ -57155,6 +57217,7 @@
   ],
   "dropLevel": 46,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый многослойный тарджет",
   "baseRu": "Руннокованый многослойный тарджет",
   "sockets": [
@@ -57190,6 +57253,7 @@
   ],
   "dropLevel": 48,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит с гравировкой",
   "baseRu": "Гербовый щит с гравировкой",
   "sockets": [
@@ -57225,6 +57289,7 @@
   ],
   "dropLevel": 48,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Подбитый мехом тарджет",
   "baseRu": "Подбитый мехом тарджет",
   "sockets": [
@@ -57257,6 +57322,7 @@
   ],
   "dropLevel": 48,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Обитый металлом ростовой щит",
   "baseRu": "Обитый металлом ростовой щит",
   "sockets": [
@@ -57295,6 +57361,7 @@
   ],
   "dropLevel": 48,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Рунномастерский гербовый щит знамения",
   "baseRu": "Рунномастерский гербовый щит знамения",
   "sockets": [
@@ -57328,6 +57395,7 @@
   ],
   "dropLevel": 50,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Ростовой щит предков",
   "baseRu": "Ростовой щит предков",
   "sockets": [
@@ -57368,6 +57436,7 @@
   ],
   "dropLevel": 50,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый ростовой щит предков",
   "baseRu": "Руннокованый ростовой щит предков",
   "sockets": [
@@ -57406,6 +57475,7 @@
   ],
   "dropLevel": 50,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит провидца",
   "baseRu": "Руннокованый гербовый щит провидца",
   "sockets": [
@@ -57441,6 +57511,7 @@
   ],
   "dropLevel": 50,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский геральдический ростовой щит",
   "baseRu": "Рунномастерский геральдический ростовой щит",
   "sockets": [
@@ -57477,6 +57548,7 @@
   ],
   "dropLevel": 50,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит провидца",
   "baseRu": "Гербовый щит провидца",
   "sockets": [
@@ -57518,6 +57590,7 @@
   ],
   "dropLevel": 51,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Резной тарджет",
   "baseRu": "Резной тарджет",
   "sockets": [
@@ -57555,6 +57628,7 @@
   ],
   "dropLevel": 51,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Культовый ростовой щит",
   "baseRu": "Культовый ростовой щит",
   "sockets": [
@@ -57590,6 +57664,7 @@
   ],
   "dropLevel": 51,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит со знаком различия",
   "baseRu": "Гербовый щит со знаком различия",
   "sockets": [
@@ -57625,6 +57700,7 @@
   ],
   "dropLevel": 51,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Тарджет наёмника",
   "baseRu": "Тарджет наёмника",
   "sockets": [
@@ -57662,6 +57738,7 @@
   ],
   "dropLevel": 51,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый резной тарджет",
   "baseRu": "Руннокованый резной тарджет",
   "sockets": [
@@ -57694,6 +57771,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Фортовый ростовой щит",
   "baseRu": "Фортовый ростовой щит",
   "sockets": [
@@ -57734,6 +57812,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит дехара",
   "baseRu": "Гербовый щит дехара",
   "sockets": [
@@ -57775,6 +57854,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Мозаичный тарджет",
   "baseRu": "Мозаичный тарджет",
   "sockets": [
@@ -57813,6 +57893,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Ростовой щит фаланги",
   "baseRu": "Ростовой щит фаланги",
   "sockets": [
@@ -57853,6 +57934,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Полированный тарджет",
   "baseRu": "Полированный тарджет",
   "sockets": [
@@ -57892,6 +57974,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый фортовый ростовой щит",
   "baseRu": "Руннокованый фортовый ростовой щит",
   "sockets": [
@@ -57929,6 +58012,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит дехара",
   "baseRu": "Руннокованый гербовый щит дехара",
   "sockets": [
@@ -57967,6 +58051,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый мозаичный тарджет",
   "baseRu": "Руннокованый мозаичный тарджет",
   "sockets": [
@@ -58001,6 +58086,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый ростовой щит фаланги",
   "baseRu": "Руннокованый ростовой щит фаланги",
   "sockets": [
@@ -58038,6 +58124,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый полированный тарджет",
   "baseRu": "Руннокованый полированный тарджет",
   "sockets": [
@@ -58075,6 +58162,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит стоика",
   "baseRu": "Руннокованый гербовый щит стоика",
   "sockets": [
@@ -58111,6 +58199,7 @@
   ],
   "dropLevel": 54,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит стоика",
   "baseRu": "Гербовый щит стоика",
   "sockets": [
@@ -58152,6 +58241,7 @@
   ],
   "dropLevel": 57,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Золочёный тарджет",
   "baseRu": "Золочёный тарджет",
   "sockets": [
@@ -58193,6 +58283,7 @@
   ],
   "dropLevel": 57,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Небесный гербовый щит",
   "baseRu": "Небесный гербовый щит",
   "sockets": [
@@ -58236,6 +58327,7 @@
   ],
   "dropLevel": 57,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый золочёный тарджет",
   "baseRu": "Руннокованый золочёный тарджет",
   "sockets": [
@@ -58273,6 +58365,7 @@
   ],
   "dropLevel": 57,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый небесный гербовый щит",
   "baseRu": "Руннокованый небесный гербовый щит",
   "sockets": [
@@ -58306,6 +58399,7 @@
   ],
   "dropLevel": 58,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Непокорный ростовой щит",
   "baseRu": "Непокорный ростовой щит",
   "sockets": [
@@ -58345,6 +58439,7 @@
   ],
   "dropLevel": 58,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый непокорный ростовой щит",
   "baseRu": "Руннокованый непокорный ростовой щит",
   "sockets": [
@@ -58377,6 +58472,7 @@
   ],
   "dropLevel": 59,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Ростовой щит дворянина",
   "baseRu": "Ростовой щит дворянина",
   "sockets": [
@@ -58417,6 +58513,7 @@
   ],
   "dropLevel": 59,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Расчетверённый гербовый щит",
   "baseRu": "Расчетверённый гербовый щит",
   "sockets": [
@@ -58456,6 +58553,7 @@
   ],
   "dropLevel": 59,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый ростовой щит дворянина",
   "baseRu": "Руннокованый ростовой щит дворянина",
   "sockets": [
@@ -58493,6 +58591,7 @@
   ],
   "dropLevel": 59,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый расчетверённый гербовый щит",
   "baseRu": "Руннокованый расчетверённый гербовый щит",
   "sockets": [
@@ -58530,6 +58629,7 @@
   ],
   "dropLevel": 59,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый каменный тарджет",
   "baseRu": "Руннокованый каменный тарджет",
   "sockets": [
@@ -58565,6 +58665,7 @@
   ],
   "dropLevel": 59,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Каменный тарджет",
   "baseRu": "Каменный тарджет",
   "sockets": [
@@ -58603,6 +58704,7 @@
   ],
   "dropLevel": 61,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Ростовой щит из чёрной стали",
   "baseRu": "Ростовой щит из чёрной стали",
   "sockets": [
@@ -58644,6 +58746,7 @@
   ],
   "dropLevel": 61,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит божества",
   "baseRu": "Гербовый щит божества",
   "sockets": [
@@ -58681,6 +58784,7 @@
   ],
   "dropLevel": 61,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Покрытый золотом ростовой щит",
   "baseRu": "Покрытый золотом ростовой щит",
   "sockets": [
@@ -58722,6 +58826,7 @@
   ],
   "dropLevel": 61,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Великолепный тарджет",
   "baseRu": "Великолепный тарджет",
   "sockets": [
@@ -58761,6 +58866,7 @@
   ],
   "dropLevel": 61,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый ростовой щит из чёрной стали",
   "baseRu": "Руннокованый ростовой щит из чёрной стали",
   "sockets": [
@@ -58798,6 +58904,7 @@
   ],
   "dropLevel": 61,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит божества",
   "baseRu": "Руннокованый гербовый щит божества",
   "sockets": [
@@ -58832,6 +58939,7 @@
   ],
   "dropLevel": 61,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый покрытый золотом ростовой щит",
   "baseRu": "Руннокованый покрытый золотом ростовой щит",
   "sockets": [
@@ -58869,6 +58977,7 @@
   ],
   "dropLevel": 61,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый великолепный тарджет",
   "baseRu": "Руннокованый великолепный тарджет",
   "sockets": [
@@ -58904,6 +59013,7 @@
   ],
   "dropLevel": 62,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Оперённый тарджет",
   "baseRu": "Оперённый тарджет",
   "sockets": [
@@ -58944,6 +59054,7 @@
   ],
   "dropLevel": 62,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Угрожающий гербовый щит",
   "baseRu": "Угрожающий гербовый щит",
   "sockets": [
@@ -58986,6 +59097,7 @@
   ],
   "dropLevel": 62,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый оперённый тарджет",
   "baseRu": "Руннокованый оперённый тарджет",
   "sockets": [
@@ -59023,6 +59135,7 @@
   ],
   "dropLevel": 62,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый угрожающий гербовый щит",
   "baseRu": "Руннокованый угрожающий гербовый щит",
   "sockets": [
@@ -59059,6 +59172,7 @@
   ],
   "dropLevel": 62,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Почётный защитник",
   "baseRu": "Почётный защитник",
   "sockets": [
@@ -59094,6 +59208,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Затейливый гербовый щит",
   "baseRu": "Затейливый гербовый щит",
   "sockets": [
@@ -59134,6 +59249,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Тарджет на меху мамонта",
   "baseRu": "Тарджет на меху мамонта",
   "sockets": [
@@ -59171,6 +59287,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Царский ростовой щит",
   "baseRu": "Царский ростовой щит",
   "sockets": [
@@ -59213,6 +59330,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый затейливый гербовый щит",
   "baseRu": "Руннокованый затейливый гербовый щит",
   "sockets": [
@@ -59250,6 +59368,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый тарджет на меху мамонта",
   "baseRu": "Руннокованый тарджет на меху мамонта",
   "sockets": [
@@ -59284,6 +59403,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый царский ростовой щит",
   "baseRu": "Руннокованый царский ростовой щит",
   "sockets": [
@@ -59318,6 +59438,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский ростовой щит из чёрной стали",
   "baseRu": "Рунномастерский ростовой щит из чёрной стали",
   "sockets": [
@@ -59352,6 +59473,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский закалённый ростовой щит",
   "baseRu": "Рунномастерский закалённый ростовой щит",
   "sockets": [
@@ -59400,6 +59522,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский закалённый ростовой щит",
   "baseRu": "Рунномастерский закалённый ростовой щит",
   "sockets": [
@@ -59435,6 +59558,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский закалённый ростовой щит",
   "baseRu": "Рунномастерский закалённый ростовой щит",
   "sockets": [
@@ -59483,6 +59607,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский закалённый ростовой щит",
   "baseRu": "Рунномастерский закалённый ростовой щит",
   "sockets": [
@@ -59520,6 +59645,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Рунномастерский затейливый гербовый щит",
   "baseRu": "Рунномастерский затейливый гербовый щит",
   "sockets": [
@@ -59556,6 +59682,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Рунномастерский почётный защитник",
   "baseRu": "Рунномастерский почётный защитник",
   "sockets": [
@@ -59592,6 +59719,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Рунномастерский почётный защитник",
   "baseRu": "Рунномастерский почётный защитник",
   "sockets": [
@@ -59628,6 +59756,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Рунномастерский почётный защитник",
   "baseRu": "Рунномастерский почётный защитник",
   "sockets": [
@@ -59666,6 +59795,7 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Рунномастерский почётный защитник",
   "baseRu": "Рунномастерский почётный защитник",
   "sockets": [
@@ -59701,6 +59831,7 @@
   ],
   "dropLevel": 70,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Барочный тарджет",
   "baseRu": "Барочный тарджет",
   "sockets": [
@@ -59738,6 +59869,7 @@
   ],
   "dropLevel": 70,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Крепостной ростовой щит",
   "baseRu": "Крепостной ростовой щит",
   "sockets": [
@@ -59775,6 +59907,7 @@
   ],
   "dropLevel": 70,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Ледяная крепость",
   "baseRu": "Ледяная крепость",
   "sockets": [
@@ -59812,6 +59945,7 @@
   ],
   "dropLevel": 70,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый барочный тарджет",
   "baseRu": "Руннокованый барочный тарджет",
   "sockets": [
@@ -59846,6 +59980,7 @@
   ],
   "dropLevel": 70,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый крепостной ростовой щит",
   "baseRu": "Руннокованый крепостной ростовой щит",
   "sockets": [
@@ -59883,6 +60018,7 @@
   ],
   "dropLevel": 70,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит Сехемы",
   "baseRu": "Руннокованый гербовый щит Сехемы",
   "sockets": [
@@ -59917,6 +60053,7 @@
   ],
   "dropLevel": 70,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерская ледяная крепость",
   "baseRu": "Рунномастерская ледяная крепость",
   "sockets": [
@@ -59952,6 +60089,7 @@
   ],
   "dropLevel": 70,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит Сехемы",
   "baseRu": "Гербовый щит Сехемы",
   "sockets": [
@@ -59999,6 +60137,7 @@
   ],
   "dropLevel": 75,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый парящий тарджет",
   "baseRu": "Руннокованый парящий тарджет",
   "sockets": [
@@ -60036,6 +60175,7 @@
   ],
   "dropLevel": 75,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит ваал",
   "baseRu": "Руннокованый гербовый щит ваал",
   "sockets": [
@@ -60070,6 +60210,7 @@
   ],
   "dropLevel": 75,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый ростовой щит ваал",
   "baseRu": "Руннокованый ростовой щит ваал",
   "sockets": [
@@ -60104,6 +60245,7 @@
   ],
   "dropLevel": 75,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Рунномастерский ростовой щит ваал",
   "baseRu": "Рунномастерский ростовой щит ваал",
   "sockets": [
@@ -60139,6 +60281,7 @@
   ],
   "dropLevel": 75,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Парящий тарджет",
   "baseRu": "Парящий тарджет",
   "sockets": [
@@ -60179,6 +60322,7 @@
   ],
   "dropLevel": 75,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит ваал",
   "baseRu": "Гербовый щит ваал",
   "sockets": [
@@ -60216,6 +60360,7 @@
   ],
   "dropLevel": 75,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Ростовой щит ваал",
   "baseRu": "Ростовой щит ваал",
   "sockets": [
@@ -60257,6 +60402,7 @@
   ],
   "dropLevel": 80,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Гербовый щит из чёрной стали",
   "baseRu": "Гербовый щит из чёрной стали",
   "sockets": [
@@ -60298,6 +60444,7 @@
   ],
   "dropLevel": 80,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Золотой тарджет",
   "baseRu": "Золотой тарджет",
   "sockets": [
@@ -60341,6 +60488,7 @@
   ],
   "dropLevel": 80,
   "source": "repoe",
+  "subClass": "crest_shield",
   "nameRu": "Руннокованый гербовый щит из чёрной стали",
   "baseRu": "Руннокованый гербовый щит из чёрной стали",
   "sockets": [
@@ -60379,6 +60527,7 @@
   ],
   "dropLevel": 80,
   "source": "repoe",
+  "subClass": "targe",
   "nameRu": "Руннокованый золотой тарджет",
   "baseRu": "Руннокованый золотой тарджет",
   "sockets": [
@@ -60414,6 +60563,7 @@
   ],
   "dropLevel": 80,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Руннокованый ростовой щит Тахоа",
   "baseRu": "Руннокованый ростовой щит Тахоа",
   "sockets": [
@@ -60447,6 +60597,7 @@
   ],
   "dropLevel": 80,
   "source": "repoe",
+  "subClass": "tower_shield",
   "nameRu": "Ростовой щит Тахоа",
   "baseRu": "Ростовой щит Тахоа",
   "sockets": [
