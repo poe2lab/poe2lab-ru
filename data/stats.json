@@ -1237,6 +1237,18 @@
   ]
  },
  {
+  "id": "base_life_leech_from_physical_attack_damage_permyriad_on_opening_strike",
+  "text": "Opening Blows Leech #% of Physical Attack Damage as Life",
+  "group": "defence",
+  "target": "life_leech_from_physical_attack_damage_permyriad_on_opening_strike",
+  "kind": "flat",
+  "textRu": "Открывающие удары похищают #% физического урона от атак в виде здоровья",
+  "tags": [
+   "physical",
+   "attack"
+  ]
+ },
+ {
   "id": "base_life_leech_rate_+%",
   "text": "Leech Life #% faster",
   "group": "defence",
@@ -2436,6 +2448,13 @@
   "target": "deflection_rating_+%_if_used_life_flask_in_past_8_seconds",
   "kind": "increased",
   "textRu": "#% увеличение отклонения, если за последние 8 секунд вы использовали флакон здоровья"
+ },
+ {
+  "id": "display_trigger_blood_nova_on_using_life_flask",
+  "text": "Trigger Blood Nova when you use a Life Flask",
+  "group": "defence",
+  "target": "display_trigger_blood_nova_on_using_life_flask",
+  "kind": "flag"
  },
  {
   "id": "djinn_ascendancy_energy_shield_recharge_rate_+%_final_on_low_energy_shield",
@@ -7677,6 +7696,17 @@
   "local": true
  },
  {
+  "id": "local_inflict_%_of_physical_damage_as_corrupted_blood_on_hit",
+  "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+  "group": "local",
+  "target": "inflict_%_of_physical_damage_as_corrupted_blood_on_hit",
+  "kind": "flat",
+  "local": true,
+  "tags": [
+   "physical"
+  ]
+ },
+ {
   "id": "local_inflict_exposure_on_hit_%_chance",
   "text": "Attacks with this Weapon have #% chance to inflict Exposure",
   "group": "local",
@@ -8396,6 +8426,14 @@
   "local": true
  },
  {
+  "id": "local_slams_inflict_X_impales@1",
+  "text": "Impales # times on Hit with Slam Skills",
+  "group": "local",
+  "target": "slams_inflict_X_impales",
+  "kind": "flat",
+  "local": true
+ },
+ {
   "id": "local_socketable_%_maximum_weapon_damage_to_gain_as_maximum_ward",
   "text": "Gain maximum Runic Ward equal to #% of this Weapon's maximum damage",
   "group": "local",
@@ -8678,6 +8716,15 @@
   "target": "unique_jewel_passive_jewel_socket_mod_effect_+%_with_corrupted_rare_jewel_socketed",
   "kind": "increased",
   "textRu": "#% усиление эффекта пассивных умений-гнезд самоцветов / содержащих оскверненные редкие самоцветы",
+  "local": true
+ },
+ {
+  "id": "local_unique_mages_legacy_1",
+  "text": "Legacy of #",
+  "group": "local",
+  "target": "unique_mages_legacy_1",
+  "kind": "flat",
+  "textRu": "Наследие - #",
   "local": true
  },
  {
@@ -9253,6 +9300,13 @@
   "textRu": "Накладывает восприимчивость к стихиям при нанесении удара, пока у вас размещены рубин и изумруд"
  },
  {
+  "id": "apply_haunted_for_x_ms_on_blind@1",
+  "text": "Inflict Haunted for # seconds on Blinding an enemy",
+  "group": "misc",
+  "target": "apply_haunted_for_x_ms_on_blind",
+  "kind": "flat"
+ },
+ {
   "id": "arcane_surge_effect_on_self_+%",
   "text": "#% increased effect of Arcane Surge on you",
   "group": "misc",
@@ -9774,6 +9828,14 @@
   "textRu": "Накладывает оцепенение при нанесении удара"
  },
  {
+  "id": "base_chance_to_daze_%@1",
+  "text": "#% chance to Daze on Hit",
+  "group": "misc",
+  "target": "chance_to_daze",
+  "kind": "flat",
+  "textRu": "#% шанс наложения оцепенения при нанесении удара"
+ },
+ {
   "id": "base_chance_to_inflict_bleeding_%",
   "text": "#% chance to inflict Bleeding",
   "group": "misc",
@@ -9910,6 +9972,14 @@
   "target": "ignite_effect",
   "kind": "increased",
   "textRu": "#% увеличение силы поджога"
+ },
+ {
+  "id": "base_immune_to_chill",
+  "text": "Immune to Chill",
+  "group": "misc",
+  "target": "immune_to_chill",
+  "kind": "flag",
+  "textRu": "Иммунитет к охлаждению"
  },
  {
   "id": "base_inflict_fire_exposure_on_hit_%_chance",
@@ -10097,6 +10167,14 @@
   "group": "misc",
   "target": "rage_regeneration_rate_per_minute",
   "kind": "flat"
+ },
+ {
+  "id": "base_reservation_efficiency_+%",
+  "text": "#% increased Reservation Efficiency of Skills",
+  "group": "misc",
+  "target": "reservation_efficiency",
+  "kind": "increased",
+  "textRu": "#% увеличение эффективности удержания ресурсов умениями"
  },
  {
   "id": "base_self_chill_duration_-%",
@@ -10894,6 +10972,14 @@
   "textRu": "#% шанс отравить при нанесении удара атаками"
  },
  {
+  "id": "chance_to_poison_on_hit_with_attacks_%@1",
+  "text": "Always Poison on Hit with Attacks",
+  "group": "misc",
+  "target": "chance_to_poison_on_hit_with_attacks",
+  "kind": "flag",
+  "textRu": "Всегда отравляет при нанесении удара атаками"
+ },
+ {
   "id": "chance_to_retain_40%_of_glory_on_use_%",
   "text": "#% chance for Skills to retain 40% of Glory on use",
   "group": "misc",
@@ -11245,6 +11331,14 @@
   "textRu": "#% шанс при подборе вами сгустков засчитать подбор дополнительного сгустка"
  },
  {
+  "id": "crits_have_culling_strike",
+  "text": "Critical Strikes have Culling Strike",
+  "group": "misc",
+  "target": "crits_have_culling_strike",
+  "kind": "flag",
+  "textRu": "Ваши Критические удары] имеют эффект Добивание"
+ },
+ {
   "id": "crossbow_attack_%_chance_to_not_consume_ammo_if_reloaded_recently",
   "text": "Bolts fired by Crossbow Attacks have #% chance to not / expend Ammunition if you've Reloaded Recently",
   "group": "misc",
@@ -11253,6 +11347,16 @@
   "textRu": "Болты, выпускаемые атаками самострелов с #% шансом могут / не потратить боезапас, если недавно вы перезаряжались",
   "tags": [
    "attack",
+   "crossbow"
+  ]
+ },
+ {
+  "id": "crossbow_final_bolt_inflicts_bleed",
+  "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
+  "group": "misc",
+  "target": "crossbow_final_bolt_inflicts_bleed",
+  "kind": "flag",
+  "tags": [
    "crossbow"
   ]
  },
@@ -11590,6 +11694,48 @@
   "kind": "flag"
  },
  {
+  "id": "display_trigger_accelerated_growth_on_drench",
+  "text": "Trigger Accelerated Growth when you Drench an enemy",
+  "group": "misc",
+  "target": "display_trigger_accelerated_growth_on_drench",
+  "kind": "flag"
+ },
+ {
+  "id": "display_trigger_flesh_chunks_on_kill",
+  "text": "Trigger Flesh Chunks on kill",
+  "group": "misc",
+  "target": "display_trigger_flesh_chunks_on_kill",
+  "kind": "flag"
+ },
+ {
+  "id": "display_trigger_ice_fragments_on_hit_vs_frozen_enemy",
+  "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
+  "group": "misc",
+  "target": "display_trigger_ice_fragments_on_hit_vs_frozen_enemy",
+  "kind": "flag"
+ },
+ {
+  "id": "display_trigger_impaling_blade_on_heavy_stun",
+  "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
+  "group": "misc",
+  "target": "display_trigger_impaling_blade_on_heavy_stun",
+  "kind": "flag"
+ },
+ {
+  "id": "display_trigger_skittering_stone_on_slam",
+  "text": "Trigger Skittering Stone on Slam",
+  "group": "misc",
+  "target": "display_trigger_skittering_stone_on_slam",
+  "kind": "flag"
+ },
+ {
+  "id": "display_trigger_toxic_pustule_on_poison",
+  "text": "Trigger Toxic Pustule when you Poison an enemy",
+  "group": "misc",
+  "target": "display_trigger_toxic_pustule_on_poison",
+  "kind": "flag"
+ },
+ {
   "id": "dodge_roll_base_travel_distance",
   "text": "+# metre to Dodge Roll distance",
   "group": "misc",
@@ -11664,6 +11810,82 @@
   "text": "You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:",
   "group": "misc",
   "target": "dummy_display_cadigans_forge",
+  "kind": "flag"
+ },
+ {
+  "id": "dummy_display_conquerors_decompose",
+  "text": "Grants Skill: Decompose",
+  "group": "misc",
+  "target": "dummy_display_conquerors_decompose",
+  "kind": "flag"
+ },
+ {
+  "id": "dummy_display_conquerors_heart_of_ice",
+  "text": "Grants Skill: Heart of Ice",
+  "group": "misc",
+  "target": "dummy_display_conquerors_heart_of_ice",
+  "kind": "flag"
+ },
+ {
+  "id": "dummy_display_conquerors_impurity",
+  "text": "Grants Skill: Impurity",
+  "group": "misc",
+  "target": "dummy_display_conquerors_impurity",
+  "kind": "flag"
+ },
+ {
+  "id": "dummy_display_conquerors_purity_of_fire",
+  "text": "Grants Skill: Purity of Fire",
+  "group": "misc",
+  "target": "dummy_display_conquerors_purity_of_fire",
+  "kind": "flag",
+  "tags": [
+   "fire"
+  ]
+ },
+ {
+  "id": "dummy_display_conquerors_purity_of_ice",
+  "text": "Grants Skill: Purity of Ice",
+  "group": "misc",
+  "target": "dummy_display_conquerors_purity_of_ice",
+  "kind": "flag"
+ },
+ {
+  "id": "dummy_display_conquerors_purity_of_lightning",
+  "text": "Grants Skill: Purity of Lightning",
+  "group": "misc",
+  "target": "dummy_display_conquerors_purity_of_lightning",
+  "kind": "flag",
+  "tags": [
+   "lightning"
+  ]
+ },
+ {
+  "id": "dummy_display_conquerors_sigil_of_power",
+  "text": "Grants Skill: Sigil of Power",
+  "group": "misc",
+  "target": "dummy_display_conquerors_sigil_of_power",
+  "kind": "flag"
+ },
+ {
+  "id": "dummy_display_conquerors_spellslinger",
+  "text": "Grants Skill: Spellslinger",
+  "group": "misc",
+  "target": "dummy_display_conquerors_spellslinger",
+  "kind": "flag"
+ },
+ {
+  "id": "dummy_display_conquerors_unleash",
+  "text": "Grants Skill: Unleash",
+  "group": "misc",
+  "target": "dummy_display_conquerors_unleash",
+  "kind": "flag"
+ },
+ {
+  "id": "dummy_display_conquerors_withering_presence",
+  "text": "Grants Skill: Withering Presence",
+  "group": "misc",
+  "target": "dummy_display_conquerors_withering_presence",
   "kind": "flag"
  },
  {
@@ -12696,6 +12918,17 @@
   "target": "gain_tailwind_stack_on_skill_use",
   "kind": "flag",
   "textRu": "Дарует Попутный ветер при использовании умения"
+ },
+ {
+  "id": "gain_X_darkness_on_hit_with_chaos_skills",
+  "text": "Gain # Darkness on Hit with Chaos Skills",
+  "group": "misc",
+  "target": "chaos_gain_X_darkness_on_hit",
+  "kind": "flat",
+  "textRu": "Дарует # тьмы при нанесении удара умениями хаоса",
+  "tags": [
+   "chaos"
+  ]
  },
  {
   "id": "gain_X_druidic_prowess_on_heavy_stunning_rare_or_unique_enemy",
@@ -14179,6 +14412,13 @@
   "textRu": "Теряет все заряды Попутного ветра при получении удара"
  },
  {
+  "id": "lunar_blessing_is_allowed_in_wyvern_and_bear_form",
+  "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
+  "group": "misc",
+  "target": "lunar_blessing_is_allowed_in_wyvern_and_bear_form",
+  "kind": "flag"
+ },
+ {
   "id": "maim_bleeding_enemies_on_hit_%",
   "text": "#% chance for Attacks to Maim on Hit against Bleeding Enemies",
   "group": "misc",
@@ -15032,6 +15272,16 @@
   "textRu": "#% усиление эффекта бонусов, получаемых от размещенного самоцвета"
  },
  {
+  "id": "physical_spells_inflict_bleed",
+  "text": "Physical Spell Hits inflict Bleeding",
+  "group": "misc",
+  "target": "physical_spells_inflict_bleed",
+  "kind": "flag",
+  "tags": [
+   "physical"
+  ]
+ },
+ {
   "id": "pin_duration_+%",
   "text": "#% increased Pin Duration",
   "group": "misc",
@@ -15046,6 +15296,13 @@
   "target": "pin_stops_enemies",
   "kind": "flag",
   "textRu": "Пригвожденные враги не могут выполнять действия"
+ },
+ {
+  "id": "pinned_consumptions_+_vs_rare_or_unique_enemies",
+  "text": "Pinned you inflict on Rare or Unique targets can be Consumed +# time before being removed",
+  "group": "misc",
+  "target": "pinned_consumptions_+_vs_rare_or_unique_enemies",
+  "kind": "flat"
  },
  {
   "id": "pinned_enemies_cannot_crit",
@@ -15515,6 +15772,22 @@
   "textNegativeRu": "#% уменьшение области действия песчаных дисков"
  },
  {
+  "id": "sand_disk_trigger_blood_ground_on_end",
+  "text": "Trigger Blood Pool when your Sand Disks expire",
+  "group": "misc",
+  "target": "sand_disk_trigger_blood_ground_on_end",
+  "kind": "flag",
+  "textRu": "Вызывает срабатывание Лужи крови при истечении длительности ваших песчаных дисков"
+ },
+ {
+  "id": "sand_disks_are_vampiric",
+  "text": "Your Sand Disks are Vampiric",
+  "group": "misc",
+  "target": "sand_disks_are_vampiric",
+  "kind": "flag",
+  "textRu": "Ваши песчаные диски становятся вампирскими"
+ },
+ {
   "id": "seal_gain_frequency_+%",
   "text": "Sealed Skills have #% increased Seal gain frequency",
   "group": "misc",
@@ -15709,6 +15982,14 @@
   "textRu": "Накладывает на вас шок при достижении максимума зарядов энергии"
  },
  {
+  "id": "shrine_buffs_on_self_are_replaced_with_vampiric_shrine_buffs",
+  "text": "Shrine Buffs you gain become Vampiric Shrine Buffs",
+  "group": "misc",
+  "target": "shrine_buffs_on_self_are_replaced_with_vampiric_shrine_buffs",
+  "kind": "flag",
+  "textRu": "Получаемые вами эффекты алтаря становятся эффектами вампирского алтаря"
+ },
+ {
   "id": "skill_additional_fissure_chance_%",
   "text": "Skills which create Fissures have a #% chance to create an additional Fissure",
   "group": "misc",
@@ -15773,6 +16054,17 @@
   "target": "skill_glory_gain_per_2_seconds",
   "kind": "flat",
   "textRu": "Требующие Славу умения генерируют # Славы каждые 2 секунды"
+ },
+ {
+  "id": "skills_boosted_by_elemental_ground_effects_can_also_be_boosted_by_blood_ground",
+  "text": "Skills which can be boosted by Elemental Ground Surfaces can / also be Boosted by Blood Ground",
+  "group": "misc",
+  "target": "skills_boosted_by_elemental_ground_effects_can_also_be_boosted_by_blood_ground",
+  "kind": "flag",
+  "textRu": "Умения, которые могут быть подпитаны стихийной землей, / также могут быть подпитаны кровавой землей",
+  "tags": [
+   "elemental"
+  ]
  },
  {
   "id": "skills_count_as_consuming_darkness_amount_+%",
@@ -15968,6 +16260,20 @@
   "target": "spells_have_x%_chance_inflict_withered_on_hit",
   "kind": "flat",
   "textRu": "Чары с #% шансом могут наложить Истощение на 4 секунды при нанесении удара"
+ },
+ {
+  "id": "spend_endurance_charge_to_trigger_crater_on_slam_landing",
+  "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
+  "group": "misc",
+  "target": "spend_endurance_charge_to_trigger_crater_on_slam_landing",
+  "kind": "flag"
+ },
+ {
+  "id": "spend_power_charge_to_trigger_moonbeam_on_hit",
+  "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+  "group": "misc",
+  "target": "spend_power_charge_to_trigger_moonbeam_on_hit",
+  "kind": "flag"
  },
  {
   "id": "storm_skill_limit_+",
@@ -16383,6 +16689,16 @@
   "textRu": "Боевые кличи не могут улучшать умения смещения"
  },
  {
+  "id": "trigger_elemental_discharge_on_consume_ignite",
+  "text": "Trigger Elemental Discharge when you Consume Ignite",
+  "group": "misc",
+  "target": "trigger_elemental_discharge_on_consume_ignite",
+  "kind": "flag",
+  "tags": [
+   "elemental"
+  ]
+ },
+ {
   "id": "trigger_elemental_storm_on_crit",
   "text": "Trigger Elemental Storm on Critical Hit with Spells",
   "group": "misc",
@@ -16391,6 +16707,17 @@
   "textRu": "Вызывает срабатывание Бури стихий при нанесении критического удара чарами",
   "tags": [
    "elemental"
+  ]
+ },
+ {
+  "id": "trigger_engulfed_in_darkness_on_hit_with_chaos_skills",
+  "text": "Trigger Engulf In Darkness on Hit with Chaos Skills",
+  "group": "misc",
+  "target": "chaos_trigger_engulfed_in_darkness_on_hit",
+  "kind": "flag",
+  "textRu": "Вызывает срабатывание Погружения во тьму при нанесении удара умениями хаоса",
+  "tags": [
+   "chaos"
   ]
  },
  {
@@ -16611,6 +16938,13 @@
   "textRu": "+# к уровню умений Беззащитность"
  },
  {
+  "id": "walking_calamity_is_allowed_in_wolf_and_wyvern_form",
+  "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+  "group": "misc",
+  "target": "walking_calamity_is_allowed_in_wolf_and_wyvern_form",
+  "kind": "flag"
+ },
+ {
   "id": "warcries_bypass_cooldown",
   "text": "Warcries do not expend their Cooldown when used",
   "group": "misc",
@@ -16640,6 +16974,14 @@
   "target": "warcries_have_minimum_10_power",
   "kind": "flag",
   "textRu": "Боевые кличи учитывают минимум 10 влияния"
+ },
+ {
+  "id": "warcries_inflict_blind",
+  "text": "Warcries inflict Blind",
+  "group": "misc",
+  "target": "warcries_inflict_blind",
+  "kind": "flag",
+  "textRu": "Боевые кличи накладывают ослепление"
  },
  {
   "id": "warcry_buff_effect_+%",
@@ -23766,6 +24108,14 @@
   "textRu": "#% повышение скорости умений за каждый надетый оскверненный предмет"
  },
  {
+  "id": "skill_speed_+%_while_in_storm_skills_you_use_yourself",
+  "text": "#% increased Skill Speed while in Storm Skills you use yourself",
+  "group": "offence",
+  "target": "skill_speed_+%_while_in_storm_skills_you_use_yourself",
+  "kind": "increased",
+  "textRu": "#% повышение скорости умений, пока вы находитесь в созданных вами умениях бури"
+ },
+ {
   "id": "skill_speed_+%_while_shapeshifted",
   "text": "#% increased Skill Speed while Shapeshifted",
   "group": "offence",
@@ -28214,6 +28564,14 @@
   "tags": [
    "lightning"
   ]
+ },
+ {
+  "id": "enemies_in_your_storms_have_resist_all_elements_%",
+  "text": "Enemies in your Storms have +#% to all Elemental Resistances",
+  "group": "resistances",
+  "target": "enemies_in_your_storms_have_resist_all_elements",
+  "kind": "flat",
+  "textRu": "Враги в ваших штормах имеют +#% к сопротивлению всем стихиям"
  },
  {
   "id": "energy_shield_increased_by_uncapped_cold_resistance",

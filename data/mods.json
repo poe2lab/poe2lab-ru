@@ -3069,6 +3069,48 @@
   ]
  },
  {
+  "id": "ConquerorsBeltAdditionalCharmSlot1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "AdditionalCharm",
+  "type": "GlobalAdditionalCharm",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "num_charm_slots",
+    "values": [
+     1
+    ]
+   }
+  ],
+  "spawnTags": [
+   "belt"
+  ],
+  "spawnWeights": [
+   [
+    "belt",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "charm",
+   "conquerors_vampire_mod"
+  ]
+ },
+ {
   "id": "BerserkInfluenceAdditionalCombo1",
   "name": "of the Berserker",
   "generation": "suffix",
@@ -3182,6 +3224,52 @@
     "default",
     0
    ]
+  ]
+ },
+ {
+  "id": "ConquerorsQuarterstaffFreezeConsumption1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "AdditionalFreezeConsumption",
+  "type": "AdditionalFreezeConsumption",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "freeze_consumptions_+",
+    "values": [
+     1
+    ]
+   }
+  ],
+  "spawnTags": [
+   "warstaff",
+   "trap"
+  ],
+  "spawnWeights": [
+   [
+    "warstaff",
+    1
+   ],
+   [
+    "trap",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
   ]
  },
  {
@@ -3544,6 +3632,53 @@
   "tags": [
    "unveiled_mod",
    "ulaman_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsCrossbowMergingProjectiles1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "AdditionalProjectiles",
+  "type": "MergingDoubleProjectiles",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "merging_skills_%_chance_to_fire_doubled_amount_of_projectiles",
+    "values": [
+     25
+    ],
+    "ranges": [
+     [
+      15,
+      25
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "crossbow"
+  ],
+  "spawnWeights": [
+   [
+    "crossbow",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
   ]
  },
  {
@@ -6520,6 +6655,47 @@
   ]
  },
  {
+  "id": "ConquerorsGlovesApplyHauntedOnBlind1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ApplyHauntedOnBlind",
+  "type": "ApplyHauntedOnBlind",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "apply_haunted_for_x_ms_on_blind@1",
+    "values": [
+     6
+    ]
+   }
+  ],
+  "spawnTags": [
+   "gloves"
+  ],
+  "spawnWeights": [
+   [
+    "gloves",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
   "id": "ArcaneSurgeEffect1",
   "name": "Eager",
   "generation": "prefix",
@@ -7927,6 +8103,53 @@
   ]
  },
  {
+  "id": "ConquerorsMarakethRingBreakArmourOnStun1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ArmourBreak",
+  "type": "ArmourBreakOnStun",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "armour_break_%_of_armour_on_heavy_stunning",
+    "values": [
+     25
+    ],
+    "ranges": [
+     [
+      10,
+      25
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "ring"
+  ],
+  "spawnWeights": [
+   [
+    "ring",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod"
+  ]
+ },
+ {
   "id": "ArmourBreak2",
   "name": "of Shattering",
   "generation": "suffix",
@@ -8235,6 +8458,74 @@
   ]
  },
  {
+  "id": "ConquerorsBodyArmourAvoidArmourBreak1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ArmourBreakTaken",
+  "type": "ArmourBreakTaken",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "armour_break_taken_+%",
+    "values": [
+     -100
+    ]
+   }
+  ],
+  "spawnTags": [
+   "str_dex_int_armour",
+   "str_int_armour",
+   "str_dex_armour",
+   "str_armour"
+  ],
+  "spawnWeights": [
+   [
+    "helmet",
+    0
+   ],
+   [
+    "gloves",
+    0
+   ],
+   [
+    "boots",
+    0
+   ],
+   [
+    "str_dex_int_armour",
+    1
+   ],
+   [
+    "str_int_armour",
+    1
+   ],
+   [
+    "str_dex_armour",
+    1
+   ],
+   [
+    "str_armour",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
   "id": "AbyssMod1HMaceAmanamuSuffixBreakPercentArmourPhysicalDamage",
   "name": "of Amanamu",
   "generation": "suffix",
@@ -8330,6 +8621,80 @@
    "amanamu_mod",
    "damage",
    "physical"
+  ]
+ },
+ {
+  "id": "ConquerorsBodyArmourDexAppliesToEle1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "AssassinCoinSustainablePractices",
+  "type": "AssassinCoinSustainablePractices",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "elemental_damage_reduction_%_from_evasion_rating",
+    "values": [
+     15
+    ],
+    "ranges": [
+     [
+      10,
+      15
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "str_dex_int_armour",
+   "dex_int_armour",
+   "str_dex_armour",
+   "dex_armour"
+  ],
+  "spawnWeights": [
+   [
+    "helmet",
+    0
+   ],
+   [
+    "gloves",
+    0
+   ],
+   [
+    "boots",
+    0
+   ],
+   [
+    "str_dex_int_armour",
+    1
+   ],
+   [
+    "dex_int_armour",
+    1
+   ],
+   [
+    "str_dex_armour",
+    1
+   ],
+   [
+    "dex_armour",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
   ]
  },
  {
@@ -22887,6 +23252,45 @@
   ]
  },
  {
+  "id": "ConquerorsAmuletBlindOnWarcry1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "Blind",
+  "type": "BlindOnWarcry",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "warcries_inflict_blind",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "amulet"
+  ],
+  "spawnWeights": [
+   [
+    "amulet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod"
+  ]
+ },
+ {
   "id": "JewelBlindEffect",
   "name": "Stifling",
   "generation": "prefix",
@@ -22957,6 +23361,92 @@
     "default",
     0
    ]
+  ]
+ },
+ {
+  "id": "ConquerorsGlovesBlindEffect1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "BlindEffect",
+  "type": "BlindEffect",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "blind_effect_+%",
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      40,
+      50
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "gloves"
+  ],
+  "spawnWeights": [
+   [
+    "gloves",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsAmuletBloodGroundBoost1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "BloodGround",
+  "type": "VorticesCanBeBoostedByBloodGround",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "skills_boosted_by_elemental_ground_effects_can_also_be_boosted_by_blood_ground",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "amulet"
+  ],
+  "spawnWeights": [
+   [
+    "amulet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_vampire_mod"
   ]
  },
  {
@@ -23085,6 +23575,48 @@
     "default",
     0
    ]
+  ]
+ },
+ {
+  "id": "ConquerorsBootsImmuneToFreeze1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "CannotBeFrozen",
+  "type": "CannotBeFrozen",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "base_cannot_be_frozen",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "boots"
+  ],
+  "spawnWeights": [
+   [
+    "boots",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod",
+   "elemental",
+   "cold",
+   "ailment"
   ]
  },
  {
@@ -23719,6 +24251,53 @@
   ]
  },
  {
+  "id": "ConquerorsBowNaturesArchonOnOvergrow1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ChanceToGainNaturesArchon",
+  "type": "ChanceToGainNaturesArchon",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "chance_%_to_gain_archon_of_nature_on_overgrowing_plant",
+    "values": [
+     30
+    ],
+    "ranges": [
+     [
+      20,
+      30
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "bow"
+  ],
+  "spawnWeights": [
+   [
+    "bow",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
   "id": "GenesisTreeBeltChanceToNotConsumeInfusionIfLostArchonPast6Seconds",
   "name": "of Reverberation",
   "generation": "suffix",
@@ -24179,6 +24758,49 @@
     "default",
     0
    ]
+  ]
+ },
+ {
+  "id": "ConquerorsBowPoisonOnHit1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ChanceToPoisonWithAttacks",
+  "type": "ChanceToPoisonWithAttacks",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "chance_to_poison_on_hit_with_attacks_%@1",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "bow"
+  ],
+  "spawnWeights": [
+   [
+    "bow",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "poison",
+   "conquerors_karui_mod",
+   "chaos",
+   "attack",
+   "ailment"
   ]
  },
  {
@@ -30438,6 +31060,398 @@
   ]
  },
  {
+  "id": "ConquerorsBootsDecompose1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ConquerorsDecompose",
+  "type": "ConquerorsDecompose",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "dummy_display_conquerors_decompose",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "boots"
+  ],
+  "spawnWeights": [
+   [
+    "boots",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsBodyArmourHeartOfIce1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ConquerorsHeartOfIce",
+  "type": "ConquerorsHeartOfIce",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "dummy_display_conquerors_heart_of_ice",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "body_armour"
+  ],
+  "spawnWeights": [
+   [
+    "body_armour",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsAmuletImpurty1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ConquerorsImpurity",
+  "type": "ConquerorsImpurity",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "dummy_display_conquerors_impurity",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "amulet"
+  ],
+  "spawnWeights": [
+   [
+    "amulet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod",
+   "conquerors_vampire_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsBeltPurityOfFire1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ConquerorsPurityOfFire",
+  "type": "ConquerorsPurityOfFire",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "dummy_display_conquerors_purity_of_fire",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "belt"
+  ],
+  "spawnWeights": [
+   [
+    "belt",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_vampire_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsBeltPurityOfIce1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ConquerorsPurityOfice",
+  "type": "ConquerorsPurityOfice",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "dummy_display_conquerors_purity_of_ice",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "belt"
+  ],
+  "spawnWeights": [
+   [
+    "belt",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_vampire_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsBeltPurityOfLightning1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ConquerorsPurityOfLightning",
+  "type": "ConquerorsPurityOfLightning",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "dummy_display_conquerors_purity_of_lightning",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "belt"
+  ],
+  "spawnWeights": [
+   [
+    "belt",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_vampire_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsAmuletSigilOfPower1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ConquerorsSigilOfPower",
+  "type": "ConquerorsSigilOfPower",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "dummy_display_conquerors_sigil_of_power",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "amulet"
+  ],
+  "spawnWeights": [
+   [
+    "amulet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsAmuletSpellslinger1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ConquerorsSpellslinger",
+  "type": "ConquerorsSpellslinger",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "dummy_display_conquerors_spellslinger",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "amulet"
+  ],
+  "spawnWeights": [
+   [
+    "amulet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsAmuletUnleash1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ConquerorsUnleash",
+  "type": "ConquerorsUnleash",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "dummy_display_conquerors_unleash",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "amulet"
+  ],
+  "spawnWeights": [
+   [
+    "amulet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod",
+   "conquerors_vampire_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsBodyArmourWitheringPresence1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ConquerorsWitheringPresence",
+  "type": "ConquerorsWitheringPresence",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "dummy_display_conquerors_withering_presence",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "body_armour"
+  ],
+  "spawnWeights": [
+   [
+    "body_armour",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
   "id": "JewelCooldownSpeed",
   "name": "of Chronomancy",
   "generation": "suffix",
@@ -31169,6 +32183,95 @@
    "ulaman_mod",
    "physical",
    "ailment"
+  ]
+ },
+ {
+  "id": "ConquerorsBodyArmourImmuneToCorruptedBlood1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "CorruptedBlood",
+  "type": "CorruptedBloodImmunity",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "cannot_be_inflicted_by_corrupted_blood",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "body_armour"
+  ],
+  "spawnWeights": [
+   [
+    "body_armour",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "bleed",
+   "conquerors_ezomyte_mod",
+   "physical",
+   "ailment"
+  ]
+ },
+ {
+  "id": "ConquerorsDaggerAmbushingCorruptedBlood1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "CorruptedBloodFromAmbush",
+  "type": "CorruptedBloodFromAmbushGlobal",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "ambushing_strikes_inflict_corrupted_blood_%_damage_dealt@1",
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      30,
+      50
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "dagger"
+  ],
+  "spawnWeights": [
+   [
+    "dagger",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
   ]
  },
  {
@@ -34808,6 +35911,45 @@
   ]
  },
  {
+  "id": "ConquerorsCrossbowLastBoltBleeds1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "CrossbowLastBoltBleeds",
+  "type": "CrossbowLastBoltBleeds",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "crossbow_final_bolt_inflicts_bleed",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "crossbow"
+  ],
+  "spawnWeights": [
+   [
+    "crossbow",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
   "id": "JewelCrossbowReloadSpeed",
   "name": "of Reloading",
   "generation": "suffix",
@@ -34972,6 +36114,45 @@
   "tags": [
    "unveiled_mod",
    "kurgal_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsGlovesCriticalCullingStrike1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "CullingStrikeOnCriticalHit",
+  "type": "CullingStrikeOnCriticalHit",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "crits_have_culling_strike",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "gloves"
+  ],
+  "spawnWeights": [
+   [
+    "gloves",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
   ]
  },
  {
@@ -35305,6 +36486,55 @@
    ]
   ],
   "tags": [
+   "caster",
+   "curse"
+  ]
+ },
+ {
+  "id": "ConquerorsHelmetReducedCurseDuration1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "CurseDuration",
+  "type": "CurseDuration",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "curse_skill_effect_duration_+%",
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      -30,
+      50
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "helmet"
+  ],
+  "spawnWeights": [
+   [
+    "helmet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod",
    "caster",
    "curse"
   ]
@@ -37981,6 +39211,53 @@
   ],
   "tags": [
    "ailment"
+  ]
+ },
+ {
+  "id": "ConquerorsQuarterstaffDazeOnHitChance1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "DazeBuildup",
+  "type": "DazeBuildup",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "base_chance_to_daze_%@1",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      10,
+      20
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "warstaff"
+  ],
+  "spawnWeights": [
+   [
+    "warstaff",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
   ]
  },
  {
@@ -44954,6 +46231,80 @@
   ]
  },
  {
+  "id": "ConquerorsBodyArmourManaRecoupFromEle1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ElementalDamageRecoupedAsMana",
+  "type": "ElementalDamageRecoupedAsMana",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "elemental_damage_taken_%_recouped_as_life",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      15,
+      20
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "str_dex_int_armour",
+   "dex_int_armour",
+   "str_int_armour",
+   "int_armour"
+  ],
+  "spawnWeights": [
+   [
+    "helmet",
+    0
+   ],
+   [
+    "gloves",
+    0
+   ],
+   [
+    "boots",
+    0
+   ],
+   [
+    "str_dex_int_armour",
+    1
+   ],
+   [
+    "dex_int_armour",
+    1
+   ],
+   [
+    "str_int_armour",
+    1
+   ],
+   [
+    "int_armour",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
   "id": "AbyssModBodyShieldKurgalSuffixElementalEnergyShieldRecoup",
   "name": "of Kurgal",
   "generation": "suffix",
@@ -45351,6 +46702,53 @@
   ],
   "tags": [
    "elemental"
+  ]
+ },
+ {
+  "id": "ConquerorsMarakethRingEnemyStormElementalResistance1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "EnemyElementalResistanceInStorms",
+  "type": "EnemyElementalResistanceInStorms",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "enemies_in_your_storms_have_resist_all_elements_%",
+    "values": [
+     -25
+    ],
+    "ranges": [
+     [
+      -25,
+      -15
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "ring"
+  ],
+  "spawnWeights": [
+   [
+    "ring",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod"
   ]
  },
  {
@@ -58146,6 +59544,86 @@
   ]
  },
  {
+  "id": "ConquerorsAmuletGainDarknessChaosSkills1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GainDarkness",
+  "type": "GainDarknessOnHitWithChaosSkills",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "gain_X_darkness_on_hit_with_chaos_skills",
+    "values": [
+     1
+    ]
+   }
+  ],
+  "spawnTags": [
+   "amulet"
+  ],
+  "spawnWeights": [
+   [
+    "amulet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_vampire_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsDaggerEngulfInDarknessChaosSkills1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GainDarkness",
+  "type": "EngulfInDarknessOnHitWithChaosSkills",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "trigger_engulfed_in_darkness_on_hit_with_chaos_skills",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "dagger"
+  ],
+  "spawnWeights": [
+   [
+    "dagger",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
   "id": "CorruptionGainLifeOnBlock1",
   "name": "",
   "generation": "corrupted",
@@ -58798,6 +60276,503 @@
     "default",
     0
    ]
+  ]
+ },
+ {
+  "id": "ConquerorsHelmetGainGloryOnWarcry1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GloryOnWarcry",
+  "type": "GloryOnWarcry",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "glory_skills_generate_X_glory_when_you_warcry",
+    "values": [
+     5
+    ],
+    "ranges": [
+     [
+      3,
+      5
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "helmet"
+  ],
+  "spawnWeights": [
+   [
+    "helmet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsBeltGrantsTriggerBloodNovaOnUsingLifeFlask1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GrantedSkill",
+  "type": "GrantsTriggerBloodNovaOnUsingLifeFlask",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "display_trigger_blood_nova_on_using_life_flask",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "belt"
+  ],
+  "spawnWeights": [
+   [
+    "belt",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_vampire_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsGrantsTriggerToxicPustuleOnPoison1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GrantedSkill",
+  "type": "GrantsTriggerToxicPustuleOnPoison",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "display_trigger_toxic_pustule_on_poison",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "dagger",
+   "bow"
+  ],
+  "spawnWeights": [
+   [
+    "dagger",
+    1
+   ],
+   [
+    "bow",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsGrantsTriggerFleshChunksOnKill1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GrantedSkill",
+  "type": "GrantsTriggerFleshChunksOnKill",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "display_trigger_flesh_chunks_on_kill",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "sword",
+   "talisman"
+  ],
+  "spawnWeights": [
+   [
+    "sword",
+    1
+   ],
+   [
+    "talisman",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsGrantsTriggerImpalingBladeOnHeavyStun1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GrantedSkill",
+  "type": "GrantsTriggerImpalingBladeOnHeavyStun",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "display_trigger_impaling_blade_on_heavy_stun",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "dagger",
+   "sword"
+  ],
+  "spawnWeights": [
+   [
+    "dagger",
+    1
+   ],
+   [
+    "sword",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsGrantsTriggerIceFragmentsOnHitVsFrozenEnemy1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GrantedSkill",
+  "type": "GrantsTriggerIceFragmentsOnHitVsFrozenEnemy",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "display_trigger_ice_fragments_on_hit_vs_frozen_enemy",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "spear",
+   "crossbow",
+   "warstaff"
+  ],
+  "spawnWeights": [
+   [
+    "spear",
+    1
+   ],
+   [
+    "crossbow",
+    1
+   ],
+   [
+    "warstaff",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsGrantsTriggerElementalDischargeOnConsumeIgnite1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GrantedSkill",
+  "type": "GrantsTriggerElementalDischargeOnConsumeIgnite",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "trigger_elemental_discharge_on_consume_ignite",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "wand",
+   "staff"
+  ],
+  "spawnWeights": [
+   [
+    "wand",
+    1
+   ],
+   [
+    "staff",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsGrantsTriggerAcceleratedGrowthOnDrench1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GrantedSkill",
+  "type": "GrantsTriggerAcceleratedGrowthOnDrench",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "display_trigger_accelerated_growth_on_drench",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "staff",
+   "wand"
+  ],
+  "spawnWeights": [
+   [
+    "staff",
+    1
+   ],
+   [
+    "wand",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsGrantsSpendPowerChargeToTriggerMoonbeamOnHit1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GrantedSkill",
+  "type": "GrantsSpendPowerChargeToTriggerMoonbeamOnHit",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "spend_power_charge_to_trigger_moonbeam_on_hit",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "warstaff",
+   "spear",
+   "talisman"
+  ],
+  "spawnWeights": [
+   [
+    "warstaff",
+    1
+   ],
+   [
+    "spear",
+    1
+   ],
+   [
+    "talisman",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsGrantsSpendEnduranceChargeToTriggerCraterOnSlamLanding1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GrantedSkill",
+  "type": "GrantsSpendEnduranceChargeToTriggerCraterOnSlamLanding",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "spend_endurance_charge_to_trigger_crater_on_slam_landing",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "mace",
+   "talisman"
+  ],
+  "spawnWeights": [
+   [
+    "mace",
+    1
+   ],
+   [
+    "talisman",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsGrantsTriggerSkitteringStoneOnSlam1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "GrantedSkill",
+  "type": "GrantsTriggerSkitteringStoneOnSlam",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "display_trigger_skittering_stone_on_slam",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "mace",
+   "talisman",
+   "warstaff"
+  ],
+  "spawnWeights": [
+   [
+    "mace",
+    1
+   ],
+   [
+    "talisman",
+    1
+   ],
+   [
+    "warstaff",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
   ]
  },
  {
@@ -70542,6 +72517,48 @@
   ]
  },
  {
+  "id": "ConquerorsBootsImmuneToChill1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ImmuneToChill",
+  "type": "ImmuneToChill",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "base_immune_to_chill",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "boots"
+  ],
+  "spawnWeights": [
+   [
+    "boots",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod",
+   "elemental",
+   "cold",
+   "ailment"
+  ]
+ },
+ {
   "id": "CorruptionJewelMaimImmunity1",
   "name": "",
   "generation": "corrupted",
@@ -70924,6 +72941,56 @@
   ],
   "tags": [
    "physical_damage",
+   "damage",
+   "physical"
+  ]
+ },
+ {
+  "id": "ConquerorsTrapExtractAdditionalImpale1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ImpaleSurpassingChanceExtraction",
+  "type": "ImpaleSurpassingChanceExtraction",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+    "values": [
+     40
+    ],
+    "ranges": [
+     [
+      25,
+      40
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "trap"
+  ],
+  "spawnWeights": [
+   [
+    "trap",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "physical_damage",
+   "conquerors_karui_mod",
    "damage",
    "physical"
   ]
@@ -79361,6 +81428,53 @@
   ]
  },
  {
+  "id": "ConquerorsMarakethRingSkillSpeedInStorm1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "IncreasedSkillSpeed",
+  "type": "SkillSpeedWhileInYourStorms",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "skill_speed_+%_while_in_storm_skills_you_use_yourself",
+    "values": [
+     12
+    ],
+    "ranges": [
+     [
+      10,
+      12
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "ring"
+  ],
+  "spawnWeights": [
+   [
+    "ring",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod"
+  ]
+ },
+ {
   "id": "CorruptionIncreasedSkillSpeed1",
   "name": "",
   "generation": "corrupted",
@@ -83848,6 +85962,96 @@
   ]
  },
  {
+  "id": "ConquerorsMarakethRingWindSkillLevel1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "IncreaseSocketedGemLevel",
+  "type": "GlobalIncreaseWindSkillGemLevel",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "wind_skill_gem_level_+",
+    "values": [
+     1
+    ]
+   }
+  ],
+  "spawnTags": [
+   "ring"
+  ],
+  "spawnWeights": [
+   [
+    "ring",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod",
+   "gem"
+  ]
+ },
+ {
+  "id": "ConquerorsAmuletWarcrySkillLevels1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "IncreaseSocketedGemLevel",
+  "type": "GlobalIncreaseWarcrySkillGemLevel",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "warcry_skill_gem_level_+",
+    "values": [
+     3
+    ],
+    "ranges": [
+     [
+      2,
+      3
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "amulet"
+  ],
+  "spawnWeights": [
+   [
+    "amulet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod",
+   "gem"
+  ]
+ },
+ {
   "id": "GlobalSpellGemsLevel3",
   "name": "of the Sorcerer",
   "generation": "suffix",
@@ -88278,6 +90482,47 @@
    "unveiled_mod",
    "amanamu_mod",
    "life"
+  ]
+ },
+ {
+  "id": "ConquerorsAmuletOpeningStrikeLeech1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "LifeLeech",
+  "type": "OpeningStrikeLifeLeech",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "base_life_leech_from_physical_attack_damage_permyriad_on_opening_strike",
+    "values": [
+     1
+    ]
+   }
+  ],
+  "spawnTags": [
+   "amulet"
+  ],
+  "spawnWeights": [
+   [
+    "amulet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_vampire_mod"
   ]
  },
  {
@@ -96964,6 +99209,53 @@
   ]
  },
  {
+  "id": "ConquerorsBeltMagebloodLegacy1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "MagesLegacy",
+  "type": "UniqueMagesLegacy01",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "local_unique_mages_legacy_1",
+    "values": [
+     14
+    ],
+    "ranges": [
+     [
+      1,
+      14
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "belt"
+  ],
+  "spawnWeights": [
+   [
+    "belt",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_vampire_mod"
+  ]
+ },
+ {
   "id": "AbyssModFourCatKurgalSuffixManaCostEfficiency",
   "name": "of Kurgal",
   "generation": "suffix",
@@ -100312,6 +102604,55 @@
   ]
  },
  {
+  "id": "ConquerorsBodyArmourGainLifeAsEnergyShield1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "MaximumEnergyShieldAsPercentageOfLife",
+  "type": "MaximumEnergyShieldAsPercentageOfLife",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "maximum_life_%_to_gain_as_maximum_energy_shield",
+    "values": [
+     10
+    ],
+    "ranges": [
+     [
+      5,
+      10
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "body_armour"
+  ],
+  "spawnWeights": [
+   [
+    "body_armour",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "defences",
+   "conquerors_ezomyte_mod",
+   "energy_shield"
+  ]
+ },
+ {
   "id": "AbyssModAmuletKurgalPrefixEnergyShieldFromEquippedBody",
   "name": "Kurgal's",
   "generation": "prefix",
@@ -102014,6 +104355,66 @@
   ],
   "tags": [
    "damage",
+   "attack"
+  ]
+ },
+ {
+  "id": "ConquerorsMeleeStrikesSplash1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "MeleeSplash",
+  "type": "MeleeSplash",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "melee_splash",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "mace",
+   "talisman",
+   "sword",
+   "spear",
+   "warstaff"
+  ],
+  "spawnWeights": [
+   [
+    "mace",
+    1
+   ],
+   [
+    "talisman",
+    1
+   ],
+   [
+    "sword",
+    1
+   ],
+   [
+    "spear",
+    1
+   ],
+   [
+    "warstaff",
+    1
+   ],
+   [
+    "dagger",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod",
    "attack"
   ]
  },
@@ -110018,6 +112419,53 @@
   ]
  },
  {
+  "id": "ConquerorsSpearCorruptedBlood1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "PhysicalDamageInflictsCorruptedBlood",
+  "type": "LocalPhysicalDamageInflictsCorruptedBlood",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "local_inflict_%_of_physical_damage_as_corrupted_blood_on_hit",
+    "values": [
+     35
+    ],
+    "ranges": [
+     [
+      25,
+      35
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "spear"
+  ],
+  "spawnWeights": [
+   [
+    "spear",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
   "id": "JewelPhysicalDamage",
   "name": "Sharpened",
   "generation": "prefix",
@@ -110203,6 +112651,50 @@
   ]
  },
  {
+  "id": "ConquerorsCasterPhysicalSpellsInflictBleed1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "PhysicalSpellsInflictBleed",
+  "type": "PhysicalSpellsInflictBleed",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "physical_spells_inflict_bleed",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "wand",
+   "staff"
+  ],
+  "spawnWeights": [
+   [
+    "wand",
+    1
+   ],
+   [
+    "staff",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
   "id": "JewelPinBuildup",
   "name": "of Pinning",
   "generation": "suffix",
@@ -110273,6 +112765,47 @@
     "default",
     0
    ]
+  ]
+ },
+ {
+  "id": "ConquerorsGlovesPinConsumption1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "PinBuildup",
+  "type": "PinConsumptionVsRareAndUnique",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "pinned_consumptions_+_vs_rare_or_unique_enemies",
+    "values": [
+     1
+    ]
+   }
+  ],
+  "spawnTags": [
+   "gloves"
+  ],
+  "spawnWeights": [
+   [
+    "gloves",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
   ]
  },
  {
@@ -114182,6 +116715,53 @@
   ]
  },
  {
+  "id": "ConquerorsMarakethRingReservationEfficiency1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ReducedManaReservationsCost",
+  "type": "ReservationEfficiency",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "maraketh",
+   "vessel": {
+    "en": "Bloodvial of Rithva",
+    "ru": "Сосуд крови Ритвы"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "base_reservation_efficiency_+%",
+    "values": [
+     10
+    ],
+    "ranges": [
+     [
+      5,
+      10
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "ring"
+  ],
+  "spawnWeights": [
+   [
+    "ring",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_maraketh_mod"
+  ]
+ },
+ {
   "id": "CorruptionAdditionalPhysicalDamageReduction1",
   "name": "",
   "generation": "corrupted",
@@ -114976,6 +117556,147 @@
     "default",
     0
    ]
+  ]
+ },
+ {
+  "id": "ConquerorsBowAttacksRepeat1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "RepeatAttack",
+  "type": "AttackRepeatChance",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "repeatable_attacks_repeat_chance_%",
+    "values": [
+     25
+    ],
+    "ranges": [
+     [
+      15,
+      25
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "bow"
+  ],
+  "spawnWeights": [
+   [
+    "bow",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsBeltLeftRingEffect1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "RingBonuses",
+  "type": "IncreasedLeftRingBonuses",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "equipped_ring1_effect_of_bonuses_+%",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      15,
+      20
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "belt"
+  ],
+  "spawnWeights": [
+   [
+    "belt",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_vampire_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsBeltRightRingEffect1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "RingBonuses",
+  "type": "IncreasedRightRingBonuses",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "vampire",
+   "vessel": {
+    "en": "Bloodvial of Sevira",
+    "ru": "Сосуд крови Севиры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "equipped_ring2_effect_of_bonuses_+%",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      15,
+      20
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "belt"
+  ],
+  "spawnWeights": [
+   [
+    "belt",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_vampire_mod"
   ]
  },
  {
@@ -116150,6 +118871,45 @@
   ]
  },
  {
+  "id": "ConquerorsHelmetVampireShrines1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "ShrinesBecomeVampireShrines",
+  "type": "ShrinesBecomeVampireShrines",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "shrine_buffs_on_self_are_replaced_with_vampiric_shrine_buffs",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "helmet"
+  ],
+  "spawnWeights": [
+   [
+    "helmet",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
   "id": "JewelIncreasedDuration",
   "name": "of Lengthening",
   "generation": "suffix",
@@ -116535,6 +119295,53 @@
    "amanamu_mod",
    "life",
    "caster"
+  ]
+ },
+ {
+  "id": "ConquerorsMaceSlamsInflictImpales1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "SlamsInflictImpales",
+  "type": "LocalSlamsInflictImpales",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "local_slams_inflict_X_impales@1",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "mace"
+  ],
+  "spawnWeights": [
+   [
+    "mace",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
   ]
  },
  {
@@ -123113,6 +125920,84 @@
   ]
  },
  {
+  "id": "ConquerorsTalismanAllFormsLunarBlessing1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "TalismanAllFormsLunarBlessing",
+  "type": "TalismanAllFormsLunarBlessing",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "lunar_blessing_is_allowed_in_wyvern_and_bear_form",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "talisman"
+  ],
+  "spawnWeights": [
+   [
+    "talisman",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsTalismanAllFormsWalkingCalamity1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "TalismanAllFormsWalkingCalamity",
+  "type": "TalismanAllFormsWalkingCalamity",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "walking_calamity_is_allowed_in_wolf_and_wyvern_form",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "talisman"
+  ],
+  "spawnWeights": [
+   [
+    "talisman",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
   "id": "GenesisTreeRingTemporaryMinionLimit",
   "name": "of Multitudes",
   "generation": "suffix",
@@ -124425,6 +127310,53 @@
     "default",
     1
    ]
+  ]
+ },
+ {
+  "id": "ConquerorsSwordVampiricSandDisks1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "VampiricSandDisks",
+  "type": "VampiricSandDisks",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "sand_disks_are_vampiric",
+    "values": []
+   },
+   {
+    "stat": "sand_disk_trigger_blood_ground_on_end",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "sword"
+  ],
+  "spawnWeights": [
+   [
+    "one_hand_weapon",
+    0
+   ],
+   [
+    "sword",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
   ]
  },
  {
