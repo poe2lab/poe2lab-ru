@@ -6961,15 +6961,6 @@
   "local": true
  },
  {
-  "id": "local_charm_trigger_when_cursed",
-  "text": "Used when you become Cursed",
-  "group": "local",
-  "target": "charm_trigger_when_cursed",
-  "kind": "flag",
-  "textRu": "Используется при получении вами проклятия",
-  "local": true
- },
- {
   "id": "local_cold_penetration_%",
   "text": "Hits with this Weapon Penetrate #% Cold Resistance",
   "group": "local",

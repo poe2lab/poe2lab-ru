@@ -8489,6 +8489,14 @@
   ],
   "spawnWeights": [
    [
+    "shield",
+    0
+   ],
+   [
+    "focus",
+    0
+   ],
+   [
     "helmet",
     0
    ],
@@ -8660,6 +8668,14 @@
    "dex_armour"
   ],
   "spawnWeights": [
+   [
+    "shield",
+    0
+   ],
+   [
+    "focus",
+    0
+   ],
    [
     "helmet",
     0
@@ -46267,6 +46283,14 @@
    "int_armour"
   ],
   "spawnWeights": [
+   [
+    "shield",
+    0
+   ],
+   [
+    "focus",
+    0
+   ],
    [
     "helmet",
     0
