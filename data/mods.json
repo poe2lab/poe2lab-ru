@@ -31162,10 +31162,10 @@
   "domain": "item",
   "source": "bloodmark",
   "bloodmark": {
-   "line": "maraketh",
+   "line": "maraketh+vampire",
    "vessel": {
-    "en": "Bloodvial of Rithva",
-    "ru": "Сосуд крови Ритвы"
+    "en": "Bloodvial of Rithva / Bloodvial of Sevira",
+    "ru": "Сосуд крови Ритвы / Сосуд крови Севиры"
    }
   },
   "level": 65,
@@ -31397,10 +31397,10 @@
   "domain": "item",
   "source": "bloodmark",
   "bloodmark": {
-   "line": "maraketh",
+   "line": "maraketh+vampire",
    "vessel": {
-    "en": "Bloodvial of Rithva",
-    "ru": "Сосуд крови Ритвы"
+    "en": "Bloodvial of Rithva / Bloodvial of Sevira",
+    "ru": "Сосуд крови Ритвы / Сосуд крови Севиры"
    }
   },
   "level": 65,
@@ -114247,6 +114247,53 @@
   ],
   "tags": [
    "speed"
+  ]
+ },
+ {
+  "id": "ConquerorsSceptrePuppetMasterEffect1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "PuppeteerEffect",
+  "type": "PuppeteerEffect",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "puppet_master_effect_+%",
+    "values": [
+     30
+    ],
+    "ranges": [
+     [
+      20,
+      30
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "sceptre"
+  ],
+  "spawnWeights": [
+   [
+    "sceptre",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
   ]
  },
  {

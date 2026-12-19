@@ -2296,7 +2296,7 @@
    {
     "stat": "recover_4_life_per_x_life_regeneration_per_minute_every_4_seconds",
     "values": [
-     0.2
+     0.5
     ]
    }
   ],
@@ -11010,6 +11010,10 @@
     ]
    },
    {
+    "stat": "non_unique_life_flasks_always_applied_with_no_instant_recovery_only_to_you",
+    "values": []
+   },
+   {
     "stat": "unique_body_armour_life_flask_life_recovery_+%_final",
     "values": [
      -70
@@ -11048,12 +11052,6 @@
      "ru": "Герой размещает на земле печать, которая при стоянии на ней дарует ему и союзникам мощный положительный эффект регенерации здоровья и увеличивает броню, уклонение и энергетический щит. положительный эффект усиливается тем больше, чем больше маны вы потратите, стоя на печати."
     }
    }
-  ],
-  "unparsed": [
-   "Cannot use Life Flasks",
-   "Non-Unique Life Flasks apply their Effects constantly",
-   "Recovery from Life Flasks cannot be Instant",
-   "Recovery from your Life Flasks cannot be applied to anything other than you"
   ],
   "runeforge": {
    "FourBodyStrInt4": [
@@ -30074,6 +30072,13 @@
       25
      ]
     ]
+   },
+   {
+    "stat": "has_trickster_alternating_damage_taken_+%_final",
+    "values": [
+     -40,
+     -40
+    ]
    }
   ],
   "tags": [
@@ -30089,11 +30094,6 @@
   "sockets": [
    1,
    2
-  ],
-  "unparsed": [
-   "Alternating every 5 seconds:",
-   "Take 40% less Damage from Hits",
-   "Take 40% less Damage over time"
   ],
   "runeforge": {
    "FourHelmetStrInt6": [
@@ -30307,10 +30307,6 @@
       20
      ]
     ]
-   },
-   {
-    "stat": "poison_on_critical_strike",
-    "values": []
    }
   ],
   "tags": [
@@ -30326,6 +30322,9 @@
   "sockets": [
    1,
    2
+  ],
+  "unparsed": [
+   "Ambushing Hits inflict Poison"
   ],
   "runeforge": {
    "FourHelmetDexInt4": [
@@ -32007,6 +32006,5282 @@
   ],
   "picks": [
    0
+  ]
+ },
+ {
+  "id": "unique-pale_sovereign_s_demand",
+  "name": "Pale Sovereign's Demand",
+  "base": "Diamond",
+  "itemClass": "jewel",
+  "rarity": "unique",
+  "levelReq": 20,
+  "req": {},
+  "properties": {},
+  "implicits": [],
+  "explicits": [
+   {
+    "stat": "skill_speed_+%",
+    "values": [
+     4
+    ],
+    "opt": 12,
+    "ctags": [
+     "speed"
+    ]
+   },
+   {
+    "stat": "base_movement_velocity_+%",
+    "values": [
+     2
+    ],
+    "opt": 12,
+    "ctags": [
+     "speed"
+    ]
+   },
+   {
+    "stat": "base_cooldown_speed_+%",
+    "values": [
+     8
+    ],
+    "opt": 12,
+    "ctags": [
+     "unveiled_mod",
+     "heart_unique_jewel_prefix"
+    ]
+   },
+   {
+    "stat": "mark_effect_+%",
+    "values": [
+     15
+    ],
+    "opt": 50,
+    "ctags": [
+     "caster",
+     "curse"
+    ]
+   },
+   {
+    "stat": "base_self_critical_strike_multiplier_-%",
+    "values": [
+     20
+    ],
+    "opt": 50,
+    "ctags": [
+     "damage",
+     "critical"
+    ]
+   },
+   {
+    "stat": "base_critical_strike_multiplier_+",
+    "values": [
+     15
+    ],
+    "opt": 50,
+    "ctags": [
+     "damage",
+     "critical"
+    ]
+   },
+   {
+    "stat": "additional_critical_strike_chance_permyriad_against_marked_enemies",
+    "values": [
+     1
+    ],
+    "opt": 50
+   },
+   {
+    "stat": "marked_enemy_critical_hit_damage_taken_+%",
+    "values": [
+     7
+    ],
+    "opt": 50
+   }
+  ],
+  "tags": [
+   "jewel",
+   "not_for_sale",
+   "strjewel",
+   "dexjewel",
+   "intjewel"
+  ],
+  "source": "pob",
+  "dropsCorrupted": true,
+  "baseRu": "Алмаз",
+  "art": "Art/2DItems/Jewels/Uniques/ConquerorsDemand",
+  "options": [
+   {
+    "name": "Lesser Molten Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "fire_damage_+%",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "fire"
+      ]
+     },
+     {
+      "stat": "base_fire_damage_resistance_%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "fire_resistance",
+       "elemental",
+       "fire",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_maximum_fire_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "fire_resistance",
+       "elemental",
+       "fire",
+       "resistance"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Glacial Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "cold_damage_+%",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "cold"
+      ]
+     },
+     {
+      "stat": "base_cold_damage_resistance_%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "elemental",
+       "cold",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_maximum_cold_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "elemental",
+       "cold",
+       "resistance"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Fulmination Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "lightning_damage_+%",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "lightning"
+      ]
+     },
+     {
+      "stat": "base_lightning_damage_resistance_%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "lightning_resistance",
+       "elemental",
+       "lightning",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_maximum_lightning_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "lightning_resistance",
+       "elemental",
+       "lightning",
+       "resistance"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Entropy Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_chaos_damage_resistance_%",
+      "values": [
+       11
+      ],
+      "ctags": [
+       "chaos_resistance",
+       "chaos",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_maximum_chaos_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "chaos_resistance",
+       "chaos",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "physical_damage_taken_%_as_chaos",
+      "values": [
+       5
+      ],
+      "ctags": [
+       "physical",
+       "chaos"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Impact Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "physical_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "hit_damage_stun_multiplier_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix"
+      ]
+     },
+     {
+      "stat": "opening_blows_crush_targets",
+      "values": []
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Leadership Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "minion_elemental_resistance_%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "fire_resistance",
+       "lightning_resistance",
+       "minion_resistance",
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "elemental",
+       "fire",
+       "cold",
+       "lightning",
+       "resistance",
+       "minion"
+      ]
+     },
+     {
+      "stat": "minion_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "minion_damage",
+       "damage",
+       "minion"
+      ]
+     },
+     {
+      "stat": "minion_resummon_speed_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "minion"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Vitae Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_life",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "damage_taken_goes_to_life_over_4_seconds_%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "life_regeneration_rate_per_minute_%",
+      "values": [
+       0.2
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Anima Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_mana",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "damage_taken_goes_to_mana_%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "mana"
+      ]
+     },
+     {
+      "stat": "mana_regeneration_rate_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Resilience Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "physical_damage_reduction_rating_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "defences",
+       "armour"
+      ]
+     },
+     {
+      "stat": "base_physical_damage_reduction_rating",
+      "values": [
+       100
+      ],
+      "ctags": [
+       "defences",
+       "armour"
+      ]
+     },
+     {
+      "stat": "physical_damage_prevented_recouped_as_life_%",
+      "values": [
+       2
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "physical"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Elusion Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "evasion_rating_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "defences",
+       "mutatedunique_vaal",
+       "evasion"
+      ]
+     },
+     {
+      "stat": "base_evasion_rating",
+      "values": [
+       100
+      ],
+      "ctags": [
+       "defences",
+       "evasion"
+      ]
+     },
+     {
+      "stat": "base_deflection_rating_%_of_evasion_rating",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "defences",
+       "evasion"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Aegis Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "maximum_energy_shield_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "defences",
+       "energy_shield"
+      ]
+     },
+     {
+      "stat": "base_maximum_energy_shield",
+      "values": [
+       50
+      ],
+      "ctags": [
+       "defences",
+       "energy_shield"
+      ]
+     },
+     {
+      "stat": "energy_shield_delay_-%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "defences",
+       "energy_shield"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Menace Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_critical_strike_multiplier_+",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "base_self_critical_strike_multiplier_-%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "critical_strike_chance_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "critical"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Agility Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "skill_speed_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "speed"
+      ]
+     },
+     {
+      "stat": "base_movement_velocity_+%",
+      "values": [
+       2
+      ],
+      "ctags": [
+       "speed"
+      ]
+     },
+     {
+      "stat": "base_cooldown_speed_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_prefix"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Influence Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "presence_area_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "aura"
+      ]
+     },
+     {
+      "stat": "reservation_efficiency_+%_of_aura_skills",
+      "values": [
+       4
+      ]
+     },
+     {
+      "stat": "aura_effect_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "aura"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Assault Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "attack_damage_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "damage",
+       "attack"
+      ]
+     },
+     {
+      "stat": "attack_speed_+%",
+      "values": [
+       2
+      ],
+      "ctags": [
+       "attack",
+       "speed"
+      ]
+     },
+     {
+      "stat": "base_attack_skill_cost_efficiency_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "kurgal_mod",
+       "attack"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Arcana Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_cast_speed_+%",
+      "values": [
+       2
+      ],
+      "ctags": [
+       "caster_speed",
+       "caster",
+       "speed"
+      ]
+     },
+     {
+      "stat": "spell_damage_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "caster_damage",
+       "damage",
+       "caster"
+      ]
+     },
+     {
+      "stat": "base_spell_skill_cost_efficiency_+%",
+      "values": [
+       8
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Defiance Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_resist_all_elements_%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "fire_resistance",
+       "lightning_resistance",
+       "elemental",
+       "fire",
+       "cold",
+       "lightning",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "ailment_threshold_+%",
+      "values": [
+       14
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_chaos_damage_resistance_%",
+      "values": [
+       11
+      ],
+      "ctags": [
+       "chaos_resistance",
+       "chaos",
+       "resistance"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Wasting Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "damaging_ailment_duration_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "ailment"
+      ]
+     },
+     {
+      "stat": "ailment_chance_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "soul_entrapment_soul",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "damaging_ailments_deal_damage_+%_faster",
+      "values": [
+       6
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "damage",
+       "ailment"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Lesser Bewitchment Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "curse_effect_on_self_+%",
+      "values": [
+       -25
+      ],
+      "ctags": [
+       "caster",
+       "curse"
+      ]
+     },
+     {
+      "stat": "curse_delay_+%",
+      "values": [
+       -8
+      ],
+      "ctags": [
+       "caster",
+       "curse"
+      ]
+     },
+     {
+      "stat": "curse_area_of_effect_+%",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "caster",
+       "curse"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Moderate Molten Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_fire_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "fire_resistance",
+       "elemental",
+       "fire",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "ignite_effect_on_self_+%",
+      "values": [
+       -20
+      ],
+      "ctags": [
+       "elemental",
+       "fire",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "attack_and_cast_speed_+%_with_fire_skills",
+      "values": [
+       5
+      ]
+     },
+     {
+      "stat": "fire_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "fire"
+      ]
+     },
+     {
+      "stat": "fire_damage_prevented_recouped_as_life_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "elemental",
+       "fire"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Scorching Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_fire_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "fire_resistance",
+       "elemental",
+       "fire",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "ignite_effect_on_self_+%",
+      "values": [
+       -20
+      ],
+      "ctags": [
+       "elemental",
+       "fire",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "faster_burn_%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "fire",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "ignite_duration_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "elemental",
+       "fire",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "ignites_apply_fire_resistance_+",
+      "values": [
+       -5
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Infernal Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_fire_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "fire_resistance",
+       "elemental",
+       "fire",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "ignite_effect_on_self_+%",
+      "values": [
+       -20
+      ],
+      "ctags": [
+       "elemental",
+       "fire",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "infusion_duration_+%",
+      "values": [
+       20
+      ]
+     },
+     {
+      "stat": "fire_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "fire"
+      ]
+     },
+     {
+      "stat": "maximum_fire_infusion_stacks",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental",
+       "fire"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Glacial Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_cold_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "elemental",
+       "cold",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_self_freeze_duration_-%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "elemental",
+       "cold",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "hit_damage_freeze_multiplier_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "elemental",
+       "cold",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "freeze_duration_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "mutatedunique_vaal"
+      ]
+     },
+     {
+      "stat": "recover_%_maximum_mana_per_second_if_frozen_enemy_in_past_8_seconds",
+      "values": [
+       1
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Arctic Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_cold_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "elemental",
+       "cold",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "chill_effectiveness_on_self_+%",
+      "values": [
+       -20
+      ],
+      "ctags": [
+       "elemental",
+       "cold",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "chill_duration_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "elemental",
+       "cold",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "chill_effect_+%",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "elemental",
+       "cold",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "permanent_damage_+%_per_second_of_chill",
+      "values": [
+       2
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Gelid Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_cold_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "elemental",
+       "cold",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_self_freeze_duration_-%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "elemental",
+       "cold",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "infusion_duration_+%",
+      "values": [
+       20
+      ]
+     },
+     {
+      "stat": "cold_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "cold"
+      ]
+     },
+     {
+      "stat": "maximum_cold_infusion_stacks",
+      "values": [
+       1
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Fulmination Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_lightning_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "lightning_resistance",
+       "elemental",
+       "lightning",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "shocked_effect_on_self_+%",
+      "values": [
+       -20
+      ],
+      "ctags": [
+       "elemental",
+       "lightning",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "attack_and_cast_speed_+%_with_lightning_skills",
+      "values": [
+       5
+      ]
+     },
+     {
+      "stat": "lightning_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "lightning"
+      ]
+     },
+     {
+      "stat": "evasion_rating_+_per_50_lightning_damage_taken_from_enemy_hits_recently",
+      "values": [
+       5
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Static Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_lightning_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "lightning_resistance",
+       "elemental",
+       "lightning",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "shocked_effect_on_self_+%",
+      "values": [
+       -20
+      ],
+      "ctags": [
+       "elemental",
+       "lightning",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "shock_chance_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "elemental",
+       "lightning",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "shock_effect_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "elemental",
+       "lightning",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "blind_on_shock_inflicted",
+      "values": [],
+      "ctags": [
+       "soul_entrapment_soul"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Charged Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_lightning_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "lightning_resistance",
+       "elemental",
+       "lightning",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "shocked_effect_on_self_+%",
+      "values": [
+       -20
+      ],
+      "ctags": [
+       "elemental",
+       "lightning",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "infusion_duration_+%",
+      "values": [
+       20
+      ]
+     },
+     {
+      "stat": "lightning_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "lightning"
+      ]
+     },
+     {
+      "stat": "maximum_lightning_infusion_stacks",
+      "values": [
+       1
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Entropy Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_chaos_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "chaos_resistance",
+       "chaos",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_chaos_damage_resistance_%",
+      "values": [
+       13
+      ],
+      "ctags": [
+       "chaos_resistance",
+       "chaos",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "decay_inflicted_+%",
+      "values": [
+       23
+      ]
+     },
+     {
+      "stat": "withered_magnitude_+%",
+      "values": [
+       11
+      ],
+      "ctags": [
+       "chaos"
+      ]
+     },
+     {
+      "stat": "wither_never_expires",
+      "values": []
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Viscera Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "maim_bleeding_enemies_on_hit_%",
+      "values": [
+       25
+      ],
+      "ctags": [
+       "bleed",
+       "physical",
+       "attack",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "physical_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "base_bleeding_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "bleed",
+       "physical_damage",
+       "damage",
+       "physical",
+       "attack",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "faster_bleed_%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "bleed",
+       "physical_damage",
+       "damage",
+       "physical",
+       "attack",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "bleeding_inflicted_on_low_life_targets_is_aggravated",
+      "values": []
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Lancing Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "maim_target_for_X_ms_when_impale_extracted@1",
+      "values": [
+       4
+      ]
+     },
+     {
+      "stat": "physical_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "impale_magnitude_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "physical"
+      ]
+     },
+     {
+      "stat": "number_of_additional_maximum_impale_stacks",
+      "values": [
+       3
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+      "values": [
+       50
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Subdual Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "enemies_are_maimed_for_x_seconds_after_becoming_unpinned@1",
+      "values": [
+       4
+      ]
+     },
+     {
+      "stat": "physical_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "hit_damage_pin_multiplier_+%",
+      "values": [
+       33
+      ],
+      "ctags": [
+       "physical_damage",
+       "unveiled_mod",
+       "kulemak_abyss_special_prefix",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "pin_duration_+%",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "critical_hit_damage_is_lucky_against_pinned_enemies",
+      "values": []
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Crushing Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "armour_break_amount_+%",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "defences",
+       "physical_damage",
+       "unveiled_mod",
+       "armour",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "physical_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "hit_damage_stun_multiplier_+%",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix"
+      ]
+     },
+     {
+      "stat": "broken_armour_and_sundered_armour_debuff_effect_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "soul_entrapment_soul",
+       "physical"
+      ]
+     },
+     {
+      "stat": "armour_break_%_of_armour_on_heavy_stunning",
+      "values": [
+       33
+      ],
+      "ctags": [
+       "conquerors_maraketh_mod"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Osteomancy Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "bones_buff_effect_+%",
+      "values": [
+       10
+      ]
+     },
+     {
+      "stat": "physical_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "bone_skill_damage_+%",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "maximum_bones_buff_+",
+      "values": [
+       2
+      ]
+     },
+     {
+      "stat": "chance_%_to_gain_bones_buff_on_hitting_rare_or_unique_with_bone_skill",
+      "values": [
+       10
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Root Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "plant_skill_effect_duration_+%",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "physical_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "plant_skill_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "damage"
+      ]
+     },
+     {
+      "stat": "chance_for_plants_to_be_overgrown_%",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "physical_damage_with_plant_skills_can_pin",
+      "values": []
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Leadership Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "minion_maximum_life_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "minion"
+      ]
+     },
+     {
+      "stat": "minion_additional_physical_damage_reduction_%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "physical",
+       "minion"
+      ]
+     },
+     {
+      "stat": "minion_life_regeneration_rate_per_minute_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "resource",
+       "unveiled_mod",
+       "heart_unique_jewel_prefix",
+       "life",
+       "minion"
+      ]
+     },
+     {
+      "stat": "minion_chaos_resistance_%",
+      "values": [
+       11
+      ],
+      "ctags": [
+       "chaos_resistance",
+       "minion_resistance",
+       "chaos",
+       "resistance",
+       "minion"
+      ]
+     },
+     {
+      "stat": "reservation_efficiency_+%_of_minion_skills",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "upgraded_corruption_mod"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Horde Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_minion_duration_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "upgraded_corruption_mod",
+       "minion"
+      ]
+     },
+     {
+      "stat": "minion_movement_speed_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "minion_speed",
+       "speed",
+       "minion"
+      ]
+     },
+     {
+      "stat": "temporary_minion_limit_+",
+      "values": [
+       2
+      ],
+      "ctags": [
+       "soul_entrapment_soul",
+       "minion"
+      ]
+     },
+     {
+      "stat": "minion_damage_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "minion_damage",
+       "damage",
+       "minion"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Bond Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "companion_movement_speed_%",
+      "values": [
+       5
+      ]
+     },
+     {
+      "stat": "companion_elemental_resistance_%",
+      "values": [
+       22
+      ]
+     },
+     {
+      "stat": "companion_maximum_life_+%",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "minion"
+      ]
+     },
+     {
+      "stat": "reservation_efficiency_+%_of_companion_skills",
+      "values": [
+       18
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "ulaman_mod"
+      ]
+     },
+     {
+      "stat": "recover_%_maximum_life_over_4_seconds_when_a_companion_revives",
+      "values": [
+       15
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Adjuration Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "minion_commanded_skill_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "minion_damage",
+       "damage",
+       "minion"
+      ]
+     },
+     {
+      "stat": "puppet_master_duration_+%",
+      "values": [
+       20
+      ]
+     },
+     {
+      "stat": "surpassing_chance_%_to_gain_1_puppeteer_stack_on_using_command_skill",
+      "values": [
+       35
+      ],
+      "ctags": [
+       "minion"
+      ]
+     },
+     {
+      "stat": "max_puppet_master_stacks_+",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "kurgal_mod",
+       "minion"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Vitae Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "life_regeneration_rate_per_minute_%",
+      "values": [
+       0.5
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "maximum_life_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "damage_taken_goes_to_life_over_4_seconds_%",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "life_regeneration_rate_+%",
+      "values": [
+       25
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "you_count_as_full_life_while_on_low_life",
+      "values": []
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Thirst Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "flask_life_to_recover_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "flask",
+       "resource",
+       "mutatedunique_vaal",
+       "life"
+      ]
+     },
+     {
+      "stat": "maximum_life_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "life_flask_charges_gained_+%",
+      "values": [
+       33
+      ],
+      "ctags": [
+       "flask",
+       "mutatedunique_vaal"
+      ]
+     },
+     {
+      "stat": "life_regeneration_rate_+%",
+      "values": [
+       25
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "generate_x_charges_for_life_flasks_per_minute",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "flask",
+       "unveiled_mod"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Hunger Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_life_leech_amount_+%",
+      "values": [
+       33
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "maximum_life_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "recover_%_maximum_life_on_kill",
+      "values": [
+       2
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "damage_+%_while_life_leeching",
+      "values": [
+       30
+      ]
+     },
+     {
+      "stat": "base_life_leech_rate_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "resource",
+       "mutatedunique_vaal",
+       "life"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Sanguimancy Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "spells_cost_life_instead_of_mana_%",
+      "values": [
+       25
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "caster"
+      ]
+     },
+     {
+      "stat": "maximum_life_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "damage_taken_goes_to_life_over_4_seconds_%",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "life_regeneration_rate_+%",
+      "values": [
+       25
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "base_life_cost_efficiency_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "resource",
+       "mutatedunique_vaal",
+       "life"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Anima Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_mana_cost_efficiency_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "maximum_mana_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "base_damage_removed_from_mana_before_life_%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "mana"
+      ]
+     },
+     {
+      "stat": "mana_recovery_rate_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "you_count_as_full_mana_while_on_low_mana",
+      "values": []
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Welling Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "flask_mana_to_recover_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "flask",
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "maximum_mana_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "mana_flask_charges_gained_+%",
+      "values": [
+       33
+      ],
+      "ctags": [
+       "flask"
+      ]
+     },
+     {
+      "stat": "mana_regeneration_rate_+%",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "generate_x_charges_for_mana_flasks_per_minute",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "soul_entrapment_soul"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Satiety Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_mana_leech_amount_+%",
+      "values": [
+       33
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "maximum_mana_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "recover_%_maximum_mana_on_kill",
+      "values": [
+       2
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "damage_+%_while_mana_leeching",
+      "values": [
+       30
+      ]
+     },
+     {
+      "stat": "base_mana_leech_rate_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Resilience Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "armour_%_applies_to_fire_cold_lightning_damage",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "defences",
+       "armour",
+       "elemental"
+      ]
+     },
+     {
+      "stat": "physical_damage_reduction_rating_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "defences",
+       "armour"
+      ]
+     },
+     {
+      "stat": "stun_threshold_+%",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "soul_entrapment_soul"
+      ]
+     },
+     {
+      "stat": "body_armour_+%",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "defences",
+       "unveiled_mod",
+       "heart_unique_jewel_prefix",
+       "armour"
+      ]
+     },
+     {
+      "stat": "defend_with_%_armour_while_on_low_life",
+      "values": [
+       150
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Elusion Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_deflection_rating_%_of_evasion_rating",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "defences",
+       "evasion"
+      ]
+     },
+     {
+      "stat": "evasion_rating_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "defences",
+       "mutatedunique_vaal",
+       "evasion"
+      ]
+     },
+     {
+      "stat": "base_damage_%_deflected",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "mutatedunique_vaal"
+      ]
+     },
+     {
+      "stat": "body_armour_evasion_rating_+%",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "defences",
+       "unveiled_mod",
+       "heart_unique_jewel_prefix",
+       "evasion"
+      ]
+     },
+     {
+      "stat": "recover_%_of_evasion_rating_on_equipped_items_as_life_over_4_seconds_when_you_deflect",
+      "values": [
+       2
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Aegis Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "energy_shield_delay_-%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "defences",
+       "energy_shield"
+      ]
+     },
+     {
+      "stat": "maximum_energy_shield_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "defences",
+       "energy_shield"
+      ]
+     },
+     {
+      "stat": "add_%_maximum_energy_shield_to_ailment_threshold",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "add_%_maximum_energy_shield_to_stun_threshold",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix"
+      ]
+     },
+     {
+      "stat": "recoup_%_physical_damage_as_energy_shield",
+      "values": [
+       10
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Initiative Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "opening_strike_critical_damage_bonus_+",
+      "values": [
+       15
+      ]
+     },
+     {
+      "stat": "base_self_critical_strike_multiplier_-%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "opening_strike_critical_strike_chance_+%",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "base_critical_strike_multiplier_+",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "additional_critical_strike_chance_permyriad_with_opening_blows",
+      "values": [
+       2
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Marksman Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "mark_effect_+%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "caster",
+       "curse"
+      ]
+     },
+     {
+      "stat": "base_self_critical_strike_multiplier_-%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "base_critical_strike_multiplier_+",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "additional_critical_strike_chance_permyriad_against_marked_enemies",
+      "values": [
+       1
+      ]
+     },
+     {
+      "stat": "marked_enemy_critical_hit_damage_taken_+%",
+      "values": [
+       7
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Reaper Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "critical_hit_damage_bonus_+%_if_culled_recently",
+      "values": [
+       15
+      ]
+     },
+     {
+      "stat": "base_self_critical_strike_multiplier_-%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "critical_strike_chance_+%_if_culled_recently",
+      "values": [
+       15
+      ]
+     },
+     {
+      "stat": "base_culling_strike_threshold_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_prefix"
+      ]
+     },
+     {
+      "stat": "critical_hit_damage_bonus_+%_per_5%_increased_culling_strike_threshold",
+      "values": [
+       1
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Skulking Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "ambushing_skill_critical_strike_damage_+%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "soul_entrapment_soul",
+       "critical"
+      ]
+     },
+     {
+      "stat": "base_self_critical_strike_multiplier_-%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "ambushing_skill_critical_strike_chance_+%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "soul_entrapment_soul",
+       "critical"
+      ]
+     },
+     {
+      "stat": "base_critical_strike_multiplier_+",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "additional_critical_strike_chance_permyriad_for_ambushing_hits",
+      "values": [
+       2
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Agility Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_movement_velocity_+%",
+      "values": [
+       3
+      ],
+      "ctags": [
+       "speed"
+      ]
+     },
+     {
+      "stat": "buff_time_passed_+%_only_buff_category",
+      "values": [
+       -5
+      ]
+     },
+     {
+      "stat": "remove_random_ailment_when_you_start_sprinting",
+      "values": []
+     },
+     {
+      "stat": "sprint_movement_speed_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "speed"
+      ]
+     },
+     {
+      "stat": "cannot_be_heavy_stunned_while_sprinting_if_hit_recently",
+      "values": []
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Tumble Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_movement_velocity_+%",
+      "values": [
+       3
+      ],
+      "ctags": [
+       "speed"
+      ]
+     },
+     {
+      "stat": "dodge_roll_speed_+%_if_not_dodge_rolled_recently",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "remove_random_ailment_when_you_dodge_roll_if_not_dodge_rolled_recently",
+      "values": []
+     },
+     {
+      "stat": "dodge_roll_travel_distance_+_if_not_dodge_rolled_recently",
+      "values": [
+       1
+      ]
+     },
+     {
+      "stat": "slows_have_no_potency_on_you_while_dodge_rolling",
+      "values": []
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Alacrity Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_movement_velocity_+%",
+      "values": [
+       3
+      ],
+      "ctags": [
+       "speed"
+      ]
+     },
+     {
+      "stat": "base_slow_potency_+%",
+      "values": [
+       -10
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix"
+      ]
+     },
+     {
+      "stat": "base_cooldown_speed_+%",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_prefix"
+      ]
+     },
+     {
+      "stat": "cooldown_recovery_rate_+%_per_different_skill_with_cooldown_used_in_last_8_seconds",
+      "values": [
+       5
+      ]
+     },
+     {
+      "stat": "hit_damage_+%_per_different_skill_on_cooldown",
+      "values": [
+       10
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Influence Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "reservation_efficiency_+%_of_aura_skills",
+      "values": [
+       6
+      ]
+     },
+     {
+      "stat": "aura_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "aura"
+      ]
+     },
+     {
+      "stat": "allies_in_presence_chaos_damage_resistance_%",
+      "values": [
+       11
+      ]
+     },
+     {
+      "stat": "presence_area_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "aura"
+      ]
+     },
+     {
+      "stat": "allies_in_presence_resist_all_elements_%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "unveiled_mod",
+       "watcher_abyss_suffix",
+       "elemental",
+       "resistance",
+       "aura"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Vigour Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "reservation_efficiency_+%_of_aura_skills",
+      "values": [
+       6
+      ]
+     },
+     {
+      "stat": "aura_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "aura"
+      ]
+     },
+     {
+      "stat": "life_regeneration_rate_per_minute_%_while_ally_in_presence",
+      "values": [
+       1
+      ]
+     },
+     {
+      "stat": "presence_area_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "aura"
+      ]
+     },
+     {
+      "stat": "allies_in_presence_life_regeneration_rate_per_minute_equal_to_their_maximum_life_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "aura"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Morale Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "reservation_efficiency_+%_of_aura_skills",
+      "values": [
+       6
+      ]
+     },
+     {
+      "stat": "aura_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "aura"
+      ]
+     },
+     {
+      "stat": "mana_regeneration_rate_+%_while_ally_in_presence",
+      "values": [
+       50
+      ]
+     },
+     {
+      "stat": "presence_area_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "aura"
+      ]
+     },
+     {
+      "stat": "allies_in_presence_mana_regeneration_rate_+%",
+      "values": [
+       50
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Enhancement Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "attack_damage_+%",
+      "values": [
+       14
+      ],
+      "ctags": [
+       "damage",
+       "attack"
+      ]
+     },
+     {
+      "stat": "melee_range_+@1",
+      "values": [
+       0.2
+      ],
+      "ctags": [
+       "attack"
+      ]
+     },
+     {
+      "stat": "attack_speed_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "attack",
+       "speed"
+      ]
+     },
+     {
+      "stat": "melee_splash",
+      "values": [],
+      "ctags": [
+       "attack"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Bastion Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "block_chance_+%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "block"
+      ]
+     },
+     {
+      "stat": "heavy_stun_poise_decay_rate_+%",
+      "values": [
+       25
+      ],
+      "ctags": [
+       "block",
+       "soul_entrapment_soul"
+      ]
+     },
+     {
+      "stat": "attack_speed_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "attack",
+       "speed"
+      ]
+     },
+     {
+      "stat": "additional_maximum_block_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "block"
+      ]
+     },
+     {
+      "stat": "attack_damage_+%_if_blocked_with_active_block_recently",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "block",
+       "soul_entrapment_soul",
+       "damage",
+       "attack"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Berserk Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "gain_x_rage_when_hit",
+      "values": [
+       5
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix"
+      ]
+     },
+     {
+      "stat": "base_gain_x_rage_on_hit",
+      "values": [
+       2
+      ]
+     },
+     {
+      "stat": "gain_max_rage_on_rage_gain_from_hit_%_chance",
+      "values": [
+       6
+      ],
+      "ctags": [
+       "mutatedunique_vaal"
+      ]
+     },
+     {
+      "stat": "maximum_rage",
+      "values": [
+       3
+      ],
+      "ctags": [
+       "soul_entrapment_soul"
+      ]
+     },
+     {
+      "stat": "skill_speed_+%_while_at_maximum_rage",
+      "values": [
+       6
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Flow Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "combo_falloff_speed_+%",
+      "values": [
+       -20
+      ]
+     },
+     {
+      "stat": "additional_combo_gain_chance_%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "soul_entrapment_soul"
+      ]
+     },
+     {
+      "stat": "attack_speed_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "attack",
+       "speed"
+      ]
+     },
+     {
+      "stat": "damage_+%_per_combo_consumed",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "soul_entrapment_soul",
+       "damage"
+      ]
+     },
+     {
+      "stat": "recover_%_maximum_life_over_4_seconds_per_combo_lost_using_skills",
+      "values": [
+       1
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Boast Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "empowered_attack_damage_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "damage",
+       "attack"
+      ]
+     },
+     {
+      "stat": "warcry_monster_power_+%",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "warcry_empowers_next_x_melee_attacks",
+      "values": [],
+      "ctags": [
+       "attack"
+      ]
+     },
+     {
+      "stat": "warcry_skill_area_of_effect_+%",
+      "values": [
+       20
+      ]
+     },
+     {
+      "stat": "non_skill_base_all_damage_%_to_gain_as_physical_with_empowered_attacks",
+      "values": [
+       8
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Monument Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_attack_skill_cost_efficiency_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "kurgal_mod",
+       "attack"
+      ]
+     },
+     {
+      "stat": "totem_skill_attack_speed_+%",
+      "values": [
+       6
+      ]
+     },
+     {
+      "stat": "attack_damage_+%_while_totem_active",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "additional_attacking_totems_allowed",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "attack"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Siege Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "spell_area_of_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "caster"
+      ]
+     },
+     {
+      "stat": "base_cast_speed_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "caster_speed",
+       "caster",
+       "speed"
+      ]
+     },
+     {
+      "stat": "area_skill_knockback_chance_%",
+      "values": [
+       20
+      ]
+     },
+     {
+      "stat": "spell_area_damage_+%",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "spell_area_of_effect_+%_if_not_cast_spell_recently",
+      "values": [
+       30
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Slinger Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "spell_skill_projectile_speed_+%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "mutatedunique_vaal"
+      ]
+     },
+     {
+      "stat": "base_cast_speed_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "caster_speed",
+       "caster",
+       "speed"
+      ]
+     },
+     {
+      "stat": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "mutatedunique_vaal",
+       "caster"
+      ]
+     },
+     {
+      "stat": "spell_damage_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "caster_damage",
+       "damage",
+       "caster"
+      ]
+     },
+     {
+      "stat": "number_of_additional_chains_for_spell_projectiles",
+      "values": [
+       1
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Idolatry Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_spell_skill_cost_efficiency_+%",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "totem_skill_cast_speed_+%",
+      "values": [
+       6
+      ]
+     },
+     {
+      "stat": "cast_speed_+%_while_totem_active",
+      "values": [
+       6
+      ]
+     },
+     {
+      "stat": "spell_damage_+%_while_totem_active",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "additional_spell_casting_totems_allowed",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "ulaman_mod",
+       "caster"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Principle Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "energy_generated_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "mutatedunique_vaal"
+      ]
+     },
+     {
+      "stat": "invocation_spell_critical_strike_multiplier_+",
+      "values": [
+       12
+      ]
+     },
+     {
+      "stat": "invocation_spell_chance_to_cost_half_energy_%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "kurgal_mod",
+       "caster"
+      ]
+     },
+     {
+      "stat": "damage_+%_with_invocated_spells",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "kurgal_mod",
+       "caster"
+      ]
+     },
+     {
+      "stat": "invocation_skill_maximum_energy_+%",
+      "values": [
+       20
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Dispersion Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_fire_damage_resistance_%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "fire_resistance",
+       "elemental",
+       "fire",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_maximum_fire_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "fire_resistance",
+       "elemental",
+       "fire",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "ignite_effect_on_self_+%",
+      "values": [
+       -30
+      ],
+      "ctags": [
+       "elemental",
+       "fire",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "ailment_threshold_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "cold_and_lightning_hit_and_dot_damage_%_taken_as_fire",
+      "values": [
+       5
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Insulation Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_cold_damage_resistance_%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "elemental",
+       "cold",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_maximum_cold_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "elemental",
+       "cold",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "chill_effectiveness_on_self_+%",
+      "values": [
+       -30
+      ],
+      "ctags": [
+       "elemental",
+       "cold",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "ailment_threshold_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "fire_and_lightning_hit_and_dot_damage_%_taken_as_cold",
+      "values": [
+       5
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Conduction Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_lightning_damage_resistance_%",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "lightning_resistance",
+       "elemental",
+       "lightning",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_maximum_lightning_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "lightning_resistance",
+       "elemental",
+       "lightning",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "shocked_effect_on_self_+%",
+      "values": [
+       -30
+      ],
+      "ctags": [
+       "elemental",
+       "lightning",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "ailment_threshold_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "fire_and_cold_hit_and_dot_damage_%_taken_as_lightning",
+      "values": [
+       5
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Order Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_chaos_damage_resistance_%",
+      "values": [
+       13
+      ],
+      "ctags": [
+       "chaos_resistance",
+       "chaos",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_maximum_chaos_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "chaos_resistance",
+       "chaos",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "withered_effect_on_self_+%",
+      "values": [
+       -30
+      ]
+     },
+     {
+      "stat": "ailment_threshold_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "chaos_damage_from_hits_%_taken_as_random_element",
+      "values": [
+       5
+      ],
+      "ctags": [
+       "soul_entrapment_soul",
+       "chaos"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Virulence Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_chance_to_poison_on_hit_%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_poison_duration_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "poison",
+       "chaos",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_poison_effect_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "damage",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_all_ailment_duration_on_self_+%",
+      "values": [
+       -12
+      ],
+      "ctags": [
+       "bleed",
+       "poison",
+       "physical",
+       "elemental",
+       "fire",
+       "cold",
+       "lightning",
+       "chaos",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "number_of_additional_poison_stacks",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "soul_entrapment_soul"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Anemia Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "faster_bleed_%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "bleed",
+       "physical_damage",
+       "damage",
+       "physical",
+       "attack",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_bleed_duration_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "bleed",
+       "soul_entrapment_soul",
+       "physical",
+       "attack",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_bleeding_effect_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "bleed",
+       "physical_damage",
+       "damage",
+       "physical",
+       "attack",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_all_ailment_duration_on_self_+%",
+      "values": [
+       -12
+      ],
+      "ctags": [
+       "bleed",
+       "poison",
+       "physical",
+       "elemental",
+       "fire",
+       "cold",
+       "lightning",
+       "chaos",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_aggravate_bleeding_on_attack_hit_chance_%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "bleed",
+       "unveiled_mod",
+       "heart_unique_jewel_prefix",
+       "physical",
+       "ailment"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Bewitchment Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_mana_cost_efficiency_+%_of_curse_skills",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "resource",
+       "mana",
+       "curse"
+      ]
+     },
+     {
+      "stat": "curse_cast_speed_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "caster_speed",
+       "caster",
+       "speed",
+       "curse"
+      ]
+     },
+     {
+      "stat": "enemies_you_curse_all_resistances_+%",
+      "values": [
+       -5
+      ]
+     },
+     {
+      "stat": "curse_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "watcher_abyss_suffix",
+       "curse"
+      ]
+     },
+     {
+      "stat": "number_of_additional_curses_allowed@1",
+      "values": [],
+      "ctags": [
+       "caster",
+       "curse"
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Ruination Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "curse_delay_+%",
+      "values": [
+       -15
+      ],
+      "ctags": [
+       "caster",
+       "curse"
+      ]
+     },
+     {
+      "stat": "curse_cast_speed_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "caster_speed",
+       "caster",
+       "speed",
+       "curse"
+      ]
+     },
+     {
+      "stat": "unique_jewel_curse_duration_+%_final",
+      "values": [
+       20
+      ]
+     },
+     {
+      "stat": "curse_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "watcher_abyss_suffix",
+       "curse"
+      ]
+     },
+     {
+      "stat": "recover_%_maximum_mana_per_second_if_inflicted_curse_recently",
+      "values": [
+       1
+      ]
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Moderate Liturgy Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_mana_cost_efficiency_+%_of_curse_skills",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "resource",
+       "mana",
+       "curse"
+      ]
+     },
+     {
+      "stat": "curse_area_of_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "caster",
+       "curse"
+      ]
+     },
+     {
+      "stat": "curse_skill_limit_+",
+      "values": [
+       1
+      ]
+     },
+     {
+      "stat": "curse_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "watcher_abyss_suffix",
+       "curse"
+      ]
+     },
+     {
+      "stat": "arcane_surge_while_on_cursed_ground",
+      "values": []
+     }
+    ],
+    "group": 2
+   },
+   {
+    "name": "Greater Molten Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_fire_damage_resistance_%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "fire_resistance",
+       "elemental",
+       "fire",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "ignite_effect_on_self_+%",
+      "values": [
+       -33
+      ],
+      "ctags": [
+       "elemental",
+       "fire",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_maximum_fire_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "fire_resistance",
+       "elemental",
+       "fire",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "non_skill_base_all_damage_%_to_gain_as_fire",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "fire"
+      ]
+     },
+     {
+      "stat": "fire_skills_cover_in_ash_for_x_seconds_on_hit",
+      "values": [
+       4
+      ]
+     },
+     {
+      "stat": "fire_skill_gem_level_+",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental",
+       "fire",
+       "gem"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Glacial Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_cold_damage_resistance_%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "elemental",
+       "cold",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_self_freeze_duration_-%",
+      "values": [
+       33
+      ],
+      "ctags": [
+       "elemental",
+       "cold",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_maximum_cold_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "elemental",
+       "cold",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "non_skill_base_all_damage_%_to_gain_as_cold",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "cold"
+      ]
+     },
+     {
+      "stat": "hits_ignore_enemy_cold_resistance",
+      "values": []
+     },
+     {
+      "stat": "frozen_monsters_take_increased_damage",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "damage"
+      ]
+     },
+     {
+      "stat": "cold_skill_gem_level_+",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental",
+       "fire",
+       "cold",
+       "lightning"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Fulmination Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_lightning_damage_resistance_%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "lightning_resistance",
+       "elemental",
+       "lightning",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "shocked_effect_on_self_+%",
+      "values": [
+       -33
+      ],
+      "ctags": [
+       "elemental",
+       "lightning",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "base_maximum_lightning_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental_resistance",
+       "lightning_resistance",
+       "elemental",
+       "lightning",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "non_skill_base_all_damage_%_to_gain_as_lightning",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "elemental_damage",
+       "damage",
+       "elemental",
+       "lightning"
+      ]
+     },
+     {
+      "stat": "hits_ignore_enemy_lightning_resistance",
+      "values": []
+     },
+     {
+      "stat": "lightning_damage_is_lucky_against_electrocuted_enemies",
+      "values": []
+     },
+     {
+      "stat": "lightning_skill_gem_level_+",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "elemental",
+       "lightning",
+       "gem"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Entropy Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "withered_magnitude_+%",
+      "values": [
+       11
+      ],
+      "ctags": [
+       "chaos"
+      ]
+     },
+     {
+      "stat": "base_chaos_damage_resistance_%",
+      "values": [
+       17
+      ],
+      "ctags": [
+       "chaos_resistance",
+       "chaos",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_maximum_chaos_damage_resistance_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "chaos_resistance",
+       "chaos",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "non_skill_base_all_damage_%_to_gain_as_chaos",
+      "values": [
+       11
+      ],
+      "ctags": [
+       "chaos_damage",
+       "damage",
+       "chaos"
+      ]
+     },
+     {
+      "stat": "decay_inflicted_+%",
+      "values": [
+       37
+      ]
+     },
+     {
+      "stat": "enemies_in_presence_have_no_chaos_resistance",
+      "values": [],
+      "ctags": [
+       "chaos",
+       "aura"
+      ]
+     },
+     {
+      "stat": "chaos_skill_gem_level_+",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "mutatedunique_vaal",
+       "chaos",
+       "gem"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Impact Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "self_bleed_duration_+%",
+      "values": [
+       -50
+      ],
+      "ctags": [
+       "bleed",
+       "physical",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "hit_damage_stun_multiplier_+%",
+      "values": [
+       40
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix"
+      ]
+     },
+     {
+      "stat": "physical_damage_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "non_skill_base_all_damage_%_to_gain_as_physical",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "physical_damage",
+       "damage",
+       "physical"
+      ]
+     },
+     {
+      "stat": "hits_ignore_enemy_monster_physical_damage_reduction_%_chance",
+      "values": [
+       20
+      ]
+     },
+     {
+      "stat": "stun_threshold_+%",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "soul_entrapment_soul"
+      ]
+     },
+     {
+      "stat": "physical_skill_gem_level_+",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "physical",
+       "gem"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Leadership Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "minion_elemental_resistance_%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "fire_resistance",
+       "lightning_resistance",
+       "minion_resistance",
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "elemental",
+       "fire",
+       "cold",
+       "lightning",
+       "resistance",
+       "minion"
+      ]
+     },
+     {
+      "stat": "minion_maximum_life_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "minion"
+      ]
+     },
+     {
+      "stat": "minion_damage_+%",
+      "values": [
+       18
+      ],
+      "ctags": [
+       "minion_damage",
+       "damage",
+       "minion"
+      ]
+     },
+     {
+      "stat": "minion_resummon_speed_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "minion"
+      ]
+     },
+     {
+      "stat": "minions_die_4_seconds_after_life_reaches_zero",
+      "values": []
+     },
+     {
+      "stat": "reservation_efficiency_+%_of_minion_skills",
+      "values": [
+       6
+      ],
+      "ctags": [
+       "upgraded_corruption_mod"
+      ]
+     },
+     {
+      "stat": "minions_are_gigantic",
+      "values": []
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Vitae Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_life",
+      "values": [
+       60
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "damage_taken_goes_to_life_over_4_seconds_%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "life_regeneration_rate_per_minute_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "life_recovery_rate_+%_per_5%_missing_life",
+      "values": [
+       3
+      ]
+     },
+     {
+      "stat": "maximum_life_+%",
+      "values": [
+       6
+      ],
+      "ctags": [
+       "resource",
+       "life"
+      ]
+     },
+     {
+      "stat": "recover_maximum_life_on_enemy_killed_chance_%",
+      "values": [
+       2
+      ]
+     },
+     {
+      "stat": "recover_%_maximum_life_over_10_seconds_on_reaching_low_life_once_per_30_seconds",
+      "values": [
+       100
+      ],
+      "ctags": [
+       "resource",
+       "soul_entrapment_soul",
+       "life"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Anima Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_maximum_mana",
+      "values": [
+       60
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "damage_taken_goes_to_mana_%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "mana"
+      ]
+     },
+     {
+      "stat": "base_damage_removed_from_mana_before_life_%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "resource",
+       "life",
+       "mana"
+      ]
+     },
+     {
+      "stat": "mana_regeneration_rate_+%_per_10%_missing_mana",
+      "values": [
+       3
+      ]
+     },
+     {
+      "stat": "maximum_mana_+%",
+      "values": [
+       6
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "mana_recovery_rate_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "resource",
+       "mana"
+      ]
+     },
+     {
+      "stat": "gain_arcane_surge_for_8_seconds_after_spending_100%_of_maximum_mana",
+      "values": [
+       100
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Resilience Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_armour_%_applies_to_chaos_damage",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "kurgal_mod"
+      ]
+     },
+     {
+      "stat": "base_physical_damage_reduction_rating",
+      "values": [
+       200
+      ],
+      "ctags": [
+       "defences",
+       "armour"
+      ]
+     },
+     {
+      "stat": "ignore_armour_movement_penalties",
+      "values": [],
+      "ctags": [
+       "speed"
+      ]
+     },
+     {
+      "stat": "stun_threshold_+",
+      "values": [
+       300
+      ]
+     },
+     {
+      "stat": "x%_of_armour_applies_to_elemental_damage_per_elemental_resistance_below_50%",
+      "values": [
+       20
+      ]
+     },
+     {
+      "stat": "body_armour_+%",
+      "values": [
+       50
+      ],
+      "ctags": [
+       "defences",
+       "unveiled_mod",
+       "heart_unique_jewel_prefix",
+       "armour"
+      ]
+     },
+     {
+      "stat": "gain_%_of_armour_on_equipped_items_as_guard_for_8_seconds_every_8_seconds",
+      "values": [
+       6
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Elusion Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "blind_effect_+%",
+      "values": [
+       30
+      ],
+      "ctags": [
+       "soul_entrapment_soul"
+      ]
+     },
+     {
+      "stat": "base_evasion_rating",
+      "values": [
+       200
+      ],
+      "ctags": [
+       "defences",
+       "evasion"
+      ]
+     },
+     {
+      "stat": "deflection_rating_+%",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "defences",
+       "mutatedunique_vaal",
+       "evasion"
+      ]
+     },
+     {
+      "stat": "base_damage_%_deflected",
+      "values": [
+       2
+      ],
+      "ctags": [
+       "mutatedunique_vaal"
+      ]
+     },
+     {
+      "stat": "movement_speed_+%_if_all_equipped_armour_items_grant_evasion",
+      "values": [
+       5
+      ]
+     },
+     {
+      "stat": "body_armour_evasion_rating_+%",
+      "values": [
+       50
+      ],
+      "ctags": [
+       "defences",
+       "unveiled_mod",
+       "heart_unique_jewel_prefix",
+       "evasion"
+      ]
+     },
+     {
+      "stat": "evasion_rating_+_if_you_have_deflected_a_hit_recently",
+      "values": [
+       400
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Aegis Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "recoup_%_elemental_damage_as_energy_shield",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "kurgal_mod"
+      ]
+     },
+     {
+      "stat": "base_maximum_energy_shield",
+      "values": [
+       100
+      ],
+      "ctags": [
+       "defences",
+       "energy_shield"
+      ]
+     },
+     {
+      "stat": "energy_shield_recharge_rate_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "defences",
+       "energy_shield"
+      ]
+     },
+     {
+      "stat": "energy_shield_delay_-%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "defences",
+       "energy_shield"
+      ]
+     },
+     {
+      "stat": "energy_shield_recharge_delay_+_ms_if_all_equipped_armour_items_grant_energy_shield@2",
+      "values": [
+       -0.3
+      ]
+     },
+     {
+      "stat": "maximum_energy_shield_from_body_armour_+%",
+      "values": [
+       70
+      ],
+      "ctags": [
+       "defences",
+       "unveiled_mod",
+       "heart_unique_jewel_prefix",
+       "energy_shield"
+      ]
+     },
+     {
+      "stat": "energy_shield_recharge_rate_+%_per_5%_missing_energy_shield",
+      "values": [
+       3
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Menace Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_self_critical_strike_multiplier_-%",
+      "values": [
+       25
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "critical_strike_chance_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "critical"
+      ]
+     },
+     {
+      "stat": "accuracy_rating_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "attack"
+      ]
+     },
+     {
+      "stat": "base_critical_strike_multiplier_+",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "damage",
+       "critical"
+      ]
+     },
+     {
+      "stat": "critical_hit_damage_bonus_+1%_per_X_accuracy_rating",
+      "values": [
+       333
+      ]
+     },
+     {
+      "stat": "additional_base_critical_strike_chance",
+      "values": [
+       2
+      ],
+      "ctags": [
+       "critical"
+      ]
+     },
+     {
+      "stat": "crits_have_culling_strike",
+      "values": [],
+      "ctags": [
+       "critical"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Agility Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_slow_potency_+%",
+      "values": [
+       -15
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix"
+      ]
+     },
+     {
+      "stat": "debuff_time_passed_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix"
+      ]
+     },
+     {
+      "stat": "base_movement_velocity_+%",
+      "values": [
+       4
+      ],
+      "ctags": [
+       "speed"
+      ]
+     },
+     {
+      "stat": "buff_time_passed_+%_only_buff_category",
+      "values": [
+       -10
+      ]
+     },
+     {
+      "stat": "ignore_armour_movement_penalties",
+      "values": [],
+      "ctags": [
+       "speed"
+      ]
+     },
+     {
+      "stat": "skill_speed_+%",
+      "values": [
+       6
+      ],
+      "ctags": [
+       "speed"
+      ]
+     },
+     {
+      "stat": "gain_onslaught_for_4_seconds_after_sprinting_for_at_least_4_seconds",
+      "values": []
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Influence Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "allies_in_presence_all_ailment_duration_on_self_+%",
+      "values": [
+       -50
+      ]
+     },
+     {
+      "stat": "presence_area_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "aura"
+      ]
+     },
+     {
+      "stat": "allies_in_presence_stun_and_ailment_threshold_+%",
+      "values": [
+       50
+      ]
+     },
+     {
+      "stat": "reservation_efficiency_+%_of_aura_skills",
+      "values": [
+       8
+      ]
+     },
+     {
+      "stat": "allies_in_presence_additional_maximum_all_elemental_resistances_%",
+      "values": [
+       2
+      ]
+     },
+     {
+      "stat": "aura_effect_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "aura"
+      ]
+     },
+     {
+      "stat": "aura_skill_gem_level_+",
+      "values": [
+       1
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Assault Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "attack_damage_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "damage",
+       "attack"
+      ]
+     },
+     {
+      "stat": "base_attack_skill_cost_efficiency_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "kurgal_mod",
+       "attack"
+      ]
+     },
+     {
+      "stat": "accuracy_rating_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "attack"
+      ]
+     },
+     {
+      "stat": "attack_area_of_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "attack"
+      ]
+     },
+     {
+      "stat": "attack_speed_+%_per_attack_used_recently_up_to_12%",
+      "values": [
+       1
+      ]
+     },
+     {
+      "stat": "cannot_be_light_stunned_while_attacking",
+      "values": []
+     },
+     {
+      "stat": "attack_skill_gem_level_+",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "attack"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Arcana Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "spell_damage_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "caster_damage",
+       "damage",
+       "caster"
+      ]
+     },
+     {
+      "stat": "base_spell_skill_cost_efficiency_+%",
+      "values": [
+       16
+      ]
+     },
+     {
+      "stat": "base_cast_speed_+%",
+      "values": [
+       8
+      ],
+      "ctags": [
+       "caster_speed",
+       "caster",
+       "speed"
+      ]
+     },
+     {
+      "stat": "skill_effect_duration_+%",
+      "values": [
+       16
+      ],
+      "ctags": [
+       "soul_entrapment_soul"
+      ]
+     },
+     {
+      "stat": "cast_speed_+%_per_num_unique_spells_cast_in_last_8_seconds",
+      "values": [
+       4
+      ]
+     },
+     {
+      "stat": "next_spell_you_cast_yourself_ignores_upfront_skill_costs_every_x_ms@1",
+      "values": [
+       7
+      ]
+     },
+     {
+      "stat": "spell_skill_gem_level_+",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "caster",
+       "gem"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Defiance Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_resist_all_elements_%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "cold_resistance",
+       "elemental_resistance",
+       "fire_resistance",
+       "lightning_resistance",
+       "elemental",
+       "fire",
+       "cold",
+       "lightning",
+       "resistance"
+      ]
+     },
+     {
+      "stat": "ailment_threshold_+%",
+      "values": [
+       20
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "additional_maximum_all_resistances_%",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "resistance"
+      ]
+     },
+     {
+      "stat": "base_all_ailment_duration_on_self_+%",
+      "values": [
+       -30
+      ],
+      "ctags": [
+       "bleed",
+       "poison",
+       "physical",
+       "elemental",
+       "fire",
+       "cold",
+       "lightning",
+       "chaos",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "elemental_resistance_cannot_be_lowered_by_curses",
+      "values": []
+     },
+     {
+      "stat": "elemental_damage_resistance_+%",
+      "values": [
+       33
+      ]
+     },
+     {
+      "stat": "physical_damage_from_hits_%_taken_as_random_element",
+      "values": [
+       5
+      ],
+      "ctags": [
+       "upgraded_corruption_mod",
+       "physical",
+       "elemental"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Wasting Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_all_ailment_duration_on_self_+%",
+      "values": [
+       -18
+      ],
+      "ctags": [
+       "bleed",
+       "poison",
+       "physical",
+       "elemental",
+       "fire",
+       "cold",
+       "lightning",
+       "chaos",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "damaging_ailments_deal_damage_+%_faster",
+      "values": [
+       10
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "heart_unique_jewel_suffix",
+       "damage",
+       "ailment"
+      ]
+     },
+     {
+      "stat": "damaging_ailment_duration_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "ailment"
+      ]
+     },
+     {
+      "stat": "ailment_chance_+%_vs_rare_or_unique_enemy",
+      "values": [
+       20
+      ]
+     },
+     {
+      "stat": "damaging_ailment_effect_+%_with_opening_blows",
+      "values": [
+       33
+      ]
+     },
+     {
+      "stat": "remove_all_damaging_ailments_when_you_reach_low_life",
+      "values": []
+     },
+     {
+      "stat": "damaging_ailment_effect_+%_against_low_life_enemies",
+      "values": [
+       33
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Greater Bewitchment Affinity",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_mana_cost_efficiency_+%_of_curse_skills",
+      "values": [
+       15
+      ],
+      "ctags": [
+       "resource",
+       "mana",
+       "curse"
+      ]
+     },
+     {
+      "stat": "curse_effect_on_self_+%",
+      "values": [
+       -35
+      ],
+      "ctags": [
+       "caster",
+       "curse"
+      ]
+     },
+     {
+      "stat": "curse_effect_+%",
+      "values": [
+       12
+      ],
+      "ctags": [
+       "unveiled_mod",
+       "watcher_abyss_suffix",
+       "curse"
+      ]
+     },
+     {
+      "stat": "corpses_of_enemies_you_curse_are_destroyed_on_kill",
+      "values": []
+     },
+     {
+      "stat": "curse_area_of_effect_+%",
+      "values": [
+       18
+      ],
+      "ctags": [
+       "caster",
+       "curse"
+      ]
+     },
+     {
+      "stat": "no_curse_delay_while_on_low_mana",
+      "values": []
+     },
+     {
+      "stat": "curse_skill_gem_level_+",
+      "values": [
+       1
+      ],
+      "ctags": [
+       "gem",
+       "curse"
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "No Greater Affinity",
+    "implicits": [],
+    "explicits": [],
+    "group": 3
+   }
+  ],
+  "picks": [
+   12,
+   50,
+   97
   ]
  },
  {
@@ -35729,6 +41004,14 @@
     "ctags": [
      "critical"
     ]
+   },
+   {
+    "stat": "wind_skills_count_as_empowered_by_chilled_ground+wind_skills_count_as_empowered_by_ignited_ground+wind_skills_count_as_empowered_by_shocked_ground@2",
+    "values": [],
+    "ctags": [
+     "elemental",
+     "lightning"
+    ]
    }
   ],
   "tags": [
@@ -35738,11 +41021,7 @@
   "league": "Runes of Aldur",
   "nameRu": "Уловка Берека",
   "baseRu": "Кольцо с двумя камнями",
-  "art": "Art/2DItems/Rings/Uniques/BereksGrip",
-  "unparsed": [
-   "Wind Skills which can be boosted by Elemental Ground Surfaces count",
-   "as being boosted by Shocked Ground"
-  ]
+  "art": "Art/2DItems/Rings/Uniques/BereksGrip"
  },
  {
   "id": "unique-berek_s_pass",
@@ -35828,6 +41107,14 @@
      "resource",
      "life"
     ]
+   },
+   {
+    "stat": "wind_skills_count_as_empowered_by_chilled_ground+wind_skills_count_as_empowered_by_ignited_ground+wind_skills_count_as_empowered_by_shocked_ground",
+    "values": [],
+    "ctags": [
+     "elemental",
+     "lightning"
+    ]
    }
   ],
   "tags": [
@@ -35837,11 +41124,7 @@
   "league": "Runes of Aldur",
   "nameRu": "Прыть Берека",
   "baseRu": "Кольцо с двумя камнями",
-  "art": "Art/2DItems/Rings/Uniques/BereksPass",
-  "unparsed": [
-   "Wind Skills which can be boosted by Elemental Ground Surfaces count",
-   "as being boosted by Chilled Ground"
-  ]
+  "art": "Art/2DItems/Rings/Uniques/BereksPass"
  },
  {
   "id": "unique-berek_s_respite",
@@ -35926,6 +41209,14 @@
     "ctags": [
      "critical"
     ]
+   },
+   {
+    "stat": "wind_skills_count_as_empowered_by_chilled_ground+wind_skills_count_as_empowered_by_ignited_ground+wind_skills_count_as_empowered_by_shocked_ground@1",
+    "values": [],
+    "ctags": [
+     "elemental",
+     "lightning"
+    ]
    }
   ],
   "tags": [
@@ -35935,11 +41226,7 @@
   "league": "Runes of Aldur",
   "nameRu": "Передышка Берека",
   "baseRu": "Кольцо с двумя камнями",
-  "art": "Art/2DItems/Rings/Uniques/BereksRespite",
-  "unparsed": [
-   "Wind Skills which can be boosted by Elemental Ground Surfaces count",
-   "as being boosted by Ignited Ground"
-  ]
+  "art": "Art/2DItems/Rings/Uniques/BereksRespite"
  },
  {
   "id": "unique-blackflame",
@@ -36240,6 +41527,14 @@
     ]
    },
    {
+    "stat": "bleeding_damage_on_self_taken_as_fire_instead",
+    "values": [],
+    "ctags": [
+     "elemental",
+     "fire"
+    ]
+   },
+   {
     "stat": "fire_damage_can_inflict_bleeding",
     "values": [],
     "ctags": [
@@ -36264,10 +41559,7 @@
   "source": "pob",
   "nameRu": "Жгучий перстень",
   "baseRu": "Кольцо с рубином",
-  "art": "Art/2DItems/Rings/Uniques/BlisteringBond",
-  "unparsed": [
-   "You take Fire Damage instead of Physical Damage from Bleeding"
-  ]
+  "art": "Art/2DItems/Rings/Uniques/BlisteringBond"
  },
  {
   "id": "unique-the_burrower",
@@ -38629,6 +43921,31 @@
      "cold",
      "lightning"
     ]
+   },
+   {
+    "stat": "wind_skills_count_as_empowered_by_ignited_ground_chance_%+wind_skills_count_as_empowered_by_shocked_ground_chance_%+wind_skills_count_as_empowered_by_chilled_ground_chance_%@6",
+    "values": [
+     50,
+     50,
+     50
+    ],
+    "ranges": [
+     [
+      25,
+      50
+     ],
+     [
+      25,
+      50
+     ],
+     [
+      25,
+      50
+     ]
+    ],
+    "ctags": [
+     "elemental"
+    ]
    }
   ],
   "tags": [
@@ -38638,13 +43955,7 @@
   "league": "Runes of Aldur",
   "nameRu": "Укрощение",
   "baseRu": "Радужное кольцо",
-  "art": "Art/2DItems/Rings/Uniques/TheTaming",
-  "unparsed": [
-   "Wind Skills which can be boosted by Elemental Ground Surfaces have:",
-   "(25-50)% chance to count as being boosted by Ignited Ground,",
-   "(25-50)% chance to count as being boosted by Shocked Ground,",
-   "(25-50)% chance to count as being boosted by Chilled Ground"
-  ]
+  "art": "Art/2DItems/Rings/Uniques/TheTaming"
  },
  {
   "id": "unique-thief_s_torment",
@@ -47140,6 +52451,12 @@
       -30
      ]
     ]
+   },
+   {
+    "stat": "gain_a_modifier_from_enemies_in_presence_when_shapeshifting_ms",
+    "values": [
+     30
+    ]
    }
   ],
   "tags": [
@@ -47157,11 +52474,6 @@
   "sockets": [
    2,
    3
-  ],
-  "unparsed": [
-   "Copy a random Modifier from each enemy in your Presence when",
-   "you Shapeshift to an Animal form",
-   "Modifiers gained this way are lost after 30 seconds or when you next Shapeshift"
   ],
   "cultivate": [
    {

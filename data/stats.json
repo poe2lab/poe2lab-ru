@@ -395,6 +395,14 @@
   "textRu": "Союзники в вашем присутствии регенерируют #% от максимума здоровья в секунду"
  },
  {
+  "id": "allies_in_presence_mana_regeneration_rate_+%",
+  "text": "Allies in your Presence have #% increased Mana Regeneration Rate",
+  "group": "defence",
+  "target": "allies_in_presence_mana_regeneration_rate",
+  "kind": "increased",
+  "textRu": "Союзники в вашем присутствии имеют #% повышение скорости регенерации маны"
+ },
+ {
   "id": "allies_in_your_presence_gain_x_life_regen_per_second_equal_to_%_of_your_maximum_life",
   "text": "Allies in your Presence Regenerate Life equal to #% of your maximum Life per second",
   "group": "defence",
@@ -812,6 +820,17 @@
   "textRu": "наносят дополнительный физический урон в размере #% от максимума здоровья",
   "tags": [
    "physical",
+   "attack"
+  ]
+ },
+ {
+  "id": "attack_damage_+%_if_blocked_with_active_block_recently",
+  "text": "#% increased Attack Damage if you've Blocked a Hit with a Blocking Skill Recently",
+  "group": "defence",
+  "target": "attack_damage_+%_if_blocked_with_active_block_recently",
+  "kind": "increased",
+  "textRu": "#% увеличение урона атаками, если недавно вы блокировали удар блокирующим умением",
+  "tags": [
    "attack"
   ]
  },
@@ -1533,6 +1552,14 @@
   "target": "ward_regeneration_per_minute",
   "kind": "flat",
   "textRu": "Регенерирует # рунического барьера в секунду"
+ },
+ {
+  "id": "bleeding_inflicted_on_low_life_targets_is_aggravated",
+  "text": "Bleeding you inflict on Low Life targets is Aggravated",
+  "group": "defence",
+  "target": "bleeding_inflicted_on_low_life_targets_is_aggravated",
+  "kind": "flag",
+  "textRu": "Накладываемое вами на врагов с малым количеством здоровья кровотечение усугубляется"
  },
  {
   "id": "block_%_damage_taken_while_active_blocking",
@@ -2263,6 +2290,14 @@
   "textRu": "Увеличенный на #% урон при похищении здоровья"
  },
  {
+  "id": "damage_+%_while_mana_leeching",
+  "text": "#% increased Damage while Leeching Mana",
+  "group": "defence",
+  "target": "damage_+%_while_mana_leeching",
+  "kind": "increased",
+  "textRu": "Увеличенный на #% урон при похищении маны"
+ },
+ {
   "id": "damage_+%_while_on_low_mana",
   "text": "#% increased Damage while on Low Mana",
   "group": "defence",
@@ -2370,6 +2405,14 @@
   "textRu": "#% увеличение урона от ударов по врагам с малым количеством здоровья"
  },
  {
+  "id": "damaging_ailment_effect_+%_against_low_life_enemies",
+  "text": "#% increased Magnitude of Damaging Ailments you inflict on targets which are on Low Life",
+  "group": "defence",
+  "target": "damaging_ailment_effect_+%_against_low_life_enemies",
+  "kind": "increased",
+  "textRu": "#% увеличение силы наносящих урон состояний, накладываемых вами на цели с малым количеством здоровья"
+ },
+ {
   "id": "daze_on_hit_vs_enemies_at_full_life",
   "text": "Hits Daze enemies that are on full life",
   "group": "defence",
@@ -2408,6 +2451,14 @@
   "target": "defend_with_%_armour_against_ranged_attacks",
   "kind": "flat",
   "textRu": "Защита с #% бронёй против атак снарядами"
+ },
+ {
+  "id": "defend_with_%_armour_while_on_low_life",
+  "text": "Defend with #% of Armour while on Low Life",
+  "group": "defence",
+  "target": "defend_with_%_armour_while_on_low_life",
+  "kind": "flat",
+  "textRu": "Защищает с #% брони при малом количестве здоровья"
  },
  {
   "id": "defend_with_%_armour_while_you_have_energy_shield",
@@ -2727,6 +2778,14 @@
   "textRu": "-1 секунда к задержке перезарядки энергетического щита когда вы переходите с состояние скрытности"
  },
  {
+  "id": "energy_shield_recharge_delay_+_ms_if_all_equipped_armour_items_grant_energy_shield@2",
+  "text": "+# seconds to Energy Shield Recharge delay if all Equipped Armour Items grant Energy Shield",
+  "group": "defence",
+  "target": "energy_shield_recharge_delay_+_ms_if_all_equipped_armour_items_grant_energy_shield",
+  "kind": "flat",
+  "textRu": "+# секунд(-ы) к задержке перезарядки энергетического щита, если все надетые доспехи даруютэнергетический щит"
+ },
+ {
   "id": "energy_shield_recharge_delay_override_ms@1",
   "text": "Your base Energy Shield Recharge Delay is # seconds",
   "group": "defence",
@@ -2767,6 +2826,14 @@
   "target": "energy_shield_recharge_rate_+%_per_4_strength",
   "kind": "increased",
   "textRu": "#% повышение скорости перезарядки энергетического щита за каждые 4 силы"
+ },
+ {
+  "id": "energy_shield_recharge_rate_+%_per_5%_missing_energy_shield",
+  "text": "#% increased Energy Shield Recharge Rate per 5% missing Energy Shield",
+  "group": "defence",
+  "target": "energy_shield_recharge_rate_+%_per_5%_missing_energy_shield",
+  "kind": "increased",
+  "textRu": "#% повышение скорости перезарядки энергетического щита за каждые 5% недостающего энергетического щита"
  },
  {
   "id": "energy_shield_recharge_rate_+%_per_X_maximum_ward",
@@ -2873,6 +2940,14 @@
   "textRu": "Дарует #% уклонения в виде дополнительной брони"
  },
  {
+  "id": "evasion_rating_+_if_you_have_deflected_a_hit_recently",
+  "text": "+# to Evasion Rating if you've Deflected a Hit Recently",
+  "group": "defence",
+  "target": "evasion_rating_+_if_you_have_deflected_a_hit_recently",
+  "kind": "flat",
+  "textRu": "+# к уклонению, если недавно вы отклоняли удар"
+ },
+ {
   "id": "evasion_rating_+_per_1_armour_on_gloves",
   "text": "+# to Evasion Rating per 1 Item Armour on Equipped Gloves",
   "group": "defence",
@@ -2887,6 +2962,17 @@
   "target": "evasion_rating_+_per_1_helmet_energy_shield",
   "kind": "flat",
   "textRu": "+# к уклонению за каждые 1 энергетического щита на надетом шлеме"
+ },
+ {
+  "id": "evasion_rating_+_per_50_lightning_damage_taken_from_enemy_hits_recently",
+  "text": "+# to Evasion Rating per 50 Lightning Damage taken from Hits Recently",
+  "group": "defence",
+  "target": "evasion_rating_+_per_50_lightning_damage_taken_from_enemy_hits_recently",
+  "kind": "flat",
+  "textRu": "+# к уклонению за каждыенедавно полученные 50 урона от молнии от ударов",
+  "tags": [
+   "lightning"
+  ]
  },
  {
   "id": "evasion_rating_+_when_on_low_life",
@@ -3093,6 +3179,17 @@
   "textNegativeRu": "#% уменьшение дополнительной кровопотери от оскверненной крови"
  },
  {
+  "id": "fire_damage_prevented_recouped_as_life_%",
+  "text": "#% of Fire Damage prevented Recouped as Life",
+  "group": "defence",
+  "target": "fire_damage_prevented_recouped_as_life",
+  "kind": "flat",
+  "textRu": "#% предотвращенного урона от огня восполняется в виде здоровья",
+  "tags": [
+   "fire"
+  ]
+ },
+ {
   "id": "fire_damage_taken_goes_to_life_over_4_seconds_%",
   "text": "#% of Fire Damage taken Recouped as Life",
   "group": "defence",
@@ -3221,12 +3318,28 @@
   "textRu": "Получает дополнительный максимум здоровья в размере #% от  энергетического щита на надетом нательном доспехе"
  },
  {
+  "id": "gain_%_of_armour_on_equipped_items_as_guard_for_8_seconds_every_8_seconds",
+  "text": "Gain #% of the total Armour on your Equipped Items as Guard for 8 seconds every 8 seconds",
+  "group": "defence",
+  "target": "gain_%_of_armour_on_equipped_items_as_guard_for_8_seconds_every_8_seconds",
+  "kind": "flat",
+  "textRu": "Получает #% от суммарного значения брони на вашем снаряжении в виде обороны на 8 секунд каждые 8 секунд"
+ },
+ {
   "id": "gain_%_of_total_life_recovery_as_guard_for_4_seconds_on_life_flask_use",
   "text": "Life Flasks applied to you grant Guard for 4 seconds equal to #% of the Life Recovery they apply",
   "group": "defence",
   "target": "gain_%_of_total_life_recovery_as_guard_for_4_seconds_on_life_flask_use",
   "kind": "flat",
   "textRu": "Действующие на вас флаконы здоровья даруют вам на 4 секунды оборону в размере #% от наложенного ими восстановления здоровья"
+ },
+ {
+  "id": "gain_arcane_surge_for_8_seconds_after_spending_100%_of_maximum_mana",
+  "text": "Gain Arcane Surge for 8 seconds after spending a total of #% of your maximum Mana",
+  "group": "defence",
+  "target": "gain_arcane_surge_for_8_seconds_after_spending_100%_of_maximum_mana",
+  "kind": "flat",
+  "textRu": "Дарует Колдовской всплеск на 8 секунд после расхода суммарно #% от вашего максимума маны"
  },
  {
   "id": "gain_archon_elemental_after_spending_100%_of_your_maximum_mana",
@@ -3478,6 +3591,17 @@
   "kind": "flag"
  },
  {
+  "id": "hits_ignore_enemy_monster_physical_damage_reduction_%_chance",
+  "text": "Hits have #% chance to ignore Enemy Monster Physical Damage Reduction",
+  "group": "defence",
+  "target": "hits_ignore_enemy_monster_physical_damage_reduction_%_chance",
+  "kind": "flat",
+  "textRu": "#% шанс игнорировать уменьшение получаемого врагом физического урона при нанесении удара",
+  "tags": [
+   "physical"
+  ]
+ },
+ {
   "id": "hits_ignore_enemy_monster_physical_damage_reduction_against_pinned_enemies",
   "text": "Hits ignore Physical Damage Reduction of Pinned Enemy Monsters",
   "group": "defence",
@@ -3529,6 +3653,13 @@
   "target": "immune_to_poison_if_helmet_grants_higher_evasion_than_armour",
   "kind": "flag",
   "textRu": "Иммунитет к кровотечению, если на надетом шлеме брони больше, чем уклонения"
+ },
+ {
+  "id": "infilitrator_stolen_kalguuran_skill_ward_cost_efficiency_+%+infilitrator_stolen_kalguuran_skill_no_reservation",
+  "text": "• Chosen Skill has #% increased Runic Ward Cost Efficiency and no Reservation",
+  "group": "defence",
+  "target": "infilitrator_stolen_kalguuran_skill_ward_cost_efficiency",
+  "kind": "increased"
  },
  {
   "id": "infinite_active_block_distance",
@@ -4077,6 +4208,14 @@
   "textRu": "Регенерирует #% здоровья в секунду под действием любого наносящего урон состояния"
  },
  {
+  "id": "life_regeneration_rate_per_minute_%_while_ally_in_presence",
+  "text": "Regenerate #% of maximum Life per second while an Ally is in your Presence",
+  "group": "defence",
+  "target": "life_regeneration_rate_per_minute_%_while_ally_in_presence",
+  "kind": "flat",
+  "textRu": "Регенерирует #% от максимума здоровья в секунду, пока в вашем присутствии находится союзник"
+ },
+ {
   "id": "life_regeneration_rate_per_minute_%_while_stationary",
   "text": "Regenerate #% of maximum Life per second while stationary",
   "group": "defence",
@@ -4388,12 +4527,28 @@
   "textRu": "#% повышение скорости регенерации маны при полном здоровье"
  },
  {
+  "id": "mana_regeneration_rate_+%_per_10%_missing_mana",
+  "text": "#% increased Mana Regeneration Rate per 10% missing Mana",
+  "group": "defence",
+  "target": "mana_regeneration_rate_+%_per_10%_missing_mana",
+  "kind": "increased",
+  "textRu": "#% повышение скорости регенерации маны за каждые 10% недостающей маны"
+ },
+ {
   "id": "mana_regeneration_rate_+%_per_hazard_triggered_last_8_seconds_up_to_30%",
   "text": "#% increased Mana Regeneration rate per Hazard Triggered in the past 8 seconds, up to 30%",
   "group": "defence",
   "target": "mana_regeneration_rate_+%_per_hazard_triggered_last_8_seconds_up_to_30%",
   "kind": "increased",
   "textRu": "#% повышение скорости регенерации маны за каждую помеху, сработавшую за последние 8 секунд, вплоть до 30%"
+ },
+ {
+  "id": "mana_regeneration_rate_+%_while_ally_in_presence",
+  "text": "#% increased Mana Regeneration Rate while an Ally is in your Presence",
+  "group": "defence",
+  "target": "mana_regeneration_rate_+%_while_ally_in_presence",
+  "kind": "increased",
+  "textRu": "#% повышение скорости регенерации маны, пока в вашем присутствии есть союзник"
  },
  {
   "id": "mana_regeneration_rate_+%_while_moving",
@@ -4730,6 +4885,14 @@
   "textRu": "Приспешники не могут умереть, находясь под действием флакона здоровья"
  },
  {
+  "id": "minions_die_4_seconds_after_life_reaches_zero",
+  "text": "Minions don't die until 4 seconds after their Life is reduced to 0",
+  "group": "defence",
+  "target": "minions_die_4_seconds_after_life_reaches_zero",
+  "kind": "flag",
+  "textRu": "Приспешники не умирают в течение 4 секунд после того, как их здоровье опустится до 0"
+ },
+ {
   "id": "minions_in_presence_have_onslaught_while_you_are_on_low_ward",
   "text": "Minions in your Presence have Onslaught while you are on Low Runic Ward",
   "group": "defence",
@@ -4752,6 +4915,14 @@
   "target": "movement_speed_+%_for_4_seconds_on_block",
   "kind": "increased",
   "textRu": "#% повышение скорости передвижения за каждый заблокированный вами удар за последние 10 секунд"
+ },
+ {
+  "id": "movement_speed_+%_if_all_equipped_armour_items_grant_evasion",
+  "text": "#% increased Movement Speed if all Equipped Armour Items grant Evasion Rating",
+  "group": "defence",
+  "target": "movement_speed_+%_if_all_equipped_armour_items_grant_evasion",
+  "kind": "increased",
+  "textRu": "#% повышение скорости передвижения, если все надетые доспехи даруют уклонение"
  },
  {
   "id": "movement_speed_+%_while_you_have_energy_shield",
@@ -4792,6 +4963,14 @@
   "target": "next_strike_is_vampirically_boosted_after_using_life_flask",
   "kind": "flag",
   "textRu": "Ваше следующее умение ударов получает вампирскую подпитку после использования флакона здоровья"
+ },
+ {
+  "id": "no_curse_delay_while_on_low_mana",
+  "text": "Curses have no Activation Delay while you are on Low Mana",
+  "group": "defence",
+  "target": "no_curse_delay_while_on_low_mana",
+  "kind": "flag",
+  "textRu": "У проклятий нет задержки перед активацией, пока у вас малое количество маны"
  },
  {
   "id": "no_inherent_mana_regeneration",
@@ -4892,6 +5071,14 @@
   "tags": [
    "physical"
   ]
+ },
+ {
+  "id": "non_unique_life_flasks_always_applied_with_no_instant_recovery_only_to_you",
+  "text": "Cannot use Life Flasks / Non-Unique Life Flasks apply their Effects constantly / Recovery from Life Flasks cannot be Instant / Recovery from your Life Flasks cannot be applied to anything other than you",
+  "group": "defence",
+  "target": "non_unique_life_flasks_always_applied_with_no_instant_recovery_only_to_you",
+  "kind": "flag",
+  "textRu": "Нельзя использовать флаконы здоровья / Не-уникальные флаконы здоровья постоянно применяют свой эффект / Восстановление от флаконов здоровья не может быть мгновенным / Восстановление от ваших флаконов здоровья не может применяться на кого-либо кроме вас"
  },
  {
   "id": "notable_knockback_distance_+%_final_for_blocked_hits",
@@ -5063,6 +5250,17 @@
   "textRu": "Вы восполняете #% от урона, полученного вашими тенями, в виде здоровья"
  },
  {
+  "id": "recoup_%_physical_damage_as_energy_shield",
+  "text": "#% of Physical Damage taken Recouped as Energy Shield",
+  "group": "defence",
+  "target": "recoup_%_physical_damage_as_energy_shield",
+  "kind": "flat",
+  "textRu": "#% получаемого физического урона восполняется в виде энергетического щита",
+  "tags": [
+   "physical"
+  ]
+ },
+ {
   "id": "recoup_life_equal_to_%_of_hit_damage_dealt_to_your_offerings",
   "text": "You Recoup #% of Damage taken by your Offerings as Life",
   "group": "defence",
@@ -5145,6 +5343,30 @@
   "textRu": "Восстанавливает #% здоровья, когда вы используете флакон маны"
  },
  {
+  "id": "recover_%_maximum_life_over_10_seconds_on_reaching_low_life_once_per_30_seconds",
+  "text": "Recover #% of your maximum Life on reaching Low Life, no more than once every 30 seconds",
+  "group": "defence",
+  "target": "recover_%_maximum_life_over_10_seconds_on_reaching_low_life_once_per_30_seconds",
+  "kind": "flat",
+  "textRu": "Восстанавливает #% от вашего максимума здоровья при достижении малого количества здоровья, но не чаще одного раза каждые 30 секунд"
+ },
+ {
+  "id": "recover_%_maximum_life_over_4_seconds_per_combo_lost_using_skills",
+  "text": "Recover #% of maximum Life over 4 seconds per Combo expended for skill use",
+  "group": "defence",
+  "target": "recover_%_maximum_life_over_4_seconds_per_combo_lost_using_skills",
+  "kind": "flat",
+  "textRu": "Восстанавливает #% от максимума здоровья за 4 секунды за каждое потраченное для использования этого умения комбо"
+ },
+ {
+  "id": "recover_%_maximum_life_over_4_seconds_when_a_companion_revives",
+  "text": "Recover #% of your maximum Life over 4 seconds when a Companion Revives",
+  "group": "defence",
+  "target": "recover_%_maximum_life_over_4_seconds_when_a_companion_revives",
+  "kind": "flat",
+  "textRu": "Восстанавливает #% от вашего максимума здоровья за 4 секунды при возрождении компаньона"
+ },
+ {
   "id": "recover_%_maximum_life_when_spending_at_least_10_combo",
   "text": "Recover #% of Maximum Life when you expend at least 10 Combo",
   "group": "defence",
@@ -5187,6 +5409,22 @@
   "textRu": "Восстанавливает #% от максимума маны при убийстве врагов под действием некротического яда"
  },
  {
+  "id": "recover_%_maximum_mana_per_second_if_frozen_enemy_in_past_8_seconds",
+  "text": "Recover #% of maximum Mana per second if you've Frozen a target in the past 8 seconds",
+  "group": "defence",
+  "target": "recover_%_maximum_mana_per_second_if_frozen_enemy_in_past_8_seconds",
+  "kind": "flat",
+  "textRu": "Восстанавливает #% от максимума маны в секунду, если вы замораживали цель за последние 8 секунд"
+ },
+ {
+  "id": "recover_%_maximum_mana_per_second_if_inflicted_curse_recently",
+  "text": "Recover #% of your maximum Mana per second if you inflicted a Curse Recently",
+  "group": "defence",
+  "target": "recover_%_maximum_mana_per_second_if_inflicted_curse_recently",
+  "kind": "flat",
+  "textRu": "Восстанавливает #% от вашего максимума маны в секунду, если недавно вы накладывали проклятие"
+ },
+ {
   "id": "recover_%_maximum_mana_when_spending_at_least_10_combo",
   "text": "Recover #% of Maximum Mana when you expend at least 10 Combo",
   "group": "defence",
@@ -5201,6 +5439,14 @@
   "target": "recover_%_maximum_mana_when_you_place_a_banner",
   "kind": "flat",
   "textRu": "Восстанавливает #% от максимума маны, когда вы размещаете знамя"
+ },
+ {
+  "id": "recover_%_of_evasion_rating_on_equipped_items_as_life_over_4_seconds_when_you_deflect",
+  "text": "Recover #% of the total Evasion Rating on your Equipped Items as Life over 4 seconds when you Deflect a Hit",
+  "group": "defence",
+  "target": "recover_%_of_evasion_rating_on_equipped_items_as_life_over_4_seconds_when_you_deflect",
+  "kind": "flat",
+  "textRu": "Восстанавливает #% от суммарного уклонения на вашем снаряжении в виде здоровья за 4 секунды, когда вы отклоняете удар"
  },
  {
   "id": "recover_%_of_maximum_life_on_block",
@@ -5340,6 +5586,14 @@
   "target": "remnant_recover_%_mana_on_pickup",
   "kind": "flat",
   "textRu": "Восстанавливает #% от максимума маны, когда вы подбираете сгусток"
+ },
+ {
+  "id": "remove_all_damaging_ailments_when_you_reach_low_life",
+  "text": "Remove all Damaging Ailments when you reach Low Life",
+  "group": "defence",
+  "target": "remove_all_damaging_ailments_when_you_reach_low_life",
+  "kind": "flag",
+  "textRu": "Удаляет все наносящие урон состояния, когда вы достигаете малого количества здоровья"
  },
  {
   "id": "remove_bleed_on_life_flask_use",
@@ -5704,6 +5958,13 @@
   "tags": [
    "physical"
   ]
+ },
+ {
+  "id": "spells_sacrifice_%_of_your_energy_shield+ascendancy_lich_spell_damage_+%_final_when_sacrificing_energy_shield@1",
+  "text": "Sacrifice #% of maximum Energy Shield when you Cast a Spell / Spells for which this Sacrifice was fully made deal #% more Damage",
+  "group": "defence",
+  "target": "spells_sacrifice_%_of_your_energy_shield",
+  "kind": "flat"
  },
  {
   "id": "spirit_+_if_at_least_200_dexterity",
@@ -6219,6 +6480,22 @@
   "target": "x%_of_damage_taken_while_channelling_recouped_as_life",
   "kind": "flat",
   "textRu": "#% получаемого урона восполняется в виде здоровья во время поддержания"
+ },
+ {
+  "id": "you_count_as_full_life_while_on_low_life",
+  "text": "You count as on Full Life while you are on Low Life",
+  "group": "defence",
+  "target": "you_count_as_full_life_while_on_low_life",
+  "kind": "flag",
+  "textRu": "Вы считаетесь имеющим полное здоровье, пока у вас малое количество здоровья"
+ },
+ {
+  "id": "you_count_as_full_mana_while_on_low_mana",
+  "text": "You count as on Full Mana while you are on Low Mana",
+  "group": "defence",
+  "target": "you_count_as_full_mana_while_on_low_mana",
+  "kind": "flag",
+  "textRu": "Вы считаетесь имеющим полную ману, пока у вас малое количество маны"
  },
  {
   "id": "you_count_as_low_life",
@@ -8961,6 +9238,14 @@
   "textRu": "Немгновенные умения с временем перезарядки имеют +# к зарядам"
  },
  {
+  "id": "additional_attacking_totems_allowed",
+  "text": "+# to maximum number of Summoned Totems which use Attacks",
+  "group": "misc",
+  "target": "attacking_totems_allowed",
+  "kind": "flat",
+  "textRu": "+# к максимальному количеству призванных тотемов, использующих атаки"
+ },
+ {
   "id": "additional_ballista_totems_allowed",
   "text": "+# to Ballista Totem Limit",
   "group": "misc",
@@ -9197,6 +9482,16 @@
   "textRu": "+#% к качеству всех умений"
  },
  {
+  "id": "allies_in_presence_all_ailment_duration_on_self_+%",
+  "text": "Allies in your Presence have #% increased duration of Ailments on them",
+  "group": "misc",
+  "target": "allies_in_presence_all_ailment_duration_on_self",
+  "kind": "increased",
+  "textRu": "Союзники в вашем присутствии имеют #% увеличение длительности состояний на них",
+  "textNegative": "Allies in your Presence have #% reduced duration of Ailments on them",
+  "textNegativeRu": "Союзники в вашем присутствии имеют #% уменьшение длительности состояний на них"
+ },
+ {
   "id": "allies_in_presence_glory_generation_+%",
   "text": "Allies in your Presence have #% increased Glory generation",
   "group": "misc",
@@ -9211,6 +9506,14 @@
   "target": "allies_in_presence_regenerate_X_rage_per_minute_if_you_gained_rage_recently",
   "kind": "flat",
   "textRu": "Союзники в вашем присутствии регенерируют # свирепости в секунду, если недавно вы получали свирепость"
+ },
+ {
+  "id": "allies_in_presence_stun_and_ailment_threshold_+%",
+  "text": "Allies in your Presence have #% increased Stun and Ailment Threshold",
+  "group": "misc",
+  "target": "allies_in_presence_stun_and_ailment_threshold",
+  "kind": "increased",
+  "textRu": "Союзники в вашем присутствии имеют #% увеличение порога оглушения и состояний"
  },
  {
   "id": "allies_in_your_presence_share_charges_with_you",
@@ -9321,6 +9624,14 @@
   "target": "arcane_surge_effect_on_self",
   "kind": "increased",
   "textRu": "#% усиление эффекта Колдовского выброса на вас"
+ },
+ {
+  "id": "arcane_surge_while_on_cursed_ground",
+  "text": "You have Arcane Surge while on Cursed Ground",
+  "group": "misc",
+  "target": "arcane_surge_while_on_cursed_ground",
+  "kind": "flag",
+  "textRu": "На вас действует Колдовской выброс, пока вы находитесь на проклятой земле"
  },
  {
   "id": "archon_delay_expires_x%_faster",
@@ -10263,6 +10574,17 @@
   "textNegativeRu": "#% ослабление влияния замедления от отрицательных эффектов на вас"
  },
  {
+  "id": "base_spell_skill_cost_efficiency_+%",
+  "text": "#% increased Cost Efficiency of Spells",
+  "group": "misc",
+  "target": "spell_skill_cost_efficiency",
+  "kind": "increased",
+  "textRu": "#% увеличение эффективности расхода ресурсов чарами",
+  "tags": [
+   "spell"
+  ]
+ },
+ {
   "id": "base_stun_recovery_+%",
   "text": "#% increased Stun Recovery",
   "group": "misc",
@@ -10364,6 +10686,14 @@
   "textRu": "Ослепляет цели, когда вы отравляете их"
  },
  {
+  "id": "blind_on_shock_inflicted",
+  "text": "Enemies you Shock are Blinded for 4 seconds",
+  "group": "misc",
+  "target": "blind_on_shock_inflicted",
+  "kind": "flag",
+  "textRu": "Враги, на которых вы накладываете шок, ослепляются на 4 секунды"
+ },
+ {
   "id": "blind_reflected_to_self",
   "text": "Blind you inflict with Hits against Enemies is also applied to You",
   "group": "misc",
@@ -10378,6 +10708,14 @@
   "target": "bloodlust_reveal_weakness",
   "kind": "flag",
   "textRu": "Выявляет уязвимости на редких и уникальных врагах"
+ },
+ {
+  "id": "bones_buff_effect_+%",
+  "text": "#% increased Defiler Magnitude",
+  "group": "misc",
+  "target": "bones_buff_effect",
+  "kind": "increased",
+  "textRu": "#% увеличение силы Осквернителя"
  },
  {
   "id": "boosted_skills_%_chance_to_intimidate_on_hit",
@@ -10563,6 +10901,14 @@
   "textRu": "Вы не можете получить сильное оглушение во время бега"
  },
  {
+  "id": "cannot_be_heavy_stunned_while_sprinting_if_hit_recently",
+  "text": "Cannot be Heavy Stunned while Sprinting if you've been Hit Recently",
+  "group": "misc",
+  "target": "cannot_be_heavy_stunned_while_sprinting_if_hit_recently",
+  "kind": "flag",
+  "textRu": "Вы не можете получить сильное оглушение во время спринта, если недавно вы получали удар"
+ },
+ {
   "id": "cannot_be_inflicted_by_corrupted_blood",
   "text": "Corrupted Blood cannot be inflicted on you",
   "group": "misc",
@@ -10608,6 +10954,14 @@
   "target": "cannot_be_light_stunned_if_you_have_been_stunned_recently",
   "kind": "flag",
   "textRu": "Вас нельзя оглушить, если вы недавно были оглушены"
+ },
+ {
+  "id": "cannot_be_light_stunned_while_attacking",
+  "text": "Cannot be Light Stunned while Attacking",
+  "group": "misc",
+  "target": "cannot_be_light_stunned_while_attacking",
+  "kind": "flag",
+  "textRu": "Вы не можете получить легкое оглушение во время атаки"
  },
  {
   "id": "cannot_be_light_stunned_while_channelling",
@@ -10762,6 +11116,14 @@
   "target": "chance_%_to_gain_archon_of_undeath_when_you_create_an_offering",
   "kind": "flat",
   "textRu": "#% шанс получить Архонта бессмертия, когда вы создаете подношение"
+ },
+ {
+  "id": "chance_%_to_gain_bones_buff_on_hitting_rare_or_unique_with_bone_skill",
+  "text": "#% chance to gain 1 Defiler when you Hit a Rare or Unique target with a Bone Skill",
+  "group": "misc",
+  "target": "chance_%_to_gain_bones_buff_on_hitting_rare_or_unique_with_bone_skill",
+  "kind": "flat",
+  "textRu": "#% шанс получить 1 заряд Осквернителя, когда вы наносите удар по редкому или уникальному врагу умением костей"
  },
  {
   "id": "chance_%_to_gain_one_stone_skin_stack_on_immobilising+stone_skin_maximum_stacks",
@@ -11300,6 +11662,22 @@
   "textRu": "Каждые 3 секунды поглощает труп в вашем пприсутствмии и дарует вам 1 заряд Осквернителя"
  },
  {
+  "id": "cooldown_recovery_rate_+%_per_different_skill_with_cooldown_used_in_last_8_seconds",
+  "text": "#% increased Cooldown Recovery Rate per different Skill with a Cooldown you've used Recently",
+  "group": "misc",
+  "target": "cooldown_recovery_rate_+%_per_different_skill_with_cooldown_used_in_last_8_seconds",
+  "kind": "increased",
+  "textRu": "#% повышение скорости перезарядки умений за каждое недавно используемое вами отдельное умение с перезарядкой"
+ },
+ {
+  "id": "corpses_of_enemies_you_curse_are_destroyed_on_kill",
+  "text": "Corpses of enemies you Curse are Destroyed on kill",
+  "group": "misc",
+  "target": "corpses_of_enemies_you_curse_are_destroyed_on_kill",
+  "kind": "flag",
+  "textRu": "Трупы проклинаемых вами врагов уничтожаются при убийстве"
+ },
+ {
   "id": "corrupted_charms_have_+%_duration",
   "text": "#% increased Corrupted Charms effect duration",
   "group": "misc",
@@ -11484,6 +11862,14 @@
   "textRu": "Умения проклятий имеют #% увеличение длительности эффектов умений"
  },
  {
+  "id": "curse_skill_limit_+",
+  "text": "Curse Skills have +# to Limit",
+  "group": "misc",
+  "target": "curse_skill_limit",
+  "kind": "flat",
+  "textRu": "+# к лимиту умений проклятий"
+ },
+ {
   "id": "curses_never_expire",
   "text": "Curses you inflict have infinite Duration",
   "group": "misc",
@@ -11506,6 +11892,14 @@
   "target": "damaging_ailment_duration",
   "kind": "increased",
   "textRu": "#% увеличение длительности наносящих урон состояний на врагах"
+ },
+ {
+  "id": "damaging_ailment_effect_+%_with_opening_blows",
+  "text": "#% increased Magnitude of Damaging Ailments you inflict with Opening Blows",
+  "group": "misc",
+  "target": "damaging_ailment_effect_+%_with_opening_blows",
+  "kind": "increased",
+  "textRu": "#% увеличение силы наносящих урон состояний, накладываемых вашими открывающими ударами"
  },
  {
   "id": "darkness_remnants_you_create_grant_X_darkguard_stacks",
@@ -11774,6 +12168,14 @@
   "target": "dodge_roll_travel_distance_+_if_dodge_rolled_recently",
   "kind": "flat",
   "textRu": "+# м к дистанции кувырка, если недавно вы совершали кувырок"
+ },
+ {
+  "id": "dodge_roll_travel_distance_+_if_not_dodge_rolled_recently",
+  "text": "+# metre to Dodge Roll distance if you haven't Dodge Rolled Recently",
+  "group": "misc",
+  "target": "dodge_roll_travel_distance_+_if_not_dodge_rolled_recently",
+  "kind": "flat",
+  "textRu": "+# м к дистанции кувырка, если недавно вы не совершали кувырок"
  },
  {
   "id": "dodge_roll_travel_distance_+_if_not_dodge_rolled_recently@2",
@@ -12504,6 +12906,17 @@
   "textNegativeRu": "Наложенные вами яды наносят урон на #% медленнее"
  },
  {
+  "id": "fire_skills_cover_in_ash_for_x_seconds_on_hit",
+  "text": "Fire Skills Cover Enemies in Ash for # seconds on Hit",
+  "group": "misc",
+  "target": "fire_skills_cover_in_ash_for_x_seconds_on_hit",
+  "kind": "flat",
+  "textRu": "Умения огня покрывают врагов пеплом на # секунд(-ы) при нанесении удара",
+  "tags": [
+   "fire"
+  ]
+ },
+ {
   "id": "first_trap_triggered_by_breaking_stealth_surpassing_rearm_chance_+%+second_trap_triggered_by_breaking_stealth_surpassing_rearm_chance_+%+third_trap_triggered_by_breaking_stealth_surpassing_rearm_chance_+%",
   "text": "Traps Triggered by breaking Stealth gain bonuses based on order Triggered: / •First Trap: +#% Surpassing chance to Rearm / •Second Trap: +#% Surpassing chance to Rearm / •Third Trap: +#% Surpassing chance to Rearm",
   "group": "misc",
@@ -12694,6 +13107,14 @@
   "textRu": "Отклонение дарует заряд ярости, если вы недавно не отклоняли удар"
  },
  {
+  "id": "gain_a_modifier_from_enemies_in_presence_when_shapeshifting_ms",
+  "text": "Copy a random Modifier from each enemy in your Presence when / you Shapeshift to an Animal form / Modifiers gained this way are lost after # seconds or when you next Shapeshift",
+  "group": "misc",
+  "target": "gain_a_modifier_from_enemies_in_presence_when_shapeshifting_ms",
+  "kind": "flat",
+  "textRu": "Копирует случайное свойство каждого врага в вашем присутствии когда вы принимаете животную форму / Полученные таким образом свойства пропадают через # секунд(-ы) или при вашем следующем превращении"
+ },
+ {
   "id": "gain_a_power_charge_when_you_consume_an_elemental_infusion",
   "text": "Gain a Power Charge when you consume an Elemental Infusion",
   "group": "misc",
@@ -12826,6 +13247,14 @@
   "target": "gain_no_inherent_bonus_from_intelligence",
   "kind": "flag",
   "textRu": "Интеллект не дарует изначальные бонусы"
+ },
+ {
+  "id": "gain_onslaught_for_4_seconds_after_sprinting_for_at_least_4_seconds",
+  "text": "When you stop Sprinting, gain Onslaught for 4 seconds if you were Sprinting for at least 4 seconds",
+  "group": "misc",
+  "target": "gain_onslaught_for_4_seconds_after_sprinting_for_at_least_4_seconds",
+  "kind": "flag",
+  "textRu": "Когда вы прекращаете бег, дарует Боевой раж на 4 секунды, если вы бежали в течение как минимум 4 секунд"
  },
  {
   "id": "gain_onslaught_for_4_seconds_on_minion_death",
@@ -13751,6 +14180,14 @@
   "textRu": "Иммунитет к кровотечению, пока вы превращены"
  },
  {
+  "id": "immune_to_chill_if_majority_blue_supports_socketed+immune_to_ignite_if_majority_red_supports_socketed+immune_to_shock_if_majority_green_supports_socketed",
+  "text": "Gain immunity to an Elemental Ailment if you have more socketed Support Gems of one colour than any other: / • Red: Ignite / • Green: Shock / • Blue: Chill",
+  "group": "misc",
+  "target": "immune_to_chill_if_majority_blue_supports_socketed",
+  "kind": "flag",
+  "textRu": "Дарует иммунитет к стихийному состоянию, если размещенных камней поддержки одного цвета больше, чем других: / • Красный: поджог / • Зеленый: шок / • Синий: охлаждение"
+ },
+ {
   "id": "immune_to_corrupted_blood",
   "text": "Immune to Corrupted Blood",
   "group": "misc",
@@ -14494,6 +14931,13 @@
   "textRu": "#% шанс изувечить атаками при нанесении удара по отравленным врагам"
  },
  {
+  "id": "maim_target_for_X_ms_when_impale_extracted@1",
+  "text": "Maim targets you Extract Impale from for # seconds",
+  "group": "misc",
+  "target": "maim_target_for_X_ms_when_impale_extracted",
+  "kind": "flat"
+ },
+ {
   "id": "manifest_a_fragment_of_divinity_in_your_presence_every_4_seconds",
   "text": "Create a Fragment of Divinity in your Presence every 4 seconds",
   "group": "misc",
@@ -14582,6 +15026,14 @@
   "target": "max_rage_+_if_glory_skill_used_in_last_20_seconds",
   "kind": "flat",
   "textRu": "+# к максимуму свирепости, если вы за последние 20 секунд использовали умение, требующее славу"
+ },
+ {
+  "id": "maximum_bones_buff_+",
+  "text": "+# to maximum Defiler",
+  "group": "misc",
+  "target": "maximum_bones_buff",
+  "kind": "flat",
+  "textRu": "+# к максимуму зарядов Осквернителя"
  },
  {
   "id": "maximum_chance_to_evade_is_50%",
@@ -14952,6 +15404,17 @@
   ]
  },
  {
+  "id": "next_spell_you_cast_yourself_ignores_upfront_skill_costs_every_x_ms@1",
+  "text": "Every # seconds the next Spell you cast yourself ignores upfront Costs",
+  "group": "misc",
+  "target": "next_spell_you_cast_yourself_ignores_upfront_skill_costs_every_x_ms",
+  "kind": "flat",
+  "textRu": "Каждые # секунд(-ы) следующие сотворяемые вами чары игнорируют мгновенный расход ресурсов",
+  "tags": [
+   "spell"
+  ]
+ },
+ {
   "id": "no_inherent_rage_loss",
   "text": "No Inherent loss of Rage",
   "group": "misc",
@@ -15190,6 +15653,14 @@
   "target": "onslaught_for_X_ms_on_flask_use",
   "kind": "flag",
   "textRu": "Дарует Боевой раж, когда вы используете флакон"
+ },
+ {
+  "id": "opening_blows_crush_targets",
+  "text": "Opening Blows Crush targets",
+  "group": "misc",
+  "target": "opening_blows_crush_targets",
+  "kind": "flag",
+  "textRu": "Открывающие удары сокрушают врагов"
  },
  {
   "id": "orb_skill_limit_+",
@@ -15662,6 +16133,22 @@
   "textRu": "Удаляет поджог, когда вы используете боевой клич"
  },
  {
+  "id": "remove_random_ailment_when_you_dodge_roll_if_not_dodge_rolled_recently",
+  "text": "Remove a random Ailment when you Dodge Roll if you haven't Dodge Rolled Recently",
+  "group": "misc",
+  "target": "remove_random_ailment_when_you_dodge_roll_if_not_dodge_rolled_recently",
+  "kind": "flag",
+  "textRu": "Удаляет случайное состояние, когда вы совершаете кувырок, если недавно вы не совершали кувырок"
+ },
+ {
+  "id": "remove_random_ailment_when_you_start_sprinting",
+  "text": "Remove a random Ailment when you start Sprinting",
+  "group": "misc",
+  "target": "remove_random_ailment_when_you_start_sprinting",
+  "kind": "flag",
+  "textRu": "Удаляет случайное состояние, когда вы начинаете спринт"
+ },
+ {
   "id": "remove_x_curses_after_channelling_for_2_seconds",
   "text": "Remove a Curse after Channelling for 2 seconds",
   "group": "misc",
@@ -15696,6 +16183,14 @@
   "textRu": "Для окружения требуется на # врагов больше",
   "textNegative": "Require # fewer enemies to be Surrounded",
   "textNegativeRu": "Для окружения требуется на # врагов меньше"
+ },
+ {
+  "id": "reservation_efficiency_+%_of_aura_skills",
+  "text": "#% increased Reservation Efficiency of Aura Skills",
+  "group": "misc",
+  "target": "reservation_efficiency_+%_of_aura_skills",
+  "kind": "increased",
+  "textRu": "#% увеличение эффективности удержания ресурсов умениями аур"
  },
  {
   "id": "reservation_efficiency_+%_of_companion_skills",
@@ -16200,6 +16695,14 @@
   "textRu": "На вашу скорость не влияют замедления"
  },
  {
+  "id": "slows_have_no_potency_on_you_while_dodge_rolling",
+  "text": "Your speed is unaffected by Slows while Dodge Rolling",
+  "group": "misc",
+  "target": "slows_have_no_potency_on_you_while_dodge_rolling",
+  "kind": "flag",
+  "textRu": "Во время кувырка на вашу скорость не влияют замедления"
+ },
+ {
   "id": "slows_have_no_potency_on_you_while_sprinting",
   "text": "Your speed is unaffected by Slows while Sprinting",
   "group": "misc",
@@ -16259,6 +16762,17 @@
   ],
   "textNegative": "Spell Skills have #% reduced Area of Effect",
   "textNegativeRu": "#% уменьшение области действия умений чар"
+ },
+ {
+  "id": "spell_area_of_effect_+%_if_not_cast_spell_recently",
+  "text": "Spells have #% increased Area of Effect if you haven't Cast a Spell Recently",
+  "group": "misc",
+  "target": "spell_area_of_effect_+%_if_not_cast_spell_recently",
+  "kind": "increased",
+  "textRu": "#% увеличение области действия чар, если недавно вы не сотворяли чары",
+  "tags": [
+   "spell"
+  ]
  },
  {
   "id": "spell_crit_bonus_+%_per_spell_crit_recently",
@@ -16914,6 +17428,14 @@
   "textRu": "Используемые вами умения мощных ударов вызывают дополнительную остаточную волну"
  },
  {
+  "id": "unique_jewel_curse_duration_+%_final",
+  "text": "#% less Curse Duration",
+  "group": "misc",
+  "target": "unique_jewel_curse_duration",
+  "kind": "more",
+  "textRu": "На #% меньше длительности проклятия"
+ },
+ {
   "id": "unique_jewel_grants_x_voices_jewel_sockets",
   "text": "Allocates # Sinister Jewel sockets",
   "group": "misc",
@@ -17516,12 +18038,36 @@
   "textRu": "+#% к шансу критического удара"
  },
  {
+  "id": "additional_critical_strike_chance_permyriad_against_marked_enemies",
+  "text": "+#% to Critical Hit Chance against Marked enemies",
+  "group": "offence",
+  "target": "critical_strike_chance_permyriad_against_marked_enemies",
+  "kind": "flat",
+  "textRu": "+#% к шансу критического удара по помеченым врагам"
+ },
+ {
+  "id": "additional_critical_strike_chance_permyriad_for_ambushing_hits",
+  "text": "+#% to Critical Hit chance with Ambushing Skills",
+  "group": "offence",
+  "target": "critical_strike_chance_permyriad_for_ambushing_hits",
+  "kind": "flat",
+  "textRu": "+#% к шансу критического удара умениями засады"
+ },
+ {
   "id": "additional_critical_strike_chance_permyriad_with_herald_skills",
   "text": "+#% to Critical Hit Chance of Herald Skills",
   "group": "offence",
   "target": "herald_critical_strike_chance_permyriad",
   "kind": "flat",
   "textRu": "+#% к шансу критического удара умениями Вестников"
+ },
+ {
+  "id": "additional_critical_strike_chance_permyriad_with_opening_blows",
+  "text": "Opening Blows have +#% to Critical Hit Chance",
+  "group": "offence",
+  "target": "critical_strike_chance_permyriad_with_opening_blows",
+  "kind": "flat",
+  "textRu": "Открывающие удары имеют +#% к шансу критического удара"
  },
  {
   "id": "additive_modifiers_to_minion_attack_speed_also_affect_you",
@@ -18145,6 +18691,18 @@
   ]
  },
  {
+  "id": "attack_and_cast_speed_+%_with_fire_skills",
+  "text": "#% increased Attack and Cast Speed with Fire Skills",
+  "group": "offence",
+  "target": "fire_attack_and_cast_speed",
+  "kind": "increased",
+  "textRu": "#% повышение скорости атаки и сотворения чар умениями огня",
+  "tags": [
+   "fire",
+   "attack"
+  ]
+ },
+ {
   "id": "attack_and_cast_speed_+%_with_lightning_skills",
   "text": "#% increased Attack and Cast Speed with Lightning Skills",
   "group": "offence",
@@ -18323,6 +18881,17 @@
   ]
  },
  {
+  "id": "attack_damage_+%_while_totem_active",
+  "text": "#% increased Attack Damage while you have a Totem",
+  "group": "offence",
+  "target": "attack_damage_+%_while_totem_active",
+  "kind": "increased",
+  "textRu": "#% увеличение урона атаками, пока у вас есть тотем",
+  "tags": [
+   "attack"
+  ]
+ },
+ {
   "id": "attack_damage_is_lucky_if_surrounded",
   "text": "Attack Damage with Hits is Lucky while you are Surrounded",
   "group": "offence",
@@ -18468,6 +19037,17 @@
   ]
  },
  {
+  "id": "attack_speed_+%_per_attack_used_recently_up_to_12%",
+  "text": "#% increased Attack per Attack used Recently, up to a maximum of 12%",
+  "group": "offence",
+  "target": "attack_speed_+%_per_attack_used_recently_up_to_12%",
+  "kind": "increased",
+  "textRu": "#% повышение скорости атаки за каждую использованную недавно атаку, вплоть до 12%",
+  "tags": [
+   "attack"
+  ]
+ },
+ {
   "id": "attack_speed_+%_per_enemy_in_close_range",
   "text": "#% increased Attack Speed per Enemy within 2 metres",
   "group": "offence",
@@ -18580,6 +19160,14 @@
   "tags": [
    "attack"
   ]
+ },
+ {
+  "id": "aura_skill_gem_level_+",
+  "text": "+# to Level of all Aura Skills",
+  "group": "offence",
+  "target": "aura_skill_gem_level",
+  "kind": "flat",
+  "textRu": "+# к уровню всех умений аур"
  },
  {
   "id": "avoid_chaos_damage_%",
@@ -18992,6 +19580,14 @@
   ]
  },
  {
+  "id": "bone_skill_damage_+%",
+  "text": "#% increased Damage with Bone Skills",
+  "group": "offence",
+  "target": "bone_skill_damage",
+  "kind": "increased",
+  "textRu": "#% увеличение урона умениями костей"
+ },
+ {
   "id": "bones_buff_physical_damage_taken_+",
   "text": "Take +# Physical Damage from Hits while you have Defiler",
   "group": "offence",
@@ -19115,6 +19711,14 @@
   "target": "cast_speed_+%_while_ignited",
   "kind": "increased",
   "textRu": "#% повышение скорости сотворения чар, если подожжён"
+ },
+ {
+  "id": "cast_speed_+%_while_totem_active",
+  "text": "#% increased Cast Speed while you have a Totem",
+  "group": "offence",
+  "target": "cast_speed_+%_while_totem_active",
+  "kind": "increased",
+  "textRu": "#% повышение скорости сотворения чар пока у вас есть тотем"
  },
  {
   "id": "cast_speed_for_cold_skills_+%",
@@ -19372,6 +19976,19 @@
   "group": "offence",
   "target": "chronomancer_take_%_of_hit_damage_4_seconds_after_being_hit",
   "kind": "flat"
+ },
+ {
+  "id": "cold_and_lightning_hit_and_dot_damage_%_taken_as_fire",
+  "text": "#% of Cold and Lightning Damage taken as Fire",
+  "group": "offence",
+  "target": "cold_and_lightning_hit_and_dot_damage_%_taken_as_fire",
+  "kind": "flat",
+  "textRu": "#% получаемого урона от холода и молнии становится уроном от огня",
+  "tags": [
+   "fire",
+   "cold",
+   "lightning"
+  ]
  },
  {
   "id": "cold_attack_damage_+%",
@@ -19691,6 +20308,22 @@
   "textRu": "#% увеличение бонуса к критическому урону, если недавно вы поглощали заряд энергии"
  },
  {
+  "id": "critical_hit_damage_bonus_+%_if_culled_recently",
+  "text": "#% increased Critical Damage Bonus if you have Culled an Enemy Recently",
+  "group": "offence",
+  "target": "critical_hit_damage_bonus_+%_if_culled_recently",
+  "kind": "increased",
+  "textRu": "#% увеличение бонуса критического урона, если недавно вы добивали врага"
+ },
+ {
+  "id": "critical_hit_damage_bonus_+%_per_5%_increased_culling_strike_threshold",
+  "text": "#% increased Critical Damage Bonus per 5% increased Culling Strike Threshold",
+  "group": "offence",
+  "target": "critical_hit_damage_bonus_+%_per_5%_increased_culling_strike_threshold",
+  "kind": "increased",
+  "textRu": "#% увеличение бонуса критического урона за каждые 5% порога добивания"
+ },
+ {
   "id": "critical_hit_damage_bonus_+%_vs_enemies_further_than_6m_distance",
   "text": "Projectiles have #% increased Critical Damage Bonus against Enemies further than 6m",
   "group": "offence",
@@ -19705,6 +20338,22 @@
   "target": "critical_hit_damage_bonus_+%_vs_enemies_within_2m_distance",
   "kind": "increased",
   "textRu": "#% увеличение бонуса к критическому урону снарядами по врагам на расстоянии меньше 2 м"
+ },
+ {
+  "id": "critical_hit_damage_bonus_+1%_per_X_accuracy_rating",
+  "text": "1% increased Critical Damage Bonus per # Accuracy Rating",
+  "group": "offence",
+  "target": "critical_hit_damage_bonus_+1%_per_X_accuracy_rating",
+  "kind": "flat",
+  "textRu": "1% увеличение бонуса к критическому урону за каждые # меткости"
+ },
+ {
+  "id": "critical_hit_damage_is_lucky_against_pinned_enemies",
+  "text": "Damage with Critical Hits against Pinned targets is Lucky",
+  "group": "offence",
+  "target": "critical_hit_damage_is_lucky_against_pinned_enemies",
+  "kind": "flag",
+  "textRu": "Урон от критических ударов по пригвожденным врагам удачлив"
  },
  {
   "id": "critical_hit_damaging_ailment_effect_+%",
@@ -19739,6 +20388,14 @@
   "target": "critical_strike_chance_+%_from_far_combat_distance",
   "kind": "flag",
   "textRu": "Направленный выстрел"
+ },
+ {
+  "id": "critical_strike_chance_+%_if_culled_recently",
+  "text": "#% increased Critical Hit Chance if you have Culled an Enemy Recently",
+  "group": "offence",
+  "target": "critical_strike_chance_+%_if_culled_recently",
+  "kind": "increased",
+  "textRu": "#% увеличение шанса критического удара, если недавно вы добивали врага"
  },
  {
   "id": "critical_strike_chance_+%_vs_enemies_further_than_6m_distance",
@@ -20064,6 +20721,14 @@
   "tags": [
    "minion"
   ]
+ },
+ {
+  "id": "damage_+%_per_combo_consumed",
+  "text": "Skills deal #% increased Damage per Combo consumed",
+  "group": "offence",
+  "target": "damage_+%_per_combo_consumed",
+  "kind": "increased",
+  "textRu": "Умения наносят увеличенный на #% урон за каждое потраченное комбо"
  },
  {
   "id": "damage_+%_per_different_companion_in_presence",
@@ -20521,6 +21186,14 @@
   "textRu": "Кувырок проходит на #% быстрее"
  },
  {
+  "id": "dodge_roll_speed_+%_if_not_dodge_rolled_recently",
+  "text": "#% faster Dodge Roll if you haven't Dodge Rolled Recently",
+  "group": "offence",
+  "target": "dodge_roll_speed_+%_if_not_dodge_rolled_recently",
+  "kind": "increased",
+  "textRu": "На #% более быстрый кувырок, если недавно вы не совершали кувырок"
+ },
+ {
   "id": "drain_focus_%_of_damage_dealt_on_hit",
   "text": "Break enemy Concentration on Hit equal to #% of Damage Dealt",
   "group": "offence",
@@ -20815,6 +21488,32 @@
   "target": "extra_damage_taken_from_crit_+%_while_totem_active",
   "kind": "increased",
   "textNegative": "Hits against you have #% reduced Critical Damage Bonus while you have a Totem"
+ },
+ {
+  "id": "fire_and_cold_hit_and_dot_damage_%_taken_as_lightning",
+  "text": "#% of Fire and Cold Damage taken as Lightning",
+  "group": "offence",
+  "target": "fire_and_cold_hit_and_dot_damage_%_taken_as_lightning",
+  "kind": "flat",
+  "textRu": "#% получаемого урона от огня и холода становится уроном от молнии",
+  "tags": [
+   "fire",
+   "cold",
+   "lightning"
+  ]
+ },
+ {
+  "id": "fire_and_lightning_hit_and_dot_damage_%_taken_as_cold",
+  "text": "#% of Fire and Lightning Damage taken as Cold",
+  "group": "offence",
+  "target": "fire_and_lightning_hit_and_dot_damage_%_taken_as_cold",
+  "kind": "flat",
+  "textRu": "#% получаемого урона от огня и молнии становится уроном от огня",
+  "tags": [
+   "fire",
+   "cold",
+   "lightning"
+  ]
  },
  {
   "id": "fire_damage_+%",
@@ -21206,6 +21905,16 @@
   "textRu": "Рунический приток"
  },
  {
+  "id": "has_trickster_alternating_damage_taken_+%_final",
+  "text": "Alternating every 5 seconds: / Take #% more Damage from Hits / Take #% more Damage over time",
+  "group": "offence",
+  "target": "has_trickster_alternating_damage_taken",
+  "kind": "more",
+  "textRu": "Чередуются каждые 5 секунд: / Получает на #% больше урона от ударов / Получает на #% больше постепенного урона",
+  "textNegative": "Alternating every 5 seconds: / Take #% less Damage from Hits / Take #% less Damage over time",
+  "textNegativeRu": "Чередуются каждые 5 секунд: / Получает на #% меньше урона от ударов / Получает на #% меньше постепенного урона"
+ },
+ {
   "id": "hazard_critical_damage_bonus_+_per_second_while_armed_up_to_100%",
   "text": "Hazards gain #% Critical Damage Bonus per second while armed, up to 100%",
   "group": "offence",
@@ -21293,6 +22002,14 @@
   "target": "hit_damage_+%_against_pinned_enemies",
   "kind": "increased",
   "textRu": "#% увеличение урона ударами по пригвожденным врагам"
+ },
+ {
+  "id": "hit_damage_+%_per_different_skill_on_cooldown",
+  "text": "#% increased Damage with Hits per different Skill on Cooldown",
+  "group": "offence",
+  "target": "hit_damage_+%_per_different_skill_on_cooldown",
+  "kind": "increased",
+  "textRu": "#% увеличение урона от ударов за каждое отдельное умение на перезарядке"
  },
  {
   "id": "hit_damage_+%_vs_chilled_enemies",
@@ -21594,6 +22311,17 @@
   ]
  },
  {
+  "id": "lightning_damage_is_lucky_against_electrocuted_enemies",
+  "text": "Lightning Damage is Lucky against Electrocuted targets",
+  "group": "offence",
+  "target": "lightning_damage_is_lucky_against_electrocuted_enemies",
+  "kind": "flag",
+  "textRu": "Урон от молнии по наэлектризованным врагам удачлив",
+  "tags": [
+   "lightning"
+  ]
+ },
+ {
   "id": "lightning_hit_and_dot_damage_%_taken_as_cold",
   "text": "#% of Lightning damage taken as Cold damage",
   "group": "offence",
@@ -21722,6 +22450,14 @@
   "textRu": "#% увеличение меткости помеченных вами врагов",
   "textNegative": "Enemies you Mark have #% reduced Accuracy Rating",
   "textNegativeRu": "#% уменьшение меткости помеченных вами врагов"
+ },
+ {
+  "id": "marked_enemy_critical_hit_damage_taken_+%",
+  "text": "Your Marked targets take #% increased Damage from Critical Hits",
+  "group": "offence",
+  "target": "marked_enemy_critical_hit_damage_taken",
+  "kind": "increased",
+  "textRu": "Ваши помеченые цели получают увеличенный на #% урон от критических ударов"
  },
  {
   "id": "marked_enemy_damage_taken_+%",
@@ -22791,6 +23527,17 @@
   ]
  },
  {
+  "id": "non_skill_base_all_damage_%_to_gain_as_physical_with_empowered_attacks",
+  "text": "Empowered Attacks Gain #% of Damage as Extra Physical Damage",
+  "group": "offence",
+  "target": "non_skill_base_all_damage_%_to_gain_as_physical_with_empowered_attacks",
+  "kind": "flat",
+  "textRu": "Улучшенные атаки наносят #% от урона в виде дополнительного физического урона",
+  "tags": [
+   "physical"
+  ]
+ },
+ {
   "id": "non_skill_base_all_damage_%_to_gain_as_random_element",
   "text": "Gain #% of Damage as Extra Damage of a random Element",
   "group": "offence",
@@ -23290,6 +24037,14 @@
   "textRu": "Открывающие удары имеют #% увеличение бонуса к критическому урону"
  },
  {
+  "id": "opening_strike_critical_strike_chance_+%",
+  "text": "Opening Blows have #% increased Critical Hit Chance",
+  "group": "offence",
+  "target": "opening_strike_critical_strike_chance",
+  "kind": "increased",
+  "textRu": "Открывающие удары имеют #% увеличение шанса критического удара"
+ },
+ {
   "id": "opening_strike_damage_+%",
   "text": "Opening Blows deal #% increased Damage",
   "group": "offence",
@@ -23426,6 +24181,14 @@
   "target": "passive_tree_mace_damage_+%_final_vs_heavy_stunned_enemies",
   "kind": "increased",
   "textRu": "На #% больше урона булавами по врагам с сильным оглушением"
+ },
+ {
+  "id": "permanent_damage_+%_per_second_of_chill",
+  "text": "Enemies permanently take #% increased Damage for each second they've ever been Chilled by you, up to a maximum of 10%",
+  "group": "offence",
+  "target": "permanent_damage_+%_per_second_of_chill",
+  "kind": "increased",
+  "textRu": "Враги постоянно получают увеличенный на #% урон за каждую секунду наложенного вами охлаждения, вплоть до максимума в 10%"
  },
  {
   "id": "permanent_fire_damage_+%_per_second_of_ignite_up_to_10%",
@@ -23656,6 +24419,17 @@
   ]
  },
  {
+  "id": "physical_damage_with_plant_skills_can_pin",
+  "text": "Physical Damage with Plant Skills is Pinning",
+  "group": "offence",
+  "target": "physical_damage_with_plant_skills_can_pin",
+  "kind": "flag",
+  "textRu": "Физический урон умениями растений пригвождает",
+  "tags": [
+   "physical"
+  ]
+ },
+ {
   "id": "physical_hit_and_dot_damage_%_taken_as_chaos",
   "text": "#% of Physical Damage taken as Chaos Damage",
   "group": "offence",
@@ -23713,6 +24487,17 @@
   "tags": [
    "physical",
    "attack"
+  ]
+ },
+ {
+  "id": "physical_skill_gem_level_+",
+  "text": "+# to Level of all Physical Skills",
+  "group": "offence",
+  "target": "physical_skill_gem_level",
+  "kind": "flat",
+  "textRu": "+# к уровню всех физических камней умений",
+  "tags": [
+   "physical"
   ]
  },
  {
@@ -24237,6 +25022,14 @@
   "textRu": "#% повышение скорости умений за каждый надетый оскверненный предмет"
  },
  {
+  "id": "skill_speed_+%_while_at_maximum_rage",
+  "text": "#% increased Skill Speed while at maximum Rage",
+  "group": "offence",
+  "target": "skill_speed_+%_while_at_maximum_rage",
+  "kind": "increased",
+  "textRu": "#% повышение скорости умений при максимуме свирепости"
+ },
+ {
   "id": "skill_speed_+%_while_in_storm_skills_you_use_yourself",
   "text": "#% increased Skill Speed while in Storm Skills you use yourself",
   "group": "offence",
@@ -24483,6 +25276,17 @@
   "target": "spell_damage_+%_while_es_full",
   "kind": "increased",
   "textRu": "#% увеличение урона от чар при полном энергетическом щите",
+  "tags": [
+   "spell"
+  ]
+ },
+ {
+  "id": "spell_damage_+%_while_totem_active",
+  "text": "#% increased Spell Damage while you have a Totem",
+  "group": "offence",
+  "target": "spell_damage_+%_while_totem_active",
+  "kind": "increased",
+  "textRu": "#% увеличение урона от чар, пока у вас есть тотем",
   "tags": [
    "spell"
   ]
@@ -28205,6 +29009,28 @@
   "textRu": "+#% ко всем сопротивлениям за каждый надетый оскверненный предмет"
  },
  {
+  "id": "allies_in_presence_additional_maximum_all_elemental_resistances_%",
+  "text": "Allies in your Presence have +#% to maximum Elemental Resistances",
+  "group": "resistances",
+  "target": "allies_in_presence_additional_maximum_all_elemental_resistances",
+  "kind": "flat",
+  "textRu": "Союзники в вашем присутствии имеют +#% к максимуму сопротивлений стиихиям",
+  "tags": [
+   "elemental"
+  ]
+ },
+ {
+  "id": "allies_in_presence_chaos_damage_resistance_%",
+  "text": "Allies in your Presence have +#% to Chaos Resistance",
+  "group": "resistances",
+  "target": "allies_in_presence_chaos_damage_resistance",
+  "kind": "flat",
+  "textRu": "Союзники в вашем присутствии имеют +#% к сопротивлению хаосу",
+  "tags": [
+   "chaos"
+  ]
+ },
+ {
   "id": "allies_in_presence_resist_all_elements_%",
   "text": "Allies in your Presence have +#% to all Elemental Resistances",
   "group": "resistances",
@@ -28610,12 +29436,34 @@
   ]
  },
  {
+  "id": "elemental_damage_resistance_+%",
+  "text": "#% increased Elemental Resistances",
+  "group": "resistances",
+  "target": "elemental_damage_resistance",
+  "kind": "increased",
+  "textRu": "#% увеличение сопротивлений стихиям",
+  "tags": [
+   "elemental"
+  ]
+ },
+ {
   "id": "elemental_damage_resisted_by_lowest_elemental_resistance",
   "text": "Elemental Damage from your Hits is Resisted by the enemy's lowest Elemental Resistance",
   "group": "resistances",
   "target": "elemental_damage_resisted_by_lowest_elemental_resistance",
   "kind": "flag",
   "textRu": "Стихийному урону от ваших ударов противостоит наименьшее из стихийных сопротивлений врага",
+  "tags": [
+   "elemental"
+  ]
+ },
+ {
+  "id": "elemental_resistance_cannot_be_lowered_by_curses",
+  "text": "Your Elemental Resistances cannot be lowered by Curses",
+  "group": "resistances",
+  "target": "elemental_resistance_cannot_be_lowered_by_curses",
+  "kind": "flag",
+  "textRu": "Ваши сопротивления стихиям не могут быть снижены проклятиями",
   "tags": [
    "elemental"
   ]
@@ -28693,6 +29541,14 @@
   "target": "enemies_in_your_storms_have_resist_all_elements",
   "kind": "flat",
   "textRu": "Враги в ваших штормах имеют +#% к сопротивлению всем стихиям"
+ },
+ {
+  "id": "enemies_you_curse_all_resistances_+%",
+  "text": "Enemies you Curse have +#% to all Resistances",
+  "group": "resistances",
+  "target": "enemies_you_curse_all_resistances",
+  "kind": "increased",
+  "textRu": "Проклятые вами враги имеют +#% ко всем сопротивлениям"
  },
  {
   "id": "energy_shield_increased_by_uncapped_cold_resistance",
@@ -28841,6 +29697,28 @@
   "textRu": "Удары игнорируют не-негативное сопротивление стихиям замороженных врагов",
   "tags": [
    "elemental"
+  ]
+ },
+ {
+  "id": "hits_ignore_enemy_cold_resistance",
+  "text": "Hits Ignore enemy Cold Resistance",
+  "group": "resistances",
+  "target": "hits_ignore_enemy_cold_resistance",
+  "kind": "flag",
+  "textRu": "Удары игнорируют сопротивление холоду врага",
+  "tags": [
+   "cold"
+  ]
+ },
+ {
+  "id": "hits_ignore_enemy_lightning_resistance",
+  "text": "Hits Ignore enemy Lightning Resistance",
+  "group": "resistances",
+  "target": "hits_ignore_enemy_lightning_resistance",
+  "kind": "flag",
+  "textRu": "Удары игнорируют сопротивление молнии врага",
+  "tags": [
+   "lightning"
   ]
  },
  {
@@ -29271,6 +30149,17 @@
   "target": "treat_enemy_resistances_as_negated_on_elemental_damage_hit_%_chance",
   "kind": "flat",
   "textRu": "Удары с #% шансом учитывают значение сопротивления стихиям врага как противоположное",
+  "tags": [
+   "elemental"
+  ]
+ },
+ {
+  "id": "x%_of_armour_applies_to_elemental_damage_per_elemental_resistance_below_50%",
+  "text": "#% of Armour also applies to Elemental Damage for each of your Elemental Resistances which is below 50%",
+  "group": "resistances",
+  "target": "x%_of_armour_applies_to_elemental_damage_per_elemental_resistance_below_50%",
+  "kind": "flat",
+  "textRu": "#% от брони также применяется к получаемому урону от стихий за каждое из ваших сопротивлений стихиям ниже 50%",
   "tags": [
    "elemental"
   ]
