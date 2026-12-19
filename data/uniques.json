@@ -351,6 +351,210 @@
   ]
  },
  {
+  "id": "unique-benevolence",
+  "name": "Benevolence",
+  "base": "Commander Sword",
+  "itemClass": "one_hand_sword",
+  "rarity": "unique",
+  "levelReq": 54,
+  "req": {
+   "str": 44,
+   "dex": 62
+  },
+  "properties": {
+   "physical_damage": [
+    40,
+    54
+   ],
+   "attack_speed": 1.45,
+   "crit_chance": 5
+  },
+  "implicits": [
+   {
+    "stat": "local_aura_grant_%_base_attack_damage_to_nearby_allies",
+    "values": [
+     12
+    ],
+    "ranges": [
+     [
+      10,
+      12
+     ]
+    ]
+   }
+  ],
+  "explicits": [
+   {
+    "stat": "local_critical_strike_chance",
+    "values": [
+     11.56
+    ],
+    "ranges": [
+     [
+      10,
+      15
+     ]
+    ]
+   },
+   {
+    "stat": "local_added_chaos_damage",
+    "values": [
+     79,
+     302
+    ],
+    "ranges": [
+     [
+      73,
+      157
+     ],
+     [
+      271,
+      367
+     ]
+    ]
+   },
+   {
+    "stat": "local_ignite_effect_+%",
+    "values": [
+     295
+    ],
+    "ranges": [
+     [
+      200,
+      300
+     ]
+    ]
+   },
+   {
+    "stat": "keystone_chaos_incarnate",
+    "values": []
+   }
+  ],
+  "tags": [
+   "oriath_basetype",
+   "sword",
+   "one_hand_weapon",
+   "onehand",
+   "weapon"
+  ],
+  "source": "manual",
+  "nameRu": "Благослонность",
+  "baseRu": "Меч командира",
+  "art": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Uniques/ChayulasSword",
+  "sockets": [
+   1,
+   2
+  ],
+  "grants": [
+   {
+    "name": "Tear Through Reality",
+    "level": 18,
+    "skill": "TearThroughRealityPlayer",
+    "nameRu": "Прорыв сквозь реальность",
+    "description": {
+     "en": "Dash through an enemy or target location, dealing damage as you travel. Can be used in Ready Stance to slash a tear in reality, causing chaotic flames to wash out over nearby enemies until the tear closes.",
+     "ru": "Герой совершает рывок сквозь цель или указанное место, нанося урон по ходу движения. Можно использовать с оружием наизготовку, чтобы рассечь дыру в реальности, из которой на ближайших врагов хлынет хаотическое пламя до тех пор, пока прорыв не закроется."
+    }
+   }
+  ],
+  "flavour": [
+   "Хранители изготовили для своего господина",
+   "символ их непогрешимой преданности.",
+   "Спящий взял клинок в руку",
+   "и прорвал дыру в самой реальности."
+  ]
+ },
+ {
+  "id": "unique-redbeak",
+  "name": "Redbeak",
+  "base": "Shortsword",
+  "itemClass": "one_hand_sword",
+  "rarity": "unique",
+  "levelReq": 50,
+  "req": {},
+  "properties": {
+   "physical_damage": [
+    6,
+    9
+   ],
+   "attack_speed": 1.55,
+   "crit_chance": 5
+  },
+  "implicits": [],
+  "explicits": [
+   {
+    "stat": "local_added_physical_damage",
+    "values": [
+     15,
+     21
+    ],
+    "ranges": [
+     [
+      13,
+      16
+     ],
+     [
+      21,
+      24
+     ]
+    ]
+   },
+   {
+    "stat": "local_critical_strike_chance",
+    "values": [
+     5
+    ]
+   },
+   {
+    "stat": "local_attack_speed_+%",
+    "values": [
+     10
+    ]
+   },
+   {
+    "stat": "unique_count_as_low_life_for_X_ms_on_reaching_low_life@1",
+    "values": [
+     20
+    ]
+   },
+   {
+    "stat": "damage_+%_when_on_low_life",
+    "values": [
+     100
+    ]
+   }
+  ],
+  "tags": [
+   "ezomyte_basetype",
+   "sword",
+   "one_hand_weapon",
+   "onehand",
+   "weapon"
+  ],
+  "source": "manual",
+  "nameRu": "Красный клюв",
+  "baseRu": "Короткий меч",
+  "art": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Uniques/Redbeak",
+  "sockets": [
+   1,
+   2
+  ],
+  "grants": [
+   {
+    "name": "Parry",
+    "skill": "ParrySwordPlayer",
+    "nameRu": "Парирование",
+    "description": {
+     "en": "Ready your Sword to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
+     "ru": "Герой готовится парировать мечом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+    }
+   }
+  ],
+  "flavour": [
+   "Утихнет бой, и кровь уйдёт в песок."
+  ]
+ },
+ {
   "id": "unique-высвобожденный",
   "name": "The Unleashed",
   "base": "Runemastered Revered Vestments",
@@ -587,6 +791,14 @@
    "мгновения растягиваются в вечность».",
    "- Ворм, дважды помилованный",
    "Используется автоматически при определённых условиях. Содержит заряды только когда висит на поясе. Пополняется у колодцев или по мере убийства монстров."
+  ],
+  "empower": [
+   {
+    "stat": "chance_to_gain_onslaught_on_kill_%+onslaught_time_granted_on_kill_ms",
+    "values": [
+     20
+    ]
+   }
   ]
  },
  {
@@ -702,6 +914,18 @@
    1,
    2
   ],
+  "grants": [
+   {
+    "name": "Volatile Dead",
+    "level": 19,
+    "skill": "VolatileDeadPlayer",
+    "nameRu": "Нестабильный труп",
+    "description": {
+     "en": "Consume a Corpse to create a volatile core that seeks out enemies and Ignites enemies near it. The core explodes at the end of its duration.",
+     "ru": "Поглощает труп, создавая нестабильную основу, которая выискивает врагов и поджигает противников рядом с собой. В конце действия основа взрывается."
+    }
+   }
+  ],
   "unparsed": [
    "25% шанс при поглощении трупов не уничтожить их"
   ],
@@ -782,6 +1006,17 @@
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Raise Shield",
+    "skill": "ShieldBlockPlayer",
+    "nameRu": "Поднять щит",
+    "description": {
+     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
+     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+    }
+   }
   ],
   "flavour": [
    "Сквозь эпохи Дэнниг ощутил испытующий взгляд",
@@ -16978,7 +17213,15 @@
   "league": "Dawn of the Hunt",
   "nameRu": "Дар Аракаали",
   "baseRu": "Оберег противоядия",
-  "art": "Art/2DItems/Charms/Uniques/AntidoteUniqueCharm"
+  "art": "Art/2DItems/Charms/Uniques/AntidoteUniqueCharm",
+  "empower": [
+   {
+    "stat": "wildwood_empowerment_damage_over_time_taken_+%_final_while_poisoned",
+    "values": [
+     -35
+    ]
+   }
+  ]
  },
  {
   "id": "unique-beira_s_anguish",
@@ -17027,7 +17270,15 @@
   "league": "Dawn of the Hunt",
   "nameRu": "Боль Бейры",
   "baseRu": "Охлаждающий оберег",
-  "art": "Art/2DItems/Charms/Uniques/DousingUniqueCharm"
+  "art": "Art/2DItems/Charms/Uniques/DousingUniqueCharm",
+  "empower": [
+   {
+    "stat": "unique_boots_secondary_ground_ignite_while_moving_base_fire_damage_%_of_life",
+    "values": [
+     20
+    ]
+   }
+  ]
  },
  {
   "id": "unique-the_black_cat",
@@ -17074,7 +17325,13 @@
   "league": "Dawn of the Hunt",
   "nameRu": "Чёрная кошка",
   "baseRu": "Заземляющий оберег",
-  "art": "Art/2DItems/Charms/Uniques/GroundingUniqueCharm"
+  "art": "Art/2DItems/Charms/Uniques/GroundingUniqueCharm",
+  "empower": [
+   {
+    "stat": "enemies_extra_damage_rolls_with_lightning_damage@1",
+    "values": []
+   }
+  ]
  },
  {
   "id": "unique-breath_of_the_mountains",
@@ -17121,7 +17378,15 @@
   "league": "Dawn of the Hunt",
   "nameRu": "Дыханье гор",
   "baseRu": "Оберег с сапфиром",
-  "art": "Art/2DItems/Charms/Uniques/SapphireUniqueCharm"
+  "art": "Art/2DItems/Charms/Uniques/SapphireUniqueCharm",
+  "empower": [
+   {
+    "stat": "body_armour_implicit_gain_power_charge_every_x_ms",
+    "values": [
+     10
+    ]
+   }
+  ]
  },
  {
   "id": "unique-for_utopia",
@@ -17155,7 +17420,15 @@
   "source": "pob",
   "nameRu": "За Утопию",
   "baseRu": "Каменный оберег",
-  "art": "Art/2DItems/Charms/Uniques/StoneUniqueCharm"
+  "art": "Art/2DItems/Charms/Uniques/StoneUniqueCharm",
+  "empower": [
+   {
+    "stat": "chance_to_double_armour_effect_on_hit_%",
+    "values": [
+     30
+    ]
+   }
+  ]
  },
  {
   "id": "unique-forsaken_bangle",
@@ -17204,7 +17477,15 @@
   "league": "Dawn of the Hunt",
   "nameRu": "Браслет отречения",
   "baseRu": "Оберег с аметистом",
-  "art": "Art/2DItems/Charms/Uniques/ChaosUniqueCharm"
+  "art": "Art/2DItems/Charms/Uniques/ChaosUniqueCharm",
+  "empower": [
+   {
+    "stat": "x%_of_chaos_damage_from_hits_prevented_recouped_as_life_and_mana",
+    "values": [
+     10
+    ]
+   }
+  ]
  },
  {
   "id": "unique-nascent_hope",
@@ -17251,7 +17532,15 @@
   "league": "Dawn of the Hunt",
   "nameRu": "Зарождающаяся надежда",
   "baseRu": "Тающий оберег",
-  "art": "Art/2DItems/Charms/Uniques/ThawingUniqueCharm"
+  "art": "Art/2DItems/Charms/Uniques/ThawingUniqueCharm",
+  "empower": [
+   {
+    "stat": "energy_shield_recharges_on_kill_%",
+    "values": [
+     10
+    ]
+   }
+  ]
  },
  {
   "id": "unique-ngamahu_s_chosen",
@@ -17298,7 +17587,15 @@
   "league": "Dawn of the Hunt",
   "nameRu": "Избранник Нгамаху",
   "baseRu": "Оберег с рубином",
-  "art": "Art/2DItems/Charms/Uniques/RubyUniqueCharm"
+  "art": "Art/2DItems/Charms/Uniques/RubyUniqueCharm",
+  "empower": [
+   {
+    "stat": "gain_max_rage_on_rage_gain_from_hit_%_chance",
+    "values": [
+     20
+    ]
+   }
+  ]
  },
  {
   "id": "unique-rite_of_passage",
@@ -17713,6 +18010,14 @@
   ],
   "picks": [
    0
+  ],
+  "empower": [
+   {
+    "stat": "randomly_possessed_every_x_ms@1",
+    "values": [
+     20
+    ]
+   }
   ]
  },
  {
@@ -17760,7 +18065,13 @@
   "league": "Dawn of the Hunt",
   "nameRu": "Кровавый героизм",
   "baseRu": "Рубцующий оберег",
-  "art": "Art/2DItems/Charms/Uniques/StaunchingUniqueCharm"
+  "art": "Art/2DItems/Charms/Uniques/StaunchingUniqueCharm",
+  "empower": [
+   {
+    "stat": "gifts_from_above_consecrated_ground_while_stationary",
+    "values": []
+   }
+  ]
  },
  {
   "id": "unique-valako_s_roar",
@@ -17807,7 +18118,15 @@
   "league": "Dawn of the Hunt",
   "nameRu": "Рёв Валако",
   "baseRu": "Оберег с топазом",
-  "art": "Art/2DItems/Charms/Uniques/TopazUniqueCharm"
+  "art": "Art/2DItems/Charms/Uniques/TopazUniqueCharm",
+  "empower": [
+   {
+    "stat": "body_armour_implicit_gain_frenzy_charge_every_x_ms",
+    "values": [
+     10
+    ]
+   }
+  ]
  },
  {
   "id": "unique-apep_s_supremacy",
@@ -66659,24 +66978,6 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:TasaliosChargePlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Tear Through Reality",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:TearThroughRealityPlayer",
       "values": [
        3
       ],

@@ -5972,6 +5972,14 @@
   ]
  },
  {
+  "id": "unique_count_as_low_life_for_X_ms_on_reaching_low_life@1",
+  "text": "You count as on Low Life if you reached Low Life in the past # seconds",
+  "group": "defence",
+  "target": "unique_count_as_low_life_for_X_ms_on_reaching_low_life",
+  "kind": "flat",
+  "textRu": "Ва уровень здоровья считается низким, если вы достигали низкого уровня здоровья в последние # секунд(-ы)"
+ },
+ {
   "id": "unique_spirit_reservations_are_halved",
   "text": "Skills reserve 50% less Spirit",
   "group": "defence",
@@ -7666,6 +7674,15 @@
   "target": "hits_with_this_weapon_inflict_X_impales_against_frozen_enemies",
   "kind": "flat",
   "textRu": "Удары этим оружием накладывает Прокол на замороженных врагов # раз(-а)",
+  "local": true
+ },
+ {
+  "id": "local_ignite_effect_+%",
+  "text": "#% increased Magnitude of Ignite inflicted with this weapon",
+  "group": "local",
+  "target": "ignite_effect",
+  "kind": "increased",
+  "textRu": "#% увеличение силы поджога, наложенного этим оружием",
   "local": true
  },
  {
@@ -12355,6 +12372,14 @@
   "textRu": "Истощение не истекает на подожженных вами врагах"
  },
  {
+  "id": "enemy_hits_are_unlucky_vs_rare_and_unique_enemies",
+  "text": "Damage of Rare and Unique enemies Hitting you is Unlucky",
+  "group": "misc",
+  "target": "enemy_hits_are_unlucky_vs_rare_and_unique_enemies",
+  "kind": "flag",
+  "textRu": "Урон наносящих удары по вам редких и уникальных врагов неудачлив"
+ },
+ {
   "id": "enemy_knockback_direction_is_reversed",
   "text": "Knockback direction is reversed",
   "group": "misc",
@@ -14054,6 +14079,17 @@
   "target": "keystone_bulwark",
   "kind": "flag",
   "textRu": "Бастион"
+ },
+ {
+  "id": "keystone_chaos_incarnate",
+  "text": "Chaos Incarnate",
+  "group": "misc",
+  "target": "keystone_chaos_incarnate",
+  "kind": "flag",
+  "textRu": "Воплощение хаоса",
+  "tags": [
+   "chaos"
+  ]
  },
  {
   "id": "keystone_chaos_inoculation",
@@ -19251,6 +19287,58 @@
    "chaos",
    "spell"
   ]
+ },
+ {
+  "id": "charm_empowerment_chaos_damage_taken_+%_final",
+  "text": "#% more Chaos Damage taken",
+  "group": "offence",
+  "target": "charm_empowerment_chaos_damage_taken",
+  "kind": "more",
+  "textRu": "На #% больше получаемого урона хаосом",
+  "tags": [
+   "chaos"
+  ],
+  "textNegative": "#% less Chaos Damage taken",
+  "textNegativeRu": "На #% меньше получаемого урона хаосом"
+ },
+ {
+  "id": "charm_empowerment_cold_damage_taken_+%_final",
+  "text": "#% more Cold Damage taken",
+  "group": "offence",
+  "target": "charm_empowerment_cold_damage_taken",
+  "kind": "more",
+  "textRu": "На #% больше получаемого урона от холода",
+  "tags": [
+   "cold"
+  ],
+  "textNegative": "#% less Cold Damage taken",
+  "textNegativeRu": "На #% меньше получаемого урона от холода"
+ },
+ {
+  "id": "charm_empowerment_fire_damage_taken_+%_final",
+  "text": "#% more Fire Damage taken",
+  "group": "offence",
+  "target": "charm_empowerment_fire_damage_taken",
+  "kind": "more",
+  "textRu": "На #% больше получаемого урона от огня",
+  "tags": [
+   "fire"
+  ],
+  "textNegative": "#% less Fire Damage taken",
+  "textNegativeRu": "На #% меньше получаемого урона от огня"
+ },
+ {
+  "id": "charm_empowerment_lightning_damage_taken_+%_final",
+  "text": "#% more Lightning Damage taken",
+  "group": "offence",
+  "target": "charm_empowerment_lightning_damage_taken",
+  "kind": "more",
+  "textRu": "На #% больше получаемого урона от молнии",
+  "tags": [
+   "lightning"
+  ],
+  "textNegative": "#% less Lightning Damage taken",
+  "textNegativeRu": "На #% меньше получаемого урона от молнии"
  },
  {
   "id": "charm_enemies_extra_damage_rolls_with_lightning_damage_during_effect@1",
@@ -27236,14 +27324,6 @@
   "id": "unique_jewel_specific_skill_level_+:TasaliosChargePlayer",
   "text": "+# to Level of all Tasalio's Charge Skills",
   "textRu": "+# к уровню всех умений Раж Тасалио",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
-  "id": "unique_jewel_specific_skill_level_+:TearThroughRealityPlayer",
-  "text": "+# to Level of all Tear Through Reality Skills",
-  "textRu": "+# к уровню всех умений Прорыв сквозь реальность",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"

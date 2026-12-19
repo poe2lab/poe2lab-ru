@@ -27009,6 +27009,20 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "base_fire_damage_resistance_%",
+    "values": [
+     20
+    ]
+   },
+   {
+    "stat": "charm_empowerment_fire_damage_taken_+%_final",
+    "values": [
+     -5
+    ]
+   }
+  ],
   "nameRu": "Оберег с рубином",
   "baseRu": "Оберег с рубином",
   "art": "Art/2DItems/Charms/Basetypes/RubyCharm"
@@ -27055,6 +27069,20 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "base_cold_damage_resistance_%",
+    "values": [
+     20
+    ]
+   },
+   {
+    "stat": "charm_empowerment_cold_damage_taken_+%_final",
+    "values": [
+     -5
+    ]
+   }
+  ],
   "nameRu": "Оберег с сапфиром",
   "baseRu": "Оберег с сапфиром",
   "art": "Art/2DItems/Charms/Basetypes/SapphireCharm"
@@ -27101,6 +27129,20 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "base_lightning_damage_resistance_%",
+    "values": [
+     20
+    ]
+   },
+   {
+    "stat": "charm_empowerment_lightning_damage_taken_+%_final",
+    "values": [
+     -5
+    ]
+   }
+  ],
   "nameRu": "Оберег с топазом",
   "baseRu": "Оберег с топазом",
   "art": "Art/2DItems/Charms/Basetypes/TopazCharm"
@@ -27140,6 +27182,14 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "stun_threshold_+",
+    "values": [
+     1000
+    ]
+   }
+  ],
   "nameRu": "Каменный оберег",
   "baseRu": "Каменный оберег",
   "art": "Art/2DItems/Charms/Basetypes/StoneCharm"
@@ -27179,6 +27229,14 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "base_slow_potency_+%",
+    "values": [
+     -75
+    ]
+   }
+  ],
   "nameRu": "Серебряный оберег",
   "baseRu": "Серебряный оберег",
   "art": "Art/2DItems/Charms/Basetypes/SilverCharm"
@@ -27218,6 +27276,14 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "base_self_freeze_duration_-%",
+    "values": [
+     75
+    ]
+   }
+  ],
   "nameRu": "Тающий оберег",
   "baseRu": "Тающий оберег",
   "art": "Art/2DItems/Charms/Basetypes/ThawingCharm"
@@ -27257,6 +27323,14 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "self_bleed_duration_+%",
+    "values": [
+     -75
+    ]
+   }
+  ],
   "nameRu": "Рубцующий оберег",
   "baseRu": "Рубцующий оберег",
   "art": "Art/2DItems/Charms/Basetypes/StaunchingCharm"
@@ -27296,6 +27370,14 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "self_poison_duration_+%",
+    "values": [
+     -75
+    ]
+   }
+  ],
   "nameRu": "Оберег противоядия",
   "baseRu": "Оберег противоядия",
   "art": "Art/2DItems/Charms/Basetypes/AntidoteCharm"
@@ -27335,6 +27417,14 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "base_self_ignite_duration_-%",
+    "values": [
+     75
+    ]
+   }
+  ],
   "nameRu": "Охлаждающий оберег",
   "baseRu": "Охлаждающий оберег",
   "art": "Art/2DItems/Charms/Basetypes/DousingCharm"
@@ -27374,6 +27464,14 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "base_self_shock_duration_-%",
+    "values": [
+     75
+    ]
+   }
+  ],
   "nameRu": "Заземляющий оберег",
   "baseRu": "Заземляющий оберег",
   "art": "Art/2DItems/Charms/Basetypes/GroundingCharm"
@@ -27420,6 +27518,20 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "base_chaos_damage_resistance_%",
+    "values": [
+     20
+    ]
+   },
+   {
+    "stat": "charm_empowerment_chaos_damage_taken_+%_final",
+    "values": [
+     -5
+    ]
+   }
+  ],
   "nameRu": "Оберег с аметистом",
   "baseRu": "Оберег с аметистом",
   "art": "Art/2DItems/Charms/Basetypes/AmethystCharm"
@@ -27466,6 +27578,12 @@
     }
    ]
   },
+  "empower": [
+   {
+    "stat": "enemy_hits_are_unlucky_vs_rare_and_unique_enemies",
+    "values": []
+   }
+  ],
   "nameRu": "Золотой оберег",
   "baseRu": "Золотой оберег",
   "art": "Art/2DItems/Charms/Basetypes/GoldenCharm"
