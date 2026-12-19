@@ -4157,14 +4157,6 @@
   "textRu": "Теряет # здоровья когда вы используете умение"
  },
  {
-  "id": "low_life_threshold_%_override",
-  "text": "You are considered on Low Life while at #% of maximum Life or below instead",
-  "group": "defence",
-  "target": "low_life_threshold_%_override",
-  "kind": "flat",
-  "textRu": "Ваше здоровье считается за малое количество здоровья при уровне здоровья ниже #% от максимума или ниже"
- },
- {
   "id": "low_mana_threshold_%_override",
   "text": "You are considered on Low Mana while at #% of maximum Mana or below instead",
   "group": "defence",
@@ -6221,6 +6213,14 @@
   "textRu": "#% получаемого урона восполняется в виде здоровья во время поддержания"
  },
  {
+  "id": "you_count_as_low_life",
+  "text": "You count as on Low Life",
+  "group": "defence",
+  "target": "you_count_as_low_life",
+  "kind": "flag",
+  "textRu": "Ваше количество здоровья считается малым"
+ },
+ {
   "id": "you_gain_%_life_when_one_of_your_minions_is_revived",
   "text": "Recover #% of maximum Life when one of your Minions is Revived",
   "group": "defence",
@@ -6483,6 +6483,15 @@
   "target": "always_crit_heavy_stunned_enemies",
   "kind": "flag",
   "textRu": "Всегда наносит критические удары по сильно оглушенным врагам",
+  "local": true
+ },
+ {
+  "id": "local_always_freeze_on_opening_strike",
+  "text": "Freezes targets with Opening Blows",
+  "group": "local",
+  "target": "always_freeze_on_opening_strike",
+  "kind": "flag",
+  "textRu": "Замораживает врагов открывающими ударами",
   "local": true
  },
  {
@@ -6940,24 +6949,6 @@
   "target": "charm_duration",
   "kind": "increased",
   "textRu": "#% увеличение длительности",
-  "local": true
- },
- {
-  "id": "local_charm_slots",
-  "text": "Has # Charm Slot",
-  "group": "local",
-  "target": "charm_slots",
-  "kind": "flat",
-  "textRu": "Имеет # ячейку для оберегов",
-  "local": true
- },
- {
-  "id": "local_charm_slots@1",
-  "text": "Has # Charm Slots",
-  "group": "local",
-  "target": "charm_slots",
-  "kind": "flat",
-  "textRu": "Имеет # ячейки для оберегов",
   "local": true
  },
  {
@@ -7666,6 +7657,15 @@
   "target": "hits_with_this_weapon_ignore_poison_limit",
   "kind": "flag",
   "textRu": "Накладываемый этим оружием яд становится некротическим",
+  "local": true
+ },
+ {
+  "id": "local_hits_with_this_weapon_inflict_X_impales_against_frozen_enemies@1",
+  "text": "Hits with this Weapon Impale Frozen Enemies # times",
+  "group": "local",
+  "target": "hits_with_this_weapon_inflict_X_impales_against_frozen_enemies",
+  "kind": "flat",
+  "textRu": "Удары этим оружием накладывает Прокол на замороженных врагов # раз(-а)",
   "local": true
  },
  {
@@ -10659,6 +10659,14 @@
   "textRu": "Ваши удары не могут оглушать врагов"
  },
  {
+  "id": "cannot_use_charms",
+  "text": "Charms cannot be Used",
+  "group": "misc",
+  "target": "cannot_use_charms",
+  "kind": "flag",
+  "textRu": "Вы не можете использовать обереги"
+ },
+ {
   "id": "cannot_use_warcries",
   "text": "Cannot use Warcries",
   "group": "misc",
@@ -11103,14 +11111,6 @@
   "target": "charms_%_chance_to_not_consume_charges",
   "kind": "flat",
   "textRu": "Используемые вами обереги с #% шансом могут не потратить заряды"
- },
- {
-  "id": "charms_use_no_charges",
-  "text": "Charms use no Charges",
-  "group": "misc",
-  "target": "charms_use_no_charges",
-  "kind": "flag",
-  "textRu": "Обереги не используют заряды"
  },
  {
   "id": "chill_and_freeze_duration_+%",
@@ -12182,12 +12182,12 @@
   "textRu": "Если вы должны получит заряд выносливости, вместо этого союзники в вашем присутствии получают этот заряд"
  },
  {
-  "id": "enemies_are_maimed_for_x_seconds_after_becoming_unpinned",
-  "text": "Enemies are Maimed for # second after becoming Unpinned",
+  "id": "enemies_are_maimed_for_x_seconds_after_becoming_unpinned@1",
+  "text": "Enemies are Maimed for # seconds after becoming Unpinned",
   "group": "misc",
   "target": "enemies_are_maimed_for_x_seconds_after_becoming_unpinned",
   "kind": "flat",
-  "textRu": "Враги получают увечье на # секунду после избавления от пригвождения"
+  "textRu": "Враги получают увечье на # секунд(-ы) после избавления от пригвождения"
  },
  {
   "id": "enemies_are_shocked_when_electrocuted",
@@ -12911,6 +12911,14 @@
   "textRu": "Дарует Попутный ветер при использовании умения"
  },
  {
+  "id": "gain_wildwood_empowerment_bonus_per_charm",
+  "text": "Grants Wildwood Empowerment Bonuses based on your Charms",
+  "group": "misc",
+  "target": "gain_wildwood_empowerment_bonus_per_charm",
+  "kind": "flag",
+  "textRu": "Дарует бонусы усиления Диколесьем в зависимости от ваших оберегов"
+ },
+ {
   "id": "gain_X_darkness_on_hit_with_chaos_skills",
   "text": "Gain # Darkness on Hit with Chaos Skills",
   "group": "misc",
@@ -12962,23 +12970,23 @@
   "textRu": "Накапливает # славы при получении удара от врага"
  },
  {
-  "id": "gain_X_instilling_chaos_when_any_charge_is_consumed",
-  "text": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surge",
+  "id": "gain_X_instilling_chaos_when_any_charge_is_consumed@1",
+  "text": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surges",
   "group": "misc",
   "target": "gain_X_instilling_chaos_when_any_charge_is_consumed",
   "kind": "flat",
-  "textRu": "Когда вы поглощаете заряд, вызывает срабатывание Всплеска хаоса и дарует # заряд Всплеска хаоса",
+  "textRu": "Когда вы поглощаете заряд, вызывает срабатывание Всплеска хаоса и дарует # заряда Всплеска хаоса",
   "tags": [
    "chaos"
   ]
  },
  {
-  "id": "gain_X_instilling_cold_on_reload+gain_X_instilling_fire_on_reload",
-  "text": "When you Reload, triggers Gemini Surge to alternately / gain # Cold Surge or # Fire Surge",
+  "id": "gain_X_instilling_cold_on_reload+gain_X_instilling_fire_on_reload@3",
+  "text": "When you Reload, triggers Gemini Surge to alternately / gain # Cold Surges or # Fire Surges",
   "group": "misc",
   "target": "gain_X_instilling_cold_on_reload",
   "kind": "flat",
-  "textRu": "Когда вы перезаряжаетесь, вызывает срабатывание Всплеска Близнецов / чтобы получить либо # Всплеск холода либо # Всплеск огня",
+  "textRu": "Когда вы перезаряжаетесь, вызывает срабатывание Всплеска Близнецов / чтобы получить либо # Всплеска холода либо # Всплеска огня",
   "tags": [
    "cold"
   ]
@@ -13861,12 +13869,12 @@
   ]
  },
  {
-  "id": "inflict_withered_for_x_seconds_on_unwithered_enemies_when_they_enter_your_presence",
-  "text": "Unwithered enemies are Withered for # second when they enter your Presence",
+  "id": "inflict_withered_for_x_seconds_on_unwithered_enemies_when_they_enter_your_presence@1",
+  "text": "Unwithered enemies are Withered for # seconds when they enter your Presence",
   "group": "misc",
   "target": "inflict_withered_for_x_seconds_on_unwithered_enemies_when_they_enter_your_presence",
   "kind": "flat",
-  "textRu": "Неистощенные враги истощаются на # секунду при появлении в вашем присутствии"
+  "textRu": "Неистощенные враги истощаются на # секунд(-ы) при появлении в вашем присутствии"
  },
  {
   "id": "infusion_duration_+%",
@@ -14377,6 +14385,22 @@
   "target": "lineage_support_gem_limit",
   "kind": "flat",
   "textRu": "Вы можете размещать # дополнительные копии каждого династического камня поддержки в разных умениях"
+ },
+ {
+  "id": "local_charm_slots",
+  "text": "Has # Charm Slot",
+  "group": "misc",
+  "target": "charm_slots",
+  "kind": "flat",
+  "textRu": "Имеет # ячейку для оберегов"
+ },
+ {
+  "id": "local_charm_slots@1",
+  "text": "Has # Charm Slots",
+  "group": "misc",
+  "target": "charm_slots",
+  "kind": "flat",
+  "textRu": "Имеет # ячейки для оберегов"
  },
  {
   "id": "lose_all_power_charges_on_reaching_maximum_power_charges",
@@ -14967,6 +14991,14 @@
   "textRu": "+# ячейка для оберегов"
  },
  {
+  "id": "num_charm_slots@1",
+  "text": "+# Charm Slots",
+  "group": "misc",
+  "target": "charm_slots",
+  "kind": "flat",
+  "textRu": "+# ячейки для оберегов"
+ },
+ {
   "id": "number_of_additional_arrows",
   "text": "Bow Attacks fire an additional Arrow",
   "group": "misc",
@@ -15018,11 +15050,11 @@
   ]
  },
  {
-  "id": "number_of_infernal_familiars_allowed",
-  "text": "Summon an additional Infernal Hound",
+  "id": "number_of_infernal_familiars_allowed@1",
+  "text": "Summon # additional Infernal Hounds",
   "group": "misc",
   "target": "number_of_infernal_familiars_allowed",
-  "kind": "flag"
+  "kind": "flat"
  },
  {
   "id": "number_of_marks_allowed_per_type",
@@ -16796,6 +16828,16 @@
   "textRu": "+# к времени перезарядки умений"
  },
  {
+  "id": "unique_dagger_freeze_duration_+%_final",
+  "text": "#% more Freeze Duration on Enemies",
+  "group": "misc",
+  "target": "unique_dagger_freeze_duration",
+  "kind": "more",
+  "textRu": "На #% больше длительности заморозки на врагах",
+  "textNegative": "#% less Freeze Duration on Enemies",
+  "textNegativeRu": "На #% меньше длительности заморозки на врагах"
+ },
+ {
   "id": "unique_double_presence_radius",
   "text": "Presence Radius is doubled",
   "group": "misc",
@@ -16897,12 +16939,12 @@
   "textRu": "Использует случайный оберег, когда вы отклоняете удар"
  },
  {
-  "id": "vivid_stag_metres_travled_per_wisp_gain+vivid_stag_maximum_stag_wisps_allowed",
-  "text": "Gain a Vivid Wisp for every metre you move, up to a maximum of # / Expend all Vivid Wisps to trigger Vivid Stampede when you Attack",
+  "id": "vivid_stag_metres_travled_per_wisp_gain+vivid_stag_maximum_stag_wisps_allowed@1",
+  "text": "Gain a Vivid Wisp for every # metres you move, up to a maximum of # / Expend all Vivid Wisps to trigger Vivid Stampede when you Attack",
   "group": "misc",
   "target": "vivid_stag_metres_travled_per_wisp_gain",
   "kind": "flat",
-  "textRu": "Дарует буйный огонек за каждый метр вашего передвижения, вплоть до максимума в # / Тратит все буйные огоньки для вызова Буйного стада при вашей атаке"
+  "textRu": "Дарует буйный огонек за каждые # м вашего передвижения, вплоть до максимума в # / Тратит все буйные огоньки для вызова Буйного стада при вашей атаке"
  },
  {
   "id": "vivid_stag_shock_effect_%_final_per_cascade",
@@ -17176,6 +17218,14 @@
   "target": "withered_on_hit_%_chance_with_ambushing_dagger_skills",
   "kind": "flat",
   "textRu": "#% шанс наложить Истощение на 4 секунды при нанесении удара умениями кинжалов из засады"
+ },
+ {
+  "id": "you_are_cursed_with_despair",
+  "text": "You are Cursed with Despair",
+  "group": "misc",
+  "target": "you_are_cursed_with_despair",
+  "kind": "flag",
+  "textRu": "Вы прокляты Отчаянием"
  },
  {
   "id": "you_cannot_be_hindered",
@@ -20616,12 +20666,12 @@
   ]
  },
  {
-  "id": "enemies_in_presence_gain_critical_weakness_every_second_for_seconds",
-  "text": "Every second, inflicts Critical Weakness on enemies in your Presence for # second",
+  "id": "enemies_in_presence_gain_critical_weakness_every_second_for_seconds@1",
+  "text": "Every second, inflicts Critical Weakness on enemies in your Presence for # seconds",
   "group": "offence",
   "target": "enemies_in_presence_gain_critical_weakness_every_second_for_seconds",
   "kind": "flat",
-  "textRu": "Каждую секунду накладывает критическую уязвимость на врагов в вашем присутствии на # секунду"
+  "textRu": "Каждую секунду накладывает критическую уязвимость на врагов в вашем присутствии на # секунд(-ы)"
  },
  {
   "id": "enemies_in_presence_non_skill_base_all_damage_%_to_gain_as_chaos",

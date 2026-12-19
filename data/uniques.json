@@ -1,5 +1,356 @@
 [
  {
+  "id": "unique-pragmatism",
+  "name": "Pragmatism",
+  "base": "Maji Platemail",
+  "itemClass": "body_armour",
+  "rarity": "unique",
+  "levelReq": 65,
+  "req": {
+   "str": 67,
+   "dex": 67
+  },
+  "properties": {
+   "armour": 303,
+   "evasion": 276
+  },
+  "implicits": [],
+  "explicits": [
+   {
+    "stat": "local_armour_and_evasion_+%",
+    "values": [
+     256
+    ],
+    "ranges": [
+     [
+      200,
+      260
+     ]
+    ]
+   },
+   {
+    "stat": "base_resist_all_elements_%",
+    "values": [
+     18
+    ],
+    "ranges": [
+     [
+      10,
+      20
+     ]
+    ]
+   },
+   {
+    "stat": "base_chaos_damage_resistance_%",
+    "values": [
+     17
+    ]
+   },
+   {
+    "stat": "num_charm_slots@1",
+    "values": [
+     3
+    ],
+    "ranges": [
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   {
+    "stat": "cannot_use_charms",
+    "values": []
+   },
+   {
+    "stat": "gain_wildwood_empowerment_bonus_per_charm",
+    "values": []
+   }
+  ],
+  "tags": [
+   "str_dex_armour",
+   "body_armour",
+   "armour"
+  ],
+  "source": "manual",
+  "nameRu": "Прагматизм",
+  "baseRu": "Латный доспех Маджи",
+  "art": "Art/2DItems/Armours/BodyArmours/Uniques/Pragmatism",
+  "sockets": [
+   2,
+   3
+  ],
+  "flavour": [
+   "Диколесье было не единственным даром Вириди. Был ещё один –",
+   "мерцающий свет в темноте, – о котором говорили, что он оберегает",
+   "носителя от бед, поджидающих промежду этим миром и другим."
+  ],
+  "runeforge": {
+   "FourBodyStrDexUnique1": [
+    "FourBodyStrDex5VerisiumUnique1"
+   ]
+  }
+ },
+ {
+  "id": "unique-winter_s_bite",
+  "name": "Winter's Bite",
+  "base": "Glass Shank",
+  "itemClass": "dagger",
+  "rarity": "unique",
+  "levelReq": 1,
+  "req": {},
+  "properties": {
+   "physical_damage": [
+    4,
+    7
+   ],
+   "attack_speed": 1.85,
+   "crit_chance": 15
+  },
+  "implicits": [],
+  "explicits": [
+   {
+    "stat": "local_physical_damage_+%+local_weapon_no_physical_damage",
+    "values": []
+   },
+   {
+    "stat": "local_added_cold_damage",
+    "values": [
+     8,
+     16
+    ],
+    "ranges": [
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      18
+     ]
+    ]
+   },
+   {
+    "stat": "local_hits_with_this_weapon_inflict_X_impales_against_frozen_enemies@1",
+    "values": [
+     5
+    ]
+   },
+   {
+    "stat": "base_cold_damage_can_impale",
+    "values": []
+   },
+   {
+    "stat": "local_always_freeze_on_opening_strike",
+    "values": []
+   },
+   {
+    "stat": "unique_dagger_freeze_duration_+%_final",
+    "values": [
+     -42
+    ],
+    "ranges": [
+     [
+      -50,
+      -40
+     ]
+    ]
+   }
+  ],
+  "tags": [
+   "ezomyte_basetype",
+   "dagger",
+   "one_hand_weapon",
+   "onehand",
+   "weapon"
+  ],
+  "source": "manual",
+  "nameRu": "Укус зимы",
+  "baseRu": "Осколок стекла",
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Uniques/Nevermelt",
+  "sockets": [
+   1,
+   2
+  ],
+  "flavour": [
+   "Его клинок нащупал пространство меж её рёбрами, и из последних сил он",
+   "вонзил его, проткнув ей сердце... но предсмертного хрипа не последовало.",
+   "Вместо этого Бейра лишь гоготнула. Кинжал стал льдисто-белым, а его владелец",
+   "в ужасе наблюдал, как парализующий мороз ползёт вверх по его руке."
+  ]
+ },
+ {
+  "id": "unique-coward_s_legacy",
+  "name": "Coward's Legacy",
+  "base": "Mail Belt",
+  "itemClass": "belt",
+  "rarity": "unique",
+  "levelReq": 40,
+  "req": {},
+  "properties": {},
+  "implicits": [
+   {
+    "stat": "flask_charges_used_+%",
+    "values": [
+     -15
+    ],
+    "ranges": [
+     [
+      -15,
+      -10
+     ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots@1",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  ],
+  "explicits": [
+   {
+    "stat": "base_movement_velocity_+%",
+    "values": [
+     5
+    ]
+   },
+   {
+    "stat": "additional_strength",
+    "values": [
+     -16
+    ],
+    "ranges": [
+     [
+      -20,
+      -10
+     ]
+    ]
+   },
+   {
+    "stat": "additional_dexterity",
+    "values": [
+     27
+    ],
+    "ranges": [
+     [
+      20,
+      30
+     ]
+    ]
+   },
+   {
+    "stat": "flask_life_and_mana_to_recover_+%",
+    "values": [
+     34
+    ],
+    "ranges": [
+     [
+      30,
+      40
+     ]
+    ]
+   },
+   {
+    "stat": "you_are_cursed_with_despair",
+    "values": []
+   },
+   {
+    "stat": "you_count_as_low_life",
+    "values": []
+   }
+  ],
+  "tags": [
+   "belt"
+  ],
+  "source": "manual",
+  "nameRu": "Наследие труса",
+  "baseRu": "Кольчужный ремень",
+  "art": "Art/2DItems/Belts/Uniques/CowardsLegacy",
+  "flavour": [
+   "Смерть — твой первейший долг.",
+   "Прими её или обреки род на вечное проклятие слабых.",
+   "Осквернено"
+  ],
+  "cultivate": [
+   {
+    "id": "UniqueMutatedVaalLifeRegenerationOnLowLife",
+    "mods": [
+     {
+      "stat": "life_regeneration_rate_per_minute_%_when_on_low_life",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        2,
+        3
+       ]
+      ]
+     }
+    ],
+    "groups": [
+     "LifeRegenerationOnLowLife"
+    ],
+    "conflicts": [
+     "life_regeneration_rate_per_minute_%_when_on_low_life"
+    ]
+   },
+   {
+    "id": "UniqueMutatedVaalBeltIncreasedFlaskChargesGained",
+    "mods": [
+     {
+      "stat": "flask_charges_gained_+%",
+      "values": [
+       30
+      ],
+      "ranges": [
+       [
+        20,
+        30
+       ]
+      ]
+     }
+    ],
+    "groups": [
+     "BeltFlaskChargesGained"
+    ],
+    "conflicts": [
+     "flask_charges_gained_+%"
+    ]
+   },
+   {
+    "id": "UniqueMutatedVaalEvasionOnLowLife",
+    "mods": [
+     {
+      "stat": "evasion_rating_+_when_on_low_life",
+      "values": [
+       150
+      ],
+      "ranges": [
+       [
+        100,
+        150
+       ]
+      ]
+     }
+    ],
+    "groups": [
+     "EvasionOnLowLife"
+    ],
+    "conflicts": [
+     "evasion_rating_+_when_on_low_life"
+    ]
+   }
+  ]
+ },
+ {
   "id": "unique-высвобожденный",
   "name": "The Unleashed",
   "base": "Runemastered Revered Vestments",
@@ -3140,164 +3491,6 @@
   "nameRu": "Кошка-девятихвостка",
   "baseRu": "Практичный ремень",
   "art": "Art/2DItems/Belts/Uniques/CatONineTails"
- },
- {
-  "id": "unique-coward_s_legacy",
-  "name": "Coward's Legacy",
-  "base": "Mail Belt",
-  "itemClass": "belt",
-  "rarity": "unique",
-  "levelReq": 40,
-  "req": {},
-  "properties": {},
-  "implicits": [
-   {
-    "stat": "flask_charges_used_+%",
-    "values": [
-     -15
-    ],
-    "ranges": [
-     [
-      -15,
-      -10
-     ]
-    ]
-   },
-   {
-    "stat": "local_charm_slots",
-    "values": [
-     3
-    ],
-    "ranges": [
-     [
-      1,
-      3
-     ]
-    ]
-   }
-  ],
-  "explicits": [
-   {
-    "stat": "additional_strength",
-    "values": [
-     -20
-    ],
-    "ranges": [
-     [
-      -20,
-      -10
-     ]
-    ]
-   },
-   {
-    "stat": "additional_dexterity",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
-    ]
-   },
-   {
-    "stat": "flask_life_and_mana_to_recover_+%",
-    "values": [
-     40
-    ],
-    "ranges": [
-     [
-      30,
-      40
-     ]
-    ]
-   },
-   {
-    "stat": "low_life_threshold_%_override",
-    "values": [
-     75
-    ]
-   }
-  ],
-  "tags": [
-   "belt"
-  ],
-  "source": "pob",
-  "nameRu": "Наследие труса",
-  "baseRu": "Кольчужный ремень",
-  "art": "Art/2DItems/Belts/Uniques/CowardsLegacy",
-  "cultivate": [
-   {
-    "id": "UniqueMutatedVaalLifeRegenerationOnLowLife",
-    "mods": [
-     {
-      "stat": "life_regeneration_rate_per_minute_%_when_on_low_life",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        2,
-        3
-       ]
-      ]
-     }
-    ],
-    "groups": [
-     "LifeRegenerationOnLowLife"
-    ],
-    "conflicts": [
-     "life_regeneration_rate_per_minute_%_when_on_low_life"
-    ]
-   },
-   {
-    "id": "UniqueMutatedVaalBeltIncreasedFlaskChargesGained",
-    "mods": [
-     {
-      "stat": "flask_charges_gained_+%",
-      "values": [
-       30
-      ],
-      "ranges": [
-       [
-        20,
-        30
-       ]
-      ]
-     }
-    ],
-    "groups": [
-     "BeltFlaskChargesGained"
-    ],
-    "conflicts": [
-     "flask_charges_gained_+%"
-    ]
-   },
-   {
-    "id": "UniqueMutatedVaalEvasionOnLowLife",
-    "mods": [
-     {
-      "stat": "evasion_rating_+_when_on_low_life",
-      "values": [
-       150
-      ],
-      "ranges": [
-       [
-        100,
-        150
-       ]
-      ]
-     }
-    ],
-    "groups": [
-     "EvasionOnLowLife"
-    ],
-    "conflicts": [
-     "evasion_rating_+_when_on_low_life"
-    ]
-   }
-  ]
  },
  {
   "id": "unique-darkness_enthroned",
@@ -10116,78 +10309,6 @@
   }
  },
  {
-  "id": "unique-pragmatism",
-  "name": "Pragmatism",
-  "base": "Explorer Armour",
-  "itemClass": "body_armour",
-  "rarity": "unique",
-  "levelReq": 52,
-  "req": {
-   "str": 31,
-   "dex": 31
-  },
-  "properties": {
-   "armour": 149,
-   "evasion": 132
-  },
-  "implicits": [],
-  "explicits": [
-   {
-    "stat": "local_armour_and_evasion_+%",
-    "values": [
-     260
-    ],
-    "ranges": [
-     [
-      200,
-      260
-     ]
-    ]
-   },
-   {
-    "stat": "base_resist_all_elements_%",
-    "values": [
-     20
-    ],
-    "ranges": [
-     [
-      10,
-      20
-     ]
-    ]
-   },
-   {
-    "stat": "base_chaos_damage_resistance_%",
-    "values": [
-     17
-    ]
-   },
-   {
-    "stat": "charms_use_no_charges",
-    "values": []
-   }
-  ],
-  "tags": [
-   "str_dex_armour",
-   "vaal_basetype",
-   "body_armour",
-   "armour"
-  ],
-  "source": "pob",
-  "nameRu": "Прагматизм",
-  "baseRu": "Броня исследователя",
-  "art": "Art/2DItems/Armours/BodyArmours/Uniques/Pragmatism",
-  "sockets": [
-   2,
-   3
-  ],
-  "runeforge": {
-   "FourBodyStrDexUnique1": [
-    "FourBodyStrDex5VerisiumUnique1"
-   ]
-  }
- },
- {
   "id": "unique-the_sunken_vessel",
   "name": "The Sunken Vessel",
   "base": "Knight Armour",
@@ -15936,7 +16057,7 @@
     ]
    },
    {
-    "stat": "gain_X_instilling_cold_on_reload+gain_X_instilling_fire_on_reload",
+    "stat": "gain_X_instilling_cold_on_reload+gain_X_instilling_fire_on_reload@3",
     "values": [
      6,
      6
@@ -28073,7 +28194,7 @@
     "values": []
    },
    {
-    "stat": "enemies_in_presence_gain_critical_weakness_every_second_for_seconds",
+    "stat": "enemies_in_presence_gain_critical_weakness_every_second_for_seconds@1",
     "values": [
      20
     ],
@@ -44232,7 +44353,7 @@
     ]
    },
    {
-    "stat": "gain_X_instilling_chaos_when_any_charge_is_consumed",
+    "stat": "gain_X_instilling_chaos_when_any_charge_is_consumed@1",
     "values": [
      2
     ]
