@@ -5250,6 +5250,14 @@
   "textRu": "Вы восполняете #% от урона, полученного вашими тенями, в виде здоровья"
  },
  {
+  "id": "recoup_%_of_damage_taken_from_enemies_with_open_weakness_as_life",
+  "text": "#% of damage taken from enemies with an Open Weakness Recouped as Life",
+  "group": "defence",
+  "target": "recoup_%_of_damage_taken_from_enemies_with_open_weakness_as_life",
+  "kind": "flat",
+  "textRu": "#% получаемого урона от врагов с раскрытыми уязвимостями восполняется в виде здоровья"
+ },
+ {
   "id": "recoup_%_physical_damage_as_energy_shield",
   "text": "#% of Physical Damage taken Recouped as Energy Shield",
   "group": "defence",
@@ -5463,6 +5471,14 @@
   "target": "recover_4_life_per_x_life_regeneration_per_minute_every_4_seconds",
   "kind": "flat",
   "textRu": "Каждые 4 секунды восстанавливает 4 здоровья за каждые # восстановления здоровья в секунду от регенерации"
+ },
+ {
+  "id": "recover_energy_shield_equal_to_%_of_armour_rating_over_4_seconds_on_block",
+  "text": "Recover Energy Shield equal to #% of Armour over 4 seconds when you Block",
+  "group": "defence",
+  "target": "recover_energy_shield_equal_to_%_of_armour_rating_over_4_seconds_on_block",
+  "kind": "flat",
+  "textRu": "Восстанавливает энергетический щит в размере #% от брони за 4 секунды, когда вы блокируете удар"
  },
  {
   "id": "recover_life_%_on_enemy_death_in_presence",
@@ -13334,6 +13350,14 @@
   "textRu": "Поглощает душу, когда вы наносите удар по уникальному врагу, но не чаще 1 раза каждые # секунд(-ы)"
  },
  {
+  "id": "gain_soul_eater_when_hitting_a_rare_or_unique_enemy_that_has_open_weakness",
+  "text": "Eat a Soul when you Hit an enemy with an Open Weakness",
+  "group": "misc",
+  "target": "gain_soul_eater_when_hitting_a_rare_or_unique_enemy_that_has_open_weakness",
+  "kind": "flag",
+  "textRu": "Пожирает душу, когда вы наносите удар по врагу с выявленными уязвимостями"
+ },
+ {
   "id": "gain_stack_of_disorderly_conduct_every_x_grenade_skills_used",
   "text": "Gain 1 Explosive Rhythm every # time you use a Grenade Skill / Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds",
   "group": "misc",
@@ -14858,6 +14882,17 @@
   "target": "lineage_support_gem_limit",
   "kind": "flat",
   "textRu": "Вы можете размещать # дополнительные копии каждого династического камня поддержки в разных умениях"
+ },
+ {
+  "id": "link_skills_grant_random_linked_minion_rare_monster_mods_on_kill_centiseconds",
+  "text": "On Killing a Rare monster, a random Linked Minion gains its Modifiers for # seconds",
+  "group": "misc",
+  "target": "link_skills_grant_random_linked_minion_rare_monster_mods_on_kill_centiseconds",
+  "kind": "flat",
+  "textRu": "При убийстве редкого монстра, случайный связанный приспешник получает его свойства на # секунд(-ы)",
+  "tags": [
+   "minion"
+  ]
  },
  {
   "id": "local_charm_slots",
@@ -17450,6 +17485,14 @@
   "target": "unique_no_curse_delay",
   "kind": "flag",
   "textRu": "У проклятий нет времени задержки активации"
+ },
+ {
+  "id": "unique_reveal_weakness",
+  "text": "Reveal Weaknesses against Rare and Unique enemies",
+  "group": "misc",
+  "target": "unique_reveal_weakness",
+  "kind": "flag",
+  "textRu": "Выявляет уязвимости у редких или уникальных врагов"
  },
  {
   "id": "unique_shield_window_of_paradise_apply_elemental_exposure_while_raised",
@@ -25741,14 +25784,6 @@
   ]
  },
  {
-  "id": "unique_jewel_specific_skill_level_+:AbyssalLivingBomb",
-  "text": "+# to Level of all Untether Skills",
-  "textRu": "+# к уровню всех умений Развязка",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
   "id": "unique_jewel_specific_skill_level_+:AlchemistsBoonPlayer",
   "text": "+# to Level of all Alchemist's Boon Skills",
   "textRu": "+# к уровню всех умений Дар алхимика",
@@ -28037,6 +28072,14 @@
   "kind": "flat"
  },
  {
+  "id": "unique_jewel_specific_skill_level_+:SummonBeastPlayer",
+  "text": "+# to Level of all Companion: Tamed Beast Skills",
+  "textRu": "+# к уровню всех умений Компаньон: прирученный зверь",
+  "group": "offence",
+  "target": "skill_level",
+  "kind": "flat"
+ },
+ {
   "id": "unique_jewel_specific_skill_level_+:SummonMetaTotemSpellTotemPlayer",
   "text": "+# to Level of all Spell Totem Skills",
   "textRu": "+# к уровню всех умений Колдующий тотем",
@@ -29304,7 +29347,10 @@
   "id": "cold_and_chaos_damage_resistance_%",
   "text": "+#% to Cold and Chaos Resistances",
   "group": "resistances",
-  "target": "cold_and_chaos_damage_resistance",
+  "target": [
+   "cold_res",
+   "chaos_res"
+  ],
   "kind": "flat",
   "textRu": "+#% к сопротивлениям холоду и хаосу",
   "tags": [
@@ -29584,7 +29630,10 @@
   "id": "fire_and_chaos_damage_resistance_%",
   "text": "+#% to Fire and Chaos Resistances",
   "group": "resistances",
-  "target": "fire_and_chaos_damage_resistance",
+  "target": [
+   "fire_res",
+   "chaos_res"
+  ],
   "kind": "flat",
   "textRu": "+#% к сопротивлениям огню и хаосу",
   "tags": [
@@ -29760,7 +29809,10 @@
   "id": "lightning_and_chaos_damage_resistance_%",
   "text": "+#% to Lightning and Chaos Resistances",
   "group": "resistances",
-  "target": "lightning_and_chaos_damage_resistance",
+  "target": [
+   "lightning_res",
+   "chaos_res"
+  ],
   "kind": "flat",
   "textRu": "+#% к сопротивлениям молнии и хаосу",
   "tags": [

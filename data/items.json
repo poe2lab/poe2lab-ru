@@ -1474,6 +1474,18 @@
       40
      ]
     ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
    }
   ],
   "explicits": [],
@@ -1505,6 +1517,18 @@
      [
       30,
       40
+     ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
      ]
     ]
    }
@@ -1576,6 +1600,18 @@
       30
      ]
     ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
    }
   ],
   "explicits": [],
@@ -1607,6 +1643,18 @@
      [
       15,
       20
+     ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
      ]
     ]
    }
@@ -1642,6 +1690,18 @@
       180
      ]
     ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
    }
   ],
   "explicits": [],
@@ -1673,6 +1733,18 @@
      [
       -15,
       -10
+     ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
      ]
     ]
    }
@@ -1830,6 +1902,18 @@
       -10
      ]
     ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
    }
   ],
   "explicits": [],
@@ -1863,6 +1947,18 @@
       30
      ]
     ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
    }
   ],
   "explicits": [],
@@ -1894,6 +1990,18 @@
      [
       20,
       30
+     ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
      ]
     ]
    }
@@ -1960,6 +2068,18 @@
     "values": [
      20
     ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
    }
   ],
   "explicits": [],
@@ -1999,6 +2119,18 @@
       150
      ]
     ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
    }
   ],
   "explicits": [],
@@ -2030,6 +2162,18 @@
      [
       0.25,
       0.33
+     ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
      ]
     ]
    }
@@ -2075,6 +2219,18 @@
      [
       15,
       25
+     ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
      ]
     ]
    }
@@ -2123,6 +2279,18 @@
       40
      ]
     ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
    }
   ],
   "explicits": [],
@@ -2161,6 +2329,18 @@
    {
     "stat": "ward_can_overcap",
     "values": []
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
    }
   ],
   "explicits": [],
@@ -2205,6 +2385,18 @@
      [
       0.5,
       1
+     ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
      ]
     ]
    }

@@ -555,6 +555,366 @@
   ]
  },
  {
+  "id": "unique-the_hallowed_monarch",
+  "name": "The Hallowed Monarch",
+  "base": "Lavish Crown",
+  "itemClass": "helmet",
+  "rarity": "unique",
+  "levelReq": 54,
+  "req": {
+   "str": 42,
+   "int": 42
+  },
+  "properties": {
+   "armour": 151,
+   "energy_shield": 43
+  },
+  "implicits": [],
+  "explicits": [
+   {
+    "stat": "local_armour_and_energy_shield_+%",
+    "values": [
+     196
+    ],
+    "ranges": [
+     [
+      150,
+      200
+     ]
+    ]
+   },
+   {
+    "stat": "additional_all_attributes",
+    "values": [
+     15
+    ],
+    "ranges": [
+     [
+      10,
+      15
+     ]
+    ]
+   },
+   {
+    "stat": "base_resist_all_elements_%",
+    "values": [
+     11
+    ],
+    "ranges": [
+     [
+      10,
+      15
+     ]
+    ]
+   },
+   {
+    "stat": "light_radius_+%",
+    "values": [
+     50
+    ]
+   },
+   {
+    "stat": "link_skills_grant_random_linked_minion_rare_monster_mods_on_kill_centiseconds",
+    "values": [
+     60
+    ]
+   }
+  ],
+  "tags": [
+   "str_int_armour",
+   "oriath_basetype",
+   "helmet",
+   "armour"
+  ],
+  "source": "manual",
+  "nameRu": "Святейший монарх",
+  "baseRu": "Богатая корона",
+  "art": "Art/2DItems/Armours/Helmets/Uniques/TheHallowedMonarch",
+  "sockets": [
+   1,
+   2
+  ],
+  "grants": [
+   {
+    "name": "Holyflame Link",
+    "level": 18,
+    "skill": "HolyflameLinkPlayer",
+    "nameRu": "Священно-пламенная связь",
+    "description": {
+     "en": "Targets an Ally to apply a buff which Links you to them. While linked, they deal additional Fire damage based on your maximum Life. Linked Minions take significantly less damage.",
+     "ru": "Связывает вашего героя и союзника положительным эффектом. Пока связь действует, союзник наносит дополнительный урон от огня, основанный на максимуме здоровья вашего героя. Связанные приспешники получают значительно меньше урона."
+    }
+   }
+  ],
+  "flavour": [
+   "«Истинный император ведёт за собой из первых рядов.",
+   "Он не прячется за своими стенами и не отсиживается у очага.",
+   "Он сам – мехи... ветер, что раздувает пламя верности».",
+   "- Верховный жрец Волл"
+  ]
+ },
+ {
+  "id": "unique-aegis_aurora",
+  "name": "Aegis Aurora",
+  "base": "Deified Crest Shield",
+  "itemClass": "shield",
+  "subClass": "crest_shield",
+  "rarity": "unique",
+  "levelReq": 61,
+  "req": {
+   "str": 48,
+   "int": 48
+  },
+  "properties": {
+   "armour": 105,
+   "energy_shield": 29,
+   "block": 25
+  },
+  "implicits": [],
+  "explicits": [
+   {
+    "stat": "local_armour_and_energy_shield_+%",
+    "values": [
+     289
+    ],
+    "ranges": [
+     [
+      200,
+      300
+     ]
+    ]
+   },
+   {
+    "stat": "base_maximum_cold_damage_resistance_%",
+    "values": [
+     5
+    ]
+   },
+   {
+    "stat": "base_resist_all_elements_%",
+    "values": [
+     25
+    ],
+    "ranges": [
+     [
+      15,
+      25
+     ]
+    ]
+   },
+   {
+    "stat": "recover_energy_shield_equal_to_%_of_armour_rating_over_4_seconds_on_block",
+    "values": [
+     2
+    ]
+   }
+  ],
+  "tags": [
+   "str_int_armour",
+   "str_int_shield",
+   "thebeast_basetype",
+   "crest",
+   "shield",
+   "armour"
+  ],
+  "source": "manual",
+  "nameRu": "Эгида Авроры",
+  "baseRu": "Гербовый щит божества",
+  "art": "Art/2DItems/Offhand/Shields/Uniques/AegisAurora",
+  "sockets": [
+   1,
+   2
+  ],
+  "grants": [
+   {
+    "name": "Raise Shield",
+    "skill": "ShieldBlockPlayer",
+    "nameRu": "Поднять щит",
+    "description": {
+     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
+     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+    }
+   }
+  ],
+  "flavour": [
+   "Рождённое от союза неба и льдов,",
+   "северное сияние поражает своим величием."
+  ]
+ },
+ {
+  "id": "unique-власть_хозяина",
+  "name": "Власть Хозяина",
+  "base": "Tethering Bands",
+  "itemClass": "gloves",
+  "rarity": "unique",
+  "levelReq": 65,
+  "req": {
+   "str": 55,
+   "int": 55
+  },
+  "properties": {
+   "armour": 98,
+   "energy_shield": 27
+  },
+  "implicits": [],
+  "explicits": [
+   {
+    "stat": "local_armour_and_energy_shield_+%",
+    "values": [
+     206
+    ],
+    "ranges": [
+     [
+      200,
+      300
+     ]
+    ]
+   },
+   {
+    "stat": "base_maximum_life",
+    "values": [
+     93
+    ],
+    "ranges": [
+     [
+      75,
+      125
+     ]
+    ]
+   },
+   {
+    "stat": "additional_intelligence",
+    "values": [
+     18
+    ],
+    "ranges": [
+     [
+      15,
+      25
+     ]
+    ]
+   },
+   {
+    "stat": "unique_reveal_weakness",
+    "values": []
+   },
+   {
+    "stat": "gain_soul_eater_when_hitting_a_rare_or_unique_enemy_that_has_open_weakness",
+    "values": []
+   },
+   {
+    "stat": "recoup_%_of_damage_taken_from_enemies_with_open_weakness_as_life",
+    "values": [
+     100
+    ],
+    "ranges": [
+     [
+      80,
+      100
+     ]
+    ]
+   }
+  ],
+  "tags": [
+   "str_int_armour",
+   "karui_basetype",
+   "gloves",
+   "armour"
+  ],
+  "source": "manual",
+  "baseRu": "Связующие браслеты",
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04",
+  "sockets": [
+   1,
+   2
+  ],
+  "grants": [
+   {
+    "name": "Untether",
+    "level": 20,
+    "skill": "AbyssalLivingBomb",
+    "nameRu": "Развязка",
+    "description": {
+     "en": "Plant a seed of Abyssal Energy on the enemy's heart. Dealing enough damage to the enemy, or killing it outright, causes their heart to explode, dealing Physical damage in an area.\r\n",
+     "ru": "Герой помещает семя энергии Бездны в сердце противника. Нанесение достаточного урона этому противнику или его убийство заставляет его сердце взорваться, нанося физический урон по области."
+    }
+   }
+  ],
+  "flavour": [
+   "Поводок Хозяина обвивается вокруг души.",
+   "Получив отказ, он безжалостно освободит её."
+  ],
+  "handWraps": {
+   "local_armour_and_energy_shield_+%": {
+    "from": [
+     [
+      200,
+      300
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "hand_wraps_evasion_rating_and_energy_shield_+%_final",
+      "values": [
+       25
+      ],
+      "ranges": [
+       [
+        20,
+        25
+       ]
+      ]
+     }
+    ]
+   },
+   "base_maximum_life": {
+    "from": [
+     [
+      75,
+      125
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "hand_wraps_damage_taken_+%_final_on_low_life",
+      "values": [
+       -13
+      ],
+      "ranges": [
+       [
+        -13,
+        -8
+       ]
+      ]
+     }
+    ]
+   },
+   "additional_intelligence": {
+    "from": [
+     [
+      15,
+      25
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "base_cooldown_speed_+%",
+      "values": [
+       15
+      ],
+      "ranges": [
+       [
+        10,
+        15
+       ]
+      ]
+     }
+    ],
+    "guess": true
+   }
+  }
+ },
+ {
   "id": "unique-высвобожденный",
   "name": "The Unleashed",
   "base": "Runemastered Revered Vestments",
@@ -3372,12 +3732,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -3485,12 +3845,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -3574,12 +3934,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -3659,12 +4019,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -3740,12 +4100,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -3863,12 +4223,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -3955,12 +4315,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    }
@@ -4021,12 +4381,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -4118,12 +4478,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    }
@@ -4199,12 +4559,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -4286,12 +4646,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -4367,12 +4727,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -4730,12 +5090,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -4811,12 +5171,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -4886,12 +5246,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -4973,12 +5333,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -5070,12 +5430,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    }
@@ -5238,12 +5598,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -5340,12 +5700,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -5446,12 +5806,12 @@
    {
     "stat": "local_charm_slots",
     "values": [
-     3
+     2
     ],
     "ranges": [
      [
       1,
-      3
+      2
      ]
     ]
    },
@@ -13851,7 +14211,12 @@
   "sockets": [
    1,
    2
-  ]
+  ],
+  "runeforge": {
+   "FourBootsDex4": [
+    "FourBootsDex4VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-bones_of_ullr",
@@ -67749,6 +68114,24 @@
     ]
    },
    {
+    "name": "Companion: Tamed Beast",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "unique_jewel_specific_skill_level_+:SummonBeastPlayer",
+      "values": [
+       3
+      ],
+      "ranges": [
+       [
+        1,
+        3
+       ]
+      ]
+     }
+    ]
+   },
+   {
     "name": "Concussive Trap",
     "implicits": [],
     "explicits": [
@@ -72614,24 +72997,6 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:UnearthPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Untether",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:AbyssalLivingBomb",
       "values": [
        3
       ],
