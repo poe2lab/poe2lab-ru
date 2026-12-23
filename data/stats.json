@@ -11277,6 +11277,14 @@
   "textRu": "Накладываемое вашими ударами по врагам ослепление также применяется к вам"
  },
  {
+  "id": "blood_price_extra_blood",
+  "text": "Extra blood",
+  "group": "misc",
+  "target": "blood_price_extra_blood",
+  "kind": "flag",
+  "textRu": "Всплески крови"
+ },
+ {
   "id": "bloodlust_reveal_weakness",
   "text": "Reveal Weaknesses against Rare and Unique enemies",
   "group": "misc",

@@ -7074,6 +7074,97 @@
   ]
  },
  {
+  "id": "unique-blood_price",
+  "name": "Blood Price",
+  "base": "Fierce Greathelm",
+  "itemClass": "helmet",
+  "rarity": "unique",
+  "levelReq": 51,
+  "req": {
+   "str": 73
+  },
+  "properties": {
+   "armour": 260
+  },
+  "implicits": [],
+  "explicits": [
+   {
+    "stat": "local_physical_damage_reduction_rating_+%",
+    "values": [
+     90
+    ],
+    "ranges": [
+     [
+      80,
+      100
+     ]
+    ]
+   },
+   {
+    "stat": "base_maximum_life",
+    "values": [
+     192
+    ],
+    "ranges": [
+     [
+      180,
+      220
+     ]
+    ]
+   },
+   {
+    "stat": "attack_added_physical_damage_%_of_life_cost",
+    "values": [
+     18
+    ],
+    "ranges": [
+     [
+      15,
+      20
+     ]
+    ]
+   },
+   {
+    "stat": "unique_blood_price_enemies_in_presence_have_at_least_%_life_reserved",
+    "values": [
+     10
+    ]
+   },
+   {
+    "stat": "keystone_blood_magic",
+    "values": []
+   },
+   {
+    "stat": "blood_price_extra_blood",
+    "values": []
+   }
+  ],
+  "tags": [
+   "str_armour",
+   "karui_basetype",
+   "helmet",
+   "armour"
+  ],
+  "source": "manual",
+  "nameRu": "Кровавая цена",
+  "baseRu": "Свирепый большой шлем",
+  "art": "Art/2DItems/Armours/Helmets/Uniques/BloodPrice",
+  "sockets": [
+   1,
+   2
+  ],
+  "flavour": [
+   "«Со всякой хворобой в жизни можно управиться. А с чем управился,",
+   "то можно пустить в дело. Кровавая лихорадка не исключение»",
+   "- Торомаи из племени Ронгокураи"
+  ],
+  "runeforge": {
+   "FourHelmetStr8": [
+    "FourHelmetStr8VerisiumUnique1"
+   ]
+  }
+ },
+ {
   "id": "unique-высвобожденный",
   "name": "The Unleashed",
   "base": "Runemastered Revered Vestments",
@@ -32774,97 +32865,6 @@
   "runeforge": {
    "FourHelmetStr3": [
     "FourHelmetStr3VerisiumUnique1"
-   ]
-  }
- },
- {
-  "id": "unique-blood_price",
-  "name": "Blood Price",
-  "base": "Fierce Greathelm",
-  "itemClass": "helmet",
-  "rarity": "unique",
-  "levelReq": 51,
-  "req": {
-   "str": 73
-  },
-  "properties": {
-   "armour": 260
-  },
-  "implicits": [],
-  "explicits": [
-   {
-    "stat": "local_physical_damage_reduction_rating_+%",
-    "values": [
-     100
-    ],
-    "ranges": [
-     [
-      80,
-      100
-     ]
-    ]
-   },
-   {
-    "stat": "base_life_regeneration_rate_per_minute",
-    "values": [
-     15
-    ],
-    "ranges": [
-     [
-      10,
-      15
-     ]
-    ]
-   },
-   {
-    "stat": "stun_threshold_+",
-    "values": [
-     150
-    ],
-    "ranges": [
-     [
-      100,
-      150
-     ]
-    ]
-   },
-   {
-    "stat": "presence_area_+%",
-    "values": [
-     60
-    ],
-    "ranges": [
-     [
-      30,
-      60
-     ]
-    ]
-   },
-   {
-    "stat": "unique_blood_price_enemies_in_presence_have_at_least_%_life_reserved",
-    "values": [
-     10
-    ]
-   }
-  ],
-  "tags": [
-   "str_armour",
-   "karui_basetype",
-   "helmet",
-   "armour"
-  ],
-  "source": "pob",
-  "league": "Dawn of the Hunt",
-  "nameRu": "Кровавая цена",
-  "baseRu": "Свирепый большой шлем",
-  "art": "Art/2DItems/Armours/Helmets/Uniques/BloodPrice",
-  "sockets": [
-   1,
-   2
-  ],
-  "runeforge": {
-   "FourHelmetStr8": [
-    "FourHelmetStr8VerisiumUnique1"
    ]
   }
  },
