@@ -2196,6 +2196,14 @@
   "textNegativeRu": "Враги, по которым вы нанесли критический удар, получают #% снижение скорости регенерации здоровья на 4 секунды"
  },
  {
+  "id": "critical_strike_chance_+%_against_low_life_monsters",
+  "text": "#% increased Critical Hit Chance against targets that are on Low Life",
+  "group": "defence",
+  "target": "critical_strike_chance_+%_against_low_life_monsters",
+  "kind": "increased",
+  "textRu": "#% увеличение шанса критического удара по целям с малым количеством здоровья"
+ },
+ {
   "id": "critical_strike_damage_+%_against_enemies_with_fully_broken_armour",
   "text": "#% increased Critical Damage Bonus against Enemies with Fully Broken Armour",
   "group": "defence",
@@ -3077,6 +3085,14 @@
   "target": "evasion_rating_+%_when_on_low_life",
   "kind": "increased",
   "textRu": "#% увеличение глобального уклонения при малом количестве здоровья"
+ },
+ {
+  "id": "evasion_rating_+%_when_recently_broken_stealth",
+  "text": "#% increased Evasion Rating if Stealth has broken Recently",
+  "group": "defence",
+  "target": "evasion_rating_+%_when_recently_broken_stealth",
+  "kind": "increased",
+  "textRu": "#% увеличение уклонения, если недавно вы выходили из состояния скрытности"
  },
  {
   "id": "evasion_rating_+%_while_moving",
@@ -5535,6 +5551,22 @@
   "target": "recover_X_life_on_block",
   "kind": "flat",
   "textRu": "Восстанавливает # здоровья при блоке"
+ },
+ {
+  "id": "recover_x_life_on_hit_with_opening_strike_against_target",
+  "text": "Gain # Life on dealing an Opening Blow",
+  "group": "defence",
+  "target": "recover_x_life_on_hit_with_opening_strike_against_target",
+  "kind": "flat",
+  "textRu": "Дарует # здоровья при нанесении открывающего удара"
+ },
+ {
+  "id": "recover_X_mana_on_killing_blows_which_are_critical_hits",
+  "text": "Recover # Mana when you Kill an Enemy with a Critical Hit",
+  "group": "defence",
+  "target": "recover_X_mana_on_killing_blows_which_are_critical_hits",
+  "kind": "flat",
+  "textRu": "Восстанавливает # маны когда вы убиваете врага критическим ударом"
  },
  {
   "id": "recover_X_ward_on_block",
@@ -10669,6 +10701,14 @@
   "target": "blind_chilled_enemies_on_hit",
   "kind": "flag",
   "textRu": "При нанесении удара ослепляет охлаждённых врагов"
+ },
+ {
+  "id": "blind_duration_+%",
+  "text": "#% increased Blind Duration",
+  "group": "misc",
+  "target": "blind_duration",
+  "kind": "increased",
+  "textRu": "#% увеличение длительности ослепления"
  },
  {
   "id": "blind_effect_+%",
@@ -20683,6 +20723,14 @@
   "textRu": "#% увеличение урона, если недавно вы убили истекающего кровью врага"
  },
  {
+  "id": "damage_+%_if_applied_damage_ailment_past_8_seconds",
+  "text": "#% increased Damage if you've inflicted a Damaging Ailment in the past 8 seconds",
+  "group": "offence",
+  "target": "damage_+%_if_applied_damage_ailment_past_8_seconds",
+  "kind": "increased",
+  "textRu": "#% увеличение урона, если за последние 8 секунд вы накладывали наносящее урон состояние"
+ },
+ {
   "id": "damage_+%_if_consumed_frenzy_charge_in_past_8_seconds",
   "text": "#% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds",
   "group": "offence",
@@ -20697,6 +20745,14 @@
   "target": "damage_+%_if_enemy_killed_recently",
   "kind": "increased",
   "textRu": "#% увеличение урона, если вы недавно совершали убийство"
+ },
+ {
+  "id": "damage_+%_if_extracted_impale_past_8_seconds",
+  "text": "#% increased Damage if your Hits have Extracted Impale in the past 8 seconds",
+  "group": "offence",
+  "target": "damage_+%_if_extracted_impale_past_8_seconds",
+  "kind": "increased",
+  "textRu": "#% увеличение урона, если в последние 8 секунд ваши удары извлекали прокол"
  },
  {
   "id": "damage_+%_if_have_crit_in_past_8_seconds",
@@ -24057,6 +24113,17 @@
   "textRu": "#% повышение скорости атаки одноручным оружием ближнего боя",
   "tags": [
    "attack",
+   "melee"
+  ]
+ },
+ {
+  "id": "one_handed_melee_critical_strike_chance_+%",
+  "text": "#% increased Critical Hit Chance with One Handed Melee Weapons",
+  "group": "offence",
+  "target": "onehanded_melee_critical_strike_chance",
+  "kind": "increased",
+  "textRu": "#% повышение шанса критического удара одноручным оружием ближнего боя",
+  "tags": [
    "melee"
   ]
  },
