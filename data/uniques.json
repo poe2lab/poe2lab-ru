@@ -87,7 +87,7 @@
   ],
   "runeforge": {
    "FourBodyStrDexUnique1": [
-    "FourBodyStrDex5VerisiumUnique1"
+    "FourBodyStrDexVerisium1Unique1"
    ]
   }
  },
@@ -178,7 +178,12 @@
    "вонзил его, проткнув ей сердце... но предсмертного хрипа не последовало.",
    "Вместо этого Бейра лишь гоготнула. Кинжал стал льдисто-белым, а его владелец",
    "в ужасе наблюдал, как парализующий мороз ползёт вверх по его руке."
-  ]
+  ],
+  "runeforge": {
+   "FourDagger1": [
+    "FourDaggerVerisium1"
+   ]
+  }
  },
  {
   "id": "unique-coward_s_legacy",
@@ -555,7 +560,12 @@
   ],
   "flavour": [
    "Утихнет бой, и кровь уйдёт в песок."
-  ]
+  ],
+  "runeforge": {
+   "FourOneHandSword1": [
+    "FourOneHandSwordVerisium1a"
+   ]
+  }
  },
  {
   "id": "unique-the_hallowed_monarch",
@@ -654,7 +664,12 @@
    "Он не прячется за своими стенами и не отсиживается у очага.",
    "Он сам – мехи... ветер, что раздувает пламя верности».",
    "- Верховный жрец Волл"
-  ]
+  ],
+  "runeforge": {
+   "FourHelmetStrInt7": [
+    "FourHelmetStrInt7VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-aegis_aurora",
@@ -742,11 +757,16 @@
   "flavour": [
    "Рождённое от союза неба и льдов,",
    "северное сияние поражает своим величием."
-  ]
+  ],
+  "runeforge": {
+   "FourShieldStrInt11": [
+    "FourShieldStrInt11VerisiumUnique1"
+   ]
+  }
  },
  {
-  "id": "unique-власть_хозяина",
-  "name": "Власть Хозяина",
+  "id": "unique-the_master_s_reach",
+  "name": "The Master's Reach",
   "base": "Tethering Bands",
   "itemClass": "gloves",
   "rarity": "unique",
@@ -825,6 +845,7 @@
    "armour"
   ],
   "source": "manual",
+  "nameRu": "Власть Хозяина",
   "baseRu": "Связующие браслеты",
   "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04",
   "sockets": [
@@ -1009,7 +1030,12 @@
   "flavour": [
    "Когда ты поразил своих врагов,",
    "чего осталось бояться?"
-  ]
+  ],
+  "runeforge": {
+   "FourHelmetStr10": [
+    "FourHelmetStr10VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-the_honoured_dead",
@@ -1106,7 +1132,12 @@
    "зная, что умереть в услужении своему королю было бы высочайшей",
    "честью... и он умер. Пусть и ты окажешься столь же удачлив».",
    "- Король Кадиган IV"
-  ]
+  ],
+  "runeforge": {
+   "FourHelmetStrDex6": [
+    "FourHelmetStrDex6VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-daresso_s_defiance",
@@ -1193,7 +1224,12 @@
    "Дарессо ступал ритмично, уклоняясь от ярости Гавула. Замах за",
    "замахом, Гавул надвигался, слепо загоняя себя в ловушку Дарессо.",
    "Топор Гавула рухнул, когда Дарессо выпотрошил его, как всякого зверя из ям."
-  ]
+  ],
+  "runeforge": {
+   "FourBodyStrDex10": [
+    "FourBodyStrDex10VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-the_leviathan",
@@ -1274,7 +1310,12 @@
   "flavour": [
    "Выкован из чешуи великого зверя, считавшегося",
    "бессмертным, пока молния Валако не пронзила его шкуру."
-  ]
+  ],
+  "runeforge": {
+   "FourBodyStr10": [
+    "FourBodyStr10VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-the_celestial_brace",
@@ -1404,6 +1445,11 @@
      }
     ]
    }
+  },
+  "runeforge": {
+   "FourGlovesStr8": [
+    "FourGlovesStr8VerisiumUnique1"
+   ]
   }
  },
  {
@@ -1485,7 +1531,12 @@
    "Вода склоняется перед нами. Мы рождены из земли и огня.",
    "Когда мы ступаем, всё остальное стоит неподвижно».",
    "- Каом, завоеватель"
-  ]
+  ],
+  "runeforge": {
+   "FourBootsStr7": [
+    "FourBootsStr7VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-seven_league_step",
@@ -1522,7 +1573,12 @@
    "«В них можно убежать от смерти, но берегитесь!",
    "Во время бега от смерти можно забыть о жизни».",
    "- Иций Перандус, Собрание древностей, предмет 202"
-  ]
+  ],
+  "runeforge": {
+   "FourBootsDexUnique1": [
+    "FourBootsDexUnique1VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-nightwalker",
@@ -1612,7 +1668,7 @@
     "nameRu": "Теневой шаг",
     "description": {
      "en": "While active, replaces your dodge roll with a short-cooldown Spell that allows you to warp through the shadows, instantly reappearing a medium distance away, and leaving a Shade in the space you left.",
-     "ru": "While active, replaces your dodge roll with a short-cooldown Spell that allows you to warp through the shadows, instantly reappearing a medium distance away, and leaving a Shade in the space you left."
+     "ru": "Пока активно, умение заменяет уворот кувырком на быстро перезаряжаемые чары, которые позволяют герою переноситься сквозь тени, мгновенно возникая на среднем расстоянии от исходной точки и оставляя тень в прежнем местонахождении."
     }
    }
   ],
@@ -1620,7 +1676,12 @@
    "Именно Бэйлон, сын Раты, первым связался с Безмолвным Братством,",
    "где научился секретам переговоров с Просперо. Он унёс эти секреты домой",
    "к своим людям, предложив в качестве компенсации кое-кого из лучших убийц Азади."
-  ]
+  ],
+  "runeforge": {
+   "FourBootsDexInt1": [
+    "FourBootsDexInt1VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-hinekora_s_will",
@@ -1818,7 +1879,7 @@
     "name": "Blazing Glare",
     "level": 18,
     "skill": "BlazingGlarePlayer",
-    "nameRu": "Blazing Glare",
+    "nameRu": "Слепящий свет",
     "description": {
      "en": "When Hit, release a Nova of fiery vengeance, dealing Spell Fire Damage and Blinding enemies Hit.",
      "ru": "When Hit, release a Nova of fiery vengeance, dealing Spell Fire Damage and Blinding enemies Hit."
@@ -1900,7 +1961,12 @@
    "своих размежёванных листков? Неведомое за краем карты –",
    "вот где вы найдёте меня, чертящего новые пределы мира».",
    "- Серли, прим. 399 до И.Л."
-  ]
+  ],
+  "runeforge": {
+   "FourBodyDex1": [
+    "FourBodyDex1VerisiumUnique2"
+   ]
+  }
  },
  {
   "id": "unique-sorrowshroud",
@@ -1981,7 +2047,12 @@
   "flavour": [
    "Он брёл глубже, окутывая горло печалью, словно плащом.",
    "Там, в воде между мирами, Перандус нашёл себя."
-  ]
+  ],
+  "runeforge": {
+   "FourBodyDexInt8": [
+    "FourBodyDexInt8VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-dreamer_s_benediction",
@@ -2222,6 +2293,11 @@
      }
     ]
    }
+  },
+  "runeforge": {
+   "FourGlovesDexInt3": [
+    "FourGlovesDexInt3VerisiumUnique2"
+   ]
   }
  },
  {
@@ -2331,7 +2407,12 @@
   "flavour": [
    "\"A taste of Midnight, and you may never see the dawn.\"",
    "- Inquisitor Maligaro"
-  ]
+  ],
+  "runeforge": {
+   "FourBootsStrDex6": [
+    "FourBootsStrDex6VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-torchoak_step",
@@ -2440,7 +2521,12 @@
    "Расплавленный сок стекал будто слёзы, придавая форму коре.",
    "Пока однажды кора не отстала, пылая мстительным огнём».",
    "- Тавануку из племени Хинекоры"
-  ]
+  ],
+  "runeforge": {
+   "FourBootsStr6": [
+    "FourBootsStr6VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-stalwart_ode",
@@ -2543,7 +2629,12 @@
    "Мой дражайший Бэран, в твою честь я сохраню ту",
    "клятву, которую более слабые жрецы оставили».",
    "- Ландрен, благочестивый"
-  ]
+  ],
+  "runeforge": {
+   "FourShieldDex9": [
+    "FourShieldDex9VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-belmund_s_bandolier",
@@ -3816,8 +3907,8 @@
     "skill": "BlazingVortexPlayer",
     "nameRu": "Пылающий вихрь",
     "description": {
-     "en": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles. Vortices last for a duration, or until they have copied a number of Projectiles. Copied Projectiles can be copied by other Vortices.",
-     "ru": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles. Vortices last for a duration, or until they have copied a number of Projectiles. Copied Projectiles can be copied by other Vortices."
+     "en": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles. Vortices last for a duration, or until they have copied a number of Projectiles. Copied Projectiles can be copied by other Vortices. Returning Projectiles cannot be copied.",
+     "ru": "Герой делает выстрел в небо, который поднимает огненный вихрь в месте своего приземления, наносящий постепенный урон от огня и сковывающий стоящих в нём врагов. Вихрь засасывает пущенные в него стрелы, самострельные болты и брошенные копья, выпуская в ответ кольцо таких же снарядов. Вихри существуют некоторое время или до тех пор, пока не скопируют определённое число снарядов. Копированные снаряды могут быть скопированы другими вихрями. Нельзя копировать возвращающиеся и цепные снаряды."
     }
    }
   ],
@@ -4175,7 +4266,12 @@
    "«Стрелы Хайрри нарушили тавукаи, но также обеспечили Каому победу. Правила мужчин",
    "не заставят дрогнуть мою руку. С каждым натянутым болтом я взываю к самим предкам!»",
    "- Акамуи из племени Нгамаху"
-  ]
+  ],
+  "runeforge": {
+   "FourCrossbow10": [
+    "FourCrossbowVerisium10"
+   ]
+  }
  },
  {
   "id": "unique-penance",
@@ -4278,7 +4374,7 @@
     "name": "Load Graven Stakes",
     "level": 19,
     "skill": "GravenStakesAmmoPlayer",
-    "nameRu": "Load Graven Stakes",
+    "nameRu": "Пробивающие колья",
     "description": {
      "en": "Load your Crossbow with stakes that Pierce Normal and Magic enemies, inflicting Impale on Hit based on the Power of the target. The stake embeds in the final target or the ground and Detonates after a short delay, dealing more damage for each Impale on the target it is embedded in. Ammunition for this Skill cannot be Reloaded manually.",
      "ru": "Load your Crossbow with stakes that Pierce Normal and Magic enemies, inflicting Impale on Hit based on the Power of the target. The stake embeds in the final target or the ground and Detonates after a short delay, dealing more damage for each Impale on the target it is embedded in. Ammunition for this Skill cannot be Reloaded manually."
@@ -4379,7 +4475,7 @@
     "nameRu": "Поднятие оболочки",
     "description": {
      "en": "Raise an Undead Husk Minion which leaves Poisoned Ground when it dies. Husks lose life every second and decay more rapidly as they persist.",
-     "ru": "Raise an Undead Husk Minion which leaves Poisoned Ground when it dies. Husks lose life every second and decay more rapidly as they persist."
+     "ru": "Поднимает приспешника-неживую оболочку, которая после смерти оставляет отравленную землю. Оболочки теряют здоровье каждую секунду тем быстрее, чем дольше существуют."
     }
    }
   ],
@@ -4744,10 +4840,10 @@
     "name": "Transience",
     "level": 18,
     "skill": "TransiencePlayer",
-    "nameRu": "Transience",
+    "nameRu": "Быстротечность",
     "description": {
      "en": "Emit an Aura that boosts the Skill Speed and Cooldown Recovery Rate of you and Allies in your Presence.",
-     "ru": "Emit an Aura that boosts the Skill Speed and Cooldown Recovery Rate of you and Allies in your Presence."
+     "ru": "Герой излучает ауру, которая повышает скорость умений и скорость перезарядки у героя и союзников в его присутствии."
     }
    },
    {
@@ -4978,7 +5074,7 @@
     "nameRu": "Сокрушающая земля",
     "description": {
      "en": "Channel to convene the earth around you into an immense boulder Projectile. Loosing the boulder causes a devastating impact at target location that is larger and more intense based on the length of time you spent Channelling.",
-     "ru": "Channel to convene the earth around you into an immense boulder Projectile. Loosing the boulder causes a devastating impact at target location that is larger and more intense based on the length of time you spent Channelling."
+     "ru": "Поддерживая умение, герой собирает землю вокруг себя в громадный снаряд-валун. Отпускание валуна в указанном месте вызывает сокрушительный удар тем большего размера и мощности, чем дольше происходило поддержание."
     }
    },
    {
@@ -4988,7 +5084,7 @@
     "nameRu": "Грибная поросль",
     "description": {
      "en": "Rapidly cultivate a field of Hazardous mushrooms around target location. The mushrooms remain for a duration, or explode when enemies touch them. The explosion deals Physical damage and leaves a spore cloud that deals Physical damage over time to enemies that enter the space.",
-     "ru": "Rapidly cultivate a field of Hazardous mushrooms around target location. The mushrooms remain for a duration, or explode when enemies touch them. The explosion deals Physical damage and leaves a spore cloud that deals Physical damage over time to enemies that enter the space."
+     "ru": "Герой стремительно выращивает в указанном месте поле грибов-помех. Грибы существуют некоторое время и взрываются при соприкосновении с врагами. Взрыв наносит физический урон и оставляет облако спор, наносящее постепенный физический урон вошедшим в него врагам."
     }
    }
   ],
@@ -5096,7 +5192,7 @@
     "nameRu": "Бессветный охотник",
     "description": {
      "en": "Summons an immortal Lightless Stalker Minion which puts enemies it Hits under the Watcher's Gaze. Killing those enemies, or Hitting them if Rare or Unique, Triggers Foul Eye to summon a temporary Minions.",
-     "ru": "Призывает приспешика – бессмертного бессветного охотника, который, нанося удары по врагам, привлекает к ним Взор наблюдателя. Убийство этих врагов, либо нанесение удара по ним, если они редкие или уникальные, заставляет умение породить временного приспешника – дурной глаз."
+     "ru": "Призывает приспешика – бессмертного бессветного охотника, который, нанося удары по врагам, привлекает к ним Взор наблюдателя. Убийство этих врагов, либо нанесение удара по ним, если они редкие или уникальные, вызывает срабатывание Дурного глаза, призывающего временных приспешников."
     }
    }
   ],
@@ -5566,7 +5662,12 @@
    "She drove her spoon through the waiting girl's hand.",
    "A wicked curse escaped the girl's tongue. Then she",
    "and her kind were banished to the Grelwood forevermore."
-  ]
+  ],
+  "runeforge": {
+   "FourDagger2": [
+    "FourDaggerVerisium2"
+   ]
+  }
  },
  {
   "id": "unique-viper_s_pledge",
@@ -5685,7 +5786,12 @@
    "Клинок сплетал реку через её плоть,",
    "и с каждым змеиным изгибом Напуаци упивалась болью.",
    "Не могло быть более явного знака её преданности Царице."
-  ]
+  ],
+  "runeforge": {
+   "FourDagger8": [
+    "FourDaggerVerisium8"
+   ]
+  }
  },
  {
   "id": "unique-agnar",
@@ -5924,8 +6030,8 @@
     "skill": "SummonSpiritOfNgamahuPlayer",
     "nameRu": "Духи Нгамаху",
     "description": {
-     "en": "Summons a Spirit of Ngamahu when you Hit enemies with Ancestrally Boosted Fire Spells. Spirits of Ngamahu seek out enemies and cast your Ancestral Flame spell.",
-     "ru": "Призывает Духов Нгамаху, когда герой наносит удар врагам подпитанными предками чарами огня. Духи Нгамаху выискивают врагов и сотворяют Пламя предков."
+     "en": "While active, manifest a Spirit of Ngamahu when you or your Meta Minions Hit enemies with Ancestrally Boosted Fire Spells. Spirits of Ngamahu seek out enemies and cast your Ancestral Flame spell.",
+     "ru": "Пока активно, умение призывает Духа Нгамаху, когда герой или его мета-приспешники наносят удар врагам подпитанными предками чарами огня. Духи Нгамаху выискивают врагов и сотворяют Пламя предков."
     }
    }
   ],
@@ -6121,7 +6227,12 @@
   ],
   "flavour": [
    "Война неизбежно оставляет молчаливый отпечаток на душе."
-  ]
+  ],
+  "runeforge": {
+   "FourOneHandSword1": [
+    "FourOneHandSwordVerisium1b"
+   ]
+  }
  },
  {
   "id": "unique-elysium",
@@ -6356,7 +6467,12 @@
    "вышвырнув их назад в Сарн с поджатыми хвостами... а кто не бежал,",
    "остался кормить землю, которую посмел запятнать своим завоеванием».",
    "- Тан Ригвальд"
-  ]
+  ],
+  "runeforge": {
+   "FourOneHandSword3": [
+    "FourOneHandSwordVerisium3"
+   ]
+  }
  },
  {
   "id": "unique-edge_of_confluence",
@@ -6442,7 +6558,12 @@
    "Orbala was a shining jewel, moulded by the sands; a woman worthy of",
    "her ascension to Garukhan. Thereafter, the winds shaped her;",
    "each gust taking with it grains of who Orbala once was."
-  ]
+  ],
+  "runeforge": {
+   "FourTwoHandSword6": [
+    "FourTwoHandSwordVerisium6b"
+   ]
+  }
  },
  {
   "id": "unique-hiltless",
@@ -6635,10 +6756,10 @@
     "name": "Perfect Draw",
     "level": 18,
     "skill": "PerfectDrawPlayer",
-    "nameRu": "Идеальный натяг",
+    "nameRu": "Идеальный взмах",
     "description": {
      "en": "Channel to sheath your Sword before releasing to dash forward through enemies. Releasing with Perfect Timing causes you to draw and slash at a target enemy at the end of your dash. Hits against you while Channelling are Blocked and inflict enemies with the Parried Debuff. Failing to Perfectly Time this skill causes it to go on cooldown.",
-     "ru": "Channel to sheath your Sword before releasing to dash forward through enemies. Releasing with Perfect Timing causes you to draw and slash at a target enemy at the end of your dash. Hits against you while Channelling are Blocked and inflict enemies with the Parried Debuff. Failing to Perfectly Time this skill causes it to go on cooldown."
+     "ru": "При поддержании герой убирает меч в ножны и затем выполняет рывок вперёд сквозь врагов. При прекращении поддержания в идеальный момент герой выхватывает меч и рассекает указанного врага в конце рывка. Удары по герою во время поддержания блокируются и накладывают на врагов отрицательный эффект парирования. Неудачная попытка использовать идеальный момент отправляет умение на перезарядку."
     }
    }
   ],
@@ -7071,7 +7192,12 @@
    "Balon Azadi proclaimed from behind his mask.",
    "A brilliant flash of light elicited rapturous applause,",
    "though not a sound came from the first two rows of Bardiyans."
-  ]
+  ],
+  "runeforge": {
+   "FourHelmetDexInt7": [
+    "FourHelmetDexInt7VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-blood_price",
@@ -7483,6 +7609,12 @@
     ]
    },
    {
+    "stat": "base_chance_to_not_consume_corpse_%",
+    "values": [
+     25
+    ]
+   },
+   {
     "stat": "base_mana_gained_on_enemy_death",
     "values": [
      10
@@ -7535,9 +7667,6 @@
      "ru": "Поглощает труп, создавая нестабильную основу, которая выискивает врагов и поджигает противников рядом с собой. В конце действия основа взрывается."
     }
    }
-  ],
-  "unparsed": [
-   "25% шанс при поглощении трупов не уничтожить их"
   ],
   "flavour": [
    "Его одного привечали в священных землях Титанов."
@@ -7941,19 +8070,15 @@
     ]
    },
    {
-    "stat": "base_life_leech_amount_+%",
+    "stat": "base_life_leech_from_physical_attack_damage_permyriad",
     "values": [
-     200
-    ],
-    "ranges": [
-     [
-      100,
-      200
-     ]
+     25
     ],
     "ctags": [
      "resource",
-     "life"
+     "life",
+     "physical",
+     "attack"
     ]
    },
    {
@@ -8202,6 +8327,23 @@
     ]
    },
    {
+    "stat": "base_life_regeneration_rate_per_minute",
+    "values": [
+     6
+    ],
+    "ranges": [
+     [
+      4,
+      6
+     ]
+    ],
+    "ctags": [
+     "flat_life_regen",
+     "resource",
+     "life"
+    ]
+   },
+   {
     "stat": "mana_regeneration_rate_+%",
     "values": [
      60
@@ -8232,6 +8374,16 @@
      "defences",
      "energy_shield"
     ]
+   },
+   {
+    "stat": "keystone_zealots_oath",
+    "values": [],
+    "ctags": [
+     "defences",
+     "resource",
+     "life",
+     "energy_shield"
+    ]
    }
   ],
   "tags": [
@@ -8240,7 +8392,20 @@
   "source": "pob",
   "nameRu": "Вечный взор",
   "baseRu": "Лазурный амулет",
-  "art": "Art/2DItems/Amulets/Uniques/TheEverlastingGaze"
+  "art": "Art/2DItems/Amulets/Uniques/TheEverlastingGaze",
+  "grants": [
+   {
+    "name": "Blessing of Lunaris",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "BlessingOfLunarisPlayer",
+    "nameRu": "Благословение Лунарис",
+    "description": {
+     "en": "Offer your Energy Shield to Lunaris to receive a blessing, gaining bonus Cold damage for yourself. While the Buff is active, your Cold Spells call down Moonbeams on Hit.",
+     "ru": "Герой преподносит свой энергетический щит Лунарис, получая благословение, дающее ему дополнительный урон от холода. Пока положительный эффект активен, чары холода героя призывают Лунные лучи при ударе."
+    }
+   }
+  ]
  },
  {
   "id": "unique-eventide_petals",
@@ -8700,6 +8865,10 @@
    {
     "stat": "cannot_be_blinded",
     "values": []
+   },
+   {
+    "stat": "attack_hits_eventually_crit_with_critical_strike_multiplier_+%_final_per_failed_roll",
+    "values": []
    }
   ],
   "tags": [
@@ -8709,20 +8878,7 @@
   "league": "Rise of the Abyssal",
   "nameRu": "Взгляд Хинекоры",
   "baseRu": "Звёздный амулет",
-  "art": "Art/2DItems/Amulets/Uniques/HinekorasSight",
-  "grants": [
-   {
-    "name": "Future-Past",
-    "level": 20,
-    "levelMin": 1,
-    "skill": "FuturePastPlayer",
-    "nameRu": "Прошлое и будущее",
-    "description": {
-     "en": "Hinekora observes your Future-Past granting you the opportunity to subvert a lesser fate. After a period of Hindsight, she will grant you her Foresight, which prevents you from avoiding Hits while Dodge Rolling. When you are Hit while Dodge Rolling, Hinekora restores you to full Life immediately before taking damage from the Hit, and grants you Sight Beyond Sight, which prevents you from dying.",
-     "ru": "Хинекора заглядывает в прошлое и будущее героя, давая ему возможность отвратить плохую судьбу. После периода взгляда в прошлое она дарует ему Предвидение, не позволяющее избегать ударов при увороте кувырком. После получения героем удара в момент кувырка Хинекора мгновенно восстанавливает ему полное здоровье до того, как будет получен урон от удара, и дарует Всевидящее зрение, не дающее герою умереть."
-    }
-   }
-  ]
+  "art": "Art/2DItems/Amulets/Uniques/HinekorasSight"
  },
  {
   "id": "unique-idol_of_uldurn",
@@ -8904,10 +9060,8 @@
     "values": []
    },
    {
-    "stat": "recover_4_life_per_x_life_regeneration_per_minute_every_4_seconds",
-    "values": [
-     0.5
-    ]
+    "stat": "recover_4_life_per_30_life_regeneration_per_minute_every_4_seconds",
+    "values": []
    }
   ],
   "tags": [
@@ -8916,7 +9070,20 @@
   "source": "pob",
   "nameRu": "Игниферис",
   "baseRu": "Алый амулет",
-  "art": "Art/2DItems/Amulets/Uniques/Igniferis"
+  "art": "Art/2DItems/Amulets/Uniques/Igniferis",
+  "grants": [
+   {
+    "name": "Warmth",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "WarmthPlayer",
+    "nameRu": "Теплота",
+    "description": {
+     "en": "Emit an Aura that grants Damage Recouped as Life and Mana to you and Allies in your Presence.",
+     "ru": "Герой излучает ауру, которая дарует восполнение урона в виде здоровья и маны герою и союзникам в его присутствии."
+    }
+   }
+  ]
  },
  {
   "id": "unique-immaculate_adherence",
@@ -9095,7 +9262,20 @@
   "source": "pob",
   "nameRu": "Лигурский талисман",
   "baseRu": "Амулет с лазуритом",
-  "art": "Art/2DItems/Amulets/Uniques/LiguriumTalisman"
+  "art": "Art/2DItems/Amulets/Uniques/LiguriumTalisman",
+  "grants": [
+   {
+    "name": "Self Sacrifice",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "SelfSacrificePlayer",
+    "nameRu": "Самопожертвование",
+    "description": {
+     "en": "Sacrifice your own life force and harness the power of Ralakesh, as your blood re-enters your body imbued with power, recovering more Life than was lost as Energy Shield.",
+     "ru": "Герой жертвует собственной жизненной силой и овладевает могуществом Ралакеша, возвращая кровь в своё тело насыщенной мощью, восстанавливая больше здоровья, чем было потеряно, в виде энергетического щита."
+    }
+   }
+  ]
  },
  {
   "id": "unique-the_pandemonius",
@@ -9144,16 +9324,8 @@
     ]
    },
    {
-    "stat": "base_reduce_enemy_cold_resistance_%",
-    "values": [
-     75
-    ],
-    "ctags": [
-     "elemental_damage",
-     "damage",
-     "elemental",
-     "cold"
-    ]
+    "stat": "treat_frozen_enemy_monster_resistances_as_inverted",
+    "values": []
    },
    {
     "stat": "blind_chilled_enemies_on_hit_%",
@@ -9166,7 +9338,20 @@
   "source": "pob",
   "nameRu": "Обитель демонов",
   "baseRu": "Амулет с лазуритом",
-  "art": "Art/2DItems/Amulets/Uniques/ThePandemonius"
+  "art": "Art/2DItems/Amulets/Uniques/ThePandemonius",
+  "grants": [
+   {
+    "name": "Heart of Ice",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "HeartOfIcePlayer",
+    "nameRu": "Ледяное сердце",
+    "description": {
+     "en": "Chills all enemies in your Presence.",
+     "ru": "Охлаждает всех врагов в присутствии героя."
+    }
+   }
+  ]
  },
  {
   "id": "unique-revered_resin",
@@ -9344,7 +9529,20 @@
   "source": "pob",
   "nameRu": "Круг уязвимости",
   "baseRu": "Лунный амулет",
-  "art": "Art/2DItems/Amulets/Uniques/RondelOfFragility"
+  "art": "Art/2DItems/Amulets/Uniques/RondelOfFragility",
+  "grants": [
+   {
+    "name": "Empower Medallion",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "EmpoweredMedallionPlayer",
+    "nameRu": "Усиливающий медальон",
+    "description": {
+     "en": "Draw out latent power from your amulet for a short time, granting you a Buff that increases the bonuses gained from your equipped Amulet. Channelling gains stages, making the Buff more powerful and refreshing it's duration.",
+     "ru": "Герой высвобождает дремлющую силу из своего амулета на короткое время, приобретая положительный эффект, который увеличивает бонусы, получаемые от надетого амулета. Поддержание накапливает стадии, делая положительный эффект сильнее и обновляя его длительность."
+    }
+   }
+  ]
  },
  {
   "id": "unique-serpent_s_egg",
@@ -9433,6 +9631,143 @@
   "nameRu": "Змеиное яйцо",
   "baseRu": "Золотой амулет",
   "art": "Art/2DItems/Amulets/Uniques/TheSerpentsEgg",
+  "options": [
+   {
+    "name": "Incubating",
+    "implicits": [],
+    "explicits": [],
+    "unparsed": [
+     "Incubating a new Modifier on drop"
+    ],
+    "group": 1
+   },
+   {
+    "name": "Hatched (Physical)",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "physical_spell_skill_gem_level_+",
+      "values": [
+       2
+      ],
+      "ranges": [
+       [
+        1,
+        2
+       ]
+      ],
+      "ctags": [
+       "physical",
+       "caster",
+       "gem"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Hatched (Fire)",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "fire_spell_skill_gem_level_+",
+      "values": [
+       2
+      ],
+      "ranges": [
+       [
+        1,
+        2
+       ]
+      ],
+      "ctags": [
+       "elemental",
+       "fire",
+       "caster",
+       "gem"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Hatched (Cold)",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "cold_spell_skill_gem_level_+",
+      "values": [
+       2
+      ],
+      "ranges": [
+       [
+        1,
+        2
+       ]
+      ],
+      "ctags": [
+       "elemental",
+       "cold",
+       "caster",
+       "gem"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Hatched (Lightning)",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "lightning_spell_skill_gem_level_+",
+      "values": [
+       2
+      ],
+      "ranges": [
+       [
+        1,
+        2
+       ]
+      ],
+      "ctags": [
+       "elemental",
+       "lightning",
+       "caster",
+       "gem"
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Hatched (Chaos)",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "chaos_spell_skill_gem_level_+",
+      "values": [
+       2
+      ],
+      "ranges": [
+       [
+        1,
+        2
+       ]
+      ],
+      "ctags": [
+       "chaos",
+       "caster",
+       "gem"
+      ]
+     }
+    ],
+    "group": 1
+   }
+  ],
+  "picks": [
+   0
+  ],
   "cultivate": [
    {
     "id": "UniqueMutatedVaalChanceToGainAdditionalRandomCharge",
@@ -9566,18 +9901,39 @@
     ]
    },
    {
-    "stat": "additional_block_chance_%_while_holding_focus",
+    "stat": "base_mana_cost_efficiency_+%",
     "values": [
-     25
+     30
     ],
     "ranges": [
      [
-      15,
-      25
+      20,
+      30
      ]
     ],
     "ctags": [
+     "resource",
+     "mana"
+    ]
+   },
+   {
+    "stat": "additional_block_%_per_10%_current_mana",
+    "values": [
+     5
+    ],
+    "ctags": [
      "block"
+    ]
+   },
+   {
+    "stat": "mana_%_gained_on_block",
+    "values": [
+     -10
+    ],
+    "ctags": [
+     "block",
+     "resource",
+     "mana"
     ]
    }
   ],
@@ -9663,6 +10019,10 @@
     "values": [
      50
     ]
+   },
+   {
+    "stat": "grant_agility_for_X_units_travelled_on_landing",
+    "values": []
    }
   ],
   "tags": [
@@ -9840,9 +10200,31 @@
     ]
    },
    {
+    "stat": "all_damage_taken_%_as_fire_damage",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      10,
+      20
+     ]
+    ]
+   },
+   {
     "stat": "enemies_in_presence_have_fire_resistance_%",
     "values": [
      -25
+    ]
+   },
+   {
+    "stat": "keystone_avatar_of_fire",
+    "values": [],
+    "ctags": [
+     "elemental_damage",
+     "damage",
+     "elemental",
+     "fire"
     ]
    }
   ],
@@ -10220,18 +10602,6 @@
     ]
    },
    {
-    "stat": "base_lightning_damage_resistance_%",
-    "values": [
-     40
-    ],
-    "ranges": [
-     [
-      30,
-      40
-     ]
-    ]
-   },
-   {
     "stat": "base_life_regeneration_rate_per_minute",
     "values": [
      12
@@ -10244,8 +10614,28 @@
     ]
    },
    {
+    "stat": "storm_skill_limit_+",
+    "values": [
+     1
+    ]
+   },
+   {
+    "stat": "base_lightning_damage_resistance_%",
+    "values": [
+     40
+    ],
+    "ranges": [
+     [
+      30,
+      40
+     ]
+    ],
+    "opt": 0
+   },
+   {
     "stat": "base_cannot_be_shocked",
-    "values": []
+    "values": [],
+    "opt": 0
    }
   ],
   "tags": [
@@ -10254,7 +10644,86 @@
   "source": "pob",
   "nameRu": "Барнабас",
   "baseRu": "Широкий ремень",
-  "art": "Art/2DItems/Belts/Uniques/Byrnabas"
+  "art": "Art/2DItems/Belts/Uniques/Byrnabas",
+  "grants": [
+   {
+    "name": "Storm Caster",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "ByrnabasTornadoColdPlayer",
+    "nameRu": "Творец бури",
+    "opt": 0
+   }
+  ],
+  "options": [
+   {
+    "name": "Lightning",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_lightning_damage_resistance_%",
+      "values": [
+       40
+      ],
+      "ranges": [
+       [
+        30,
+        40
+       ]
+      ]
+     },
+     {
+      "stat": "base_cannot_be_shocked",
+      "values": []
+     }
+    ],
+    "grants": [
+     {
+      "name": "Storm Caster",
+      "level": 20,
+      "levelMin": 1,
+      "skill": "ByrnabasTornadoColdPlayer",
+      "nameRu": "Творец бури"
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Cold",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_cold_damage_resistance_%",
+      "values": [
+       40
+      ],
+      "ranges": [
+       [
+        30,
+        40
+       ]
+      ]
+     },
+     {
+      "stat": "base_cannot_be_chilled",
+      "values": []
+     }
+    ],
+    "grants": [
+     {
+      "name": "Storm Caster",
+      "level": 20,
+      "levelMin": 1,
+      "skill": "ByrnabasTornadoColdPlayer",
+      "nameRu": "Творец бури"
+     }
+    ],
+    "group": 1
+   }
+  ],
+  "picks": [
+   0
+  ]
  },
  {
   "id": "unique-cat_o_nine_tails",
@@ -10704,7 +11173,7 @@
   "art": "Art/2DItems/Belts/Uniques/Headhunter"
  },
  {
-  "id": "unique-infernoclasp",
+  "id": "unique-molten_tenet",
   "name": "Molten Tenet",
   "base": "Plate Belt",
   "itemClass": "belt",
@@ -10740,15 +11209,9 @@
   ],
   "explicits": [
    {
-    "stat": "base_physical_damage_reduction_rating",
+    "stat": "non_skill_base_physical_damage_%_to_gain_as_fire",
     "values": [
-     150
-    ],
-    "ranges": [
-     [
-      100,
-      150
-     ]
+     10
     ]
    },
    {
@@ -10764,18 +11227,6 @@
     ]
    },
    {
-    "stat": "base_maximum_fire_damage_resistance_%",
-    "values": [
-     5
-    ],
-    "ranges": [
-     [
-      3,
-      5
-     ]
-    ]
-   },
-   {
     "stat": "base_fire_damage_resistance_%",
     "values": [
      50
@@ -10785,6 +11236,30 @@
       25,
       50
      ]
+    ]
+   },
+   {
+    "stat": "base_armour_%_applies_to_fire_damage",
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      25,
+      50
+     ]
+    ]
+   },
+   {
+    "stat": "enemies_in_presence_physical_damage_%_to_gain_as_fire",
+    "values": [
+     10
+    ]
+   },
+   {
+    "stat": "fire_damage_prevented_recouped_as_life_%",
+    "values": [
+     10
     ]
    }
   ],
@@ -10894,18 +11369,6 @@
   "properties": {},
   "implicits": [
    {
-    "stat": "local_charm_slots",
-    "values": [
-     2
-    ],
-    "ranges": [
-     [
-      1,
-      2
-     ]
-    ]
-   },
-   {
     "stat": "flask_mana_to_recover_+%",
     "values": [
      40
@@ -10914,6 +11377,18 @@
      [
       30,
       40
+     ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
      ]
     ]
    }
@@ -10954,6 +11429,10 @@
       2
      ]
     ]
+   },
+   {
+    "stat": "trigger_geyser_on_flask_use",
+    "values": []
    }
   ],
   "tags": [
@@ -10962,7 +11441,20 @@
   "source": "pob",
   "nameRu": "Килевание",
   "baseRu": "Матерчатый пояс",
-  "art": "Art/2DItems/Belts/Uniques/Keelhaul"
+  "art": "Art/2DItems/Belts/Uniques/Keelhaul",
+  "grants": [
+   {
+    "name": "Geyser",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "GeyserPlayer",
+    "nameRu": "Гейзер",
+    "description": {
+     "en": "Create a geyser of water out of the ground that rapidly hits enemies with freezing Cold damage.",
+     "ru": "Герой создаёт бьющий из земли водяной гейзер, который множеством ударов наносит врагам замораживающий урон от холода."
+    }
+   }
+  ]
  },
  {
   "id": "unique-mageblood",
@@ -11333,22 +11825,10 @@
   "base": "Rawhide Belt",
   "itemClass": "belt",
   "rarity": "unique",
-  "levelReq": 1,
+  "levelReq": 40,
   "req": {},
   "properties": {},
   "implicits": [
-   {
-    "stat": "local_charm_slots",
-    "values": [
-     2
-    ],
-    "ranges": [
-     [
-      1,
-      2
-     ]
-    ]
-   },
    {
     "stat": "flask_life_to_recover_+%",
     "values": [
@@ -11358,6 +11838,18 @@
      [
       30,
       40
+     ]
+    ]
+   },
+   {
+    "stat": "local_charm_slots",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
      ]
     ]
    }
@@ -11398,6 +11890,24 @@
     "values": [
      100
     ]
+   },
+   {
+    "stat": "gain_x_rage_on_life_flask_effect_ended_if_at_least_200_strength",
+    "values": [
+     30
+    ],
+    "ranges": [
+     [
+      5,
+      30
+     ]
+    ]
+   },
+   {
+    "stat": "glory_skills_generate_x_glory_per_second_if_you_have_used_a_life_flask_recently",
+    "values": [
+     10
+    ]
    }
   ],
   "tags": [
@@ -11411,7 +11921,7 @@
  {
   "id": "unique-midnight_braid",
   "name": "Midnight Braid",
-  "base": "Rawhide Belt",
+  "base": "Linen Belt",
   "itemClass": "belt",
   "rarity": "unique",
   "levelReq": 1,
@@ -11431,7 +11941,7 @@
     ]
    },
    {
-    "stat": "flask_life_to_recover_+%",
+    "stat": "flask_mana_to_recover_+%",
     "values": [
      40
     ],
@@ -11473,6 +11983,10 @@
     "values": [
      50
     ]
+   },
+   {
+    "stat": "gain_arcane_surge_on_mana_flask_use",
+    "values": []
    }
   ],
   "tags": [
@@ -11480,7 +11994,7 @@
   ],
   "source": "pob",
   "nameRu": "Полуночная тесьма",
-  "baseRu": "Ремень из сыромятной кожи",
+  "baseRu": "Матерчатый пояс",
   "art": "Art/2DItems/Belts/Uniques/MidnightBraid"
  },
  {
@@ -11666,18 +12180,6 @@
   "properties": {},
   "implicits": [
    {
-    "stat": "charm_duration_+%",
-    "values": [
-     20
-    ],
-    "ranges": [
-     [
-      15,
-      20
-     ]
-    ]
-   },
-   {
     "stat": "local_charm_slots",
     "values": [
      2
@@ -11686,6 +12188,18 @@
      [
       1,
       2
+     ]
+    ]
+   },
+   {
+    "stat": "charm_duration_+%",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      15,
+      20
      ]
     ]
    }
@@ -11785,7 +12299,7 @@
      "life_regeneration_per_minute_per_maximum_energy_shield",
      "missing_life_%_gained_as_life_before_hit",
      "regenerate_energy_shield_instead_of_life",
-     "recover_4_life_per_x_life_regeneration_per_minute_every_4_seconds",
+     "recover_4_life_per_30_life_regeneration_per_minute_every_4_seconds",
      "allies_in_presence_life_regeneration_rate_per_minute_equal_to_their_maximum_life_%",
      "life_degeneration_%_per_minute_not_in_grace",
      "life_regeneration_rate_per_minute_%_while_surrounded",
@@ -11838,7 +12352,7 @@
  {
   "id": "unique-umbilicus_immortalis",
   "name": "Umbilicus Immortalis",
-  "base": "Linen Belt",
+  "base": "Rawhide Belt",
   "itemClass": "belt",
   "rarity": "unique",
   "levelReq": 24,
@@ -11858,7 +12372,7 @@
     ]
    },
    {
-    "stat": "flask_mana_to_recover_+%",
+    "stat": "flask_life_to_recover_+%",
     "values": [
      40
     ],
@@ -11871,18 +12385,6 @@
    }
   ],
   "explicits": [
-   {
-    "stat": "flask_duration_+%",
-    "values": [
-     -40
-    ],
-    "ranges": [
-     [
-      -40,
-      -30
-     ]
-    ]
-   },
    {
     "stat": "additional_intelligence",
     "values": [
@@ -11912,19 +12414,19 @@
     "values": []
    },
    {
-    "stat": "minions_cannot_die_while_affected_by_life_flask",
+    "stat": "generate_x_charges_for_life_flasks_per_minute",
+    "values": [
+     0.5
+    ]
+   },
+   {
+    "stat": "undead_minions_cannot_die",
     "values": []
    },
    {
-    "stat": "flask_charges_gained_+%",
+    "stat": "undead_minions_damage_+%_final_per_5%_of_maximum_life_missing",
     "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
+     -5
     ]
    }
   ],
@@ -11934,7 +12436,7 @@
   "source": "pob",
   "league": "Rise of the Abyssal",
   "nameRu": "Умбиликус Имморталис",
-  "baseRu": "Матерчатый пояс",
+  "baseRu": "Ремень из сыромятной кожи",
   "art": "Art/2DItems/Belts/Uniques/UmbilicusImmortalis"
  },
  {
@@ -12994,16 +13496,12 @@
     ]
    },
    {
-    "stat": "base_chance_to_inflict_bleeding_%",
-    "values": [
-     50
-    ]
+    "stat": "cannot_be_heavy_stunned_while_sprinting",
+    "values": []
    },
    {
-    "stat": "base_slow_potency_+%",
-    "values": [
-     -50
-    ]
+    "stat": "has_spirit_of_the_boar_player",
+    "values": []
    },
    {
     "stat": "thorns_base_physical_damage",
@@ -13051,8 +13549,8 @@
   "rarity": "unique",
   "levelReq": 61,
   "req": {
-   "str": 62,
-   "int": 62
+   "str": 58,
+   "int": 58
   },
   "properties": {
    "armour": 257,
@@ -13359,7 +13857,7 @@
   "rarity": "unique",
   "levelReq": 67,
   "req": {
-   "str": 121
+   "str": 116
   },
   "properties": {
    "armour": 496
@@ -13402,7 +13900,7 @@
   }
  },
  {
-  "id": "unique-kingsguard",
+  "id": "unique-the_biting_gale",
   "name": "The Biting Gale",
   "base": "Full Plate",
   "itemClass": "body_armour",
@@ -13417,6 +13915,18 @@
   "implicits": [],
   "explicits": [
    {
+    "stat": "local_physical_damage_reduction_rating_+%",
+    "values": [
+     100
+    ],
+    "ranges": [
+     [
+      70,
+      100
+     ]
+    ]
+   },
+   {
     "stat": "base_maximum_life",
     "values": [
      80
@@ -13425,18 +13935,6 @@
      [
       60,
       80
-     ]
-    ]
-   },
-   {
-    "stat": "base_maximum_mana",
-    "values": [
-     60
-    ],
-    "ranges": [
-     [
-      40,
-      60
      ]
     ]
    },
@@ -13453,15 +13951,19 @@
     ]
    },
    {
-    "stat": "endurance_charge_duration_+%",
+    "stat": "always_deflect_if_you_have_endurance_charges",
+    "values": []
+   },
+   {
+    "stat": "base_damage_%_deflected@1",
     "values": [
-     -25
+     -10
     ]
    },
    {
-    "stat": "recover_%_life_per_endurance_charge_consumed",
+    "stat": "lose_X_endurance_charges_when_damaged_by_deflected_hit",
     "values": [
-     5
+     1
     ]
    }
   ],
@@ -13539,6 +14041,10 @@
    {
     "stat": "no_life_regeneration",
     "values": []
+   },
+   {
+    "stat": "cannot_be_light_stunned",
+    "values": []
    }
   ],
   "tags": [
@@ -13554,6 +14060,15 @@
   "sockets": [
    2,
    3
+  ],
+  "grants": [
+   {
+    "name": "Stone Ward",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "StoneWardPlayer",
+    "nameRu": "Каменный барьер"
+   }
   ],
   "runeforge": {
    "FourBodyStr5": [
@@ -13727,6 +14242,19 @@
    2,
    3
   ],
+  "grants": [
+   {
+    "name": "Oaksworn Flame",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "OakswornFlamePlayer",
+    "nameRu": "Пламя Старого дуба",
+    "description": {
+     "en": "While active, paths of volcanic oaksworn roots are revealed to you. Standing over them grants you a powerful Fire damage boost.",
+     "ru": "Пока умение активно, герой может видеть пути вулканических корней старого дуба. Стояние на них дарует герою мощную прибавку к урону от огня."
+    }
+   }
+  ],
   "runeforge": {
    "FourBodyDex3": [
     "FourBodyDex3VerisiumUnique1"
@@ -13741,7 +14269,7 @@
   "rarity": "unique",
   "levelReq": 61,
   "req": {
-   "dex": 113
+   "dex": 105
   },
   "properties": {
    "evasion": 425
@@ -13858,30 +14386,6 @@
     ]
    },
    {
-    "stat": "flask_life_recovery_rate_+%",
-    "values": [
-     60
-    ],
-    "ranges": [
-     [
-      40,
-      60
-     ]
-    ]
-   },
-   {
-    "stat": "flask_mana_recovery_rate_+%",
-    "values": [
-     60
-    ],
-    "ranges": [
-     [
-      40,
-      60
-     ]
-    ]
-   },
-   {
     "stat": "additional_dexterity",
     "values": [
      30
@@ -13914,6 +14418,42 @@
      [
       20,
       30
+     ]
+    ]
+   },
+   {
+    "stat": "unique_body_armour_consume_nearest_corpse_in_presence_every_x_seconds",
+    "values": [
+     3
+    ]
+   },
+   {
+    "stat": "add_frenzy_charge_on_consuming_corpse_%_chance",
+    "values": [
+     25
+    ]
+   },
+   {
+    "stat": "gain_X_life_flask_charges_on_using_corpse",
+    "values": [
+     3
+    ],
+    "ranges": [
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   {
+    "stat": "gain_X_mana_flask_charges_on_using_corpse",
+    "values": [
+     3
+    ],
+    "ranges": [
+     [
+      1,
+      3
      ]
     ]
    }
@@ -13970,15 +14510,9 @@
     ]
    },
    {
-    "stat": "base_life_regeneration_rate_per_minute",
+    "stat": "base_life_regeneration_rate_per_minute_per_rage",
     "values": [
-     5
-    ],
-    "ranges": [
-     [
-      3,
-      5
-     ]
+     1
     ]
    },
    {
@@ -13991,6 +14525,18 @@
     "stat": "gain_x_rage_when_taken_crit",
     "values": [
      30
+    ]
+   },
+   {
+    "stat": "maximum_rage",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      15,
+      20
+     ]
     ]
    }
   ],
@@ -14054,15 +14600,57 @@
     ]
    },
    {
-    "stat": "base_maximum_fragile_regrowth",
+    "stat": "energy_shield_recharge_rate_+%",
     "values": [
-     10
+     50
+    ],
+    "ranges": [
+     [
+      10,
+      50
+     ]
+    ]
+   },
+   {
+    "stat": "flask_life_and_mana_to_recover_+%",
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      10,
+      50
+     ]
     ]
    },
    {
     "stat": "gain_x_fragile_regrowth_per_second",
     "values": [
      1
+    ]
+   },
+   {
+    "stat": "life_and_mana_regeneration_rate_+%",
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      10,
+      50
+     ]
+    ]
+   },
+   {
+    "stat": "recoup_speed_+%",
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      10,
+      50
+     ]
     ]
    }
   ],
@@ -14338,6 +14926,15 @@
   "sockets": [
    2,
    3
+  ],
+  "grants": [
+   {
+    "name": "Serpent Bearer",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "SerpentBearerPlayer",
+    "nameRu": "Змееносец"
+   }
   ],
   "cultivate": [
    {
@@ -14961,7 +15558,7 @@
   "rarity": "unique",
   "levelReq": 61,
   "req": {
-   "int": 113
+   "int": 105
   },
   "properties": {
    "energy_shield": 131
@@ -15612,27 +16209,21 @@
  {
   "id": "unique-silks_of_veneration",
   "name": "Silks of Veneration",
-  "base": "Enlightened Robe",
+  "base": "Arcane Raiment",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 73,
+  "levelReq": 67,
   "req": {
-   "int": 121
+   "int": 116
   },
   "properties": {
    "energy_shield": 138
   },
   "implicits": [
    {
-    "stat": "arcane_surge_effect_on_self_+%",
+    "stat": "additional_maximum_infusion_stacks",
     "values": [
-     35
-    ],
-    "ranges": [
-     [
-      25,
-      35
-     ]
+     1
     ]
    }
   ],
@@ -15698,7 +16289,7 @@
   "source": "pob",
   "league": "Dawn of the Hunt",
   "nameRu": "Шелка преклонения",
-  "baseRu": "Наряд просвещённого",
+  "baseRu": "Колдовские одежды",
   "art": "Art/2DItems/Armours/BodyArmours/Uniques/SilksOfVeneration",
   "sockets": [
    2,
@@ -16161,6 +16752,10 @@
     ]
    },
    {
+    "stat": "life_flask_recovery_can_overcap_life",
+    "values": []
+   },
+   {
     "stat": "life_flask_recovery_is_instant",
     "values": []
    },
@@ -16381,8 +16976,8 @@
   "rarity": "unique",
   "levelReq": 61,
   "req": {
-   "str": 62,
-   "dex": 62
+   "str": 58,
+   "dex": 58
   },
   "properties": {
    "armour": 257,
@@ -16526,6 +17121,18 @@
      [
       60,
       80
+     ]
+    ]
+   },
+   {
+    "stat": "base_lightning_damage_resistance_%",
+    "values": [
+     -40
+    ],
+    "ranges": [
+     [
+      -40,
+      -20
      ]
     ]
    },
@@ -16703,26 +17310,20 @@
     ]
    },
    {
-    "stat": "additional_strength",
+    "stat": "base_spirit",
     "values": [
-     30
-    ],
-    "ranges": [
-     [
-      20,
-      30
-     ]
+     60
     ]
    },
    {
-    "stat": "additional_dexterity",
+    "stat": "additional_strength_and_dexterity",
     "values": [
-     30
+     20
     ],
     "ranges": [
      [
-      20,
-      30
+      10,
+      20
      ]
     ]
    },
@@ -16737,6 +17338,24 @@
       12
      ]
     ]
+   },
+   {
+    "stat": "allies_in_your_presence_gain_armour_and_evasion_rating_equal_to_%_of_respective_stats_from_your_armour_items",
+    "values": [
+     25,
+     25
+    ],
+    "ranges": [
+     [
+      15,
+      25
+     ],
+     [
+      15,
+      25
+     ]
+    ],
+    "opt": 0
    }
   ],
   "tags": [
@@ -16754,25 +17373,118 @@
    2,
    3
   ],
-  "unparsed": [
-   "UniqueMaximumValour1",
-   "UniqueValourAlwaysMaximum1"
-  ]
+  "grants": [
+   {
+    "name": "Enduring Legacy",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "EnduringLegacyReservationPlayer",
+    "nameRu": "Долговечное наследие",
+    "description": {
+     "en": "Applies the Auras of socketed Banner Skills around you, affecting you and nearby allies constantly without placing the Banners.",
+     "ru": "Накладывает ауры размещённых умений знамён вокруг героя, постоянно действуя на него и ближайших союзников, без установки знамён."
+    }
+   }
+  ],
+  "options": [
+   {
+    "name": "Armour and Evasion",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "allies_in_your_presence_gain_armour_and_evasion_rating_equal_to_%_of_respective_stats_from_your_armour_items",
+      "values": [
+       25,
+       25
+      ],
+      "ranges": [
+       [
+        15,
+        25
+       ],
+       [
+        15,
+        25
+       ]
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Life and Mana Regeneration",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "allies_in_your_presence_gain_x_life_regen_per_second_equal_to_%_of_your_maximum_life",
+      "values": [
+       4
+      ],
+      "ranges": [
+       [
+        2,
+        4
+       ]
+      ]
+     },
+     {
+      "stat": "allies_in_your_presence_gain_x_mana_regen_per_second_equal_to_%_of_your_maximum_mana",
+      "values": [
+       4
+      ],
+      "ranges": [
+       [
+        2,
+        4
+       ]
+      ]
+     }
+    ],
+    "group": 1
+   },
+   {
+    "name": "Main Hand Attack Damage",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "aura_grant_%_base_main_hand_attack_damage_to_nearby_allies",
+      "values": [
+       15
+      ],
+      "ranges": [
+       [
+        10,
+        15
+       ]
+      ]
+     }
+    ],
+    "group": 1
+   }
+  ],
+  "picks": [
+   0
+  ],
+  "runeforge": {
+   "FourBodyStrDex9": [
+    "FourBodyStrDex9VerisiumUnique1"
+   ]
+  }
  },
  {
   "id": "unique-irongrasp",
   "name": "Irongrasp",
-  "base": "Vagabond Armour",
+  "base": "Knight Armour",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 16,
+  "levelReq": 45,
   "req": {
-   "str": 17,
-   "dex": 17
+   "str": 41,
+   "dex": 41
   },
   "properties": {
-   "armour": 83,
-   "evasion": 71
+   "armour": 195,
+   "evasion": 176
   },
   "implicits": [],
   "explicits": [
@@ -16817,13 +17529,13 @@
   ],
   "tags": [
    "str_dex_armour",
-   "maraketh_basetype",
+   "karui_basetype",
    "body_armour",
    "armour"
   ],
   "source": "pob",
   "nameRu": "Железная хватка",
-  "baseRu": "Доспех бродяги",
+  "baseRu": "Рыцарский доспех",
   "art": "Art/2DItems/Armours/BodyArmours/Uniques/Irongrasp",
   "sockets": [
    2,
@@ -17687,6 +18399,30 @@
   "implicits": [],
   "explicits": [
    {
+    "stat": "local_armour_and_energy_shield_+%",
+    "values": [
+     160
+    ],
+    "ranges": [
+     [
+      120,
+      160
+     ]
+    ]
+   },
+   {
+    "stat": "base_maximum_mana",
+    "values": [
+     100
+    ],
+    "ranges": [
+     [
+      60,
+      100
+     ]
+    ]
+   },
+   {
     "stat": "additional_strength",
     "values": [
      30
@@ -17715,18 +18451,6 @@
     "values": [
      75
     ]
-   },
-   {
-    "stat": "added_thorns_cold_base_damage_%_of_maximum_mana",
-    "values": [
-     18
-    ],
-    "ranges": [
-     [
-      10,
-      18
-     ]
-    ]
    }
   ],
   "tags": [
@@ -17742,6 +18466,19 @@
   "sockets": [
    2,
    3
+  ],
+  "grants": [
+   {
+    "name": "Arctic Tomb",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "ArcticTombPlayer",
+    "nameRu": "Северный свод",
+    "description": {
+     "en": "While active, periodically grants stages of an icy barrier that gives you more Armour per stage. Being Hit by an Enemy while you have this buff consumes all stages to Trigger Arctic Force, releasing a burst of Cold Spell damage around you.",
+     "ru": "Пока умение активно, периодически дарует стадии ледяного барьера, дарующего герою больше брони за каждую стадию. Получение удара от врага, пока на героя действует этот положительный эффект, расходует все стадии и вызывает срабатывание Силы севера, выпуская вспышку урона от холода чарами вокруг героя."
+    }
+   }
   ],
   "runeforge": {
    "FourBodyStrInt3": [
@@ -17862,8 +18599,8 @@
   "rarity": "unique",
   "levelReq": 67,
   "req": {
-   "str": 67,
-   "int": 67
+   "str": 65,
+   "int": 65
   },
   "properties": {
    "armour": 273,
@@ -18179,6 +18916,24 @@
   "implicits": [],
   "explicits": [
    {
+    "stat": "local_armour_and_energy_shield_+%",
+    "values": [
+     200
+    ],
+    "ranges": [
+     [
+      150,
+      200
+     ]
+    ]
+   },
+   {
+    "stat": "maximum_mana_+%",
+    "values": [
+     -25
+    ]
+   },
+   {
     "stat": "base_chaos_damage_resistance_%",
     "values": [
      17
@@ -18346,6 +19101,18 @@
     ]
    },
    {
+    "stat": "base_maximum_life",
+    "values": [
+     60
+    ],
+    "ranges": [
+     [
+      50,
+      60
+     ]
+    ]
+   },
+   {
     "stat": "additional_dexterity",
     "values": [
      20
@@ -18354,18 +19121,6 @@
      [
       10,
       20
-     ]
-    ]
-   },
-   {
-    "stat": "self_bleed_duration_+%",
-    "values": [
-     -60
-    ],
-    "ranges": [
-     [
-      -60,
-      -40
      ]
     ]
    },
@@ -18387,6 +19142,19 @@
   "sockets": [
    2,
    3
+  ],
+  "grants": [
+   {
+    "name": "Guillotine",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "GuillotineDropPlayer",
+    "nameRu": "Гильотина",
+    "description": {
+     "en": "Manifest the Executioner's guillotine to Slam your target after a short delay, dealing immense Bleeding damage and Culling enemies if their life is low enough. Enemies around you that can be Culled will be highlighted.",
+     "ru": "Герой воплощает гильотину палача, которая спустя короткое время совершает мощный удар по цели, наносит огромный урон от кровотечения и добивает врагов, если их здоровье достаточно мало. Враги поблизости, которых можно добить, будут подсвечены. "
+    }
+   }
   ],
   "runeforge": {
    "FourBodyDexInt1": [
@@ -18482,7 +19250,7 @@
   }
  },
  {
-  "id": "unique-the_dancing_mirage",
+  "id": "unique-vow_of_naoma",
   "name": "Vow of Naoma",
   "base": "Wayfarer Jacket",
   "itemClass": "body_armour",
@@ -18548,6 +19316,19 @@
   "sockets": [
    2,
    3
+  ],
+  "grants": [
+   {
+    "name": "Dancing Mirages",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "DancingMiragesPlayer",
+    "nameRu": "Танцующие миражи",
+    "description": {
+     "en": "While active, passively leaves sand mirages of your recent past. Cast the Spell to return to the oldest mirage, teleporting to that location and granting Tailwind.",
+     "ru": "Пока действует, умение пассивно оставляет песчаные миражи недавнего прошлого героя. Сотворение этих чар возвращает героя к самому раннему миражу, перемещая его в прежнее место и даруя ему Попутный ветер."
+    }
+   }
   ],
   "runeforge": {
    "FourBodyDexInt4": [
@@ -18726,7 +19507,11 @@
     ]
    },
    {
-    "stat": "smoke_cloud_while_stationary_radius",
+    "stat": "double_evasion_rating_while_sprinting",
+    "values": []
+   },
+   {
+    "stat": "enemies_in_presence_are_blinded",
     "values": []
    }
   ],
@@ -18743,6 +19528,19 @@
   "sockets": [
    2,
    3
+  ],
+  "grants": [
+   {
+    "name": "Shadow Illusion",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "ShadowIllusionPlayer",
+    "nameRu": "Теневая иллюзия",
+    "description": {
+     "en": "While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit. The same explosion is also Triggered if you are Hit while Sprinting.",
+     "ru": "Пока умение активно, герой создаёт кратковременную тень при каждом увороте кувырком. Созданные таким образом тени имеют 1 здоровья и вызывают взрыв, если будут уничтожены ударом врага. Такой же взрыв срабатывает, если герой получит удар во время спринта. "
+    }
+   }
   ],
   "runeforge": {
    "FourBodyDexInt2": [
@@ -18768,6 +19566,18 @@
   "implicits": [],
   "explicits": [
    {
+    "stat": "local_evasion_and_energy_shield_+%",
+    "values": [
+     100
+    ],
+    "ranges": [
+     [
+      80,
+      100
+     ]
+    ]
+   },
+   {
     "stat": "base_maximum_mana",
     "values": [
      70
@@ -18789,6 +19599,12 @@
       20,
       30
      ]
+    ]
+   },
+   {
+    "stat": "max_power_charges",
+    "values": [
+     3
     ]
    },
    {
@@ -19006,19 +19822,26 @@
  {
   "id": "unique-zerphi_s_serape",
   "name": "Zerphi's Serape",
-  "base": "Scalper's Jacket",
+  "base": "Reckoner Jacket",
   "itemClass": "body_armour",
   "rarity": "unique",
-  "levelReq": 39,
+  "levelReq": 65,
   "req": {
-   "dex": 35,
-   "int": 35
+   "dex": 58,
+   "int": 58
   },
   "properties": {
-   "evasion": 154,
-   "energy_shield": 51
+   "evasion": 234,
+   "energy_shield": 72
   },
-  "implicits": [],
+  "implicits": [
+   {
+    "stat": "gain_X_tailwind_stacks_when_entering_stealth",
+    "values": [
+     1
+    ]
+   }
+  ],
   "explicits": [
    {
     "stat": "local_evasion_and_energy_shield_+%",
@@ -19033,44 +19856,36 @@
     ]
    },
    {
-    "stat": "base_maximum_mana",
+    "stat": "life_loss_%_per_minute_while_you_have_soul_eater",
     "values": [
-     60
+     1
+    ]
+   },
+   {
+    "stat": "life_regeneration_can_overcap_life",
+    "values": []
+   },
+   {
+    "stat": "life_regeneration_rate_+%_final_from_zerips_serape",
+    "values": [
+     -50
     ],
     "ranges": [
      [
-      40,
-      60
+      -50,
+      0
      ]
     ]
    },
    {
-    "stat": "local_attribute_requirements_+%",
+    "stat": "life_regeneration_rate_+%_per_soul_eater_stack",
     "values": [
-     50
-    ]
-   },
-   {
-    "stat": "life_regeneration_rate_+%",
-    "values": [
-     -30
+     4
     ],
     "ranges": [
      [
-      -30,
-      -30
-     ]
-    ]
-   },
-   {
-    "stat": "mana_regeneration_rate_+%",
-    "values": [
-     -30
-    ],
-    "ranges": [
-     [
-      -30,
-      -30
+      2,
+      4
      ]
     ]
    },
@@ -19081,14 +19896,14 @@
   ],
   "tags": [
    "dex_int_armour",
-   "vaal_basetype",
+   "thebeast_basetype",
    "body_armour",
    "armour"
   ],
   "source": "pob",
   "league": "Dawn of the Hunt",
   "nameRu": "Сарапе Зерфи",
-  "baseRu": "Накидка спекулянта",
+  "baseRu": "Плащ сводящего счёты",
   "art": "Art/2DItems/Armours/BodyArmours/Uniques/ZerphisSerape",
   "sockets": [
    2,
@@ -19771,6 +20586,18 @@
     ]
    },
    {
+    "stat": "local_base_physical_damage_reduction_rating",
+    "values": [
+     60
+    ],
+    "ranges": [
+     [
+      40,
+      60
+     ]
+    ]
+   },
+   {
     "stat": "base_maximum_life",
     "values": [
      60
@@ -19795,10 +20622,14 @@
     ]
    },
    {
-    "stat": "unique_boots_secondary_ground_ignite_while_moving_base_fire_damage_%_of_life",
+    "stat": "base_armour_%_applies_to_fire_damage",
     "values": [
-     10
+     25
     ]
+   },
+   {
+    "stat": "cannot_gain_flammability",
+    "values": []
    }
   ],
   "tags": [
@@ -19814,6 +20645,19 @@
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Flamewalker",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "FlamewalkerPlayer",
+    "nameRu": "Огнеход",
+    "description": {
+     "en": "While active, stride forth with the glorious aid of Ngamahu leaving a trail of Ignited Ground with every step. Ignites inflicted by this skill are able to Spread. ",
+     "ru": "Пока умение активно, герой ступает вперёд со славной помощью Нгамаху, оставляя след из подожжённой земли с каждым шагом. Наложенные этим умением поджоги могут распространяться."
+    }
+   }
   ],
   "runeforge": {
    "FourBootsStr5": [
@@ -19894,7 +20738,7 @@
     "nameRu": "Разложение",
     "description": {
      "en": "Consume a Corpse to create a cloud of flammable gas that inflicts Necrotic Poison on enemies within it. Detonator Skills will explode the gas cloud, creating a fiery blast.",
-     "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Эффекты подожжённой земли или умения детонации взорвут облако огнём."
+     "ru": "Поглощает труп и создаёт облако горючего газа, которое накладывает некротическое отравление на врагов в нём. Умения детонации взорвут облако огнём."
     }
    }
   ],
@@ -19950,21 +20794,21 @@
     ]
    },
    {
-    "stat": "chance_to_be_inflicted_with_an_ailment_+%",
+    "stat": "hazard_critical_strike_chance_+%",
     "values": [
-     100
+     20
     ],
     "ranges": [
      [
-      80,
-      100
+      10,
+      20
      ]
     ]
    },
    {
-    "stat": "movement_speed_+%_while_affected_by_ailment",
+    "stat": "hazard_critical_strike_multiplier_+",
     "values": [
-     25
+     50
     ]
    }
   ],
@@ -19981,6 +20825,19 @@
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Bonespear Field",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "BonespearFieldPlayer",
+    "nameRu": "Поле костяных копий",
+    "description": {
+     "en": "Stomp the ground causing a field of bone spears to burst out of the ground in front of you. The spears remain for a duration, or explode when enemies touch them, damaging, Maiming and Impaling them.",
+     "ru": "Герой топает о землю, вызывая появление из земли перед собой поля костяных копий. Копья остаются на земле некоторое время и взрываются, если враги коснутся их, нанося урон, накладывая увечье и прокалывая врагов."
+    }
+   }
   ],
   "runeforge": {
    "FourBootsStr3": [
@@ -20035,6 +20892,18 @@
     "stat": "physical_ranged_attack_damage_taken_+",
     "values": [
      -10
+    ]
+   },
+   {
+    "stat": "block_chance_+%_while_sprinting",
+    "values": [
+     100
+    ]
+   },
+   {
+    "stat": "sprint_movement_speed_+%",
+    "values": [
+     20
     ]
    }
   ],
@@ -20425,18 +21294,6 @@
     ]
    },
    {
-    "stat": "base_maximum_lightning_damage_resistance_%",
-    "values": [
-     5
-    ],
-    "ranges": [
-     [
-      3,
-      5
-     ]
-    ]
-   },
-   {
     "stat": "base_lightning_damage_resistance_%",
     "values": [
      50
@@ -20445,6 +21302,22 @@
      [
       30,
       50
+     ]
+    ]
+   },
+   {
+    "stat": "unique_trigger_thunderous_impact_on_landing",
+    "values": []
+   },
+   {
+    "stat": "additional_dexterity",
+    "values": [
+     15
+    ],
+    "ranges": [
+     [
+      10,
+      15
      ]
     ]
    }
@@ -20461,6 +21334,19 @@
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Thunderous Impact",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "TriggeredThunderousImpactPlayer",
+    "nameRu": "Громовой удар",
+    "description": {
+     "en": "Slam the ground with thunderous force, dealing attack damage which isn't based on your equipped weapon, and leaving Shocked Ground in the area.",
+     "ru": "Герой совершает мощный громовой удар по земле, нанося урон от атак, не основанный на оружии в руках, и оставляя заряженную землю в области."
+    }
+   }
   ],
   "runeforge": {
    "FourBootsDex4": [
@@ -20509,6 +21395,18 @@
    },
    {
     "stat": "base_maximum_life",
+    "values": [
+     40
+    ],
+    "ranges": [
+     [
+      20,
+      40
+     ]
+    ]
+   },
+   {
+    "stat": "base_maximum_mana",
     "values": [
      40
     ],
@@ -20764,6 +21662,10 @@
    {
     "stat": "unique_no_curse_delay",
     "values": []
+   },
+   {
+    "stat": "keystone_hex_master",
+    "values": []
    }
   ],
   "tags": [
@@ -20994,17 +21896,30 @@
    {
     "stat": "local_armour_and_evasion_+%",
     "values": [
-     50
+     100
     ],
     "ranges": [
      [
-      30,
-      50
+      60,
+      100
      ]
     ]
    },
    {
-    "stat": "stun_threshold_+",
+    "stat": "gain_X_valour_per_metre_travelled",
+    "values": [
+     1
+    ]
+   },
+   {
+    "stat": "has_alternating_armour_and_evasion_+%",
+    "values": [
+     100,
+     100
+    ]
+   },
+   {
+    "stat": "stun_and_ailment_threshold_+",
     "values": [
      50
     ],
@@ -21014,22 +21929,6 @@
       50
      ]
     ]
-   },
-   {
-    "stat": "ailment_threshold_+",
-    "values": [
-     50
-    ],
-    "ranges": [
-     [
-      30,
-      50
-     ]
-    ]
-   },
-   {
-    "stat": "keystone_iron_reflexes",
-    "values": []
    }
   ],
   "tags": [
@@ -21149,6 +22048,19 @@
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Bastion of Light",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "BastionOfLightPlayer",
+    "nameRu": "Бастион света",
+    "description": {
+     "en": "While stationary a Bastion of Light starts to charge. When fully charged, Consecrated Ground is placed at your feet and grants the Bastion of Light Buff which provides Life Regeneration, Movement Speed, Elemental Ailment Immunity and Light Stun Immunity.",
+     "ru": "При нахождении на одном месте герой начинает заряжать Бастион света. После полной зарядки у его ног появляется освящённая земля и дарует положительный эффект Бастиона света, предоставляющий регенерацию здоровья, скорость передвижения и иммунитет к стихийным состояниям и лёгкому оглушению."
+    }
+   }
   ],
   "runeforge": {
    "FourBootsStrDex3": [
@@ -21430,17 +22342,17 @@
  {
   "id": "unique-beetlebite",
   "name": "Beetlebite",
-  "base": "Velour Shoes",
+  "base": "Threaded Shoes",
   "itemClass": "boots",
   "rarity": "unique",
-  "levelReq": 54,
+  "levelReq": 16,
   "req": {
-   "dex": 40,
-   "int": 40
+   "dex": 14,
+   "int": 14
   },
   "properties": {
-   "evasion": 102,
-   "energy_shield": 32
+   "evasion": 35,
+   "energy_shield": 15
   },
   "implicits": [],
   "explicits": [
@@ -21469,29 +22381,59 @@
     ]
    },
    {
+    "stat": "attack_added_physical_damage",
+    "values": [
+     7,
+     14
+    ],
+    "ranges": [
+     [
+      5,
+      7
+     ],
+     [
+      10,
+      14
+     ]
+    ]
+   },
+   {
     "stat": "aggravate_bleeding_on_enemies_when_they_enter_your_presence",
     "values": []
    },
    {
-    "stat": "thorns_damage_+%",
+    "stat": "knockback_chance_%_against_bleeding_enemies_with_hits",
     "values": [
-     100
+     50
     ]
    }
   ],
   "tags": [
    "dex_int_armour",
-   "oriath_basetype",
+   "maraketh_basetype",
    "boots",
    "armour"
   ],
   "source": "pob",
   "nameRu": "Жучиный укус",
-  "baseRu": "Бархатные ботинки",
+  "baseRu": "Прошитые ботинки",
   "art": "Art/2DItems/Armours/Boots/Uniques/ChainsOfDeshret",
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Beetle Swarm",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "BeetleSwarmPlayer",
+    "nameRu": "Жучиный рой",
+    "description": {
+     "en": "Harness Kelari's power to passively summon Beetle Minions to your aid and Consume Corpses in your Presence to cause even more to burst forth. The Beetles rush towards enemies and explode, Breaking their Armour.",
+     "ru": "Наделяет героя силой Келари, пассивно призывая приспешников-жуков ему на помощь и поглощая трупы в его присутствии, из которых вырывается ещё больше жуков. Жуки рвутся к врагам и взрываются, разрушая их броню."
+    }
+   }
   ],
   "runeforge": {
    "FourBootsDexInt2": [
@@ -21643,9 +22585,9 @@
     ]
    },
    {
-    "stat": "critical_strike_multiplier_+_per_power_charge",
+    "stat": "created_remnants_have_%_chance_to_be_power_charge_remnants",
     "values": [
-     12
+     20
     ]
    }
   ],
@@ -21662,6 +22604,19 @@
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Power Leylines",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "PowerLeylinesPlayer",
+    "nameRu": "Энергетические линии",
+    "description": {
+     "en": "While active, the earth offers its lifeforce to you, revealing areas of latent Power. Standing over the area for the full duration causes the energy to dissipate and grants you a Power Charge.",
+     "ru": "Пока умение активно, земля одаривает героя жизненной силой, и он может видеть области дремлющей энергии. Стояние в области на протяжении полного времени действия рассеивает энергию и дарует герою заряд энергии."
+    }
+   }
   ],
   "cultivate": [
    {
@@ -21872,6 +22827,10 @@
       330
      ]
     ]
+   },
+   {
+    "stat": "local_unique_projectile_attacks_advance_deaths_chords",
+    "values": []
    }
   ],
   "tags": [
@@ -23317,6 +24276,10 @@
   },
   "implicits": [
    {
+    "stat": "local_crossbow_no_ammo_skills_and_give_alternate_grenade_default_attack",
+    "values": []
+   },
+   {
     "stat": "grenade_skill_cooldown_speed_+%",
     "values": [
      35
@@ -23327,10 +24290,6 @@
       35
      ]
     ]
-   },
-   {
-    "stat": "local_crossbow_no_ammo_skills_and_give_alternate_grenade_default_attack",
-    "values": []
    }
   ],
   "explicits": [
@@ -23487,10 +24446,6 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "local_flask_recovers_instantly",
-    "values": []
-   },
-   {
     "stat": "local_charges_used_+%+local_flask_consume_charges_used_+%_when_used",
     "values": [
      150
@@ -23503,33 +24458,11 @@
     ]
    },
    {
-    "stat": "local_flask_ward_regeneration_per_minute_%_during_flask_effect",
+    "stat": "local_unique_flask_lose_%_of_current_ward_when_flask_effect_ends+local_unique_flask_gain_%_of_lost_ward_as_guard_when_flask_effect_ends+local_unique_flask_lost_ward_gained_as_guard_duration_ms_when_flask_effect_ends",
     "values": [
-     5
-    ],
-    "ranges": [
-     [
-      2.5,
-      5
-     ]
-    ]
-   },
-   {
-    "stat": "local_unique_flask_gain_%_of_current_ward_as_guard_when_flask_effect_ends+local_unique_flask_ward_gained_as_guard_duration_ms_when_flask_effect_ends",
-    "values": [
+     50,
+     200,
      10
-    ]
-   },
-   {
-    "stat": "local_unique_flask_life_recovered_above_effective_life_is_instead_added_as_guard_for_X_seconds",
-    "values": [
-     10
-    ]
-   },
-   {
-    "stat": "local_unique_flask_life_recovered_above_effective_life_is_instead_added_as_guard_for_X_seconds",
-    "values": [
-     20
     ]
    }
   ],
@@ -25029,14 +25962,14 @@
     ]
    },
    {
-    "stat": "spell_damage_+%",
+    "stat": "foci_mod_all_spell_damage_+%_final",
     "values": [
-     40
+     16
     ],
     "ranges": [
      [
-      20,
-      40
+      13,
+      16
      ]
     ]
    },
@@ -25107,14 +26040,14 @@
     ]
    },
    {
-    "stat": "spell_damage_+%",
+    "stat": "foci_mod_all_spell_damage_+%_final",
     "values": [
-     50
+     18
     ],
     "ranges": [
      [
-      40,
-      50
+      13,
+      18
      ]
     ]
    },
@@ -25222,9 +26155,9 @@
     ]
    },
    {
-    "stat": "mana_regeneration_rate_+%_while_stationary",
+    "stat": "the_eternal_spark_flask_mana_to_recover_+%_final",
     "values": [
-     40
+     100
     ]
    }
   ],
@@ -25296,13 +26229,13 @@
    {
     "stat": "spell_critical_strike_chance_+%_per_100_max_life_with_non_channelling_skills",
     "values": [
-     3
+     1
     ]
    },
    {
     "stat": "spell_damage_+%_per_100_max_life_with_non_channelling_skills",
     "values": [
-     6
+     7
     ]
    }
   ],
@@ -25845,6 +26778,191 @@
   }
  },
  {
+  "id": "unique-caged_mammoth",
+  "name": "Caged Mammoth",
+  "base": "Titan Mitts",
+  "itemClass": "gloves",
+  "rarity": "unique",
+  "levelReq": 54,
+  "req": {
+   "str": 67
+  },
+  "properties": {
+   "armour": 137
+  },
+  "implicits": [],
+  "explicits": [
+   {
+    "stat": "local_physical_damage_reduction_rating_+%",
+    "values": [
+     110
+    ],
+    "ranges": [
+     [
+      80,
+      110
+     ]
+    ]
+   },
+   {
+    "stat": "attack_added_physical_damage",
+    "values": [
+     10,
+     15
+    ]
+   },
+   {
+    "stat": "aftershocks_create_jagged_ground_chance_%",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      10,
+      20
+     ]
+    ]
+   },
+   {
+    "stat": "glory_generation_+%",
+    "values": [
+     30
+    ],
+    "ranges": [
+     [
+      20,
+      30
+     ]
+    ]
+   },
+   {
+    "stat": "melee_skill_detonation_time_+%",
+    "values": [
+     -75
+    ],
+    "ranges": [
+     [
+      -75,
+      -25
+     ]
+    ]
+   },
+   {
+    "stat": "your_slam_aftershock_chance_%",
+    "values": [
+     10
+    ]
+   }
+  ],
+  "tags": [
+   "str_armour",
+   "oriath_basetype",
+   "gloves",
+   "armour"
+  ],
+  "source": "pob",
+  "league": "Conquerors of Wraeclast",
+  "baseRu": "Рукавицы титана",
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr07",
+  "sockets": [
+   1,
+   2
+  ],
+  "handWraps": {
+   "local_physical_damage_reduction_rating_+%": {
+    "from": [
+     [
+      80,
+      110
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "hand_wraps_evasion_rating_and_energy_shield_+%_final",
+      "values": [
+       20
+      ],
+      "ranges": [
+       [
+        15,
+        20
+       ]
+      ]
+     }
+    ]
+   },
+   "attack_added_physical_damage": {
+    "mods": [
+     {
+      "stat": "non_skill_base_all_damage_%_to_gain_as_physical_with_attacks",
+      "values": [
+       20
+      ],
+      "ranges": [
+       [
+        10,
+        20
+       ]
+      ]
+     }
+    ]
+   },
+   "aftershocks_create_jagged_ground_chance_%": {
+    "from": [
+     [
+      10,
+      20
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "gain_x_rage_on_melee_hit",
+      "values": [
+       5
+      ],
+      "ranges": [
+       [
+        3,
+        5
+       ]
+      ]
+     }
+    ]
+   },
+   "glory_generation_+%": {
+    "from": [
+     [
+      20,
+      30
+     ]
+    ],
+    "mods": []
+   },
+   "melee_skill_detonation_time_+%": {
+    "from": [
+     [
+      -75,
+      -25
+     ]
+    ],
+    "mods": []
+   },
+   "your_slam_aftershock_chance_%": {
+    "mods": [
+     {
+      "stat": "lose_all_rage_on_reaching_maximum_rage",
+      "values": []
+     }
+    ]
+   }
+  },
+  "runeforge": {
+   "FourGlovesStr7": [
+    "FourGlovesStr7VerisiumUnique1"
+   ]
+  }
+ },
+ {
   "id": "unique-dreadfist",
   "name": "Dreadfist",
   "base": "Bolstered Mitts",
@@ -25919,9 +27037,6 @@
   "sockets": [
    1,
    2
-  ],
-  "unparsed": [
-   "UniqueCriticalsCannotConsumeImpale1"
   ],
   "handWraps": {
    "local_physical_damage_reduction_rating_+%": {
@@ -26140,7 +27255,7 @@
   "base": "Moulded Mitts",
   "itemClass": "gloves",
   "rarity": "unique",
-  "levelReq": 33,
+  "levelReq": 60,
   "req": {
    "str": 42
   },
@@ -26188,6 +27303,18 @@
    {
     "stat": "lose_all_rage_on_reaching_maximum_rage",
     "values": []
+   },
+   {
+    "stat": "maximum_rage",
+    "values": [
+     10
+    ],
+    "ranges": [
+     [
+      -10,
+      10
+     ]
+    ]
    }
   ],
   "tags": [
@@ -26325,6 +27452,28 @@
      }
     ]
    },
+   "maximum_rage": {
+    "from": [
+     [
+      -10,
+      10
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "maximum_rage",
+      "values": [
+       10
+      ],
+      "ranges": [
+       [
+        -10,
+        10
+       ]
+      ]
+     }
+    ]
+   },
    "base_gain_x_rage_on_hit": {
     "from": [
      [
@@ -26342,18 +27491,6 @@
        [
         6,
         8
-       ]
-      ]
-     },
-     {
-      "stat": "maximum_rage",
-      "values": [
-       1
-      ],
-      "ranges": [
-       [
-        -10,
-        10
        ]
       ]
      }
@@ -26615,19 +27752,11 @@
     ]
    },
    {
-    "stat": "physical_damage_+%",
-    "values": [
-     20
-    ],
-    "ranges": [
-     [
-      10,
-      20
-     ]
-    ]
+    "stat": "enemy_knockback_direction_is_reversed",
+    "values": []
    },
    {
-    "stat": "enemy_knockback_direction_is_reversed",
+    "stat": "inflict_sundered_armour_on_knock_back",
     "values": []
    }
   ],
@@ -26685,20 +27814,6 @@
      }
     ]
    },
-   "physical_damage_+%": {
-    "from": [
-     [
-      10,
-      20
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "attack_damage_is_lucky_if_surrounded",
-      "values": []
-     }
-    ]
-   },
    "enemy_knockback_direction_is_reversed": {
     "mods": [
      {
@@ -26726,8 +27841,15 @@
         24
        ]
       ]
+     },
+     {
+      "stat": "attack_damage_is_lucky_if_surrounded",
+      "values": []
      }
     ]
+   },
+   "inflict_sundered_armour_on_knock_back": {
+    "mods": []
    }
   },
   "runeforge": {
@@ -26809,6 +27931,10 @@
       30
      ]
     ]
+   },
+   {
+    "stat": "ignore_strength_requirements_of_weapons_equipped_in_main_hand",
+    "values": []
    },
    {
     "stat": "keystone_giants_blood",
@@ -26939,6 +28065,9 @@
       ]
      }
     ]
+   },
+   "ignore_strength_requirements_of_weapons_equipped_in_main_hand": {
+    "mods": []
    }
   },
   "runeforge": {
@@ -27392,26 +28521,26 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "local_evasion_rating_+%",
+    "stat": "local_base_evasion_rating",
     "values": [
-     60
+     50
     ],
     "ranges": [
      [
-      40,
-      60
+      30,
+      50
      ]
     ]
    },
    {
-    "stat": "accuracy_rating",
+    "stat": "local_energy_shield",
     "values": [
-     100
+     50
     ],
     "ranges": [
      [
-      60,
-      100
+      30,
+      50
      ]
     ]
    },
@@ -27428,15 +28557,15 @@
     ]
    },
    {
-    "stat": "attack_speed_+%_while_on_full_mana",
-    "values": [
-     25
-    ]
-   },
-   {
     "stat": "full_mana_threshold_%_override",
     "values": [
      90
+    ]
+   },
+   {
+    "stat": "skill_speed_+%_while_on_full_mana",
+    "values": [
+     12
     ]
    }
   ],
@@ -27453,6 +28582,19 @@
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Idle Hands",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "IdleHandsPlayer",
+    "nameRu": "Праздные руки",
+    "description": {
+     "en": "While active, your hands take on a mind of their own, periodically creating Puppets of yourself to cast one of your Spells from your first valid Weapon Set. For each different Spell your Puppets cast, you gain  increased Skill Speed. Puppets can only cast damaging, non-Channelling, non-Buff Spells you could cast that have no cooldown.",
+     "ru": "Пока умение активно, руки героя начинают жить собственной жизнью, периодически создавая марионеточные куклы героя, которые используют одни из чар героя из первого подходящего набора оружия. За каждые отличные от других чары, сотворённые куклами, герой получает повышенную скорость умений. Куклы могут сотворить только наносящие урон, не поддерживаемые, не являющиеся положительным эффектом чары без перезарядки, которые может сотворить сам герой. "
+    }
+   }
   ],
   "cultivate": [
    {
@@ -27537,50 +28679,6 @@
    }
   ],
   "handWraps": {
-   "local_evasion_rating_+%": {
-    "from": [
-     [
-      40,
-      60
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "hand_wraps_evasion_rating_and_energy_shield_+%_final",
-      "values": [
-       15
-      ],
-      "ranges": [
-       [
-        10,
-        15
-       ]
-      ]
-     }
-    ]
-   },
-   "accuracy_rating": {
-    "from": [
-     [
-      60,
-      100
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "attacks_chance_to_blind_on_hit_%",
-      "values": [
-       20
-      ],
-      "ranges": [
-       [
-        10,
-        20
-       ]
-      ]
-     }
-    ]
-   },
    "additional_intelligence": {
     "from": [
      [
@@ -27603,16 +28701,6 @@
      }
     ]
    },
-   "attack_speed_+%_while_on_full_mana": {
-    "mods": [
-     {
-      "stat": "hand_wraps_attack_damage_+%_final_on_low_mana",
-      "values": [
-       25
-      ]
-     }
-    ]
-   },
    "full_mana_threshold_%_override": {
     "mods": [
      {
@@ -27622,6 +28710,58 @@
       ]
      }
     ]
+   },
+   "local_base_evasion_rating": {
+    "from": [
+     [
+      30,
+      50
+     ]
+    ],
+    "mods": [
+     {
+      "stat": "hand_wraps_evasion_rating_and_energy_shield_+%_final",
+      "values": [
+       13
+      ],
+      "ranges": [
+       [
+        10,
+        15
+       ]
+      ]
+     },
+     {
+      "stat": "hand_wraps_attack_damage_+%_final_on_low_mana",
+      "values": [
+       25
+      ]
+     },
+     {
+      "stat": "attacks_chance_to_blind_on_hit_%",
+      "values": [
+       12
+      ],
+      "ranges": [
+       [
+        10,
+        20
+       ]
+      ]
+     }
+    ]
+   },
+   "local_energy_shield": {
+    "from": [
+     [
+      30,
+      50
+     ]
+    ],
+    "mods": []
+   },
+   "skill_speed_+%_while_on_full_mana": {
+    "mods": []
    }
   },
   "runeforge": {
@@ -28330,6 +29470,19 @@
    1,
    2
   ],
+  "grants": [
+   {
+    "name": "Candlemaker's Incinerate",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "CandlemakersIncineratePlayer",
+    "nameRu": "Испепеление свечедела",
+    "description": {
+     "en": "Conjure a torrent of Fire from your hand, Igniting enemies in front of you. The flames grow stronger the longer you Channel. Consumes a Fire Infusion if possible to gain massively increased Range and apply Exposure. ",
+     "ru": "Герой выпускает из ладони поток огня, поджигая врагов перед собой. Пламя становится тем сильнее, чем дольше поддерживается умение. Поглощает насыщение огнём, если возможно, чтобы резко увеличить дальность и накладывать восприимчивость. "
+    }
+   }
+  ],
   "handWraps": {
    "local_energy_shield_+%": {
     "from": [
@@ -28779,18 +29932,6 @@
     ]
    },
    {
-    "stat": "base_cast_speed_+%",
-    "values": [
-     -25
-    ],
-    "ranges": [
-     [
-      -25,
-      -15
-     ]
-    ]
-   },
-   {
     "stat": "additional_intelligence",
     "values": [
      15
@@ -28800,6 +29941,12 @@
       10,
       15
      ]
+    ]
+   },
+   {
+    "stat": "total_cast_time_+_ms@1",
+    "values": [
+     0.1
     ]
    }
   ],
@@ -28828,28 +29975,6 @@
      }
     ]
    },
-   "base_cast_speed_+%": {
-    "from": [
-     [
-      -25,
-      -15
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "attack_speed_+%",
-      "values": [
-       -25
-      ],
-      "ranges": [
-       [
-        -25,
-        -15
-       ]
-      ]
-     }
-    ]
-   },
    "additional_intelligence": {
     "from": [
      [
@@ -28873,6 +29998,22 @@
       30
      ]
     ],
+    "mods": [
+     {
+      "stat": "attack_speed_+%",
+      "values": [
+       -25
+      ],
+      "ranges": [
+       [
+        -25,
+        -15
+       ]
+      ]
+     }
+    ]
+   },
+   "total_cast_time_+_ms@1": {
     "mods": []
    }
   },
@@ -29481,10 +30622,6 @@
     "values": [
      100
     ]
-   },
-   {
-    "stat": "no_mana_regeneration_if_not_crit_recently",
-    "values": []
    }
   ],
   "tags": [
@@ -29501,6 +30638,19 @@
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Siren's Scales",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "SirensScalesPlayer",
+    "nameRu": "Чешуя сирены",
+    "description": {
+     "en": "While active, constantly drains your mana to harness the scales of Diamora, reducing the amount of Physical and Cold Hit Damage taken.",
+     "ru": "Пока активно, умение непрерывно расходует ману героя, наделяя его чешуёй Диаморы, снижающей получаемый физический урон и урон от холода от ударов."
+    }
+   }
   ],
   "handWraps": {
    "local_energy_shield_+%": {
@@ -29595,14 +30745,6 @@
       "values": [
        100
       ]
-     }
-    ]
-   },
-   "no_mana_regeneration_if_not_crit_recently": {
-    "mods": [
-     {
-      "stat": "no_mana_regeneration",
-      "values": []
      }
     ]
    }
@@ -29784,7 +30926,7 @@
   }
  },
  {
-  "id": "unique-aerisvane_s_wings",
+  "id": "unique-pledge_of_absolution",
   "name": "Pledge of Absolution",
   "base": "Burnished Gauntlets",
   "itemClass": "gloves",
@@ -29825,20 +30967,44 @@
     ]
    },
    {
-    "stat": "additional_intelligence",
+    "stat": "base_deflection_rating_%_of_missing_armour",
     "values": [
-     30
+     100
+    ]
+   },
+   {
+    "stat": "armour_break_and_sundered_armour_duration_+%",
+    "values": [
+     100
     ],
     "ranges": [
      [
-      20,
-      30
+      80,
+      100
      ]
     ]
    },
    {
-    "stat": "decimating_strike",
+    "stat": "armour_break_physical_damage_%_dealt_as_armour_break_to_self",
+    "values": [
+     1
+    ]
+   },
+   {
+    "stat": "divine_strikes_buff_grant_while_armour_fully_broken",
     "values": []
+   },
+   {
+    "stat": "hits_against_self_have_armour_break_physical_damage_%_dealt_as_armour_break",
+    "values": [
+     60
+    ],
+    "ranges": [
+     [
+      40,
+      60
+     ]
+    ]
    }
   ],
   "tags": [
@@ -29891,36 +31057,6 @@
       "values": [
        10
       ]
-     }
-    ]
-   },
-   "additional_intelligence": {
-    "from": [
-     [
-      20,
-      30
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "base_cooldown_speed_+%",
-      "values": [
-       25
-      ],
-      "ranges": [
-       [
-        20,
-        25
-       ]
-      ]
-     }
-    ]
-   },
-   "decimating_strike": {
-    "mods": [
-     {
-      "stat": "deal_double_damage_to_enemies_on_full_life",
-      "values": []
      }
     ]
    }
@@ -30309,6 +31445,12 @@
     ]
    },
    {
+    "stat": "gain_X_reapers_touch_per_monster_power_of_slain_rare_or_unique_enemies",
+    "values": [
+     1
+    ]
+   },
+   {
     "stat": "local_culling_strike",
     "values": []
    }
@@ -30403,6 +31545,9 @@
       ]
      }
     ]
+   },
+   "gain_X_reapers_touch_per_monster_power_of_slain_rare_or_unique_enemies": {
+    "mods": []
    }
   },
   "runeforge": {
@@ -30835,27 +31980,21 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "local_energy_shield",
+    "stat": "local_armour_and_energy_shield_+%",
     "values": [
-     20
+     160
+    ],
+    "ranges": [
+     [
+      120,
+      160
+     ]
     ]
    },
    {
     "stat": "non_skill_base_fire_damage_%_to_convert_to_cold",
     "values": [
      100
-    ]
-   },
-   {
-    "stat": "additional_intelligence",
-    "values": [
-     20
-    ],
-    "ranges": [
-     [
-      10,
-      20
-     ]
     ]
    },
    {
@@ -30881,6 +32020,10 @@
       30
      ]
     ]
+   },
+   {
+    "stat": "cold_damage_can_ignite",
+    "values": []
    }
   ],
   "tags": [
@@ -30897,6 +32040,19 @@
    1,
    2
   ],
+  "grants": [
+   {
+    "name": "Frostflame",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "FrostflameReservationPlayer",
+    "nameRu": "Морозное пламя",
+    "description": {
+     "en": "While active, ice latches onto enemies you Ignite, rapidly Freezing them but preventing them from being Ignited further until the Ignite expires.",
+     "ru": "Пока умение активно, к подожжённым героем противникам прикрепляется лёд и стремительно их замораживает, но не допускает дальнейшие поджоги до окончания действия текущего поджога."
+    }
+   }
+  ],
   "handWraps": {
    "non_skill_base_fire_damage_%_to_convert_to_cold": {
     "mods": [
@@ -30904,28 +32060,6 @@
       "stat": "non_skill_base_fire_damage_%_to_convert_to_lightning",
       "values": [
        100
-      ]
-     }
-    ]
-   },
-   "additional_intelligence": {
-    "from": [
-     [
-      10,
-      20
-     ]
-    ],
-    "mods": [
-     {
-      "stat": "base_cooldown_speed_+%",
-      "values": [
-       15
-      ],
-      "ranges": [
-       [
-        10,
-        15
-       ]
       ]
      }
     ]
@@ -30952,8 +32086,26 @@
      }
     ]
    },
-   "local_energy_shield": {
+   "local_armour_and_energy_shield_+%": {
+    "from": [
+     [
+      120,
+      160
+     ]
+    ],
     "mods": [
+     {
+      "stat": "base_cooldown_speed_+%",
+      "values": [
+       13
+      ],
+      "ranges": [
+       [
+        10,
+        15
+       ]
+      ]
+     },
      {
       "stat": "base_maximum_fire_damage_resistance_%",
       "values": [
@@ -30981,6 +32133,9 @@
       30
      ]
     ],
+    "mods": []
+   },
+   "cold_damage_can_ignite": {
     "mods": []
    }
   },
@@ -31965,17 +33120,17 @@
  {
   "id": "unique-killjoy",
   "name": "Killjoy",
-  "base": "Linen Wraps",
+  "base": "Buckled Wraps",
   "itemClass": "gloves",
   "rarity": "unique",
-  "levelReq": 16,
+  "levelReq": 45,
   "req": {
-   "dex": 13,
-   "int": 13
+   "dex": 32,
+   "int": 32
   },
   "properties": {
-   "evasion": 23,
-   "energy_shield": 10
+   "evasion": 58,
+   "energy_shield": 19
   },
   "implicits": [],
   "explicits": [
@@ -32016,6 +33171,18 @@
     ]
    },
    {
+    "stat": "base_life_gained_on_enemy_death",
+    "values": [
+     35
+    ],
+    "ranges": [
+     [
+      25,
+      35
+     ]
+    ]
+   },
+   {
     "stat": "base_life_flasks_do_not_recover_life",
     "values": []
    },
@@ -32026,13 +33193,13 @@
   ],
   "tags": [
    "dex_int_armour",
-   "maraketh_basetype",
+   "karui_basetype",
    "gloves",
    "armour"
   ],
   "source": "pob",
   "nameRu": "Брюзга",
-  "baseRu": "Льняные обмотки",
+  "baseRu": "Обмотки с пряжками",
   "art": "Art/2DItems/Armours/Gloves/Uniques/Killjoy",
   "sockets": [
    1,
@@ -32122,6 +33289,15 @@
       ]
      }
     ]
+   },
+   "base_life_gained_on_enemy_death": {
+    "from": [
+     [
+      25,
+      35
+     ]
+    ],
+    "mods": []
    }
   },
   "runeforge": {
@@ -32884,14 +34060,14 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "accuracy_rating",
+    "stat": "local_physical_damage_reduction_rating_+%",
     "values": [
-     150
+     60
     ],
     "ranges": [
      [
-      100,
-      150
+      40,
+      60
      ]
     ]
    },
@@ -32924,6 +34100,22 @@
     "values": [
      25
     ]
+   },
+   {
+    "stat": "base_life_leech_from_physical_attack_damage_permyriad_vs_ignited_enemies",
+    "values": [
+     15
+    ],
+    "ranges": [
+     [
+      5,
+      15
+     ]
+    ]
+   },
+   {
+    "stat": "life_leech_also_recovers_based_on_fire_damage",
+    "values": []
    },
    {
     "stat": "life_leeched_from_hits_also_leeches_same_amount_to_allies_in_presence",
@@ -33179,6 +34371,18 @@
     ]
    },
    {
+    "stat": "stun_threshold_+",
+    "values": [
+     160
+    ],
+    "ranges": [
+     [
+      100,
+      160
+     ]
+    ]
+   },
+   {
     "stat": "base_skill_area_of_effect_+%",
     "values": [
      25
@@ -33216,7 +34420,7 @@
   }
  },
  {
-  "id": "unique-horns_of_bynden",
+  "id": "unique-horns_of_brynden",
   "name": "Horns of Brynden",
   "base": "Rusted Greathelm",
   "itemClass": "helmet",
@@ -33455,6 +34659,10 @@
    {
     "stat": "unique_double_presence_radius",
     "values": []
+   },
+   {
+    "stat": "you_have_packleader_buff",
+    "values": []
    }
   ],
   "tags": [
@@ -33470,6 +34678,19 @@
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Werewolf Pack",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "WerewolfPackPlayer",
+    "nameRu": "Стая волколаков",
+    "description": {
+     "en": "Activate to summon a Pack of Werewolf Companions. Werewolves explode dealing Cold Damage on death. Werewolves can be Buffed by Lunar Blessing.",
+     "ru": "При активации призывает стаю компаньонов-волколаков. При смерти волколаки взрываются, нанося урон от холода. Волколаки могут быть усилены положительным эффектом Лунного благословения."
+    }
+   }
   ],
   "runeforge": {
    "FourHelmetDex11": [
@@ -33530,10 +34751,6 @@
    },
    {
     "stat": "gain_tailwind_on_critical_hit",
-    "values": []
-   },
-   {
-    "stat": "lose_all_tailwind_when_hit",
     "values": []
    }
   ],
@@ -33685,7 +34902,7 @@
      "life_regeneration_per_minute_per_maximum_energy_shield",
      "missing_life_%_gained_as_life_before_hit",
      "regenerate_energy_shield_instead_of_life",
-     "recover_4_life_per_x_life_regeneration_per_minute_every_4_seconds",
+     "recover_4_life_per_30_life_regeneration_per_minute_every_4_seconds",
      "allies_in_presence_life_regeneration_rate_per_minute_equal_to_their_maximum_life_%",
      "life_degeneration_%_per_minute_not_in_grace",
      "life_regeneration_rate_per_minute_%_while_surrounded",
@@ -33774,6 +34991,18 @@
     ]
    },
    {
+    "stat": "maximum_life_+_per_charm",
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      30,
+      50
+     ]
+    ]
+   },
+   {
     "stat": "additional_dexterity",
     "values": [
      30
@@ -33786,22 +35015,12 @@
     ]
    },
    {
-    "stat": "num_charm_slots",
-    "values": [
-     2
-    ],
-    "ranges": [
-     [
-      1,
-      2
-     ]
-    ]
+    "stat": "use_a_random_charm_when_you_deflect_a_hit",
+    "values": []
    },
    {
-    "stat": "generate_x_charges_for_charms_per_minute",
-    "values": [
-     1
-    ]
+    "stat": "charms_use_no_charges",
+    "values": []
    }
   ],
   "tags": [
@@ -34115,10 +35334,8 @@
     ]
    },
    {
-    "stat": "base_culling_strike_threshold_+%",
-    "values": [
-     100
-    ]
+    "stat": "has_executioner_buff",
+    "values": []
    }
   ],
   "tags": [
@@ -34169,6 +35386,18 @@
     ]
    },
    {
+    "stat": "base_maximum_life",
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      30,
+      50
+     ]
+    ]
+   },
+   {
     "stat": "base_fire_damage_resistance_%",
     "values": [
      35
@@ -34187,10 +35416,8 @@
     ]
    },
    {
-    "stat": "ignite_as_though_dealing_X_damage_in_your_presence",
-    "values": [
-     200
-    ]
+    "stat": "additive_modifiers_to_light_radius_also_apply_to_ignite_magnitude",
+    "values": []
    }
   ],
   "tags": [
@@ -34206,6 +35433,19 @@
   "sockets": [
    1,
    2
+  ],
+  "grants": [
+   {
+    "name": "Radiance",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "RadiancePlayer",
+    "nameRu": "Сияние",
+    "description": {
+     "en": "Emit radiant light from your helmet, Igniting enemies in an Area around you based on your Light Radius.",
+     "ru": "Герой излучает сияющий свет из своего шлема, поджигая врагов вокруг на основе радиуса обзора."
+    }
+   }
   ],
   "runeforge": {
    "FourHelmetDex3": [
@@ -36618,11 +37858,8 @@
     ]
    },
    {
-    "stat": "has_trickster_alternating_damage_taken_+%_final",
-    "values": [
-     -40,
-     -40
-    ]
+    "stat": "has_alternating_damage_taken_+%_final",
+    "values": []
    }
   ],
   "tags": [
@@ -36851,6 +38088,10 @@
       20
      ]
     ]
+   },
+   {
+    "stat": "poison_on_ambushing_hit",
+    "values": []
    }
   ],
   "tags": [
@@ -36866,9 +38107,6 @@
   "sockets": [
    1,
    2
-  ],
-  "unparsed": [
-   "Ambushing Hits inflict Poison"
   ],
   "runeforge": {
    "FourHelmetDexInt4": [
@@ -38238,23 +39476,6 @@
     ]
    },
    {
-    "stat": "base_chaos_damage_resistance_%",
-    "values": [
-     -23
-    ],
-    "ranges": [
-     [
-      -23,
-      -3
-     ]
-    ],
-    "ctags": [
-     "chaos_resistance",
-     "chaos",
-     "resistance"
-    ]
-   },
-   {
     "stat": "local_jewel_variable_ring_radius_value@3",
     "values": [],
     "opt": 3
@@ -38650,7 +39871,9 @@
    "intjewel"
   ],
   "source": "pob",
+  "league": "Conquerors of Wraeclast",
   "dropsCorrupted": true,
+  "nameRu": "Наказ Бледного владыки",
   "baseRu": "Алмаз",
   "art": "Art/2DItems/Jewels/Uniques/ConquerorsDemand",
   "options": [
@@ -42538,6 +43761,10 @@
       ]
      },
      {
+      "stat": "hits_ignore_enemy_fire_resistance",
+      "values": []
+     },
+     {
       "stat": "fire_skills_cover_in_ash_for_x_seconds_on_hit",
       "values": [
        4
@@ -43089,8 +44316,7 @@
        20
       ],
       "ctags": [
-       "unveiled_mod",
-       "kurgal_mod"
+       "mutatedunique_vaal"
       ]
      },
      {
@@ -43964,12 +45190,12 @@
    {
     "stat": "local_unique_jewel_alternate_tree_version+local_unique_jewel_alternate_tree_seed+local_unique_jewel_alternate_tree_keystone+local_unique_jewel_alternate_tree_internal_revision@23",
     "values": [
-     8000
+     30977
     ],
     "ranges": [
      [
-      100,
-      8000
+      79,
+      30977
      ]
     ],
     "opt": 0,
@@ -43997,12 +45223,12 @@
      {
       "stat": "local_unique_jewel_alternate_tree_version+local_unique_jewel_alternate_tree_seed+local_unique_jewel_alternate_tree_keystone+local_unique_jewel_alternate_tree_internal_revision@23",
       "values": [
-       8000
+       30977
       ],
       "ranges": [
        [
-        100,
-        8000
+        79,
+        30977
        ]
       ],
       "ctags": [
@@ -44018,12 +45244,12 @@
      {
       "stat": "local_unique_jewel_alternate_tree_version+local_unique_jewel_alternate_tree_seed+local_unique_jewel_alternate_tree_keystone+local_unique_jewel_alternate_tree_internal_revision@24",
       "values": [
-       8000
+       30977
       ],
       "ranges": [
        [
-        100,
-        8000
+        79,
+        30977
        ]
       ],
       "ctags": [
@@ -44039,12 +45265,12 @@
      {
       "stat": "local_unique_jewel_alternate_tree_version+local_unique_jewel_alternate_tree_seed+local_unique_jewel_alternate_tree_keystone+local_unique_jewel_alternate_tree_internal_revision@25",
       "values": [
-       8000
+       30977
       ],
       "ranges": [
        [
-        100,
-        8000
+        79,
+        30977
        ]
       ],
       "ctags": [
@@ -44060,12 +45286,12 @@
      {
       "stat": "local_unique_jewel_alternate_tree_version+local_unique_jewel_alternate_tree_seed+local_unique_jewel_alternate_tree_keystone+local_unique_jewel_alternate_tree_internal_revision@26",
       "values": [
-       8000
+       30977
       ],
       "ranges": [
        [
-        100,
-        8000
+        79,
+        30977
        ]
       ],
       "ctags": [
@@ -44081,12 +45307,12 @@
      {
       "stat": "local_unique_jewel_alternate_tree_version+local_unique_jewel_alternate_tree_seed+local_unique_jewel_alternate_tree_keystone+local_unique_jewel_alternate_tree_internal_revision@27",
       "values": [
-       8000
+       30977
       ],
       "ranges": [
        [
-        100,
-        8000
+        79,
+        30977
        ]
       ],
       "ctags": [
@@ -44098,6 +45324,9 @@
   ],
   "picks": [
    0
+  ],
+  "unparsed": [
+   "Desecration makes this item unstable"
   ]
  },
  {
@@ -44611,33 +45840,27 @@
  {
   "id": "unique-nebuloch",
   "name": "Nebuloch",
-  "base": "Brigand Mace",
+  "base": "Execratus Hammer",
   "itemClass": "one_hand_mace",
   "rarity": "unique",
-  "levelReq": 33,
+  "levelReq": 57,
   "req": {
-   "str": 60
+   "str": 101
   },
   "properties": {
    "physical_damage": [
-    26,
-    35
+    41,
+    62
    ],
-   "attack_speed": 1.4,
-   "attack_time": 714,
+   "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
    {
-    "stat": "local_apply_X_armour_break_on_hit",
+    "stat": "gain_X_reckoning_when_hit",
     "values": [
-     25
-    ],
-    "ranges": [
-     [
-      15,
-      25
-     ]
+     1
     ]
    }
   ],
@@ -44689,8 +45912,22 @@
     ]
    },
    {
-    "stat": "attack_consume_endurance_charge_to_always_crit",
-    "values": []
+    "stat": "local_critical_strike_chance_+%",
+    "values": [
+     75
+    ],
+    "ranges": [
+     [
+      40,
+      75
+     ]
+    ]
+   },
+   {
+    "stat": "attack_consume_endurance_charge_to_gain_%_of_damage_as_chaos",
+    "values": [
+     150
+    ]
    },
    {
     "stat": "self_chaos_damage_taken_per_minute_per_endurance_charge",
@@ -44700,7 +45937,7 @@
    }
   ],
   "tags": [
-   "vaal_basetype",
+   "oriath_basetype",
    "mace",
    "one_hand_weapon",
    "onehand",
@@ -44709,7 +45946,7 @@
   "source": "pob",
   "league": "Dawn of the Hunt",
   "nameRu": "Туманность",
-  "baseRu": "Булава грабителя",
+  "baseRu": "Проклятый молот",
   "art": "Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Nebuloch",
   "sockets": [
    1,
@@ -46259,6 +47496,10 @@
    {
     "stat": "local_all_damage_can_chill",
     "values": []
+   },
+   {
+    "stat": "trigger_anchor_drop_on_heavy_stunning_rare_or_unique_enemy",
+    "values": []
    }
   ],
   "tags": [
@@ -46276,6 +47517,19 @@
   "sockets": [
    2,
    3
+  ],
+  "grants": [
+   {
+    "name": "Anchor Drop",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "AnchorDropPlayer",
+    "nameRu": "Падение якоря",
+    "description": {
+     "en": "After Heavy Stunning a Rare or Unique enemy, receive the aid of the Brine King to send a massive Anchor that falls from the sky onto your target, Slamming into the ground after a short delay to deal immense damage and Crush your enemies.",
+     "ru": "После сильного оглушения редкого или уникального врага герой получает помощь Морского царя, насылающего огромный якорь, который падает с небес на цель. Спустя короткое время якорь мощным ударом обрушивается на землю и наносит колоссальный урон, сокрушая противников героя."
+    }
+   }
   ],
   "runeforge": {
    "FourTwoHandMace9": [
@@ -47994,8 +49248,7 @@
      ]
     ],
     "ctags": [
-     "unveiled_mod",
-     "kurgal_mod"
+     "mutatedunique_vaal"
     ]
    },
    {
@@ -49375,21 +50628,6 @@
     ]
    },
    {
-    "stat": "base_chance_to_poison_on_hit_%",
-    "values": [
-     20
-    ],
-    "ranges": [
-     [
-      10,
-      20
-     ]
-    ],
-    "ctags": [
-     "ailment"
-    ]
-   },
-   {
     "stat": "all_damage_taken_chills_you_while_poisoned",
     "values": [],
     "ctags": [
@@ -49660,6 +50898,14 @@
      "chaos_resistance",
      "chaos",
      "resistance"
+    ]
+   },
+   {
+    "stat": "enemies_in_presence_have_no_chaos_resistance",
+    "values": [],
+    "ctags": [
+     "chaos",
+     "aura"
     ]
    }
   ],
@@ -50804,25 +52050,6 @@
     ]
    },
    {
-    "stat": "base_chance_to_inflict_bleeding_%",
-    "values": [
-     20
-    ],
-    "ranges": [
-     [
-      10,
-      20
-     ]
-    ],
-    "ctags": [
-     "bleed",
-     "unveiled_mod",
-     "heart_unique_jewel_suffix",
-     "physical",
-     "ailment"
-    ]
-   },
-   {
     "stat": "base_bleeding_effect_+%",
     "values": [
      25
@@ -50859,6 +52086,10 @@
      "cold",
      "ailment"
     ]
+   },
+   {
+    "stat": "shatter_on_kill_vs_bleeding_enemies",
+    "values": []
    }
   ],
   "tags": [
@@ -51588,6 +52819,12 @@
   "implicits": [],
   "explicits": [
    {
+    "stat": "local_spirit_+%",
+    "values": [
+     -50
+    ]
+   },
+   {
     "stat": "non_skill_base_all_damage_%_to_gain_as_cold",
     "values": [
      25
@@ -51682,6 +52919,12 @@
   },
   "implicits": [],
   "explicits": [
+   {
+    "stat": "local_spirit_+%",
+    "values": [
+     -50
+    ]
+   },
    {
     "stat": "non_skill_base_all_damage_%_to_gain_as_fire",
     "values": [
@@ -51778,6 +53021,12 @@
   "implicits": [],
   "explicits": [
    {
+    "stat": "local_spirit_+%",
+    "values": [
+     -50
+    ]
+   },
+   {
     "stat": "non_skill_base_all_damage_%_to_gain_as_lightning",
     "values": [
      25
@@ -51872,6 +53121,12 @@
   },
   "implicits": [],
   "explicits": [
+   {
+    "stat": "local_spirit_+%",
+    "values": [
+     -100
+    ]
+   },
    {
     "stat": "non_skill_base_all_damage_%_to_gain_as_chaos",
     "values": [
@@ -51973,6 +53228,12 @@
   },
   "implicits": [],
   "explicits": [
+   {
+    "stat": "local_spirit_+%",
+    "values": [
+     -50
+    ]
+   },
    {
     "stat": "non_skill_base_all_damage_%_to_gain_as_fire",
     "values": [
@@ -52534,7 +53795,7 @@
  {
   "id": "unique-nightfall",
   "name": "Nightfall",
-  "base": "Fortress Tower Shield",
+  "base": "Glacial Fortress",
   "itemClass": "shield",
   "subClass": "tower_shield",
   "rarity": "unique",
@@ -52624,7 +53885,7 @@
   "source": "pob",
   "league": "Runes of Aldur",
   "nameRu": "Наступление ночи",
-  "baseRu": "Крепостной ростовой щит",
+  "baseRu": "Ледяная крепость",
   "art": "Art/2DItems/Offhand/Shields/Uniques/TulShield",
   "sockets": [
    1,
@@ -52638,6 +53899,17 @@
     "description": {
      "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+    }
+   },
+   {
+    "name": "Soaring Midnight",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "NightfallSoaringMidnightPlayer",
+    "nameRu": "Парящая полночь",
+    "description": {
+     "en": "Hurl your Shield as a Projectile which Returns to you at the end of its flight. While the Shield is in flight, this skill is replaced with Embrace the Fall. This skill's cooldown is skipped if you catch the Shield as it Returns, or destroy an Ice Crystal with the Embrace the Fall.",
+     "ru": "Герой метает свой щит в качестве снаряда, который возвращается к нему в конце полёта. Использование этого умения, пока щит в полёте, переносит героя к нему, выполняя летящий мощный удар. Уничтожение ледяного кристалла с помощью мощного удара либо поимка щита в момент возвращения сбрасывает время перезарядки."
     }
    }
   ],
@@ -52711,6 +53983,17 @@
       150
      ]
     ]
+   },
+   {
+    "stat": "enemies_in_presence_have_double_monster_power",
+    "values": []
+   },
+   {
+    "stat": "unique_shield_redblade_banner_warcry_power_threshold+unique_shield_redblade_banner_ferocity_duration_ms@1",
+    "values": [
+     8,
+     20
+    ]
    }
   ],
   "tags": [
@@ -52739,9 +54022,6 @@
      "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
     }
    }
-  ],
-  "unparsed": [
-   "UniqueEnemiesInPresenceMonsterPower1"
   ],
   "runeforge": {
    "FourShieldStr7": [
@@ -53177,10 +54457,6 @@
     "values": [
      8
     ]
-   },
-   {
-    "stat": "permanently_intimidate_enemy_on_block",
-    "values": []
    }
   ],
   "tags": [
@@ -53271,6 +54547,12 @@
     "stat": "apply_%_of_maximum_life_as_corrupted_blood_on_block",
     "values": [
      200
+    ]
+   },
+   {
+    "stat": "on_parry_hit_target_for_%_corrupted_blood_as_phys_damage",
+    "values": [
+     5
     ]
    }
   ],
@@ -53986,7 +55268,7 @@
    {
     "stat": "fire_skill_gem_level_+",
     "values": [
-     1
+     2
     ],
     "opt": 6
    },
@@ -54000,7 +55282,7 @@
    {
     "stat": "lightning_skill_gem_level_+",
     "values": [
-     2
+     1
     ],
     "opt": 6
    }
@@ -54185,57 +55467,7 @@
     "group": 1
    },
    {
-    "name": "Level: 2 Cold, 1 Fire, 3 Lightning",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "fire_skill_gem_level_+",
-      "values": [
-       1
-      ]
-     },
-     {
-      "stat": "cold_skill_gem_level_+",
-      "values": [
-       1
-      ]
-     },
-     {
-      "stat": "lightning_skill_gem_level_+",
-      "values": [
-       2
-      ]
-     }
-    ],
-    "group": 2
-   },
-   {
-    "name": "Level: 3 Cold, 1 Fire, 2 Lightning",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "fire_skill_gem_level_+",
-      "values": [
-       1
-      ]
-     },
-     {
-      "stat": "cold_skill_gem_level_+",
-      "values": [
-       2
-      ]
-     },
-     {
-      "stat": "lightning_skill_gem_level_+",
-      "values": [
-       1
-      ]
-     }
-    ],
-    "group": 2
-   },
-   {
-    "name": "Level: 1 Cold, 2 Fire, 3 Lightning",
+    "name": "Level: 2 Fire, 1 Cold, 1 Lightning",
     "implicits": [],
     "explicits": [
      {
@@ -54260,7 +55492,7 @@
     "group": 2
    },
    {
-    "name": "Level: 3 Cold, 2 Fire, 1 Lightning",
+    "name": "Level: 1 Fire, 2 Cold, 1 Lightning",
     "implicits": [],
     "explicits": [
      {
@@ -54285,32 +55517,7 @@
     "group": 2
    },
    {
-    "name": "Level: 1 Cold, 3 Fire, 2 Lightning",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "fire_skill_gem_level_+",
-      "values": [
-       2
-      ]
-     },
-     {
-      "stat": "cold_skill_gem_level_+",
-      "values": [
-       1
-      ]
-     },
-     {
-      "stat": "lightning_skill_gem_level_+",
-      "values": [
-       1
-      ]
-     }
-    ],
-    "group": 2
-   },
-   {
-    "name": "Level: 2 Cold, 3 Fire, 1 Lightning",
+    "name": "Level: 1 Fire, 1 Cold, 2 Lightning",
     "implicits": [],
     "explicits": [
      {
@@ -55065,18 +56272,18 @@
  {
   "id": "unique-prism_guardian",
   "name": "Prism Guardian",
-  "base": "Sectarian Crest Shield",
+  "base": "Intricate Crest Shield",
   "itemClass": "shield",
   "subClass": "crest_shield",
   "rarity": "unique",
-  "levelReq": 33,
+  "levelReq": 65,
   "req": {
-   "str": 27,
-   "int": 27
+   "str": 50,
+   "int": 50
   },
   "properties": {
-   "armour": 61,
-   "energy_shield": 19,
+   "armour": 112,
+   "energy_shield": 31,
    "block": 25
   },
   "implicits": [],
@@ -55133,7 +56340,6 @@
   "tags": [
    "str_int_armour",
    "str_int_shield",
-   "vaal_basetype",
    "crest",
    "shield",
    "armour"
@@ -55141,7 +56347,7 @@
   "source": "pob",
   "league": "Dawn of the Hunt",
   "nameRu": "Призматический страж",
-  "baseRu": "Гербовый щит сектанта",
+  "baseRu": "Затейливый гербовый щит",
   "art": "Art/2DItems/Offhand/Shields/Uniques/PrismGuardian",
   "sockets": [
    1,
@@ -57112,14 +58318,14 @@
     ]
    },
    {
-    "stat": "spell_damage_+%",
+    "stat": "foci_mod_all_spell_damage_+%_final",
     "values": [
-     120
+     59
     ],
     "ranges": [
      [
-      80,
-      120
+      52,
+      59
      ]
     ]
    },
@@ -57200,14 +58406,14 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "spell_damage_+%",
+    "stat": "foci_mod_all_spell_damage_+%_final",
     "values": [
-     120
+     62
     ],
     "ranges": [
      [
-      80,
-      120
+      51,
+      62
      ]
     ]
    },
@@ -57409,14 +58615,14 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "fire_damage_+%",
+    "stat": "staff_mod_fire_spell_damage_+%_final",
     "values": [
-     120
+     62
     ],
     "ranges": [
      [
-      80,
-      120
+      51,
+      62
      ]
     ]
    },
@@ -57494,14 +58700,14 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "spell_damage_+%",
+    "stat": "foci_mod_all_spell_damage_+%_final",
     "values": [
-     120
+     60
     ],
     "ranges": [
      [
-      80,
-      120
+      50,
+      60
      ]
     ]
    },
@@ -57581,14 +58787,14 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "spell_damage_+%",
+    "stat": "foci_mod_all_spell_damage_+%_final",
     "values": [
-     120
+     59
     ],
     "ranges": [
      [
-      80,
-      120
+      53,
+      59
      ]
     ]
    },
@@ -58377,18 +59583,6 @@
     ]
    },
    {
-    "stat": "local_accuracy_rating",
-    "values": [
-     50
-    ],
-    "ranges": [
-     [
-      30,
-      50
-     ]
-    ]
-   },
-   {
     "stat": "base_fire_damage_resistance_%",
     "values": [
      30
@@ -58410,6 +59604,12 @@
     "stat": "light_radius_+%",
     "values": [
      30
+    ]
+   },
+   {
+    "stat": "ignites_you_inflict_deal_damage_+%_faster_per_ignite_inflicted_recently_up_to_200%",
+    "values": [
+     10
     ]
    }
   ],
@@ -58463,58 +59663,6 @@
     ]
    },
    {
-    "stat": "base_elemental_status_ailment_duration_+%",
-    "values": [
-     20
-    ],
-    "ranges": [
-     [
-      10,
-      20
-     ]
-    ],
-    "opt": 6
-   },
-   {
-    "stat": "elemental_damage_+%",
-    "values": [
-     160
-    ],
-    "ranges": [
-     [
-      100,
-      160
-     ]
-    ],
-    "opt": 6
-   },
-   {
-    "stat": "base_spirit",
-    "values": [
-     60
-    ],
-    "ranges": [
-     [
-      40,
-      60
-     ]
-    ],
-    "opt": 7
-   },
-   {
-    "stat": "base_spirit_reservation_efficiency_+%",
-    "values": [
-     10
-    ],
-    "ranges": [
-     [
-      6,
-      10
-     ]
-    ],
-    "opt": 7
-   },
-   {
     "stat": "chaos_damage_+%",
     "values": [
      160
@@ -58525,7 +59673,7 @@
       160
      ]
     ],
-    "opt": 8
+    "opt": 7
    },
    {
     "stat": "enemies_chaos_resistance_%_while_cursed",
@@ -58538,33 +59686,33 @@
       -5
      ]
     ],
-    "opt": 8
+    "opt": 7
    },
    {
-    "stat": "spell_physical_damage_+%",
+    "stat": "additional_block_%",
     "values": [
-     160
+     25
     ],
     "ranges": [
      [
-      100,
-      160
+      20,
+      25
      ]
     ],
-    "opt": 9
+    "opt": 11
    },
    {
-    "stat": "hit_damage_pin_multiplier_+%",
+    "stat": "archon_duration_+%",
     "values": [
-     50
+     35
     ],
     "ranges": [
      [
-      40,
-      50
+      25,
+      35
      ]
     ],
-    "opt": 9
+    "opt": 19
    }
   ],
   "tags": [
@@ -58591,27 +59739,21 @@
      "en": "Consume Corpses near you to recover Life and Mana over a short time per Corpse Consumed.",
      "ru": "Поглощает трупы рядом с героем, кратковременно восстанавливая ему здоровье и ману за каждый поглощённый труп."
     }
+   },
+   {
+    "name": "His Foul Emergence",
+    "level": 20,
+    "levelMin": 1,
+    "skill": "HisFoulEmergencePlayer",
+    "nameRu": "Его гиблое явление",
+    "description": {
+     "en": "Conjure a horrific skull rising from the lightless depths to bite your enemies dealing high damage at target location and leaving Withering Ground in its wake. Targeting close to you will cause you to jump back as you cast.",
+     "ru": "Герой призывает кошмарный череп из бессветных глубин, который кусает врагов и наносит высокий урон в указанном месте, оставляя за собой истощающую землю. Выбор места вблизи героя заставит его отпрыгнуть назад во время сотворения."
+    },
+    "opt": 0
    }
   ],
   "options": [
-   {
-    "name": "His Dark Horizon",
-    "implicits": [],
-    "explicits": [],
-    "grants": [
-     {
-      "name": "His Dark Horizon",
-      "level": 20,
-      "levelMin": 1,
-      "skill": "DarkTempestPlayer",
-      "nameRu": "Его тёмный горизонт",
-      "description": {
-       "en": "DNT-UNUSED Create a storm of deathly energies that Empowers your Mana-costing Spells with Cold damage while you remain inside it. Maintaining the storm constantly drains your Mana, and spending more causes it to drain faster. As the storm persists it creates slowly expanding Chilled Ground. Enemies that enter the eye of the storm are Blinded. When you leave the storm, or run out of Mana, the storm ends and unleashes a death-wave, damaging enemies on the Chilled Ground.",
-       "ru": "DNT-UNUSED Герой создаёт бурю смертоносной энергии, которая при нахождении героя в ней улучшает его чары, расходующие ману, уроном от холода. Продолжая действовать, буря создает медленно расширяющуюся замёрзшую землю. При выходе героя из бури или потере всей маны буря прекращается и высвобождает смертельную волну, нанося урон врагам на замёрзшей земле."
-      }
-     }
-    ]
-   },
    {
     "name": "His Foul Emergence",
     "implicits": [],
@@ -58628,7 +59770,8 @@
        "ru": "Герой призывает кошмарный череп из бессветных глубин, который кусает врагов и наносит высокий урон в указанном месте, оставляя за собой истощающую землю. Выбор места вблизи героя заставит его отпрыгнуть назад во время сотворения."
       }
      }
-    ]
+    ],
+    "group": 1
    },
    {
     "name": "His Grave Command",
@@ -58646,7 +59789,8 @@
        "ru": "Призывает духов Бездны, временно сковывая редкую нежить. Если вы победите неупокоенного, пока он скован, он будет пойман и заточён в камне умения Кристалл души. Кристалл души позволит тому, кто управляет большой силой Бездны, призывать связанного неупокоенного в виде возрождающегося компаньона."
       }
      }
-    ]
+    ],
+    "group": 1
    },
    {
     "name": "His Scattering Calamity",
@@ -58664,7 +59808,8 @@
        "ru": "Герой сотворяет искрящегося духа, который зависает в воздухе над ним. Спустя короткое время дух летит во врага, отдавая приоритет последнему выбранному противнику, и наносит урон от молнии по области при попадании. Повторное сотворение этих чар сбрасывает длительность всех активных искрящихся духов."
       }
      }
-    ]
+    ],
+    "group": 1
    },
    {
     "name": "His Vile Intrusion",
@@ -58682,7 +59827,8 @@
        "ru": "Герой выбирает целью врага и либо телепортирует себя в его тело, вызывая взрыв последнего, если здоровье врага ниже порога добивания, либо накладывает на цель отрицательный эффект, делающий то же самое, если здоровье врага опустится ниже порога добивания во время действия эффекта. При телепортации цель уничтожается, и взрыв наносит физический урон окружающим врагам и накладывает прокол."
       }
      }
-    ]
+    ],
+    "group": 1
    },
    {
     "name": "His Winnowing Flame",
@@ -58700,7 +59846,8 @@
        "ru": "Герой призывает косу Бездны, которая совершает взмах в указанной области, нанося врагам урон от огня и поглощая поджог, чтобы создать столбы пламени. Нельзя вызвать срабатывание этого умения."
       }
      }
-    ]
+    ],
+    "group": 1
    },
    {
     "name": "Elemental Damage and Ailment Duration",
@@ -58730,7 +59877,8 @@
        ]
       ]
      }
-    ]
+    ],
+    "group": 2
    },
    {
     "name": "Spirit and Spirit Reservation Efficiency",
@@ -58760,7 +59908,8 @@
        ]
       ]
      }
-    ]
+    ],
+    "group": 2
    },
    {
     "name": "Chaos Damage and Curse",
@@ -58790,10 +59939,11 @@
        ]
       ]
      }
-    ]
+    ],
+    "group": 2
    },
    {
-    "name": "Spell Physical Damage and Bleed Chance",
+    "name": "Spell Physical Damage and Pin Buildup",
     "implicits": [],
     "explicits": [
      {
@@ -58820,7 +59970,8 @@
        ]
       ]
      }
-    ]
+    ],
+    "group": 2
    },
    {
     "name": "Chaos Damage and Explode",
@@ -58850,7 +60001,8 @@
        ]
       ]
      }
-    ]
+    ],
+    "group": 2
    },
    {
     "name": "Unholy Might",
@@ -58872,14 +60024,414 @@
       "stat": "have_unholy_might",
       "values": []
      }
-    ]
+    ],
+    "group": 2
+   },
+   {
+    "name": "Block Chance",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "additional_block_%",
+      "values": [
+       25
+      ],
+      "ranges": [
+       [
+        20,
+        25
+       ]
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Archon Buff Duration",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "archon_duration_+%",
+      "values": [
+       35
+      ],
+      "ranges": [
+       [
+        25,
+        35
+       ]
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Spell Mana Cost Converted to Life Cost",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "spells_cost_life_instead_of_mana_%",
+      "values": [
+       35
+      ],
+      "ranges": [
+       [
+        25,
+        35
+       ]
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Cast Speed on Low Life",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "cast_speed_+%_when_on_low_life",
+      "values": [
+       40
+      ],
+      "ranges": [
+       [
+        30,
+        40
+       ]
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Additional Spell Projectiles",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+      "values": [
+       35
+      ],
+      "ranges": [
+       [
+        25,
+        35
+       ]
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Archon Recovery",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "archon_delay_expires_x%_faster",
+      "values": [
+       35
+      ],
+      "ranges": [
+       [
+        25,
+        35
+       ]
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Maximum Puppet Master Stacks",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "max_puppet_master_stacks_+",
+      "values": [
+       4
+      ],
+      "ranges": [
+       [
+        3,
+        4
+       ]
+      ]
+     }
+    ],
+    "group": 3
+   },
+   {
+    "name": "Block Chance",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "additional_block_%",
+      "values": [
+       25
+      ],
+      "ranges": [
+       [
+        20,
+        25
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Archon Buff Duration",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "archon_duration_+%",
+      "values": [
+       35
+      ],
+      "ranges": [
+       [
+        25,
+        35
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Spell Mana Cost Converted to Life Cost",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "spells_cost_life_instead_of_mana_%",
+      "values": [
+       35
+      ],
+      "ranges": [
+       [
+        25,
+        35
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Cast Speed on Low Life",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "cast_speed_+%_when_on_low_life",
+      "values": [
+       40
+      ],
+      "ranges": [
+       [
+        30,
+        40
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Additional Spell Projectiles",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+      "values": [
+       35
+      ],
+      "ranges": [
+       [
+        25,
+        35
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Archon Recovery",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "archon_delay_expires_x%_faster",
+      "values": [
+       35
+      ],
+      "ranges": [
+       [
+        25,
+        35
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Maximum Puppet Master Stacks",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "max_puppet_master_stacks_+",
+      "values": [
+       4
+      ],
+      "ranges": [
+       [
+        3,
+        4
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Spirit",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_spirit",
+      "values": [
+       50
+      ],
+      "ranges": [
+       [
+        35,
+        50
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Damage as Extra Chaos Damage",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "non_skill_base_all_damage_%_to_gain_as_chaos",
+      "values": [
+       50
+      ],
+      "ranges": [
+       [
+        40,
+        50
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "More Spell Damage with Spells that Cost Life",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "abyss_mod_spell_damage_+%_final_with_spells_that_cost_life",
+      "values": [
+       81
+      ],
+      "ranges": [
+       [
+        71,
+        81
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Spell Damage per 100 Maximum Life",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "spell_damage_+%_per_100_max_life",
+      "values": [
+       5
+      ],
+      "ranges": [
+       [
+        4,
+        5
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Magnitude of Damaging Ailments",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "base_damaging_ailment_effect_+%",
+      "values": [
+       64
+      ],
+      "ranges": [
+       [
+        40,
+        64
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Spell Damage per 100 Maximum Mana",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "spell_damage_+%_per_100_maximum_mana",
+      "values": [
+       5
+      ],
+      "ranges": [
+       [
+        4,
+        5
+       ]
+      ]
+     }
+    ],
+    "group": 4
+   },
+   {
+    "name": "Maximum Elemental Infusions",
+    "implicits": [],
+    "explicits": [
+     {
+      "stat": "additional_maximum_infusion_stacks",
+      "values": [
+       2
+      ],
+      "ranges": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    ],
+    "group": 4
    }
   ],
   "picks": [
-   6,
+   0,
    7,
-   8,
-   9
+   11,
+   19
   ]
  },
  {
@@ -59747,14 +61299,14 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "spell_damage_+%",
+    "stat": "foci_mod_all_spell_damage_+%_final",
     "values": [
-     100
+     44
     ],
     "ranges": [
      [
-      80,
-      100
+      34,
+      44
      ]
     ]
    },
@@ -59818,7 +61370,7 @@
     "nameRu": "Разложение",
     "description": {
      "en": "Consume a Corpse to create a cloud of flammable gas that inflicts Necrotic Poison on enemies within it. Detonator Skills will explode the gas cloud, creating a fiery blast.",
-     "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Эффекты подожжённой земли или умения детонации взорвут облако огнём."
+     "ru": "Поглощает труп и создаёт облако горючего газа, которое накладывает некротическое отравление на врагов в нём. Умения детонации взорвут облако огнём."
     }
    }
   ],
@@ -59936,10 +61488,20 @@
     ]
    },
    {
-    "stat": "life_leech_%_maximum_life_on_spell_cast",
+    "stat": "life_regeneration_rate_per_minute_if_cast_spell_recently",
     "values": [
-     1
+     10
+    ],
+    "ranges": [
+     [
+      5,
+      10
+     ]
     ]
+   },
+   {
+    "stat": "overgrow_next_plant_skill_after_spending_200_mana",
+    "values": []
    }
   ],
   "tags": [
@@ -60006,14 +61568,14 @@
     ]
    },
    {
-    "stat": "spell_damage_+%",
+    "stat": "foci_mod_all_spell_damage_+%_final",
     "values": [
-     113
+     53
     ],
     "ranges": [
      [
-      71,
-      113
+      43,
+      53
      ]
     ]
    },
@@ -60136,14 +61698,14 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "spell_damage_+%",
+    "stat": "foci_mod_all_spell_damage_+%_final",
     "values": [
-     100
+     45
     ],
     "ranges": [
      [
-      80,
-      100
+      35,
+      45
      ]
     ]
    },
@@ -60215,14 +61777,14 @@
   "implicits": [],
   "explicits": [
    {
-    "stat": "spell_damage_+%",
+    "stat": "foci_mod_all_spell_damage_+%_final",
     "values": [
-     100
+     41
     ],
     "ranges": [
      [
-      60,
-      100
+      31,
+      41
      ]
     ]
    },
@@ -65478,6 +67040,18 @@
     ]
    },
    {
+    "name": "Explosives Expert",
+    "implicits": [],
+    "explicits": [],
+    "node": 27417,
+    "text": [
+     {
+      "en": "Allocates Explosives Expert",
+      "ru": "Активирует Эксперт по взрывчатке"
+     }
+    ]
+   },
+   {
     "name": "Exposed to the Cosmos",
     "implicits": [],
     "explicits": [],
@@ -66630,6 +68204,18 @@
     ]
    },
    {
+    "name": "Harmony of Elements",
+    "implicits": [],
+    "explicits": [],
+    "node": 16395,
+    "text": [
+     {
+      "en": "Allocates Harmony of Elements",
+      "ru": "Активирует Гармония стихий"
+     }
+    ]
+   },
+   {
     "name": "Harness the Elements",
     "implicits": [],
     "explicits": [],
@@ -67286,6 +68872,18 @@
      {
       "en": "Allocates Infernal Limit",
       "ru": "Активирует Предел жара"
+     }
+    ]
+   },
+   {
+    "name": "Infinite Incantation",
+    "implicits": [],
+    "explicits": [],
+    "node": 64037,
+    "text": [
+     {
+      "en": "Allocates Infinite Incantation",
+      "ru": "Активирует Бесконечное заклинание"
      }
     ]
    },
@@ -69525,7 +71123,7 @@
     "name": "Prospero's Pact",
     "implicits": [],
     "explicits": [],
-    "node": 27417,
+    "node": 9609,
     "text": [
      {
       "en": "Allocates Prospero's Pact",
@@ -73286,24 +74884,6 @@
     ]
    },
    {
-    "name": "Anchor Drop",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:AnchorDropPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
     "name": "Animus Exchange",
     "implicits": [],
     "explicits": [
@@ -73916,24 +75496,6 @@
     ]
    },
    {
-    "name": "Bonespear Field",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:BonespearFieldPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
     "name": "Bonestorm",
     "implicits": [],
     "explicits": [
@@ -73993,24 +75555,6 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:TriggeredBuriedBladeFromFrenzyChargePlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Candlemaker's Incinerate",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:CandlemakersIncineratePlayer",
       "values": [
        3
       ],
@@ -75788,24 +77332,6 @@
     ]
    },
    {
-    "name": "Geyser",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:GeyserPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
     "name": "Ghost Dance",
     "implicits": [],
     "explicits": [
@@ -75937,24 +77463,6 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:GrimPillarsPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Guillotine",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:GuillotineDropPlayer",
       "values": [
        3
       ],
@@ -78254,24 +79762,6 @@
     ]
    },
    {
-    "name": "Soaring Midnight",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:NightfallSoaringMidnightPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
     "name": "Soul Extraction",
     "implicits": [],
     "explicits": [
@@ -78457,24 +79947,6 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:StampedePlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Storm Caster",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:ByrnabasTornadoColdPlayer",
       "values": [
        3
       ],
@@ -78709,24 +80181,6 @@
     "explicits": [
      {
       "stat": "unique_jewel_specific_skill_level_+:ThrashingVinesPlayer",
-      "values": [
-       3
-      ],
-      "ranges": [
-       [
-        1,
-        3
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Thunderous Impact",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "unique_jewel_specific_skill_level_+:TriggeredThunderousImpactPlayer",
       "values": [
        3
       ],
@@ -80746,24 +82200,6 @@
     ]
    },
    {
-    "name": "PassageUniqueAmanamuAbyssalWastingReducesFireRes",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "abyssal_wasting_fire_resistance_%@1",
-      "values": [
-       -15
-      ],
-      "ranges": [
-       [
-        -15,
-        -10
-       ]
-      ]
-     }
-    ]
-   },
-   {
     "name": "PassageUniqueAmanamuArmourAppliesToElementalDamage",
     "implicits": [],
     "explicits": [
@@ -81338,24 +82774,6 @@
       "values": [],
       "ctags": [
        "elemental"
-      ]
-     }
-    ]
-   },
-   {
-    "name": "PassageUniqueKurgalAbyssalWastingReducesColdRes",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "abyssal_wasting_cold_resistance_%@1",
-      "values": [
-       -15
-      ],
-      "ranges": [
-       [
-        -15,
-        -10
-       ]
       ]
      }
     ]
@@ -82003,24 +83421,6 @@
        [
         20,
         30
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "name": "PassageUniqueUlamanAbyssalWastingReducesLightningRes",
-    "implicits": [],
-    "explicits": [
-     {
-      "stat": "abyssal_wasting_lightning_resistance_%@1",
-      "values": [
-       -15
-      ],
-      "ranges": [
-       [
-        -15,
-        -10
        ]
       ]
      }

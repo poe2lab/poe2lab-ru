@@ -3880,6 +3880,52 @@
   ]
  },
  {
+  "id": "ConquerorsShieldFociAdditionalTotem1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "AdditionalTotems",
+  "type": "AdditionalTotems",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "number_of_additional_totems_allowed",
+    "values": [
+     1
+    ]
+   }
+  ],
+  "spawnTags": [
+   "shield",
+   "focus"
+  ],
+  "spawnWeights": [
+   [
+    "shield",
+    1
+   ],
+   [
+    "focus",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
   "id": "AftershockChance1",
   "name": "of Tremors",
   "generation": "suffix",
@@ -29563,12 +29609,12 @@
    {
     "stat": "cold_damage_+%",
     "values": [
-     12
+     14
     ],
     "ranges": [
      [
-      8,
-      12
+      12,
+      14
      ]
     ]
    }
@@ -29605,12 +29651,12 @@
    {
     "stat": "cold_damage_+%",
     "values": [
-     17
+     18
     ],
     "ranges": [
      [
-      13,
-      17
+      15,
+      18
      ]
     ]
    }
@@ -29647,12 +29693,12 @@
    {
     "stat": "cold_damage_+%",
     "values": [
-     22
+     23
     ],
     "ranges": [
      [
-      18,
-      22
+      19,
+      23
      ]
     ]
    }
@@ -29693,7 +29739,7 @@
     ],
     "ranges": [
      [
-      23,
+      24,
       28
      ]
     ]
@@ -31095,6 +31141,10 @@
    {
     "stat": "dummy_display_conquerors_decompose",
     "values": []
+   },
+   {
+    "stat": "local_display_triggers_corpse_cloud_on_12_units_travelled",
+    "values": []
    }
   ],
   "spawnTags": [
@@ -32015,6 +32065,58 @@
   "tags": [
    "unveiled_mod",
    "kurgal_mod"
+  ]
+ },
+ {
+  "id": "ConquerorsShieldFociCooldownRecovery1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "CooldownRecovery",
+  "type": "GlobalCooldownRecovery",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "base_cooldown_speed_+%",
+    "values": [
+     30
+    ],
+    "ranges": [
+     [
+      20,
+      30
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "shield",
+   "focus"
+  ],
+  "spawnWeights": [
+   [
+    "shield",
+    1
+   ],
+   [
+    "focus",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod"
   ]
  },
  {
@@ -46729,6 +46831,60 @@
   ]
  },
  {
+  "id": "ConquerorsShieldFociReducedCritDamageTaken1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "EnemyCriticalMultiplier",
+  "type": "EnemyCriticalMultiplier",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "base_self_critical_strike_multiplier_-%",
+    "values": [
+     100
+    ],
+    "ranges": [
+     [
+      75,
+      100
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "shield",
+   "focus"
+  ],
+  "spawnWeights": [
+   [
+    "shield",
+    1
+   ],
+   [
+    "focus",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_ezomyte_mod",
+   "damage",
+   "critical"
+  ]
+ },
+ {
   "id": "ConquerorsMarakethRingEnemyStormElementalResistance1",
   "name": "of Blood",
   "generation": "suffix",
@@ -52817,12 +52973,12 @@
    {
     "stat": "fire_damage_+%",
     "values": [
-     12
+     14
     ],
     "ranges": [
      [
-      8,
-      12
+      12,
+      14
      ]
     ]
    }
@@ -52859,12 +53015,12 @@
    {
     "stat": "fire_damage_+%",
     "values": [
-     17
+     18
     ],
     "ranges": [
      [
-      13,
-      17
+      15,
+      18
      ]
     ]
    }
@@ -52901,12 +53057,12 @@
    {
     "stat": "fire_damage_+%",
     "values": [
-     22
+     23
     ],
     "ranges": [
      [
-      18,
-      22
+      19,
+      23
      ]
     ]
    }
@@ -52947,7 +53103,7 @@
     ],
     "ranges": [
      [
-      23,
+      24,
       28
      ]
     ]
@@ -76528,12 +76684,12 @@
    {
     "stat": "chaos_damage_+%",
     "values": [
-     12
+     14
     ],
     "ranges": [
      [
-      8,
-      12
+      12,
+      14
      ]
     ]
    }
@@ -76569,12 +76725,12 @@
    {
     "stat": "chaos_damage_+%",
     "values": [
-     17
+     18
     ],
     "ranges": [
      [
-      13,
-      17
+      15,
+      18
      ]
     ]
    }
@@ -76610,12 +76766,12 @@
    {
     "stat": "chaos_damage_+%",
     "values": [
-     22
+     23
     ],
     "ranges": [
      [
-      18,
-      22
+      19,
+      23
      ]
     ]
    }
@@ -76655,7 +76811,7 @@
     ],
     "ranges": [
      [
-      23,
+      24,
       28
      ]
     ]
@@ -90528,7 +90684,7 @@
    {
     "stat": "base_life_leech_from_physical_attack_damage_permyriad_on_opening_strike",
     "values": [
-     1
+     30
     ]
    }
   ],
@@ -95424,12 +95580,12 @@
    {
     "stat": "lightning_damage_+%",
     "values": [
-     12
+     14
     ],
     "ranges": [
      [
-      8,
-      12
+      12,
+      14
      ]
     ]
    }
@@ -95466,12 +95622,12 @@
    {
     "stat": "lightning_damage_+%",
     "values": [
-     17
+     18
     ],
     "ranges": [
      [
-      13,
-      17
+      15,
+      18
      ]
     ]
    }
@@ -95508,12 +95664,12 @@
    {
     "stat": "lightning_damage_+%",
     "values": [
-     22
+     23
     ],
     "ranges": [
      [
-      18,
-      22
+      19,
+      23
      ]
     ]
    }
@@ -95554,7 +95710,7 @@
     ],
     "ranges": [
      [
-      23,
+      24,
       28
      ]
     ]
@@ -102155,6 +102311,54 @@
   ]
  },
  {
+  "id": "ConquerorsShieldMaxBlock1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "MaximumBlockChance",
+  "type": "MaximumBlockChance",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "ezomyte",
+   "vessel": {
+    "en": "Bloodvial of Eldra",
+    "ru": "Сосуд крови Эльдры"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "additional_maximum_block_%",
+    "values": [
+     4
+    ],
+    "ranges": [
+     [
+      2,
+      4
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "shield"
+  ],
+  "spawnWeights": [
+   [
+    "shield",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "block",
+   "conquerors_ezomyte_mod"
+  ]
+ },
+ {
   "id": "CraftedJewelMaximumChaosResistance",
   "name": "of Delirium",
   "generation": "suffix",
@@ -107547,6 +107751,84 @@
   ]
  },
  {
+  "id": "PuppetMasterChance1",
+  "name": "of Manipulation",
+  "generation": "suffix",
+  "group": "MinionGainPuppetMasterOnCommand",
+  "type": "MinionGainPuppetMasterOnCommand",
+  "domain": "item",
+  "level": 55,
+  "mods": [
+   {
+    "stat": "surpassing_chance_%_to_gain_1_puppeteer_stack_on_using_command_skill",
+    "values": [
+     35
+    ],
+    "ranges": [
+     [
+      20,
+      35
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "sceptre"
+  ],
+  "spawnWeights": [
+   [
+    "sceptre",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "minion"
+  ]
+ },
+ {
+  "id": "PuppetMasterChance2",
+  "name": "of the Master",
+  "generation": "suffix",
+  "group": "MinionGainPuppetMasterOnCommand",
+  "type": "MinionGainPuppetMasterOnCommand",
+  "domain": "item",
+  "level": 75,
+  "mods": [
+   {
+    "stat": "surpassing_chance_%_to_gain_1_puppeteer_stack_on_using_command_skill",
+    "values": [
+     50
+    ],
+    "ranges": [
+     [
+      36,
+      50
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "sceptre"
+  ],
+  "spawnWeights": [
+   [
+    "sceptre",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "minion"
+  ]
+ },
+ {
   "id": "MinionImmobilisationBuildup1",
   "name": "of Clutching",
   "generation": "suffix",
@@ -112594,18 +112876,6 @@
       40
      ]
     ]
-   },
-   {
-    "stat": "block_%_damage_taken_while_active_blocking",
-    "values": [
-     15
-    ],
-    "ranges": [
-     [
-      8,
-      15
-     ]
-    ]
    }
   ],
   "spawnTags": [
@@ -114709,6 +114979,47 @@
   ]
  },
  {
+  "id": "ConquerorsSceptreAlliesGainRage1",
+  "name": "of Blood",
+  "generation": "suffix",
+  "group": "RageOnHit",
+  "type": "AlliesGainRage",
+  "domain": "item",
+  "source": "bloodmark",
+  "bloodmark": {
+   "line": "karui",
+   "vessel": {
+    "en": "Bloodvial of Komaki",
+    "ru": "Сосуд крови Комаки"
+   }
+  },
+  "level": 65,
+  "mods": [
+   {
+    "stat": "allies_in_presence_regenerate_X_rage_per_minute_if_you_gained_rage_recently",
+    "values": [
+     3
+    ]
+   }
+  ],
+  "spawnTags": [
+   "sceptre"
+  ],
+  "spawnWeights": [
+   [
+    "sceptre",
+    1
+   ],
+   [
+    "default",
+    0
+   ]
+  ],
+  "tags": [
+   "conquerors_karui_mod"
+  ]
+ },
+ {
   "id": "AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
   "name": "of Amanamu",
   "generation": "suffix",
@@ -114904,12 +115215,12 @@
    {
     "stat": "movement_speed_penalty_+%_while_performing_ready_stance",
     "values": [
-     22
+     -22
     ],
     "ranges": [
      [
-      14,
-      22
+      -22,
+      -14
      ]
     ]
    }
@@ -114949,12 +115260,12 @@
    {
     "stat": "movement_speed_penalty_+%_while_performing_ready_stance",
     "values": [
-     30
+     -30
     ],
     "ranges": [
      [
-      20,
-      30
+      -30,
+      -20
      ]
     ]
    }
@@ -121239,12 +121550,12 @@
    {
     "stat": "spell_damage_+%",
     "values": [
-     14
+     18
     ],
     "ranges": [
      [
-      9,
-      14
+      14,
+      18
      ]
     ]
    }
@@ -121326,12 +121637,12 @@
    {
     "stat": "spell_damage_+%",
     "values": [
-     20
+     23
     ],
     "ranges": [
      [
-      15,
-      20
+      19,
+      23
      ]
     ]
    }
@@ -121459,12 +121770,12 @@
    {
     "stat": "spell_damage_+%",
     "values": [
-     26
+     28
     ],
     "ranges": [
      [
-      21,
-      26
+      24,
+      28
      ]
     ]
    }
@@ -121500,12 +121811,12 @@
    {
     "stat": "spell_damage_+%",
     "values": [
-     32
+     34
     ],
     "ranges": [
      [
-      27,
-      32
+      29,
+      34
      ]
     ]
    }
@@ -121633,12 +121944,12 @@
    {
     "stat": "spell_damage_+%",
     "values": [
-     38
+     41
     ],
     "ranges": [
      [
-      33,
-      38
+      35,
+      41
      ]
     ]
    }
@@ -121766,12 +122077,12 @@
    {
     "stat": "spell_damage_+%",
     "values": [
-     45
+     48
     ],
     "ranges": [
      [
-      39,
-      45
+      42,
+      48
      ]
     ]
    }
@@ -129912,6 +130223,55 @@
   ]
  },
  {
+  "id": "EssenceVampireCorruptedBloodWithCriticalHits1",
+  "name": "of the Sanguar",
+  "generation": "suffix",
+  "group": "CorruptedBloodFromAmbush",
+  "type": "LocalCorruptedBloodOnCrit",
+  "domain": "item",
+  "source": "essence",
+  "classes": [
+   "one_hand_sword",
+   "one_hand_axe",
+   "one_hand_mace",
+   "two_hand_sword",
+   "two_hand_axe",
+   "two_hand_mace",
+   "spear",
+   "bow",
+   "warstaff",
+   "dagger",
+   "crossbow",
+   "flail",
+   "talisman",
+   "trap_tool"
+  ],
+  "level": 63,
+  "mods": [
+   {
+    "stat": "local_apply_%_damage_as_corrupted_blood_on_crit@1",
+    "values": [
+     27
+    ],
+    "ranges": [
+     [
+      21,
+      27
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "default"
+  ],
+  "spawnWeights": [
+   [
+    "default",
+    1
+   ]
+  ]
+ },
+ {
   "id": "EssenceIncreasedLifePercent1",
   "name": "Essences",
   "generation": "prefix",
@@ -130619,7 +130979,8 @@
    "dagger",
    "crossbow",
    "flail",
-   "talisman"
+   "talisman",
+   "trap_tool"
   ],
   "level": 72,
   "mods": [
@@ -131335,7 +131696,8 @@
    "talisman",
    "sceptre",
    "staff",
-   "wand"
+   "wand",
+   "trap_tool"
   ],
   "level": 25,
   "mods": [
@@ -131885,7 +132247,8 @@
    "dagger",
    "crossbow",
    "flail",
-   "talisman"
+   "talisman",
+   "trap_tool"
   ],
   "level": 45,
   "mods": [
@@ -132208,7 +132571,8 @@
    "talisman",
    "sceptre",
    "staff",
-   "wand"
+   "wand",
+   "trap_tool"
   ],
   "level": 65,
   "mods": [
@@ -132382,7 +132746,8 @@
    "dagger",
    "crossbow",
    "flail",
-   "talisman"
+   "talisman",
+   "trap_tool"
   ],
   "level": 65,
   "mods": [
@@ -132539,7 +132904,8 @@
    "dagger",
    "crossbow",
    "flail",
-   "talisman"
+   "talisman",
+   "trap_tool"
   ],
   "level": 65,
   "mods": [

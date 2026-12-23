@@ -759,7 +759,7 @@
     "nameRu": "Колдовское парирование",
     "description": {
      "en": "While active, imbues your Parry with Arcane Force over time. When fully imbued, your next successful Parry will Trigger Arcane Wave, applying the Parried Debuff to all enemies Hit and enhancing your weapons with Mana Leech for a short duration.",
-     "ru": "Пока активно, умение постепенно наполняет парирование героя колдовской силой. При наполнении до конца, следующее успешное парирование вызовет срабатывание Колдовской волны, которая накладывает отрицательный эффект париривания на всех поражённых врагов и кратковременно усиливает оружие героя похищением маны."
+     "ru": "Пока активно, умение постепенно наполняет парирование героя колдовской силой. При наполнении до конца, следующее успешное парирование вызовет срабатывание Колдовской волны, которая накладывает отрицательный эффект парирования на всех поражённых врагов и кратковременно усиливает оружие героя похищением маны."
     }
    },
    {
@@ -767,8 +767,8 @@
     "skill": "RagingSpiritsPlayer",
     "nameRu": "Неистовые духи",
     "description": {
-     "en": "While active, Fire Spells you use yourself will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly Attack them, ignoring commands. Enemies will not directly engage these Minions, and can pass through them.",
-     "ru": "Пока умение активно, самостоятельно используемые героем огненные чары будут также призывать Неистовых духов, являющихся недолговечными пылающими черепами, которые бросаются на ближайших врагов и быстро их атакуют, игнорируя приказы. Враги не будут атаковать этих приспешников напрямую и могут проходить сквозь них."
+     "en": "While active, Fire Spells you or your Meta Minions use will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly Attack them, ignoring commands. Enemies will not directly engage these Minions, and can pass through them.",
+     "ru": "Пока умение активно, используемые героем или его мета-приспешниками огненные чары будут также призывать Неистовых духов, являющихся недолговечными пылающими черепами, которые бросаются на ближайших врагов и быстро их атакуют, игнорируя приказы. Враги не будут атаковать этих приспешников напрямую и могут проходить сквозь них."
     }
    },
    {
@@ -777,7 +777,7 @@
     "nameRu": "Танцующий с ветром",
     "description": {
      "en": "While active, periodically grants stages of a buff that gives you more Evasion per stage. Being Hit by an Enemy while you have this buff consumes all stages to Trigger Gale Force, damaging and Knocking Back enemies around you.",
-     "ru": "Пока активно, умение периодически дарует стадии положительного эффекта, дающего герою больше уклонения за каждую стадию. Получение удара от врага, пока на героя действует этот эффект, расходует все стадии, наносит урон и отбрасывает врагов вокруг."
+     "ru": "Пока активно, умение периодически дарует стадии положительного эффекта, дающего герою больше уклонения за каждую стадию. Получение удара от врага, пока на героя действует этот положительный эффект, расходует все стадии и вызывает срабатывание Ураганной мощи, нанося урон и отбрасывая врагов вокруг."
     }
    },
    {
@@ -918,7 +918,7 @@
     "nameRu": "Прожорливый рой",
     "description": {
      "en": "While active and enemies are present, swarms of insects emerge from your body to pursue nearby enemies. The swarms are untargetable Minions that Attack enemies poisoning them and Breaking their Armour.",
-     "ru": "Пока умение активно и рядом есть враги, из тела героя появляются рои насекомых и преследуют врагов. Рои являются приспешниками, которых нельзя выбрать в качестве цели и которые периодически атакуют и отравляют врагов."
+     "ru": "Пока умение активно и рядом есть враги, из тела героя появляются рои насекомых и преследуют врагов. Рои являются приспешниками, которых нельзя выбрать в качестве цели и которые периодически атакуют врагов, отравляя их и разрушая их броню."
     }
    },
    {
@@ -1011,10 +1011,10 @@
    {
     "name": "Spirits of Solerai",
     "skill": "SpiritsOfSoleraiPlayer",
-    "nameRu": "Spirits of Solerai",
+    "nameRu": "Духи Солераи",
     "description": {
-     "en": "While active, Fire Spells you use yourself will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell.",
-     "ru": "While active, Fire Spells you use yourself will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell."
+     "en": "While active, Fire Spells you or your Meta Minions use will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell.",
+     "ru": "While active, Fire Spells you or your Meta Minions use will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell."
     }
    }
   ]
@@ -1121,7 +1121,7 @@
     "nameRu": "Мрачная сделка",
     "description": {
      "en": "You've made a dark deal with Prospero. While active, you gain Darkness regeneration when you Critically Hit and your Darkness is more powerful.",
-     "ru": "Вы заключили тёмную сделку с Просперо. Пока умение активно, герой получает тьму при нанесении критического удара и его тьма более могущественна."
+     "ru": "Вы заключили тёмную сделку с Просперо. Пока умение активно, герой регенерирует тьму при нанесении критического удара, и его тьма более могущественна."
     }
    },
    {
@@ -1305,6 +1305,80 @@
   "nameRu": "Алый кулон",
   "baseRu": "Алый кулон",
   "art": "Art/2DItems/Amulets/Basetypes/BloodstoneAmulet"
+ },
+ {
+  "id": "FourAmuletVampire2",
+  "name": "Enriched Bloodstone Amulet",
+  "base": "Enriched Bloodstone Amulet",
+  "itemClass": "amulet",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {},
+  "properties": {},
+  "implicits": [
+   {
+    "stat": "maximum_life_+%",
+    "values": [
+     7
+    ],
+    "ranges": [
+     [
+      5,
+      7
+     ]
+    ],
+    "ctags": [
+     "resource",
+     "life"
+    ]
+   }
+  ],
+  "explicits": [],
+  "tags": [
+   "amulet"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Обогащённый амулет с кровавым камнем",
+  "baseRu": "Обогащённый амулет с кровавым камнем",
+  "art": "Art/2DItems/Amulets/RogueExileAmulet2"
+ },
+ {
+  "id": "FourAmuletVampire1",
+  "name": "Enriched Crimson Amulet",
+  "base": "Enriched Crimson Amulet",
+  "itemClass": "amulet",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {},
+  "properties": {},
+  "implicits": [
+   {
+    "stat": "life_regeneration_rate_per_minute_%",
+    "values": [
+     3
+    ],
+    "ranges": [
+     [
+      1.5,
+      3
+     ]
+    ],
+    "ctags": [
+     "resource",
+     "life"
+    ]
+   }
+  ],
+  "explicits": [],
+  "tags": [
+   "amulet"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Обогащённый алый амулет",
+  "baseRu": "Обогащённый алый амулет",
+  "art": "Art/2DItems/Amulets/RogueExileAmulet1"
  },
  {
   "id": "FourAmuletUnique1VerisiumUnique1",
@@ -2819,6 +2893,36 @@
    3
   ],
   "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt01"
+ },
+ {
+  "id": "FourBodyDex1VerisiumUnique2",
+  "name": "Runemastered Leather Vest",
+  "base": "Runemastered Leather Vest",
+  "itemClass": "body_armour",
+  "rarity": "normal",
+  "levelReq": 1,
+  "req": {},
+  "properties": {
+   "ward": 65
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "dex_armour",
+   "ezomyte_basetype",
+   "runeforged",
+   "body_armour",
+   "armour"
+  ],
+  "dropLevel": 1,
+  "source": "repoe",
+  "nameRu": "Рунномастерский кожаный жилет",
+  "baseRu": "Рунномастерский кожаный жилет",
+  "sockets": [
+   2,
+   3
+  ],
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex01"
  },
  {
   "id": "FourBodyStr1",
@@ -6546,8 +6650,8 @@
   ],
   "dropLevel": 45,
   "source": "repoe",
-  "nameRu": "Наряд аскета",
-  "baseRu": "Наряд аскета",
+  "nameRu": "Одеяние аскета",
+  "baseRu": "Одеяние аскета",
   "sockets": [
    2,
    3
@@ -9081,7 +9185,7 @@
   "properties": {
    "armour": 175,
    "evasion": 159,
-   "ward": 93
+   "ward": 130
   },
   "implicits": [],
   "explicits": [],
@@ -10281,7 +10385,7 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "dex": 113
+   "dex": 105
   },
   "properties": {
    "evasion": 425
@@ -10322,7 +10426,7 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "str": 113
+   "str": 105
   },
   "properties": {
    "armour": 467
@@ -10371,7 +10475,7 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "int": 113
+   "int": 105
   },
   "properties": {
    "energy_shield": 131
@@ -10420,8 +10524,8 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "str": 62,
-   "dex": 62
+   "str": 58,
+   "dex": 58
   },
   "properties": {
    "armour": 257,
@@ -10471,8 +10575,8 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "dex": 62,
-   "int": 62
+   "dex": 58,
+   "int": 58
   },
   "properties": {
    "evasion": 234,
@@ -10516,8 +10620,8 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "str": 62,
-   "int": 62
+   "str": 58,
+   "int": 58
   },
   "properties": {
    "armour": 257,
@@ -10559,12 +10663,10 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "dex": 80,
-   "int": 80
+   "dex": 105
   },
   "properties": {
-   "evasion": 187,
-   "energy_shield": 58,
+   "evasion": 340,
    "ward": 142
   },
   "implicits": [
@@ -10598,7 +10700,7 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "str": 113
+   "str": 105
   },
   "properties": {
    "armour": 351,
@@ -10643,7 +10745,7 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "int": 113
+   "int": 105
   },
   "properties": {
    "energy_shield": 88,
@@ -10688,8 +10790,8 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "str": 62,
-   "dex": 62
+   "str": 58,
+   "dex": 58
   },
   "properties": {
    "armour": 193,
@@ -10735,8 +10837,8 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "dex": 62,
-   "int": 62
+   "dex": 58,
+   "int": 58
   },
   "properties": {
    "evasion": 199,
@@ -10760,8 +10862,8 @@
   ],
   "dropLevel": 61,
   "source": "repoe",
-  "nameRu": "Руннокованый плащ мучителя",
-  "baseRu": "Руннокованый плащ мучителя",
+  "nameRu": "Руннокованый плащ сводящего счёты",
+  "baseRu": "Руннокованый плащ сводящего счёты",
   "sockets": [
    2,
    3
@@ -10776,8 +10878,8 @@
   "rarity": "normal",
   "levelReq": 61,
   "req": {
-   "str": 62,
-   "int": 62
+   "str": 58,
+   "int": 58
   },
   "properties": {
    "armour": 193,
@@ -12116,6 +12218,81 @@
   "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex08"
  },
  {
+  "id": "FourBodyDexInt8VerisiumUnique1",
+  "name": "Runemastered Ascetic Garb",
+  "base": "Runemastered Ascetic Garb",
+  "itemClass": "body_armour",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "dex": 57,
+   "int": 57
+  },
+  "properties": {
+   "evasion": 211,
+   "energy_shield": 64,
+   "ward": 172
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "dex_int_armour",
+   "karui_basetype",
+   "runeforged",
+   "body_armour",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерское одеяние аскета",
+  "baseRu": "Рунномастерское одеяние аскета",
+  "sockets": [
+   2,
+   3
+  ],
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt08"
+ },
+ {
+  "id": "FourBodyStr10VerisiumUnique1",
+  "name": "Runemastered Chieftain Cuirass",
+  "base": "Runemastered Chieftain Cuirass",
+  "itemClass": "body_armour",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 103
+  },
+  "properties": {
+   "armour": 297,
+   "ward": 172
+  },
+  "implicits": [
+   {
+    "stat": "base_spirit_from_equipment",
+    "values": [
+     20
+    ]
+   }
+  ],
+  "explicits": [],
+  "tags": [
+   "str_armour",
+   "karui_basetype",
+   "runeforged",
+   "body_armour",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерский доспех вождя",
+  "baseRu": "Рунномастерский доспех вождя",
+  "sockets": [
+   2,
+   3
+  ],
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr10"
+ },
+ {
   "id": "FourBodyStrInt9VerisiumUnique1",
   "name": "Runemastered Gilded Vestments",
   "base": "Runemastered Gilded Vestments",
@@ -12148,6 +12325,48 @@
    3
   ],
   "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr09"
+ },
+ {
+  "id": "FourBodyStrDex10VerisiumUnique1",
+  "name": "Runemastered Gladiator Armour",
+  "base": "Runemastered Gladiator Armour",
+  "itemClass": "body_armour",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 57,
+   "dex": 57
+  },
+  "properties": {
+   "armour": 245,
+   "evasion": 223,
+   "ward": 86
+  },
+  "implicits": [
+   {
+    "stat": "gain_X_glory_when_hit_by_an_enemy",
+    "values": [
+     1
+    ]
+   }
+  ],
+  "explicits": [],
+  "tags": [
+   "str_dex_armour",
+   "oriath_basetype",
+   "runeforged",
+   "body_armour",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерская броня гладиатора",
+  "baseRu": "Рунномастерская броня гладиатора",
+  "sockets": [
+   2,
+   3
+  ],
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex10"
  },
  {
   "id": "FourBodyStrDexInt1VerisiumUnique1",
@@ -12406,6 +12625,88 @@
   "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex11"
  },
  {
+  "id": "FourBodyStrDex9VerisiumUnique1",
+  "name": "Runemastered Lamellar Mail",
+  "base": "Runemastered Lamellar Mail",
+  "itemClass": "body_armour",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 57,
+   "dex": 57
+  },
+  "properties": {
+   "armour": 177,
+   "evasion": 161,
+   "ward": 202
+  },
+  "implicits": [
+   {
+    "stat": "base_cooldown_speed_+%",
+    "values": [
+     20
+    ],
+    "ranges": [
+     [
+      15,
+      20
+     ]
+    ]
+   }
+  ],
+  "explicits": [],
+  "tags": [
+   "str_dex_armour",
+   "oriath_basetype",
+   "runeforged",
+   "body_armour",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерский ламеллярный доспех",
+  "baseRu": "Рунномастерский ламеллярный доспех",
+  "sockets": [
+   2,
+   3
+  ],
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex09"
+ },
+ {
+  "id": "FourBodyStrDexVerisium1Unique1",
+  "name": "Runemastered Maji Platemail",
+  "base": "Runemastered Maji Platemail",
+  "itemClass": "body_armour",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 67,
+   "dex": 67
+  },
+  "properties": {
+   "armour": 232,
+   "evasion": 211,
+   "ward": 193
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "str_dex_armour",
+   "runeforged",
+   "body_armour",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерский латный доспех Маджи",
+  "baseRu": "Рунномастерский латный доспех Маджи",
+  "sockets": [
+   2,
+   3
+  ],
+  "art": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex02"
+ },
+ {
   "id": "FourBodyStrDexInt2VerisiumUnique1",
   "name": "Runemastered Sacrificial Regalia",
   "base": "Runemastered Sacrificial Regalia",
@@ -12581,8 +12882,8 @@
   ],
   "dropLevel": 65,
   "source": "repoe",
-  "nameRu": "Рунномастерский плащ мучителя",
-  "baseRu": "Рунномастерский плащ мучителя",
+  "nameRu": "Рунномастерский плащ сводящего счёты",
+  "baseRu": "Рунномастерский плащ сводящего счёты",
   "sockets": [
    2,
    3
@@ -12838,7 +13139,7 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "int": 121
+   "int": 116
   },
   "properties": {
    "energy_shield": 138
@@ -12880,7 +13181,7 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "dex": 121
+   "dex": 116
   },
   "properties": {
    "evasion": 451
@@ -12928,7 +13229,7 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "str": 121
+   "str": 116
   },
   "properties": {
    "armour": 496
@@ -12968,8 +13269,8 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "str": 67,
-   "int": 67
+   "str": 65,
+   "int": 65
   },
   "properties": {
    "armour": 273,
@@ -13018,7 +13319,7 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "int": 121
+   "int": 116
   },
   "properties": {
    "energy_shield": 113,
@@ -13057,7 +13358,7 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "dex": 121
+   "dex": 116
   },
   "properties": {
    "evasion": 316,
@@ -13102,7 +13403,7 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "str": 121
+   "str": 116
   },
   "properties": {
    "armour": 496,
@@ -13139,8 +13440,8 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "str": 67,
-   "int": 67
+   "str": 65,
+   "int": 65
   },
   "properties": {
    "armour": 223,
@@ -13186,8 +13487,8 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "str": 67,
-   "dex": 67
+   "str": 65,
+   "dex": 65
   },
   "properties": {
    "armour": 232,
@@ -13233,8 +13534,8 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "str": 67,
-   "dex": 67
+   "str": 65,
+   "dex": 65
   },
   "properties": {
    "armour": 232,
@@ -13280,8 +13581,8 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "str": 67,
-   "dex": 67
+   "str": 65,
+   "dex": 65
   },
   "properties": {
    "armour": 232,
@@ -13327,8 +13628,8 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "dex": 67,
-   "int": 67
+   "dex": 65,
+   "int": 65
   },
   "properties": {
    "evasion": 236,
@@ -13350,8 +13651,8 @@
   ],
   "dropLevel": 67,
   "source": "repoe",
-  "nameRu": "Руннокованое одеяние праведника",
-  "baseRu": "Руннокованое одеяние праведника",
+  "nameRu": "Руннокованое облачение теней",
+  "baseRu": "Руннокованое облачение теней",
   "sockets": [
    2,
    3
@@ -13366,8 +13667,8 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "str": 67,
-   "dex": 67
+   "str": 65,
+   "dex": 65
   },
   "properties": {
    "armour": 273,
@@ -13416,8 +13717,8 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "str": 67,
-   "dex": 67
+   "str": 65,
+   "dex": 65
   },
   "properties": {
    "armour": 273,
@@ -13466,8 +13767,8 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "str": 67,
-   "dex": 67
+   "str": 65,
+   "dex": 65
   },
   "properties": {
    "armour": 273,
@@ -13516,8 +13817,8 @@
   "rarity": "normal",
   "levelReq": 67,
   "req": {
-   "dex": 67,
-   "int": 67
+   "dex": 65,
+   "int": 65
   },
   "properties": {
    "evasion": 248,
@@ -16648,6 +16949,35 @@
   "art": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01"
  },
  {
+  "id": "FourBootsDexUnique1VerisiumUnique1",
+  "name": "Runemastered Featherweight Boots",
+  "base": "Runemastered Featherweight Boots",
+  "itemClass": "boots",
+  "rarity": "normal",
+  "levelReq": 1,
+  "req": {},
+  "properties": {
+   "ward": 50
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "dex_armour",
+   "runeforged",
+   "boots",
+   "armour"
+  ],
+  "dropLevel": 1,
+  "source": "repoe",
+  "nameRu": "Рунномастерские окрылённые сапоги",
+  "baseRu": "Рунномастерские окрылённые сапоги",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDex08"
+ },
+ {
   "id": "FourBootsInt1",
   "name": "Straw Sandals",
   "base": "Straw Sandals",
@@ -18872,39 +19202,6 @@
   "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03"
  },
  {
-  "id": "FourBootsDex4VerisiumUnique1",
-  "name": "Runemastered Studded Boots",
-  "base": "Runemastered Studded Boots",
-  "itemClass": "boots",
-  "rarity": "normal",
-  "levelReq": 40,
-  "req": {
-   "dex": 54
-  },
-  "properties": {
-   "evasion": 113,
-   "ward": 28
-  },
-  "implicits": [],
-  "explicits": [],
-  "tags": [
-   "dex_armour",
-   "maraketh_basetype",
-   "runeforged",
-   "boots",
-   "armour"
-  ],
-  "dropLevel": 40,
-  "source": "repoe",
-  "nameRu": "Рунномастерские клёпаные сапоги",
-  "baseRu": "Рунномастерские клёпаные сапоги",
-  "sockets": [
-   1,
-   2
-  ],
-  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDex04"
- },
- {
   "id": "FourBootsStr4VerisiumUnique1",
   "name": "Runemastered Trimmed Greaves",
   "base": "Runemastered Trimmed Greaves",
@@ -19555,6 +19852,81 @@
     "FourBootsStrInt4Verisium"
    ]
   }
+ },
+ {
+  "id": "FourBootsDexInt1VerisiumUnique1",
+  "name": "Runemastered Frayed Shoes",
+  "base": "Runemastered Frayed Shoes",
+  "itemClass": "boots",
+  "rarity": "normal",
+  "levelReq": 48,
+  "req": {
+   "dex": 36,
+   "int": 36
+  },
+  "properties": {
+   "evasion": 46,
+   "energy_shield": 15,
+   "ward": 51
+  },
+  "implicits": [
+   {
+    "stat": "base_movement_velocity_+%",
+    "values": [
+     5
+    ]
+   }
+  ],
+  "explicits": [],
+  "tags": [
+   "dex_int_armour",
+   "ezomyte_basetype",
+   "runeforged",
+   "boots",
+   "armour"
+  ],
+  "dropLevel": 48,
+  "source": "repoe",
+  "nameRu": "Рунномастерские потёртые ботинки",
+  "baseRu": "Рунномастерские потёртые ботинки",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01"
+ },
+ {
+  "id": "FourBootsDex4VerisiumUnique1",
+  "name": "Runemastered Studded Boots",
+  "base": "Runemastered Studded Boots",
+  "itemClass": "boots",
+  "rarity": "normal",
+  "levelReq": 48,
+  "req": {
+   "dex": 65
+  },
+  "properties": {
+   "evasion": 133,
+   "ward": 33
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "dex_armour",
+   "maraketh_basetype",
+   "runeforged",
+   "boots",
+   "armour"
+  ],
+  "dropLevel": 48,
+  "source": "repoe",
+  "nameRu": "Рунномастерские клёпаные сапоги",
+  "baseRu": "Рунномастерские клёпаные сапоги",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsDex04"
  },
  {
   "id": "FourBootsInt3Cruel",
@@ -21742,6 +22114,41 @@
   "art": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr06"
  },
  {
+  "id": "FourBootsStrDex6VerisiumUnique1",
+  "name": "Runemastered Bold Sabatons",
+  "base": "Runemastered Bold Sabatons",
+  "itemClass": "boots",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 47,
+   "dex": 47
+  },
+  "properties": {
+   "armour": 121,
+   "evasion": 110,
+   "ward": 53
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "str_dex_armour",
+   "thebeast_basetype",
+   "runeforged",
+   "boots",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерские тяжёлые сабатоны",
+  "baseRu": "Рунномастерские тяжёлые сабатоны",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex06"
+ },
+ {
   "id": "FourBootsDex2EndgameVerisiumUnique1",
   "name": "Runemastered Cinched Boots",
   "base": "Runemastered Cinched Boots",
@@ -21808,6 +22215,72 @@
    2
   ],
   "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStr01"
+ },
+ {
+  "id": "FourBootsStr7VerisiumUnique1",
+  "name": "Runemastered Monument Greaves",
+  "base": "Runemastered Monument Greaves",
+  "itemClass": "boots",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 86
+  },
+  "properties": {
+   "armour": 49,
+   "ward": 211
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "str_armour",
+   "oriath_basetype",
+   "runeforged",
+   "boots",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерские монументальные поножи",
+  "baseRu": "Рунномастерские монументальные поножи",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStr07"
+ },
+ {
+  "id": "FourBootsStr6VerisiumUnique1",
+  "name": "Runemastered Reefsteel Greaves",
+  "base": "Runemastered Reefsteel Greaves",
+  "itemClass": "boots",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 86
+  },
+  "properties": {
+   "armour": 146,
+   "ward": 106
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "str_armour",
+   "karui_basetype",
+   "runeforged",
+   "boots",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерские стальные рифлёные поножи",
+  "baseRu": "Рунномастерские стальные рифлёные поножи",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Boots/Basetypes/BootsStr06"
  },
  {
   "id": "FourBootsDexInt5VerisiumUnique1",
@@ -26930,6 +27403,53 @@
   ]
  },
  {
+  "id": "FourShieldDex9VerisiumUnique1",
+  "name": "Runemastered Laminate Buckler",
+  "base": "Runemastered Laminate Buckler",
+  "itemClass": "buckler",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "dex": 91
+  },
+  "properties": {
+   "evasion": 30,
+   "ward": 100,
+   "block": 20
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "dex_armour",
+   "dex_shield",
+   "karui_basetype",
+   "runeforged",
+   "buckler",
+   "shield",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерский витой баклер",
+  "baseRu": "Рунномастерский витой баклер",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Offhand/Shields/Buckler09",
+  "grants": [
+   {
+    "name": "Parry",
+    "skill": "ParryPlayer",
+    "nameRu": "Парирование",
+    "description": {
+     "en": "Ready your Buckler or Targe to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup. Using this Skill in Ready Stance causes you to dash to the target before Parrying them.",
+     "ru": "Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её."
+    }
+   }
+  ]
+ },
+ {
   "id": "FourShieldDex6Endgame",
   "name": "Gutspike Buckler",
   "base": "Gutspike Buckler",
@@ -29549,6 +30069,54 @@
   "art": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow06"
  },
  {
+  "id": "FourCrossbowVerisium10",
+  "name": "Runeforged Piercing Crossbow",
+  "base": "Runeforged Piercing Crossbow",
+  "itemClass": "crossbow",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 74,
+   "dex": 74
+  },
+  "properties": {
+   "physical_damage": [
+    27,
+    129
+   ],
+   "attack_speed": 1.55,
+   "attack_time": 645,
+   "crit_chance": 12
+  },
+  "implicits": [
+   {
+    "stat": "crossbow_bolt_additional_number_of_targets_to_pierce",
+    "values": [
+     1
+    ]
+   }
+  ],
+  "explicits": [],
+  "tags": [
+   "karui_basetype",
+   "runeforged",
+   "crossbow",
+   "ranged",
+   "two_hand_weapon",
+   "twohand",
+   "weapon"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Руннокованый пронзающий самострел",
+  "baseRu": "Руннокованый пронзающий самострел",
+  "sockets": [
+   2,
+   3
+  ],
+  "art": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow10"
+ },
+ {
   "id": "FourCrossbowVerisium5b",
   "name": "Runemastered Dyad Crossbow",
   "base": "Runemastered Dyad Crossbow",
@@ -30538,6 +31106,50 @@
   "art": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09"
  },
  {
+  "id": "FourDaggerVerisium2",
+  "name": "Runeforged Crone Knife",
+  "base": "Runeforged Crone Knife",
+  "itemClass": "dagger",
+  "rarity": "normal",
+  "levelReq": 48,
+  "req": {
+   "dex": 55,
+   "int": 55
+  },
+  "properties": {
+   "physical_damage": [
+    20,
+    41
+   ],
+   "cold_damage": [
+    6,
+    13
+   ],
+   "attack_speed": 1.8,
+   "attack_time": 556,
+   "crit_chance": 17
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "ezomyte_basetype",
+   "runeforged",
+   "dagger",
+   "one_hand_weapon",
+   "onehand",
+   "weapon"
+  ],
+  "dropLevel": 48,
+  "source": "repoe",
+  "nameRu": "Руннокованый старый нож",
+  "baseRu": "Руннокованый старый нож",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger02"
+ },
+ {
   "id": "FourDagger10",
   "name": "Phantom Kris",
   "base": "Phantom Kris",
@@ -30588,6 +31200,103 @@
    2
   ],
   "art": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+ },
+ {
+  "id": "FourDaggerVerisium8",
+  "name": "Runeforged Bloodletting Dagger",
+  "base": "Runeforged Bloodletting Dagger",
+  "itemClass": "dagger",
+  "rarity": "normal",
+  "levelReq": 50,
+  "req": {
+   "dex": 58,
+   "int": 41
+  },
+  "properties": {
+   "physical_damage": [
+    20,
+    53
+   ],
+   "attack_speed": 1.7,
+   "attack_time": 588,
+   "crit_chance": 16
+  },
+  "implicits": [
+   {
+    "stat": "local_ambushing_strikes_inflict_corrupted_blood_%_damage_dealt@1",
+    "values": [
+     37
+    ],
+    "ranges": [
+     [
+      21,
+      37
+     ]
+    ]
+   }
+  ],
+  "explicits": [],
+  "tags": [
+   "vaal_basetype",
+   "runeforged",
+   "dagger",
+   "one_hand_weapon",
+   "onehand",
+   "weapon"
+  ],
+  "dropLevel": 50,
+  "source": "repoe",
+  "nameRu": "Руннокованый кинжал кровопускателя",
+  "baseRu": "Руннокованый кинжал кровопускателя",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+ },
+ {
+  "id": "FourDaggerVerisium1",
+  "name": "Runeforged Glass Shank",
+  "base": "Runeforged Glass Shank",
+  "itemClass": "dagger",
+  "rarity": "normal",
+  "levelReq": 50,
+  "req": {
+   "dex": 58,
+   "int": 41
+  },
+  "properties": {
+   "physical_damage": [
+    0,
+    0
+   ],
+   "cold_damage": [
+    30,
+    56
+   ],
+   "attack_speed": 1.85,
+   "attack_time": 541,
+   "crit_chance": 15
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "ezomyte_basetype",
+   "runeforged",
+   "dagger",
+   "one_hand_weapon",
+   "onehand",
+   "weapon"
+  ],
+  "dropLevel": 50,
+  "source": "repoe",
+  "nameRu": "Руннокованый осколок стекла",
+  "baseRu": "Руннокованый осколок стекла",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger01"
  },
  {
   "id": "FourDagger11",
@@ -36498,6 +37207,41 @@
   "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06"
  },
  {
+  "id": "FourGlovesDexInt3VerisiumUnique2",
+  "name": "Runemastered Spiral Wraps",
+  "base": "Runemastered Spiral Wraps",
+  "itemClass": "gloves",
+  "rarity": "normal",
+  "levelReq": 48,
+  "req": {
+   "dex": 34,
+   "int": 34
+  },
+  "properties": {
+   "evasion": 6,
+   "energy_shield": 2,
+   "ward": 98
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "dex_int_armour",
+   "vaal_basetype",
+   "runeforged",
+   "gloves",
+   "armour"
+  ],
+  "dropLevel": 48,
+  "source": "repoe",
+  "nameRu": "Рунномастерские витые обмотки",
+  "baseRu": "Рунномастерские витые обмотки",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03"
+ },
+ {
   "id": "FourGlovesDexInt2Cruel",
   "name": "Cambric Wraps",
   "base": "Cambric Wraps",
@@ -38923,6 +39667,39 @@
   "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04"
  },
  {
+  "id": "FourGlovesStr8VerisiumUnique1",
+  "name": "Runemastered Destroyer Mitts",
+  "base": "Runemastered Destroyer Mitts",
+  "itemClass": "gloves",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 80
+  },
+  "properties": {
+   "armour": 195,
+   "ward": 35
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "str_armour",
+   "thebeast_basetype",
+   "runeforged",
+   "gloves",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерские рукавицы разрушителя",
+  "baseRu": "Рунномастерские рукавицы разрушителя",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr08"
+ },
+ {
   "id": "FourGlovesStrDexInt1VerisiumUnique1",
   "name": "Runemastered Grand Manchettes",
   "base": "Runemastered Grand Manchettes",
@@ -38970,7 +39747,7 @@
   },
   "properties": {
    "armour": 114,
-   "ward": 49
+   "ward": 59
   },
   "implicits": [],
   "explicits": [],
@@ -45760,6 +46537,41 @@
   }
  },
  {
+  "id": "FourHelmetStrDex6VerisiumUnique1",
+  "name": "Runemastered Closed Helm",
+  "base": "Runemastered Closed Helm",
+  "itemClass": "helmet",
+  "rarity": "normal",
+  "levelReq": 55,
+  "req": {
+   "str": 43,
+   "dex": 43
+  },
+  "properties": {
+   "armour": 115,
+   "evasion": 104,
+   "ward": 86
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "str_dex_armour",
+   "karui_basetype",
+   "runeforged",
+   "helmet",
+   "armour"
+  ],
+  "dropLevel": 55,
+  "source": "repoe",
+  "nameRu": "Рунномастерский закрытый шлем",
+  "baseRu": "Рунномастерский закрытый шлем",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex06"
+ },
+ {
   "id": "FourHelmetDex7VerisiumUnique1",
   "name": "Runemastered Corsair Cap",
   "base": "Runemastered Corsair Cap",
@@ -47675,6 +48487,39 @@
   "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07"
  },
  {
+  "id": "FourHelmetStr10VerisiumUnique1",
+  "name": "Runemastered Goliath Greathelm",
+  "base": "Runemastered Goliath Greathelm",
+  "itemClass": "helmet",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 91
+  },
+  "properties": {
+   "armour": 260,
+   "ward": 113
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "str_armour",
+   "oriath_basetype",
+   "runeforged",
+   "helmet",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерский большой шлем голиафа",
+  "baseRu": "Рунномастерский большой шлем голиафа",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr10"
+ },
+ {
   "id": "FourHelmetStrDexInt1VerisiumUnique1",
   "name": "Runemastered Grand Visage",
   "base": "Runemastered Grand Visage",
@@ -47742,6 +48587,41 @@
    2
   ],
   "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt08"
+ },
+ {
+  "id": "FourHelmetStrInt7VerisiumUnique1",
+  "name": "Runemastered Lavish Crown",
+  "base": "Runemastered Lavish Crown",
+  "itemClass": "helmet",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 50,
+   "int": 50
+  },
+  "properties": {
+   "armour": 54,
+   "energy_shield": 15,
+   "ward": 282
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "str_int_armour",
+   "oriath_basetype",
+   "runeforged",
+   "helmet",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерская богатая корона",
+  "baseRu": "Рунномастерская богатая корона",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07"
  },
  {
   "id": "FourHelmetDex8VerisiumUnique1",
@@ -47839,6 +48719,41 @@
    2
   ],
   "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex11"
+ },
+ {
+  "id": "FourHelmetDexInt7VerisiumUnique1",
+  "name": "Runemastered Shaded Mask",
+  "base": "Runemastered Shaded Mask",
+  "itemClass": "helmet",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "dex": 50,
+   "int": 50
+  },
+  "properties": {
+   "evasion": 130,
+   "energy_shield": 40,
+   "ward": 99
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "dex_int_armour",
+   "oriath_basetype",
+   "runeforged",
+   "helmet",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "nameRu": "Рунномастерская маска тени",
+  "baseRu": "Рунномастерская маска тени",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt07"
  },
  {
   "id": "FourHelmetStrInt6VerisiumUnique1",
@@ -53408,6 +54323,108 @@
   ]
  },
  {
+  "id": "FourOneHandSwordVerisium1a",
+  "name": "Runeforged Shortsword",
+  "base": "Runeforged Shortsword",
+  "itemClass": "one_hand_sword",
+  "rarity": "normal",
+  "levelReq": 48,
+  "req": {
+   "str": 40,
+   "dex": 55
+  },
+  "properties": {
+   "physical_damage": [
+    74,
+    110
+   ],
+   "attack_speed": 1.55,
+   "attack_time": 645,
+   "crit_chance": 5
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "ezomyte_basetype",
+   "runeforged",
+   "sword",
+   "one_hand_weapon",
+   "onehand",
+   "weapon"
+  ],
+  "dropLevel": 48,
+  "source": "repoe",
+  "nameRu": "Руннокованый короткий меч",
+  "baseRu": "Руннокованый короткий меч",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword01",
+  "grants": [
+   {
+    "name": "Parry",
+    "skill": "ParrySwordPlayer",
+    "nameRu": "Парирование",
+    "description": {
+     "en": "Ready your Sword to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
+     "ru": "Герой готовится парировать мечом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+    }
+   }
+  ]
+ },
+ {
+  "id": "FourOneHandSwordVerisium1b",
+  "name": "Runeforged Shortsword",
+  "base": "Runeforged Shortsword",
+  "itemClass": "one_hand_sword",
+  "rarity": "normal",
+  "levelReq": 48,
+  "req": {
+   "str": 40,
+   "dex": 55
+  },
+  "properties": {
+   "physical_damage": [
+    47,
+    71
+   ],
+   "attack_speed": 1.55,
+   "attack_time": 645,
+   "crit_chance": 8
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "ezomyte_basetype",
+   "runeforged",
+   "sword",
+   "one_hand_weapon",
+   "onehand",
+   "weapon"
+  ],
+  "dropLevel": 48,
+  "source": "repoe",
+  "nameRu": "Руннокованый короткий меч",
+  "baseRu": "Руннокованый короткий меч",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword01",
+  "grants": [
+   {
+    "name": "Parry",
+    "skill": "ParrySwordPlayer",
+    "nameRu": "Парирование",
+    "description": {
+     "en": "Ready your Sword to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
+     "ru": "Герой готовится парировать мечом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+    }
+   }
+  ]
+ },
+ {
   "id": "FourOneHandSword10",
   "name": "Runic Shortsword",
   "base": "Runic Shortsword",
@@ -53452,6 +54469,57 @@
    2
   ],
   "art": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword10",
+  "grants": [
+   {
+    "name": "Parry",
+    "skill": "ParrySwordPlayer",
+    "nameRu": "Парирование",
+    "description": {
+     "en": "Ready your Sword to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
+     "ru": "Герой готовится парировать мечом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+    }
+   }
+  ]
+ },
+ {
+  "id": "FourOneHandSwordVerisium3",
+  "name": "Runeforged Sanctuary Sword",
+  "base": "Runeforged Sanctuary Sword",
+  "itemClass": "one_hand_sword",
+  "rarity": "normal",
+  "levelReq": 50,
+  "req": {
+   "str": 41,
+   "dex": 58
+  },
+  "properties": {
+   "physical_damage": [
+    57,
+    95
+   ],
+   "attack_speed": 1.45,
+   "attack_time": 690,
+   "crit_chance": 5
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "ezomyte_basetype",
+   "runeforged",
+   "sword",
+   "one_hand_weapon",
+   "onehand",
+   "weapon"
+  ],
+  "dropLevel": 50,
+  "source": "repoe",
+  "nameRu": "Руннокованый алтарный меч",
+  "baseRu": "Руннокованый алтарный меч",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword03",
   "grants": [
    {
     "name": "Parry",
@@ -56222,10 +57290,10 @@
    {
     "name": "Transience",
     "skill": "TransiencePlayer",
-    "nameRu": "Transience",
+    "nameRu": "Быстротечность",
     "description": {
      "en": "Emit an Aura that boosts the Skill Speed and Cooldown Recovery Rate of you and Allies in your Presence.",
-     "ru": "Emit an Aura that boosts the Skill Speed and Cooldown Recovery Rate of you and Allies in your Presence."
+     "ru": "Герой излучает ауру, которая повышает скорость умений и скорость перезарядки у героя и союзников в его присутствии."
     }
    }
   ]
@@ -62432,6 +63500,56 @@
   ]
  },
  {
+  "id": "FourShieldStrInt11VerisiumUnique1",
+  "name": "Runemastered Deified Crest Shield",
+  "base": "Runemastered Deified Crest Shield",
+  "itemClass": "shield",
+  "rarity": "normal",
+  "levelReq": 65,
+  "req": {
+   "str": 50,
+   "int": 50
+  },
+  "properties": {
+   "armour": 56,
+   "energy_shield": 16,
+   "ward": 150,
+   "block": 25
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "str_int_armour",
+   "str_int_shield",
+   "thebeast_basetype",
+   "runeforged",
+   "crest",
+   "shield",
+   "armour"
+  ],
+  "dropLevel": 65,
+  "source": "repoe",
+  "subClass": "crest_shield",
+  "nameRu": "Рунномастерский гербовый щит божества",
+  "baseRu": "Рунномастерский гербовый щит божества",
+  "sockets": [
+   1,
+   2
+  ],
+  "art": "Art/2DItems/Offhand/Shields/Crest11",
+  "grants": [
+   {
+    "name": "Raise Shield",
+    "skill": "ShieldBlockPlayer",
+    "nameRu": "Поднять щит",
+    "description": {
+     "en": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
+     "ru": "Герой поднимает щит и блокирует все направленные в него блокируемые удары. Прекращение поддержания сразу же после блока вблизи врага выполняет удар щитом, который наносит урон и оглушает противника. Пока щит поднят, заблокированные удары не могут вызвать лёгкое оглушение, но блокирование слишком большого количества урона может сильно оглушить героя. С поднятым щитом нельзя уклоняться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения."
+    }
+   }
+  ]
+ },
+ {
   "id": "FourShieldStrInt2EndgameVerisiumUnique1",
   "name": "Runemastered Intricate Crest Shield",
   "base": "Runemastered Intricate Crest Shield",
@@ -65999,7 +67117,7 @@
     "nameRu": "Сокрушающая земля",
     "description": {
      "en": "Channel to convene the earth around you into an immense boulder Projectile. Loosing the boulder causes a devastating impact at target location that is larger and more intense based on the length of time you spent Channelling.",
-     "ru": "Channel to convene the earth around you into an immense boulder Projectile. Loosing the boulder causes a devastating impact at target location that is larger and more intense based on the length of time you spent Channelling."
+     "ru": "Поддерживая умение, герой собирает землю вокруг себя в громадный снаряд-валун. Отпускание валуна в указанном месте вызывает сокрушительный удар тем большего размера и мощности, чем дольше происходило поддержание."
     }
    }
   ]
@@ -68191,7 +69309,7 @@
     "nameRu": "Высвобождение токсинов",
     "description": {
      "en": "Releases a cloud of Poisonous gas when a Trap is Triggered. The cloud will explode if hit by a Detonator Skill, creating a fiery blast.",
-     "ru": "Выпускает облако ядовитого газа при срабатывании ловушки. Облако сдетонирует при попадании по нему умением детонации или если его коснётся подожжённая земля, создавая огненный взрыв."
+     "ru": "Выпускает облако ядовитого газа при срабатывании ловушки. Облако сдетонирует при попадании по нему умением детонации, создавая огненный взрыв."
     }
    }
   ]
@@ -68783,7 +69901,7 @@
     "nameRu": "Высвобождение токсинов",
     "description": {
      "en": "Releases a cloud of Poisonous gas when a Trap is Triggered. The cloud will explode if hit by a Detonator Skill, creating a fiery blast.",
-     "ru": "Выпускает облако ядовитого газа при срабатывании ловушки. Облако сдетонирует при попадании по нему умением детонации или если его коснётся подожжённая земля, создавая огненный взрыв."
+     "ru": "Выпускает облако ядовитого газа при срабатывании ловушки. Облако сдетонирует при попадании по нему умением детонации, создавая огненный взрыв."
     }
    }
   ]
@@ -72104,6 +73222,46 @@
   "art": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword06"
  },
  {
+  "id": "FourTwoHandSwordVerisium6b",
+  "name": "Runeforged Arced Blade",
+  "base": "Runeforged Arced Blade",
+  "itemClass": "two_hand_sword",
+  "rarity": "normal",
+  "levelReq": 48,
+  "req": {
+   "str": 55,
+   "dex": 40
+  },
+  "properties": {
+   "physical_damage": [
+    46,
+    85
+   ],
+   "attack_speed": 1.4,
+   "attack_time": 714,
+   "crit_chance": 10
+  },
+  "implicits": [],
+  "explicits": [],
+  "tags": [
+   "maraketh_basetype",
+   "runeforged",
+   "sword",
+   "two_hand_weapon",
+   "twohand",
+   "weapon"
+  ],
+  "dropLevel": 48,
+  "source": "repoe",
+  "nameRu": "Руннокованый изогнутый клинок",
+  "baseRu": "Руннокованый изогнутый клинок",
+  "sockets": [
+   2,
+   3
+  ],
+  "art": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword06"
+ },
+ {
   "id": "FourTwoHandSword11",
   "name": "Claymore",
   "base": "Claymore",
@@ -73468,7 +74626,7 @@
     "nameRu": "Разложение",
     "description": {
      "en": "Consume a Corpse to create a cloud of flammable gas that inflicts Necrotic Poison on enemies within it. Detonator Skills will explode the gas cloud, creating a fiery blast.",
-     "ru": "Поглощает труп и создаёт облако горючего ядовитого газа. Эффекты подожжённой земли или умения детонации взорвут облако огнём."
+     "ru": "Поглощает труп и создаёт облако горючего газа, которое накладывает некротическое отравление на врагов в нём. Умения детонации взорвут облако огнём."
     }
    }
   ]
