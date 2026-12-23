@@ -23185,6 +23185,7 @@
     9
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -23223,6 +23224,7 @@
     14
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [],
@@ -23261,6 +23263,7 @@
     20
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -23312,6 +23315,7 @@
     31
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [],
@@ -23350,6 +23354,7 @@
     31
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -23388,6 +23393,7 @@
     35
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -23432,7 +23438,12 @@
     22,
     37
    ],
+   "chaos_damage": [
+    7,
+    19
+   ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 6.5
   },
   "implicits": [],
@@ -23471,6 +23482,7 @@
     56
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [],
@@ -23510,6 +23522,7 @@
     47
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -23548,6 +23561,7 @@
     84
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [],
@@ -23587,6 +23601,7 @@
     63
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -23639,6 +23654,7 @@
     57
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -23684,6 +23700,7 @@
     54
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [],
@@ -23721,6 +23738,7 @@
     53
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -23771,6 +23789,7 @@
     55
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -23816,6 +23835,7 @@
     61
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -23853,6 +23873,7 @@
     55
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -23904,6 +23925,7 @@
     60
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -23948,6 +23970,7 @@
     88
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -23983,10 +24006,15 @@
   },
   "properties": {
    "physical_damage": [
+    0,
+    0
+   ],
+   "chaos_damage": [
     42,
     62
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -24026,6 +24054,7 @@
     83
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 6.5
   },
   "implicits": [
@@ -24072,6 +24101,7 @@
     81
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -24117,7 +24147,12 @@
     44,
     67
    ],
+   "chaos_damage": [
+    7,
+    19
+   ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 10
   },
   "implicits": [],
@@ -24158,6 +24193,7 @@
     68
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 6.5
   },
   "implicits": [
@@ -24208,7 +24244,12 @@
     35,
     59
    ],
+   "chaos_damage": [
+    14,
+    32
+   ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -24246,6 +24287,7 @@
     75
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -24290,6 +24332,7 @@
     69
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -24327,6 +24370,7 @@
     76
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [],
@@ -24364,6 +24408,7 @@
     76
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [],
@@ -24401,6 +24446,7 @@
     82
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -24439,6 +24485,7 @@
     77
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [
@@ -24490,6 +24537,7 @@
     79
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -24535,6 +24583,7 @@
     88
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -24585,6 +24634,7 @@
     84
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -24622,6 +24672,7 @@
     72
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -24666,6 +24717,7 @@
     91
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -24710,7 +24762,12 @@
     45,
     75
    ],
+   "chaos_damage": [
+    28,
+    64
+   ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 6.5
   },
   "implicits": [],
@@ -27794,6 +27851,7 @@
     10
    ],
    "attack_speed": 1.65,
+   "attack_time": 606,
    "crit_chance": 5
   },
   "implicits": [],
@@ -27831,6 +27889,7 @@
     16
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 5
   },
   "implicits": [],
@@ -27868,6 +27927,7 @@
     23
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [
@@ -27912,6 +27972,7 @@
     26
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [],
@@ -27949,6 +28010,7 @@
     31
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -27986,6 +28048,7 @@
     38
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 5
   },
   "implicits": [
@@ -28036,6 +28099,7 @@
     46
    ],
    "attack_speed": 1.65,
+   "attack_time": 606,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28073,6 +28137,7 @@
     49
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28110,6 +28175,7 @@
     54
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28146,6 +28212,7 @@
     52
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28182,6 +28249,7 @@
     63
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28218,6 +28286,7 @@
     68
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28254,6 +28323,7 @@
     79
    ],
    "attack_speed": 1.65,
+   "attack_time": 606,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28288,6 +28358,7 @@
     11
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28327,6 +28398,7 @@
     16
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [
@@ -28379,6 +28451,7 @@
     25
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28418,6 +28491,7 @@
     28
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [
@@ -28462,6 +28536,7 @@
     39
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -28506,6 +28581,7 @@
     45
    ],
    "attack_speed": 1.65,
+   "attack_time": 606,
    "crit_chance": 5
   },
   "implicits": [
@@ -28558,6 +28634,7 @@
     55
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -28602,6 +28679,7 @@
     63
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -28650,10 +28728,15 @@
   },
   "properties": {
    "physical_damage": [
-    69,
-    128
+    37,
+    70
+   ],
+   "cold_damage": [
+    31,
+    57
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28690,10 +28773,15 @@
   },
   "properties": {
    "physical_damage": [
-    30,
-    271
+    4,
+    40
+   ],
+   "lightning_damage": [
+    25,
+    230
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28734,6 +28822,7 @@
     75
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [
@@ -28787,6 +28876,7 @@
     109
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 7
   },
   "implicits": [
@@ -28828,10 +28918,15 @@
   },
   "properties": {
    "physical_damage": [
-    18,
-    103
+    11,
+    66
+   ],
+   "fire_damage": [
+    6,
+    36
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [
@@ -28878,6 +28973,7 @@
     75
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [
@@ -28929,6 +29025,7 @@
     86
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -28967,6 +29064,7 @@
     78
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 8.5
   },
   "implicits": [
@@ -29013,6 +29111,7 @@
     73
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -29051,6 +29150,7 @@
     90
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [
@@ -29097,6 +29197,7 @@
     86
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -29140,6 +29241,7 @@
     94
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -29185,6 +29287,7 @@
     105
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [
@@ -29238,6 +29341,7 @@
     93
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 7
   },
   "implicits": [
@@ -29282,6 +29386,7 @@
     90
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -29325,6 +29430,7 @@
     87
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -29377,6 +29483,7 @@
     95
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -29420,6 +29527,7 @@
     96
    ],
    "attack_speed": 1.65,
+   "attack_time": 606,
    "crit_chance": 5
   },
   "implicits": [],
@@ -29457,6 +29565,7 @@
     142
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 10
   },
   "implicits": [
@@ -29502,6 +29611,7 @@
     123
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -29558,6 +29668,7 @@
     111
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [
@@ -29609,6 +29720,7 @@
     121
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -29647,6 +29759,7 @@
     90
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [
@@ -29690,6 +29803,7 @@
     101
    ],
    "attack_speed": 1.65,
+   "attack_time": 606,
    "crit_chance": 5
   },
   "implicits": [
@@ -29742,6 +29856,7 @@
     113
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -29789,10 +29904,15 @@
   },
   "properties": {
    "physical_damage": [
-    29,
-    164
+    18,
+    106
+   ],
+   "fire_damage": [
+    10,
+    57
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [
@@ -29839,6 +29959,7 @@
     111
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 8.5
   },
   "implicits": [
@@ -29885,6 +30006,7 @@
     118
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -29929,6 +30051,7 @@
     111
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -29981,6 +30104,7 @@
     114
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -30021,6 +30145,7 @@
     7
    ],
    "attack_speed": 1.85,
+   "attack_time": 541,
    "crit_chance": 15
   },
   "implicits": [],
@@ -30055,10 +30180,15 @@
   },
   "properties": {
    "physical_damage": [
-    6,
-    13
+    4,
+    9
+   ],
+   "cold_damage": [
+    1,
+    3
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 17
   },
   "implicits": [],
@@ -30097,6 +30227,7 @@
     14
    ],
    "attack_speed": 1.9,
+   "attack_time": 526,
    "crit_chance": 15
   },
   "implicits": [],
@@ -30135,6 +30266,7 @@
     21
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 14
   },
   "implicits": [
@@ -30186,6 +30318,7 @@
     20
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 15
   },
   "implicits": [
@@ -30229,6 +30362,7 @@
     33
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 15
   },
   "implicits": [
@@ -30272,6 +30406,7 @@
     29
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 16
   },
   "implicits": [
@@ -30315,6 +30450,7 @@
     34
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 15
   },
   "implicits": [
@@ -30366,6 +30502,7 @@
     35
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 15
   },
   "implicits": [
@@ -30417,6 +30554,7 @@
     43
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 15
   },
   "implicits": [
@@ -30468,6 +30606,7 @@
     49
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 15
   },
   "implicits": [],
@@ -30502,10 +30641,15 @@
   },
   "properties": {
    "physical_damage": [
-    13,
-    71
+    9,
+    49
+   ],
+   "lightning_damage": [
+    3,
+    21
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 15
   },
   "implicits": [
@@ -30549,6 +30693,7 @@
     45
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 15
   },
   "implicits": [
@@ -30592,6 +30737,7 @@
     69
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 15
   },
   "implicits": [
@@ -30630,10 +30776,15 @@
   },
   "properties": {
    "physical_damage": [
-    27,
-    56
+    20,
+    42
+   ],
+   "cold_damage": [
+    6,
+    14
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 17.5
   },
   "implicits": [],
@@ -30672,6 +30823,7 @@
     51
    ],
    "attack_speed": 1.9,
+   "attack_time": 526,
    "crit_chance": 15
   },
   "implicits": [],
@@ -30710,6 +30862,7 @@
     49
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 17
   },
   "implicits": [
@@ -30753,6 +30906,7 @@
     50
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 15
   },
   "implicits": [
@@ -30804,6 +30958,7 @@
     55
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 15
   },
   "implicits": [
@@ -30855,6 +31010,7 @@
     68
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 15
   },
   "implicits": [
@@ -30894,10 +31050,15 @@
   },
   "properties": {
    "physical_damage": [
-    15,
-    86
+    10,
+    60
+   ],
+   "lightning_damage": [
+    4,
+    25
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 15
   },
   "implicits": [
@@ -30941,6 +31102,7 @@
     53
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 16
   },
   "implicits": [
@@ -30992,6 +31154,7 @@
     50
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 15
   },
   "implicits": [
@@ -31032,6 +31195,7 @@
     9
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 10
   },
   "implicits": [],
@@ -31069,6 +31233,7 @@
     14
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 10
   },
   "implicits": [],
@@ -31107,6 +31272,7 @@
     17
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 10
   },
   "implicits": [],
@@ -31145,6 +31311,7 @@
     23
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 10
   },
   "implicits": [],
@@ -31183,6 +31350,7 @@
     18
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 10
   },
   "implicits": [
@@ -31226,6 +31394,7 @@
     32
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 8
   },
   "implicits": [],
@@ -31264,6 +31433,7 @@
     38
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 10
   },
   "implicits": [
@@ -31307,6 +31477,7 @@
     44
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 10
   },
   "implicits": [],
@@ -31345,6 +31516,7 @@
     57
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 10
   },
   "implicits": [],
@@ -31379,10 +31551,15 @@
   },
   "properties": {
    "physical_damage": [
+    0,
+    0
+   ],
+   "cold_damage": [
     24,
     55
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 10
   },
   "implicits": [],
@@ -31421,6 +31598,7 @@
     58
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 12.5
   },
   "implicits": [],
@@ -31459,6 +31637,7 @@
     58
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 10
   },
   "implicits": [],
@@ -31497,6 +31676,7 @@
     63
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 10
   },
   "implicits": [],
@@ -50052,6 +50232,7 @@
     10
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50089,6 +50270,7 @@
     14
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -50134,6 +50316,7 @@
     21
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50172,6 +50355,7 @@
     25
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [
@@ -50215,6 +50399,7 @@
     31
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50253,6 +50438,7 @@
     37
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 6.5
   },
   "implicits": [],
@@ -50291,6 +50477,7 @@
     44
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50329,6 +50516,7 @@
     42
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [
@@ -50380,6 +50568,7 @@
     55
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50418,6 +50607,7 @@
     62
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -50463,6 +50653,7 @@
     67
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50501,6 +50692,7 @@
     73
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50539,6 +50731,7 @@
     74
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50574,6 +50767,7 @@
     10
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50607,10 +50801,15 @@
   },
   "properties": {
    "physical_damage": [
-    11,
-    18
+    5,
+    9
+   ],
+   "fire_damage": [
+    5,
+    9
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50648,6 +50847,7 @@
     18
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50685,6 +50885,7 @@
     25
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -50729,6 +50930,7 @@
     25
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 7
   },
   "implicits": [
@@ -50779,6 +50981,7 @@
     36
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 5
   },
   "implicits": [
@@ -50829,6 +51032,7 @@
     35
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -50879,6 +51083,7 @@
     45
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 5
   },
   "implicits": [
@@ -50919,10 +51124,15 @@
   },
   "properties": {
    "physical_damage": [
-    103,
-    155
+    51,
+    77
+   ],
+   "cold_damage": [
+    51,
+    77
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -50961,6 +51171,7 @@
     106
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 7
   },
   "implicits": [
@@ -51024,6 +51235,7 @@
     138
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -51075,6 +51287,7 @@
     99
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -51116,10 +51329,15 @@
   },
   "properties": {
    "physical_damage": [
-    46,
-    77
+    23,
+    38
+   ],
+   "fire_damage": [
+    23,
+    38
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [],
@@ -51156,6 +51374,7 @@
     51
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 6.5
   },
   "implicits": [
@@ -51204,6 +51423,7 @@
     55
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -51247,6 +51467,7 @@
     54
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -51283,6 +51504,7 @@
     56
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -51327,6 +51549,7 @@
     48
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 7
   },
   "implicits": [
@@ -51376,6 +51599,7 @@
     62
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -51420,6 +51644,7 @@
     73
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 5
   },
   "implicits": [
@@ -51469,6 +51694,7 @@
     220
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -51520,6 +51746,7 @@
     62
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -51564,6 +51791,7 @@
     64
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [],
@@ -51600,6 +51828,7 @@
     69
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -51637,6 +51866,7 @@
     67
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 5
   },
   "implicits": [
@@ -51678,6 +51908,7 @@
     99
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 5
   },
   "implicits": [
@@ -51720,6 +51951,7 @@
     163
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -51762,6 +51994,7 @@
     99
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 10
   },
   "implicits": [
@@ -51804,6 +52037,7 @@
     99
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -51860,6 +52094,7 @@
     101
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 7.5
   },
   "implicits": [
@@ -51906,10 +52141,15 @@
   },
   "properties": {
    "physical_damage": [
+    0,
+    0
+   ],
+   "fire_damage": [
     98,
     147
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 6.5
   },
   "implicits": [],
@@ -51943,10 +52183,15 @@
   },
   "properties": {
    "physical_damage": [
+    0,
+    0
+   ],
+   "cold_damage": [
     44,
     209
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -51991,6 +52236,7 @@
     73
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -52041,6 +52287,7 @@
     73
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -52087,10 +52334,15 @@
   },
   "properties": {
    "physical_damage": [
+    0,
+    0
+   ],
+   "lightning_damage": [
     85,
     403
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -52141,6 +52393,7 @@
     73
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -52191,6 +52444,7 @@
     91
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -52228,6 +52482,7 @@
     72
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [],
@@ -52264,6 +52519,7 @@
     84
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 5
   },
   "implicits": [
@@ -52313,6 +52569,7 @@
     74
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -52358,10 +52615,15 @@
   },
   "properties": {
    "physical_damage": [
-    74,
-    123
+    37,
+    61
+   ],
+   "fire_damage": [
+    37,
+    61
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [],
@@ -52398,6 +52660,7 @@
     83
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -52442,6 +52705,7 @@
     69
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 7
   },
   "implicits": [
@@ -52491,6 +52755,7 @@
     86
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 5
   },
   "implicits": [
@@ -52528,6 +52793,7 @@
   "req": {},
   "properties": {
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 7
   },
   "implicits": [
@@ -52571,6 +52837,7 @@
     28
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [
@@ -52620,6 +52887,7 @@
     9
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [],
@@ -52655,6 +52923,7 @@
     9
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [],
@@ -52704,6 +52973,7 @@
     12
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [],
@@ -52753,6 +53023,7 @@
     17
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -52809,6 +53080,7 @@
     23
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [],
@@ -52854,10 +53126,15 @@
   },
   "properties": {
    "physical_damage": [
-    22,
-    41
+    15,
+    28
+   ],
+   "fire_damage": [
+    6,
+    12
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -52920,6 +53197,7 @@
     36
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 7
   },
   "implicits": [
@@ -52976,6 +53254,7 @@
     43
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 5
   },
   "implicits": [],
@@ -53025,6 +53304,7 @@
     39
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -53087,6 +53367,7 @@
     49
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [
@@ -53143,6 +53424,7 @@
     51
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 6
   },
   "implicits": [
@@ -53199,6 +53481,7 @@
     56
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 8
   },
   "implicits": [],
@@ -53248,6 +53531,7 @@
     54
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -53310,6 +53594,7 @@
     67
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [],
@@ -53359,6 +53644,7 @@
     53
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -53414,6 +53700,7 @@
     69
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -53483,6 +53770,7 @@
     67
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -53538,6 +53826,7 @@
     70
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [],
@@ -53586,6 +53875,7 @@
     74
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 6
   },
   "implicits": [
@@ -53642,6 +53932,7 @@
     87
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 5
   },
   "implicits": [],
@@ -53687,6 +53978,7 @@
     78
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 7
   },
   "implicits": [
@@ -53737,6 +54029,7 @@
     64
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -53792,6 +54085,7 @@
     78
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [
@@ -53847,6 +54141,7 @@
     74
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -53904,10 +54199,15 @@
   },
   "properties": {
    "physical_damage": [
-    62,
-    114
+    43,
+    79
+   ],
+   "fire_damage": [
+    18,
+    34
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -63426,6 +63726,7 @@
     9
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -63474,6 +63775,7 @@
     12
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -63523,6 +63825,7 @@
     17
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -63585,6 +63888,7 @@
     23
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -63634,6 +63938,7 @@
     27
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -63696,6 +64001,7 @@
     35
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -63750,6 +64056,7 @@
     38
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 6
   },
   "implicits": [
@@ -63812,6 +64119,7 @@
     108
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -63875,6 +64183,7 @@
     54
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -63925,6 +64234,7 @@
     48
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -63981,6 +64291,7 @@
     45
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -64031,6 +64342,7 @@
     101
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -64091,9 +64403,14 @@
   "properties": {
    "physical_damage": [
     0,
+    0
+   ],
+   "lightning_damage": [
+    0,
     133
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -64144,6 +64461,7 @@
     53
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -64206,6 +64524,7 @@
     44
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -64254,6 +64573,7 @@
     52
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -64316,6 +64636,7 @@
     49
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 7.5
   },
   "implicits": [
@@ -64372,6 +64693,7 @@
     55
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -64433,6 +64755,7 @@
     62
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 5
   },
   "implicits": [
@@ -64495,6 +64818,7 @@
     69
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [],
@@ -64539,10 +64863,15 @@
   },
   "properties": {
    "physical_damage": [
-    78,
-    145
+    26,
+    49
+   ],
+   "fire_damage": [
+    51,
+    95
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 6
   },
   "implicits": [
@@ -64606,6 +64935,7 @@
     57
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 7
   },
   "implicits": [],
@@ -64656,6 +64986,7 @@
     127
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [],
@@ -64702,10 +65033,15 @@
   },
   "properties": {
    "physical_damage": [
-    27,
-    106
+    13,
+    53
+   ],
+   "lightning_damage": [
+    13,
+    53
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -64762,6 +65098,7 @@
     61
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 6
   },
   "implicits": [
@@ -64823,6 +65160,7 @@
     71
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -64877,6 +65215,7 @@
     69
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -64932,6 +65271,7 @@
     62
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -64981,6 +65321,7 @@
     69
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 5
   },
   "implicits": [],
@@ -65030,6 +65371,7 @@
     71
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -65084,6 +65426,7 @@
     79
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -65143,10 +65486,15 @@
   },
   "properties": {
    "physical_damage": [
-    34,
-    135
+    17,
+    67
+   ],
+   "lightning_damage": [
+    17,
+    67
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -65203,6 +65551,7 @@
     77
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 6
   },
   "implicits": [
@@ -65265,6 +65614,7 @@
     79
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -65328,6 +65678,7 @@
     69
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 7.5
   },
   "implicits": [
@@ -65384,6 +65735,7 @@
     79
    ],
    "attack_speed": 1.55,
+   "attack_time": 645,
    "crit_chance": 5
   },
   "implicits": [
@@ -65446,6 +65798,7 @@
     84
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [
@@ -66222,6 +66575,7 @@
     13
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 8
   },
   "implicits": [],
@@ -66260,6 +66614,7 @@
     20
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 11
   },
   "implicits": [],
@@ -66294,10 +66649,15 @@
   },
   "properties": {
    "physical_damage": [
-    18,
-    37
+    12,
+    25
+   ],
+   "fire_damage": [
+    5,
+    11
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -66349,6 +66709,7 @@
     37
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -66400,6 +66761,7 @@
     44
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 8
   },
   "implicits": [],
@@ -66438,6 +66800,7 @@
     49
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 9
   },
   "implicits": [
@@ -66489,6 +66852,7 @@
     59
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -66540,6 +66904,7 @@
     138
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 8
   },
   "implicits": [],
@@ -66579,6 +66944,7 @@
     88
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -66631,6 +66997,7 @@
     78
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 11
   },
   "implicits": [],
@@ -66670,6 +67037,7 @@
     72
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 8
   },
   "implicits": [],
@@ -66704,10 +67072,15 @@
   },
   "properties": {
    "physical_damage": [
-    25,
-    142
+    17,
+    99
+   ],
+   "lightning_damage": [
+    7,
+    42
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -66759,6 +67132,7 @@
     98
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [],
@@ -66797,6 +67171,7 @@
     92
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -66848,6 +67223,7 @@
     83
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 9
   },
   "implicits": [
@@ -66899,6 +67275,7 @@
     118
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -66951,6 +67328,7 @@
     104
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 11
   },
   "implicits": [],
@@ -66990,6 +67368,7 @@
     93
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 7
   },
   "implicits": [],
@@ -67028,6 +67407,7 @@
     98
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -67079,6 +67459,7 @@
     106
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 9
   },
   "implicits": [
@@ -67130,6 +67511,7 @@
     117
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 8
   },
   "implicits": [],
@@ -67168,6 +67550,7 @@
     187
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 8
   },
   "implicits": [],
@@ -67207,6 +67590,7 @@
     101
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 11
   },
   "implicits": [],
@@ -67245,6 +67629,7 @@
     114
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 8
   },
   "implicits": [],
@@ -67279,10 +67664,15 @@
   },
   "properties": {
    "physical_damage": [
-    74,
-    153
+    51,
+    107
+   ],
+   "fire_damage": [
+    22,
+    45
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -67334,6 +67724,7 @@
     107
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 9
   },
   "implicits": [
@@ -67385,6 +67776,7 @@
     124
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -67432,10 +67824,15 @@
   },
   "properties": {
    "physical_damage": [
-    39,
-    222
+    27,
+    155
+   ],
+   "lightning_damage": [
+    11,
+    66
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -67487,6 +67884,7 @@
     117
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 8
   },
   "implicits": [],
@@ -67525,6 +67923,7 @@
     138
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [],
@@ -67563,6 +67962,7 @@
     115
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 8
   },
   "implicits": [
@@ -67611,6 +68011,7 @@
     9
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 10
   },
   "implicits": [],
@@ -67657,6 +68058,7 @@
     14
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 10
   },
   "implicits": [],
@@ -67703,6 +68105,7 @@
     20
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 10
   },
   "implicits": [
@@ -67754,6 +68157,7 @@
     20
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 10
   },
   "implicits": [],
@@ -67805,10 +68209,15 @@
   },
   "properties": {
    "physical_damage": [
-    22,
-    37
+    14,
+    24
+   ],
+   "fire_damage": [
+    7,
+    12
    ],
    "attack_speed": 1.65,
+   "attack_time": 606,
    "crit_chance": 10
   },
   "implicits": [
@@ -67860,6 +68269,7 @@
     33
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 14
   },
   "implicits": [],
@@ -67906,6 +68316,7 @@
     43
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 10
   },
   "implicits": [
@@ -67955,10 +68366,15 @@
   },
   "properties": {
    "physical_damage": [
-    20,
-    59
+    15,
+    44
+   ],
+   "lightning_damage": [
+    5,
+    14
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 10
   },
   "implicits": [],
@@ -68014,6 +68430,7 @@
     47
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 10
   },
   "implicits": [
@@ -68065,6 +68482,7 @@
     61
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 10
   },
   "implicits": [
@@ -68124,6 +68542,7 @@
     56
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 12
   },
   "implicits": [],
@@ -68170,6 +68589,7 @@
     58
    ],
    "attack_speed": 1.8,
+   "attack_time": 556,
    "crit_chance": 10
   },
   "implicits": [
@@ -68223,6 +68643,7 @@
     59
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 10
   },
   "implicits": [
@@ -68276,6 +68697,7 @@
     73
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 10
   },
   "implicits": [
@@ -68327,6 +68749,7 @@
     69
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 10
   },
   "implicits": [],
@@ -68382,6 +68805,7 @@
     67
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 14
   },
   "implicits": [],
@@ -68424,10 +68848,15 @@
   },
   "properties": {
    "physical_damage": [
-    59,
-    98
+    38,
+    63
+   ],
+   "fire_damage": [
+    20,
+    34
    ],
    "attack_speed": 1.65,
+   "attack_time": 606,
    "crit_chance": 10
   },
   "implicits": [
@@ -68479,6 +68908,7 @@
     67
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 10
   },
   "implicits": [
@@ -68530,6 +68960,7 @@
     88
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 10
   },
   "implicits": [
@@ -68589,6 +69020,7 @@
     71
    ],
    "attack_speed": 1.7,
+   "attack_time": 588,
    "crit_chance": 10
   },
   "implicits": [
@@ -68638,10 +69070,15 @@
   },
   "properties": {
    "physical_damage": [
-    34,
-    102
+    25,
+    76
+   ],
+   "lightning_damage": [
+    8,
+    25
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 10
   },
   "implicits": [],
@@ -68697,6 +69134,7 @@
     75
    ],
    "attack_speed": 1.75,
+   "attack_time": 571,
    "crit_chance": 10
   },
   "implicits": [
@@ -68747,6 +69185,7 @@
     18
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -68784,6 +69223,7 @@
     23
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [],
@@ -68822,6 +69262,7 @@
     38
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [
@@ -68865,6 +69306,7 @@
     54
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [],
@@ -68903,6 +69345,7 @@
     59
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -68941,6 +69384,7 @@
     64
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [
@@ -68992,6 +69436,7 @@
     83
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 6.5
   },
   "implicits": [],
@@ -69030,6 +69475,7 @@
     91
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -69081,6 +69527,7 @@
     103
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -69115,10 +69562,15 @@
   },
   "properties": {
    "physical_damage": [
+    0,
+    0
+   ],
+   "fire_damage": [
     53,
     141
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -69157,6 +69609,7 @@
     116
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [
@@ -69200,6 +69653,7 @@
     133
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -69238,6 +69692,7 @@
     134
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -69273,6 +69728,7 @@
     15
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -69310,6 +69766,7 @@
     25
    ],
    "attack_speed": 1.05,
+   "attack_time": 952,
    "crit_chance": 5
   },
   "implicits": [
@@ -69360,6 +69817,7 @@
     30
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [
@@ -69402,6 +69860,7 @@
     42
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [],
@@ -69439,6 +69898,7 @@
     48
    ],
    "attack_speed": 1.05,
+   "attack_time": 952,
    "crit_chance": 5
   },
   "implicits": [
@@ -69481,6 +69941,7 @@
     66
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -69518,6 +69979,7 @@
     72
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [],
@@ -69555,6 +70017,7 @@
     69
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 8
   },
   "implicits": [
@@ -69599,6 +70062,7 @@
     160
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -69637,6 +70101,7 @@
     116
    ],
    "attack_speed": 1.05,
+   "attack_time": 952,
    "crit_chance": 5
   },
   "implicits": [
@@ -69684,10 +70149,15 @@
   },
   "properties": {
    "physical_damage": [
-    81,
-    214
+    20,
+    53
+   ],
+   "lightning_damage": [
+    60,
+    160
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [],
@@ -69726,6 +70196,7 @@
     178
    ],
    "attack_speed": 1.05,
+   "attack_time": 952,
    "crit_chance": 5
   },
   "implicits": [
@@ -69781,6 +70252,7 @@
     171
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 10
   },
   "implicits": [
@@ -69824,6 +70296,7 @@
     93
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 6.5
   },
   "implicits": [],
@@ -69861,6 +70334,7 @@
     105
    ],
    "attack_speed": 1.05,
+   "attack_time": 952,
    "crit_chance": 5
   },
   "implicits": [
@@ -69910,6 +70384,7 @@
     88
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [
@@ -69951,6 +70426,7 @@
     96
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [
@@ -69993,6 +70469,7 @@
     87
    ],
    "attack_speed": 1.05,
+   "attack_time": 952,
    "crit_chance": 5
   },
   "implicits": [
@@ -70034,6 +70511,7 @@
     117
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70071,6 +70549,7 @@
     112
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70107,6 +70586,7 @@
     117
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 8
   },
   "implicits": [
@@ -70153,6 +70633,7 @@
     164
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70192,6 +70673,7 @@
     122
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70230,6 +70712,7 @@
     238
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 10
   },
   "implicits": [],
@@ -70268,6 +70751,7 @@
     177
    ],
    "attack_speed": 1.05,
+   "attack_time": 952,
    "crit_chance": 5
   },
   "implicits": [
@@ -70315,10 +70799,15 @@
   },
   "properties": {
    "physical_damage": [
-    54,
-    483
+    13,
+    120
+   ],
+   "lightning_damage": [
+    40,
+    362
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70357,6 +70846,7 @@
     101
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 8
   },
   "implicits": [],
@@ -70394,6 +70884,7 @@
     116
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70430,6 +70921,7 @@
     156
    ],
    "attack_speed": 1,
+   "attack_time": 1000,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70467,6 +70959,7 @@
     102
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 8
   },
   "implicits": [
@@ -70510,6 +71003,7 @@
     172
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 6.5
   },
   "implicits": [
@@ -70553,6 +71047,7 @@
     117
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [
@@ -70594,6 +71089,7 @@
     141
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70630,6 +71126,7 @@
     288
    ],
    "attack_speed": 1,
+   "attack_time": 1000,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70667,6 +71164,7 @@
     141
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [
@@ -70711,6 +71209,7 @@
     141
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [
@@ -70757,10 +71256,15 @@
   },
   "properties": {
    "physical_damage": [
-    136,
-    282
+    27,
+    56
+   ],
+   "cold_damage": [
+    108,
+    225
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70798,6 +71302,7 @@
     144
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70834,6 +71339,7 @@
     168
    ],
    "attack_speed": 1.05,
+   "attack_time": 952,
    "crit_chance": 5
   },
   "implicits": [
@@ -70883,6 +71389,7 @@
     147
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [],
@@ -70919,6 +71426,7 @@
     125
    ],
    "attack_speed": 1.05,
+   "attack_time": 952,
    "crit_chance": 5
   },
   "implicits": [
@@ -70960,6 +71468,7 @@
     140
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 5
   },
   "implicits": [
@@ -71002,6 +71511,7 @@
     116
    ],
    "attack_speed": 1.1,
+   "attack_time": 909,
    "crit_chance": 8
   },
   "implicits": [
@@ -71043,6 +71553,7 @@
     14
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 5
   },
   "implicits": [],
@@ -71074,6 +71585,7 @@
   "req": {},
   "properties": {
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 7
   },
   "implicits": [
@@ -71120,6 +71632,7 @@
     22
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [],
@@ -71158,6 +71671,7 @@
     25
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -71209,6 +71723,7 @@
     38
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 8
   },
   "implicits": [
@@ -71260,6 +71775,7 @@
     49
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [
@@ -71311,6 +71827,7 @@
     55
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 5
   },
   "implicits": [],
@@ -71349,6 +71866,7 @@
     60
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -71387,6 +71905,7 @@
     73
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 5
   },
   "implicits": [
@@ -71438,6 +71957,7 @@
     96
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -71476,6 +71996,7 @@
     96
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 5
   },
   "implicits": [],
@@ -71515,6 +72036,7 @@
     72
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -71558,6 +72080,7 @@
     86
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 5
   },
   "implicits": [],
@@ -71597,6 +72120,7 @@
     91
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [
@@ -71640,6 +72164,7 @@
     101
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -71660,10 +72185,7 @@
   "source": "repoe",
   "nameRu": "Сумеречный длинный меч",
   "baseRu": "Сумеречный длинный меч",
-  "sockets": [
-   2,
-   3
-  ],
+  "jewelSockets": 1,
   "art": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword12"
  },
  {
@@ -71683,6 +72205,7 @@
     100
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 6.5
   },
   "implicits": [
@@ -71733,6 +72256,7 @@
     100
    ],
    "attack_speed": 1.15,
+   "attack_time": 870,
    "crit_chance": 6.5
   },
   "implicits": [
@@ -71752,10 +72276,7 @@
   "source": "repoe",
   "nameRu": "Монтанте",
   "baseRu": "Монтанте",
-  "sockets": [
-   2,
-   3
-  ],
+  "jewelSockets": 1,
   "art": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13"
  },
  {
@@ -71775,6 +72296,7 @@
     104
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -71818,6 +72340,7 @@
     112
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [
@@ -71861,6 +72384,7 @@
     104
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -71911,6 +72435,7 @@
     104
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -71957,10 +72482,15 @@
   },
   "properties": {
    "physical_damage": [
+    0,
+    0
+   ],
+   "cold_damage": [
     91,
     152
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 7.5
   },
   "implicits": [
@@ -72013,6 +72543,7 @@
     75
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -72073,6 +72604,7 @@
     92
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -72137,6 +72669,7 @@
     47
    ],
    "attack_speed": 1.45,
+   "attack_time": 690,
    "crit_chance": 5
   },
   "implicits": [
@@ -72189,6 +72722,7 @@
     107
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -72239,6 +72773,7 @@
     118
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 8
   },
   "implicits": [
@@ -72289,6 +72824,7 @@
     118
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 5
   },
   "implicits": [],
@@ -72326,6 +72862,7 @@
     190
    ],
    "attack_speed": 1,
+   "attack_time": 1000,
    "crit_chance": 7.5
   },
   "implicits": [
@@ -72371,6 +72908,7 @@
     133
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -72391,10 +72929,7 @@
   "source": "repoe",
   "nameRu": "Украшенный длинный меч",
   "baseRu": "Украшенный длинный меч",
-  "sockets": [
-   2,
-   3
-  ],
+  "jewelSockets": 1,
   "art": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword12"
  },
  {
@@ -72414,6 +72949,7 @@
     131
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -72457,6 +72993,7 @@
     110
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 5
   },
   "implicits": [
@@ -72500,6 +73037,7 @@
     133
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [
@@ -72550,6 +73088,7 @@
     138
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [
@@ -72593,6 +73132,7 @@
     124
    ],
    "attack_speed": 1.2,
+   "attack_time": 833,
    "crit_chance": 5
   },
   "implicits": [],
@@ -72630,6 +73170,7 @@
     119
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 7
   },
   "implicits": [
@@ -72649,10 +73190,7 @@
   "source": "repoe",
   "nameRu": "Первобытный клинок",
   "baseRu": "Первобытный клинок",
-  "sockets": [
-   2,
-   3
-  ],
+  "jewelSockets": 1,
   "art": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
  },
  {
@@ -73417,6 +73955,7 @@
     12
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 10
   },
   "implicits": [],
@@ -73454,6 +73993,7 @@
     17
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [
@@ -73499,6 +74039,7 @@
     26
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 13
   },
   "implicits": [],
@@ -73536,7 +74077,12 @@
     6,
     23
    ],
+   "lightning_damage": [
+    1,
+    35
+   ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [],
@@ -73575,6 +74121,7 @@
     38
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 10
   },
   "implicits": [
@@ -73620,6 +74167,7 @@
     49
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [],
@@ -73658,6 +74206,7 @@
     58
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [
@@ -73701,6 +74250,7 @@
     62
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 10
   },
   "implicits": [
@@ -73748,10 +74298,15 @@
   },
   "properties": {
    "physical_damage": [
+    0,
+    0
+   ],
+   "fire_damage": [
     72,
     120
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 13
   },
   "implicits": [],
@@ -73791,6 +74346,7 @@
     42
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [
@@ -73837,6 +74393,7 @@
     141
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 10
   },
   "implicits": [
@@ -73879,10 +74436,19 @@
   },
   "properties": {
    "physical_damage": [
-    76,
-    159
+    0,
+    0
+   ],
+   "cold_damage": [
+    38,
+    79
+   ],
+   "lightning_damage": [
+    38,
+    79
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 10
   },
   "implicits": [],
@@ -73922,6 +74488,7 @@
     161
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [],
@@ -73961,6 +74528,7 @@
     78
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 10
   },
   "implicits": [
@@ -74012,6 +74580,7 @@
     70
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [
@@ -74056,6 +74625,7 @@
     70
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 13
   },
   "implicits": [],
@@ -74092,7 +74662,8 @@
     57,
     78
    ],
-   "attack_speed": 1.4
+   "attack_speed": 1.4,
+   "attack_time": 714
   },
   "implicits": [
    {
@@ -74136,7 +74707,12 @@
     13,
     53
    ],
+   "lightning_damage": [
+    1,
+    75
+   ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [],
@@ -74174,6 +74750,7 @@
     79
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 10
   },
   "implicits": [
@@ -74225,6 +74802,7 @@
     80
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 10
   },
   "implicits": [],
@@ -74258,10 +74836,15 @@
   },
   "properties": {
    "physical_damage": [
+    0,
+    0
+   ],
+   "fire_damage": [
     98,
     163
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 13
   },
   "implicits": [
@@ -74310,10 +74893,15 @@
   },
   "properties": {
    "physical_damage": [
+    0,
+    0
+   ],
+   "cold_damage": [
     37,
     76
    ],
    "attack_speed": 1.5,
+   "attack_time": 667,
    "crit_chance": 10
   },
   "implicits": [
@@ -74360,6 +74948,7 @@
     78
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 12
   },
   "implicits": [
@@ -74405,6 +74994,7 @@
     91
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [],
@@ -74442,6 +75032,7 @@
     82
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 10
   },
   "implicits": [
@@ -74485,6 +75076,7 @@
     92
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 10
   },
   "implicits": [
@@ -74535,6 +75127,7 @@
     78
    ],
    "attack_speed": 1.6,
+   "attack_time": 625,
    "crit_chance": 10
   },
   "implicits": [
@@ -74586,6 +75179,7 @@
     78
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 15
   },
   "implicits": [
@@ -74637,6 +75231,7 @@
     129
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 10
   },
   "implicits": [
@@ -74688,6 +75283,7 @@
     78
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 10
   },
   "implicits": [
@@ -74738,6 +75334,7 @@
     90
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 13
   },
   "implicits": [],
@@ -74775,6 +75372,7 @@
     91
    ],
    "attack_speed": 1.4,
+   "attack_time": 714,
    "crit_chance": 10
   },
   "implicits": [
@@ -74819,6 +75417,7 @@
     118
    ],
    "attack_speed": 1.25,
+   "attack_time": 800,
    "crit_chance": 10
   },
   "implicits": [
@@ -74870,6 +75469,7 @@
     98
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 10
   },
   "implicits": [
@@ -74921,6 +75521,7 @@
     104
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [
@@ -74963,6 +75564,7 @@
     107
    ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [
@@ -75006,7 +75608,12 @@
     23,
     93
    ],
+   "lightning_damage": [
+    1,
+    100
+   ],
    "attack_speed": 1.35,
+   "attack_time": 741,
    "crit_chance": 10
   },
   "implicits": [],
@@ -75043,7 +75650,8 @@
     97,
     131
    ],
-   "attack_speed": 1.4
+   "attack_speed": 1.4,
+   "attack_time": 714
   },
   "implicits": [
    {
@@ -75088,6 +75696,7 @@
     104
    ],
    "attack_speed": 1.3,
+   "attack_time": 769,
    "crit_chance": 10
   },
   "implicits": [

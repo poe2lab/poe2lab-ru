@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Арбалет предков (Ancestral Arbalest) — poe2lab</title>
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Арбалет предков — уникальный, Пронзающий самострел. Болты пронзают дополнительных целей: 1; (75-110)% увеличение физического урона; +(30-50) к духу; (25-50)% увеличение здоровья тотема" />
+    <link rel="canonical" href="https://poe2lab.net/items/unique-ancestral_arbalest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/items/unique-ancestral_arbalest" />
+    <meta property="og:title" content="Арбалет предков (Ancestral Arbalest) — poe2lab" />
+    <meta property="og:description" content="Арбалет предков — уникальный, Пронзающий самострел. Болты пронзают дополнительных целей: 1; (75-110)% увеличение физического урона; +(30-50) к духу; (25-50)% увеличение здоровья тотема" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-DXpqHdVz.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CbPRuqb6.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Арбалет предков</h1><p>Пронзающий самострел · Арбалет</p><ul><li>Физический урон: 30–139</li><li>Шанс крита: 8.5%</li><li>Атак в секунду: 1.55</li><li>Требуется: Уровень 50, Сила 49, Ловкость 49</li></ul><ul><li>Болты пронзают дополнительных целей: 1</li><li>(75-110)% увеличение физического урона</li><li>+(30-50) к духу</li><li>(25-50)% увеличение здоровья тотема</li><li>Удары этим оружием наносят от (1-2) до (3-4) дополнительного физического урона за каждые 10 духа</li><li>100% увеличение эффективности удержания ресурсов умениями тотемов</li><li>При размещении тотема-баллисты размещает вплоть до вашего лимита тотемов</li><li>Связь с предками</li></ul></section><section lang="en"><h1>Ancestral Arbalest</h1><p>Piercing Crossbow · Crossbow</p><ul><li>Physical Damage: 30–139</li><li>Critical Hit Chance: 8.5%</li><li>Attacks per Second: 1.55</li><li>Requires: Level 50, Str 49, Dex 49</li></ul><ul><li>Bolts Pierce 1 additional target</li><li>(75-110)% increased Physical Damage</li><li>+(30-50) to Spirit</li><li>(25-50)% increased Totem Life</li><li>Hits with this weapon have (1-2) to (3-4) Added Physical Damage per 10 Spirit</li><li>100% increased Reservation Efficiency of Totem Skills</li><li>Place up to your Totem Limit when placing a Ballista Totem</li><li>Ancestral Bond</li></ul></section><p><a href="/items">База предметов / Item database</a> · <a href="/">Примерочная / Build planner</a></p></main></div>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+  </body>
+</html>

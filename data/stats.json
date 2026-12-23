@@ -315,6 +315,17 @@
   "textRu": "+#% к шансу блока"
  },
  {
+  "id": "additional_block_%_per_active_undead_minion",
+  "text": "+#% Chance to Block per Undead Minion",
+  "group": "defence",
+  "target": "block_%_per_active_undead_minion",
+  "kind": "flat",
+  "textRu": "+#% к шансу блока за каждого приспешника-нежить",
+  "tags": [
+   "minion"
+  ]
+ },
+ {
   "id": "additional_block_chance_%_while_holding_focus",
   "text": "+#% to Block Chance while holding a Focus",
   "group": "defence",
@@ -417,6 +428,14 @@
   "target": "allies_in_your_presence_gain_x_mana_regen_per_second_equal_to_%_of_your_maximum_mana",
   "kind": "flat",
   "textRu": "Союзники в вашем присутствии регенерируют ману в размере #% от вашего максимума маны в секунду"
+ },
+ {
+  "id": "ancestral_boost_effect_+%_per_summoned_raging_ancestral_spirit",
+  "text": "Ancestral Boost has #% increased effect on your skills per summoned Spirit of Ngamahu",
+  "group": "defence",
+  "target": "ancestral_boost_effect_+%_per_summoned_raging_ancestral_spirit",
+  "kind": "increased",
+  "textRu": "#% усиление эффекта подпитки предками на ваших умения за каждый призванный Дух Нгамаху"
  },
  {
   "id": "apply_%_of_maximum_life_as_corrupted_blood_on_block",
@@ -604,6 +623,17 @@
   "target": "armour_and_evasion_on_low_life",
   "kind": "increased",
   "textRu": "#% повышение брони и уклонения при малом количестве здоровья"
+ },
+ {
+  "id": "armour_and_evasion_rating_+",
+  "text": "+# to Armour and Evasion Rating",
+  "group": "defence",
+  "target": [
+   "armour",
+   "evasion"
+  ],
+  "kind": "flat",
+  "textRu": "+# к броне и уклонению"
  },
  {
   "id": "armour_and_evasion_rating_+%_per_active_totem_in_presence",
@@ -1117,6 +1147,17 @@
   "target": "cannot_leech_mana",
   "kind": "flag",
   "textRu": "Нельзя похищать ману"
+ },
+ {
+  "id": "base_chaos_damage_taken_per_minute_per_entropic_wasting_stack_while_not_on_low_life",
+  "text": "Take # Chaos Damage per second per Entropic Wasting while not on Low Life",
+  "group": "defence",
+  "target": "chaos_damage_taken_per_minute_per_entropic_wasting_stack_while_not_on_low_life",
+  "kind": "flat",
+  "textRu": "Получает # урона хаосом в секунду за каждый заряд Энтропийного истощения, пока у вас не малое количество здоровья",
+  "tags": [
+   "chaos"
+  ]
  },
  {
   "id": "base_damage_removed_from_mana_before_life_%",
@@ -1793,6 +1834,14 @@
   "textRu": "#% увеличение эффективности удержания духа умениями положительных эффектов за каждые 100 максимума здоровья"
  },
  {
+  "id": "cannot_be_armour_broken",
+  "text": "Your Armour cannot be Broken",
+  "group": "defence",
+  "target": "cannot_be_armour_broken",
+  "kind": "flag",
+  "textRu": "Вашу броню нельзя разрушить"
+ },
+ {
   "id": "cannot_be_blinded_while_on_full_life",
   "text": "Cannot be Blinded while on Full Life",
   "group": "defence",
@@ -1907,12 +1956,31 @@
   "textRu": "#% повышение скорости сотворения чар при полной мане"
  },
  {
+  "id": "chance_%_for_life_mana_recoup_speed_+%_from_stat+life_mana_recoup_speed_+%_from_chance",
+  "text": "#% chance for Recouped Life or Mana to have #% increased Recoup Speed",
+  "group": "defence",
+  "target": "chance_%_for_life_mana_recoup_speed_+%_from_stat",
+  "kind": "increased",
+  "textRu": "#% шанс для восполнения здоровья или маны получить #% повышение скорости восполнения"
+ },
+ {
   "id": "chance_to_double_armour_effect_on_hit_%",
   "text": "#% chance to Defend with 200% of Armour",
   "group": "defence",
   "target": "chance_to_double_armour_effect_on_hit",
   "kind": "flat",
   "textRu": "#% шанс на защиту с удвоенной броней"
+ },
+ {
+  "id": "chaos_damage_reduction_%_from_evasion_rating",
+  "text": "#% of Evasion Rating also grants Chaos Damage reduction",
+  "group": "defence",
+  "target": "chaos_damage_reduction_%_from_evasion_rating",
+  "kind": "flat",
+  "textRu": "#% уклонения также дарует уменьшение получаемого урона хаосом",
+  "tags": [
+   "chaos"
+  ]
  },
  {
   "id": "charge_mastery_armour_evasion_energy_shield_+%_final_with_endurance_charges",
@@ -2130,6 +2198,18 @@
   "target": "consume_rage_when_reverting_to_recover_x%_maximum_life_per_rage",
   "kind": "flat",
   "textRu": "Поглощает всю свирепость при превращении в человека и восстанавливает #% от максимума здоровья за каждую поглощенную единицу свирепости"
+ },
+ {
+  "id": "consume_up_to_50%_mana_flask_charges_on_spell_cast_for_chaos_damage_over_time_+%_final_per_charge",
+  "text": "When you cast a Spell, set a Mana Flask with greater than 50% of maximum Charges remaining to 50% / That Spell deals #% more Chaos Damage over Time per Flask Charge removed this way",
+  "group": "defence",
+  "target": "consume_up_to_50%_mana_flask_charges_on_spell_cast_for_chaos_damage_over_time_+%_final_per_charge",
+  "kind": "increased",
+  "textRu": "Когда вы сотворяете чары, запас зарядов во флаконе маны, если он превышает 50% от максимума, устанавливается на уровне 50% / Эти чары наносят на #% больше постепенного урона хаосом за каждый удаленный таким образом заряд флакона",
+  "tags": [
+   "chaos",
+   "spell"
+  ]
  },
  {
   "id": "consume_X_life_instead_of_last_crossbow_bolt",
@@ -2616,6 +2696,14 @@
   "textNegativeRu": "#% снижение скорости регенерации здоровья у врагов за каждый извлеченный вами Прокол за последние 8 секунд"
  },
  {
+  "id": "enemies_from_which_you_have_extracted_an_impale_cannot_recover_life",
+  "text": "Targets you have Extracted Impale from cannot ever recover life",
+  "group": "defence",
+  "target": "enemies_from_which_you_have_extracted_an_impale_cannot_recover_life",
+  "kind": "flag",
+  "textRu": "Враги, из которых вы извлекли Прокол, не могут восстанавливать здоровье"
+ },
+ {
   "id": "enemies_in_presence_count_as_low_life",
   "text": "Enemies in your Presence count as being on Low Life",
   "group": "defence",
@@ -2651,6 +2739,14 @@
   "target": "enemies_you_curse_cannot_recharge_energy_shield",
   "kind": "flag",
   "textRu": "Проклятые вами враги не могут перезаряжать энергетический щит"
+ },
+ {
+  "id": "enemies_you_fully_armour_break_count_as_on_full_life",
+  "text": "Targets you Fully Armour Break count as on Full Life",
+  "group": "defence",
+  "target": "enemies_you_fully_armour_break_count_as_on_full_life",
+  "kind": "flag",
+  "textRu": "Враги с полностью разрушенной вами броней считаются имеющими полное здоровье"
  },
  {
   "id": "enemies_you_kill_affected_by_blood_ground_explode_for_10%_of_maximum_life_as_physical_damage_chance_%",
@@ -3396,12 +3492,28 @@
   "textRu": "Дарует броню в размере #% от здоровья, утраченного от полученных за последние 8 секунд ударов"
  },
  {
+  "id": "gain_corrupted_blood_equal_to_life_you_lose",
+  "text": "Losing Life causes you to gain that much Corrupted Blood",
+  "group": "defence",
+  "target": "gain_corrupted_blood_equal_to_life_you_lose",
+  "kind": "flag",
+  "textRu": "Потеря здоровья заставляет вас получать такое же количество оскверненной крови"
+ },
+ {
   "id": "gain_endurance_charge_on_reaching_low_life_once_per_2s",
   "text": "Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds",
   "group": "defence",
   "target": "gain_endurance_charge_on_reaching_low_life_once_per_2s",
   "kind": "flag",
   "textRu": "Дарует 1 заряд выносливости при достижении малого количество здоровье, но не чаще одного раза каждые 2 секунды"
+ },
+ {
+  "id": "gain_fortified_on_block_while_shield_raised",
+  "text": "Gain Fortified when you Block a Hit while your Shield is Raised",
+  "group": "defence",
+  "target": "gain_fortified_on_block_while_shield_raised",
+  "kind": "flag",
+  "textRu": "Дарует Укрепление, когда вы блокируете удар, пока поднят ваш щит"
  },
  {
   "id": "gain_guard_%_of_max_ward_for_2s_every_4s",
@@ -3512,6 +3624,14 @@
   "target": "generate_x_charges_for_mana_flasks_per_minute",
   "kind": "flat",
   "textRu": "Флаконы маны получают зарядов в секунду: #"
+ },
+ {
+  "id": "global_apply_X_armour_break_on_crit",
+  "text": "Critical Hits Break # Armour",
+  "group": "defence",
+  "target": "global_apply_X_armour_break_on_crit",
+  "kind": "flat",
+  "textRu": "Критические удары разрушают # брони"
  },
  {
   "id": "global_armour_evasion_energy_shield_+%",
@@ -3639,6 +3759,14 @@
   "textNegativeRu": "#% уменьшение здоровья ледяных кристаллов"
  },
  {
+  "id": "ignite_faster_burn_%_applies_to_ignite_proliferation_delay_ms",
+  "text": "Modifiers which make Ignite deal damage faster also affect how quickly it Spreads",
+  "group": "defence",
+  "target": "ignite_faster_burn_%_applies_to_ignite_proliferation_delay_ms",
+  "kind": "flag",
+  "textRu": "Свойства, ускоряющие нанесение урона поджогом, также влияют на скорость его распространения"
+ },
+ {
   "id": "ignite_proliferation_radius_15",
   "text": "Ignites you inflict spread to other Enemies that / stay within 1.5 metres for 0.5 seconds",
   "group": "defence",
@@ -3692,6 +3820,14 @@
   "target": "inflict_sundered_armour_on_knock_back",
   "kind": "flag",
   "textRu": "Накладывает раскол брони при отбрасывании врагов / с полностью разрушенной броней"
+ },
+ {
+  "id": "insufficient_mana_does_not_prevent_use_of_sword_skills",
+  "text": "Insufficient Mana doesn't prevent your Sword Skills",
+  "group": "defence",
+  "target": "insufficient_mana_does_not_prevent_use_of_sword_skills",
+  "kind": "flag",
+  "textRu": "Нехватка маны не мешает вам использовать умения мечей"
  },
  {
   "id": "intimidate_enemy_on_block_for_duration_ms@1",
@@ -3863,6 +3999,17 @@
   ]
  },
  {
+  "id": "life_leech_also_recovers_based_on_cold_damage",
+  "text": "Life Leech recovers based on your Cold damage as well as Physical damage",
+  "group": "defence",
+  "target": "life_leech_also_recovers_based_on_cold_damage",
+  "kind": "flag",
+  "textRu": "Восстановление от похищения здоровья зависит от вашего урона от холода помимо физического урона",
+  "tags": [
+   "cold"
+  ]
+ },
+ {
   "id": "life_leech_also_recovers_based_on_elemental_damage_types",
   "text": "Life Leech recovers based on your Elemental damage as well as Physical damage",
   "group": "defence",
@@ -3988,6 +4135,14 @@
   "textRu": "Восполняемый в виде здоровья получаемый урон также восполняется в виде энергетического щита"
  },
  {
+  "id": "life_recovered_on_kill_per_rage",
+  "text": "Every Rage also grants # Life gained per enemy killed",
+  "group": "defence",
+  "target": "life_recovered_on_kill_per_rage",
+  "kind": "flat",
+  "textRu": "Каждая единица свирепости также дарует восстановление # здоровья за каждого убитого врага"
+ },
+ {
   "id": "life_recovery_+%_from_flasks_while_on_low_life",
   "text": "#% increased Life Recovery from Flasks used when on Low Life",
   "group": "defence",
@@ -4092,6 +4247,14 @@
   "target": "life_regeneration_per_minute_%_while_ignited",
   "kind": "flat",
   "textRu": "Регенерирует #% от максимума здоровья в секунду будучи подожженным"
+ },
+ {
+  "id": "life_regeneration_per_minute_per_10_corrupted_blood_removed_by_hits_recently",
+  "text": "Regenerate # Life per second per 10 Corrupted Blood removed by your Hits Recently",
+  "group": "defence",
+  "target": "life_regeneration_per_minute_per_10_corrupted_blood_removed_by_hits_recently",
+  "kind": "flat",
+  "textRu": "Регенерирует # здоровья в секунду за каждые 10 оскверненной крови, удаленной недавно вашими ударами"
  },
  {
   "id": "life_regeneration_per_minute_per_maximum_energy_shield",
@@ -4419,6 +4582,14 @@
   "textRu": "Флаконы маны, используемые при малом количестве маны, применяют восстановление мгновенно"
  },
  {
+  "id": "mana_flasks_gain_X_charges_per_power_charge_consumed_every_8_seconds",
+  "text": "Consume all Power Charges every 8 seconds to cause Mana Flasks to gain # Flask Charges per Power Charge Consumed",
+  "group": "defence",
+  "target": "mana_flasks_gain_X_charges_per_power_charge_consumed_every_8_seconds",
+  "kind": "flat",
+  "textRu": "Поглощает все заряды энергии каждые 8 секунд и заставляет флаконы маны получить # заряда(-ов флакона за каждый поглощенный заряд энергии"
+ },
+ {
   "id": "mana_flasks_generate_x_charges_per_minute_while_below_10_charges",
   "text": "Mana Flasks gain # charges per Second while they have less than 10 charges",
   "group": "defence",
@@ -4441,6 +4612,17 @@
   "target": "mana_gained_on_block",
   "kind": "flat",
   "textRu": "Дает # маны, когда вы блокируете удар"
+ },
+ {
+  "id": "mana_leech_also_recovers_based_on_lightning_damage",
+  "text": "Mana Leech recovers based on Lightning Damage as well as Physical Damage",
+  "group": "defence",
+  "target": "mana_leech_also_recovers_based_on_lightning_damage",
+  "kind": "flag",
+  "textRu": "Восстановление от похищения маны помимо физического урона также основывается и на уроне от молнии",
+  "tags": [
+   "lightning"
+  ]
  },
  {
   "id": "mana_leech_amount_+%_if_crit_recently",
@@ -4543,6 +4725,14 @@
   "textRu": "#% повышение скорости регенерации маны при полном здоровье"
  },
  {
+  "id": "mana_regeneration_rate_+%_per_10_reserved_spirit",
+  "text": "#% increased Mana Regeneration Rate per 10 Reserved Spirit",
+  "group": "defence",
+  "target": "mana_regeneration_rate_+%_per_10_reserved_spirit",
+  "kind": "increased",
+  "textRu": "#% повышение скорости регенерации маны за каждые 10 удержанного духа"
+ },
+ {
   "id": "mana_regeneration_rate_+%_per_10%_missing_mana",
   "text": "#% increased Mana Regeneration Rate per 10% missing Mana",
   "group": "defence",
@@ -4622,6 +4812,14 @@
   "group": "defence",
   "target": "mana_regeneration_rate_modifiers_apply_to_rage_regeneration",
   "kind": "flag"
+ },
+ {
+  "id": "mana_tempest_affects_attacks",
+  "text": "Benefits granted by Mana Tempest also apply to Attacks",
+  "group": "defence",
+  "target": "mana_tempest_affects_attacks",
+  "kind": "flag",
+  "textRu": "Даруемые Бурей маны бонусы также применяются к атакам"
  },
  {
   "id": "master_of_elements_evasion_rating_+%_final",
@@ -5189,6 +5387,18 @@
   "textNegativeRu": "#% снижение брони"
  },
  {
+  "id": "physical_damage_reduction_rating_per_active_undead_minion",
+  "text": "+# to Armour per Undead Minion",
+  "group": "defence",
+  "target": "physical_damage_reduction_rating_per_active_undead_minion",
+  "kind": "flat",
+  "textRu": "+# к броне за каждого приспешника-нежить",
+  "tags": [
+   "physical",
+   "minion"
+  ]
+ },
+ {
   "id": "physical_damage_reduction_rating_while_frozen",
   "text": "+# to Armour while Frozen",
   "group": "defence",
@@ -5245,6 +5455,17 @@
   "target": "rage_gained_on_life_flask_use",
   "kind": "flat",
   "textRu": "Дарует # свирепости при использовании вами флакона здоровья"
+ },
+ {
+  "id": "raise_zombie_self_physical_damage_%_of_maximum_life_and_energy_shield",
+  "text": "Take Physical Damage equal to #% of your maximum Life plus maximum Energy Shield when you Raise a Zombie",
+  "group": "defence",
+  "target": "raise_zombie_self_physical_damage_%_of_maximum_life_and_energy_shield",
+  "kind": "flat",
+  "textRu": "Вы получаете физический урон в размере #% от вашего максимума здоровья и максимума энергетического щита, когда вы поднимаете зомби",
+  "tags": [
+   "physical"
+  ]
  },
  {
   "id": "recoup_%_elemental_damage_as_energy_shield",
@@ -5585,6 +5806,22 @@
   "textRu": "Восстанавливает # рунического барьера при использовании оберега"
  },
  {
+  "id": "recover_x%_of_damage_you_extract_from_impales_as_life_over_4_seconds",
+  "text": "Extracting Impales causes you to recover #% of Extracted damage as life over 4 seconds",
+  "group": "defence",
+  "target": "recover_x%_of_damage_you_extract_from_impales_as_life_over_4_seconds",
+  "kind": "flat",
+  "textRu": "Извлечение Проколов заставляет вас восстанавливать #% от извлеченного урона в виде здоровья за 4 секунды"
+ },
+ {
+  "id": "recover_x%_of_max_life_per_max_rage_over_4_seconds_when_you_warcry_at_max_rage",
+  "text": "Recover #% of maximum Life per maximum Rage over 4 seconds when you Warcry while at maximum Rage",
+  "group": "defence",
+  "target": "recover_x%_of_max_life_per_max_rage_over_4_seconds_when_you_warcry_at_max_rage",
+  "kind": "flat",
+  "textRu": "Восстанавливает #% от максимума здоровья за каждую единицу максимума свирепости в течение 4 секунд, когда вы используете боевой клич при максимуме свирепости"
+ },
+ {
   "id": "recover_x%_of_maximum_mana_when_you_consume_a_power_charge",
   "text": "Recover #% of maximum Mana when you consume a Power Charge",
   "group": "defence",
@@ -5923,6 +6160,17 @@
   ]
  },
  {
+  "id": "spell_damage_+%_per_10_unreserved_spirit",
+  "text": "#% increased Spell Damage per 10 Unreserved Spirit",
+  "group": "defence",
+  "target": "spell_damage_+%_per_10_unreserved_spirit",
+  "kind": "increased",
+  "textRu": "#% увеличение урона от чар за каждые 10 неудержанного духа",
+  "tags": [
+   "spell"
+  ]
+ },
+ {
   "id": "spell_damage_+%_per_100_max_life",
   "text": "#% increased Spell Damage per 100 Maximum Life",
   "group": "defence",
@@ -6005,6 +6253,17 @@
   "textRu": "Расходующие здоровье чары наносят #% от урона в виде дополнительного физического урона",
   "tags": [
    "physical"
+  ]
+ },
+ {
+  "id": "spells_remove_%_of_maximum_life_from_a_nearby_minion+spells_deal_%_more_damage_when_life_removed_from_a_nearby_minion",
+  "text": "Spells you cast remove #% of your maximum Life from a nearby  / Minion to deal #% more Damage",
+  "group": "defence",
+  "target": "spells_remove_%_of_maximum_life_from_a_nearby_minion",
+  "kind": "flat",
+  "textRu": "Сотворяемые вами чары удаляют #% от вашего максимума здоровья / у ближайшего приспешника и наносят на #% больше урона",
+  "tags": [
+   "minion"
   ]
  },
  {
@@ -6193,6 +6452,17 @@
   "textRu": "#% увеличение здоровья тотема"
  },
  {
+  "id": "totems_gain_fire_thorns_damage_equal_to_x%_of_maximum_life",
+  "text": "Totems gain Fire Thorns damage equal to #% of their maximum Life",
+  "group": "defence",
+  "target": "totems_gain_fire_thorns_damage_equal_to_x%_of_maximum_life",
+  "kind": "flat",
+  "textRu": "Тотемы наносят урон шипами от огня в размере #% от их максимума здоровья",
+  "tags": [
+   "fire"
+  ]
+ },
+ {
   "id": "totems_regenerate_%_life_per_minute",
   "text": "Totems Regenerate #% of maximum Life per second",
   "group": "defence",
@@ -6234,6 +6504,14 @@
   "target": "unique_body_armour_black_doubt_drain_%_mana_to_recover_life_until_full_and_dot_bypasses_es",
   "kind": "flat",
   "textRu": "Постепенный урон обходит ваш энергетический щит / При неполном здоровья жертвует #% маны в секунду, чтобы восстановить такое же количество здоровья"
+ },
+ {
+  "id": "unique_body_armour_gain_1_leviathan_plate_every_Xms",
+  "text": "Gain 1 Leviathan Scale every # seconds",
+  "group": "defence",
+  "target": "unique_body_armour_gain_1_leviathan_plate_every_Xms",
+  "kind": "flat",
+  "textRu": "Дарует 1 заряд брони Левиафана каждые # секунд(-ы)"
  },
  {
   "id": "unique_body_armour_item_rarity_only_+%",
@@ -6289,12 +6567,58 @@
   "textRu": "Ва уровень здоровья считается низким, если вы достигали низкого уровня здоровья в последние # секунд(-ы)"
  },
  {
+  "id": "unique_local_flask_gain_x_charges_for_each_%_of_maximum_life_spent_on_upfront_skill_costs",
+  "text": "Gains # Charges when you use a skill per 1% of maximum Life in that Skill's Upfront Cost",
+  "group": "defence",
+  "target": "unique_local_flask_gain_x_charges_for_each_%_of_maximum_life_spent_on_upfront_skill_costs",
+  "kind": "flat",
+  "textRu": "Дарует # заряда(-ов), когда вы используете умение за каждый 1% мгновенного расхода максимума здоровья"
+ },
+ {
+  "id": "unique_local_flask_recovers_no_mana",
+  "text": "No Mana Recovery",
+  "group": "defence",
+  "target": "unique_local_flask_recovers_no_mana",
+  "kind": "flag",
+  "textRu": "Не восстанавливает ману"
+ },
+ {
+  "id": "unique_minions_explode_on_death_for_%_max_life_as_physical_damage_in_2m_radius",
+  "text": "Minions explode on death, dealing #% of their maximum / life as Physical Damage to enemies within 2 metres",
+  "group": "defence",
+  "target": "unique_minions_explode_on_death_for_%_max_life_as_physical_damage_in_2m_radius",
+  "kind": "flat",
+  "textRu": "Приспешники взрываются при смерти, нанося #% от максимума / их здоровья в виде физического урона по врагам в радиусе 2 м",
+  "tags": [
+   "physical"
+  ]
+ },
+ {
   "id": "unique_spirit_reservations_are_halved",
   "text": "Skills reserve 50% less Spirit",
   "group": "defence",
   "target": "unique_spirit_reservations_are_halved",
   "kind": "flag",
   "textRu": "Умения удерживают на 50% меньше духа"
+ },
+ {
+  "id": "unique_take_damage_equal_to_%_of_maximum_life_inflicting_blood_loss_when_you_use_an_attack",
+  "text": "Take Physical Damage equal to #% of your maximum Life when you use an Attack /  Physical damage taken this way causes Blood Loss",
+  "group": "defence",
+  "target": "unique_take_damage_equal_to_%_of_maximum_life_inflicting_blood_loss_when_you_use_an_attack",
+  "kind": "flat",
+  "textRu": "Получает физический урон в размере #% от вашего максимума здоровья, когда вы используете атаку / Полученный таким образом физический урон вызывает кровопотерю",
+  "tags": [
+   "attack"
+  ]
+ },
+ {
+  "id": "unique_torchoak_step_totems_ignite_for_%_max_life",
+  "text": "Your Totems Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to #% of their maximum Life",
+  "group": "defence",
+  "target": "unique_torchoak_step_totems_ignite_for_%_max_life",
+  "kind": "flat",
+  "textRu": "Ваши тотемы поджигают врагов в радиусе 2 м как при нанесении базового урона от огня в размере #% от их максимума здоровья"
  },
  {
   "id": "unique_you_count_as_on_low_life_while_at_%_of_maximum_mana_or_below",
@@ -6501,6 +6825,17 @@
   "textRu": "Каждые 5 свирепости также даруют восполнение #% полученного урона в виде здоровья"
  },
  {
+  "id": "x%_of_armour_applies_to_elemental_damage_per_5%_chance_to_deflect_each_hit",
+  "text": "+#% of Armour also applies to Elemental Damage per 5% Chance to Deflect that Hit",
+  "group": "defence",
+  "target": "x%_of_armour_applies_to_elemental_damage_per_5%_chance_to_deflect_each_hit",
+  "kind": "flat",
+  "textRu": "+#% брони также применяется к получаемому стихийному урону за каждые 5% шанса отклонения этого удара",
+  "tags": [
+   "elemental"
+  ]
+ },
+ {
   "id": "x%_of_armour_applies_to_elemental_damage_while_shapeshifted",
   "text": "+#% of Armour also applies to Elemental Damage while Shapeshifted",
   "group": "defence",
@@ -6654,6 +6989,18 @@
   "target": "cold_damage",
   "kind": "flat",
   "textRu": "Добавляет от # до # урона от холода",
+  "local": true,
+  "tags": [
+   "cold"
+  ]
+ },
+ {
+  "id": "local_added_cold_damage_per_player_level",
+  "text": "Hits with this Weapon have # to # Added Cold Damage per Player Level",
+  "group": "local",
+  "target": "added_cold_damage_per_player_level",
+  "kind": "flat",
+  "textRu": "Добавляет ударам этим оружием от # до # урона от холода за уровень игрока",
   "local": true,
   "tags": [
    "cold"
@@ -6843,6 +7190,15 @@
   "target": "always_hit",
   "kind": "flag",
   "textRu": "Всегда наносит удар",
+  "local": true
+ },
+ {
+  "id": "local_always_ignite_on_full_life",
+  "text": "Hits with this Weapon always Ignite targets that are on Full Life",
+  "group": "local",
+  "target": "always_ignite_on_full_life",
+  "kind": "flag",
+  "textRu": "Удары этим оружием всегда поджигают цели с полным здоровьем",
   "local": true
  },
  {
@@ -7202,6 +7558,15 @@
   "local": true
  },
  {
+  "id": "local_cannot_give_spirit",
+  "text": "Has No Spirit",
+  "group": "local",
+  "target": "cannot_give_spirit",
+  "kind": "flag",
+  "textRu": "У вас нет духа",
+  "local": true
+ },
+ {
   "id": "local_chance_%_to_inflict_sundered_armour_on_hit",
   "text": "#% chance to Sunder Fully Broken Armour on hit",
   "group": "local",
@@ -7291,6 +7656,18 @@
   "target": "cold_penetration",
   "kind": "flat",
   "textRu": "Удары этим оружием пробивают #% сопротивления холоду",
+  "local": true,
+  "tags": [
+   "cold"
+  ]
+ },
+ {
+  "id": "local_cold_penetration_%_vs_frozen_enemies",
+  "text": "Hits with this Weapon Penetrate #% Cold Resistance against Frozen Enemies",
+  "group": "local",
+  "target": "cold_penetration_%_vs_frozen_enemies",
+  "kind": "flat",
+  "textRu": "Удары этим оружием пробивают #% сопротивления холоду у замороженных врагов",
   "local": true,
   "tags": [
    "cold"
@@ -7531,6 +7908,18 @@
   "local": true,
   "tags": [
    "elemental"
+  ]
+ },
+ {
+  "id": "local_explode_on_kill_%_maximum_life_as_physical_damage_per_impale",
+  "text": "Enemies killed with this Weapon explode, dealing #% of their maximum Life as Physical Damage per Impale on them to targets within 2 metres",
+  "group": "local",
+  "target": "explode_on_kill_%_maximum_life_as_physical_damage_per_impale",
+  "kind": "flat",
+  "textRu": "Враги, убитые этим оружием, взрываются, нанося врагам в радиусе 2 м #% от своего максимума здоровья в виде физического урона за каждые прокол на них",
+  "local": true,
+  "tags": [
+   "physical"
   ]
  },
  {
@@ -7984,6 +8373,18 @@
   "local": true
  },
  {
+  "id": "local_hits_added_physical_damage_per_10_spirit",
+  "text": "Hits with this weapon have # to # Added Physical Damage per 10 Spirit",
+  "group": "local",
+  "target": "hits_added_physical_damage_per_10_spirit",
+  "kind": "flat",
+  "textRu": "Удары этим оружием наносят от # до # дополнительного физического урона за каждые 10 духа",
+  "local": true,
+  "tags": [
+   "physical"
+  ]
+ },
+ {
   "id": "local_hits_with_this_weapon_ignore_poison_limit",
   "text": "Poison inflicted with this weapon is Necrotic",
   "group": "local",
@@ -8002,12 +8403,54 @@
   "local": true
  },
  {
+  "id": "local_hits_with_this_weapon_inflict_X_impales@1",
+  "text": "Hits with this Weapon Impale # times",
+  "group": "local",
+  "target": "hits_with_this_weapon_inflict_X_impales",
+  "kind": "flat",
+  "textRu": "Удары этим оружием накладывает Прокол # раз(-а)",
+  "local": true
+ },
+ {
+  "id": "local_hits_with_this_weapon_penetrate_infinite_lightning_resistance_on_shocked_monsters",
+  "text": "Hits with this weapon Penetrate infinite Lightning Resistance of Shocked monsters",
+  "group": "local",
+  "target": "hits_with_this_weapon_penetrate_infinite_lightning_resistance_on_shocked_monsters",
+  "kind": "flag",
+  "textRu": "Удары этим оружием пробивают бесконечное количество сопротивления молнии у врагов под шоком",
+  "local": true,
+  "tags": [
+   "lightning"
+  ]
+ },
+ {
+  "id": "local_hits_with_weapon_penetrate_infinite_cold_resistance_on_chilled_monsters",
+  "text": "Hits with this weapon Penetrate infinite Cold Resistance of Chilled monsters",
+  "group": "local",
+  "target": "hits_with_weapon_penetrate_infinite_cold_resistance_on_chilled_monsters",
+  "kind": "flag",
+  "textRu": "Удары этим оружием пробивают бесконечное количество сопротивления холоду у охлажденных монстров",
+  "local": true,
+  "tags": [
+   "cold"
+  ]
+ },
+ {
   "id": "local_ignite_effect_+%",
   "text": "#% increased Magnitude of Ignite inflicted with this weapon",
   "group": "local",
   "target": "ignite_effect",
   "kind": "increased",
   "textRu": "#% увеличение силы поджога, наложенного этим оружием",
+  "local": true
+ },
+ {
+  "id": "local_ignite_proliferation_radius",
+  "text": "Ignites inflicted with this Weapon Spread to other / Enemies that stay within 2 metres for 0.5 seconds",
+  "group": "local",
+  "target": "ignite_proliferation_radius",
+  "kind": "flag",
+  "textRu": "Наложенные этим оружием поджоги распространяются / на других врагов, находящихся в радиусе 2 м в течение 0.5 секунды",
   "local": true
  },
  {
@@ -8845,7 +9288,9 @@
   "target": "spirit",
   "kind": "increased",
   "textRu": "#% увеличение духа",
-  "local": true
+  "local": true,
+  "textNegative": "#% reduced Spirit",
+  "textNegativeRu": "#% уменьшение духа"
  },
  {
   "id": "local_strength_requirement_+",
@@ -8951,6 +9396,15 @@
   "tags": [
    "chaos"
   ]
+ },
+ {
+  "id": "local_unique_greentusk",
+  "text": "Engage applies Parried on Hit while in Off-hand /  Hits do not remove the Parried Debuff while in your Main Hand /  All Hits count as Consuming the Parried Debuff while in your Main Hand",
+  "group": "local",
+  "target": "unique_greentusk",
+  "kind": "flag",
+  "textRu": "Наступление накладывает парирован при нанесении удара пока в левой руке / Удары не удаляют отрицательный эффект парирован пока в вашей правой руке / Все удары считаются поглощающими отрицательный эффект парирован пока в вашей правой руке",
+  "local": true
  },
  {
   "id": "local_unique_jewel_alternate_tree_version+local_unique_jewel_alternate_tree_seed+local_unique_jewel_alternate_tree_keystone+local_unique_jewel_alternate_tree_internal_revision@20",
@@ -9121,6 +9575,15 @@
   "target": "weapon_daze_chance",
   "kind": "flat",
   "textRu": "#% шанс наложения оцепенения при нанесении удара",
+  "local": true
+ },
+ {
+  "id": "local_weapon_hits_do_not_decrement_bell_hit_count_and_cannot_kill_bells",
+  "text": "Hits with this weapon do not count towards the number of Hits Bells take to destroy",
+  "group": "local",
+  "target": "weapon_hits_do_not_decrement_bell_hit_count_and_cannot_kill_bells",
+  "kind": "flag",
+  "textRu": "Удары этим оружием не учитываются при подсчете количества ударов, необходимых для уничтожения колокола",
   "local": true
  },
  {
@@ -9345,6 +9808,14 @@
   ]
  },
  {
+  "id": "additional_parry_duration_seconds",
+  "text": "Parried lasts for an additional +# second",
+  "group": "misc",
+  "target": "parry_duration_seconds",
+  "kind": "flat",
+  "textRu": "Парирован длится дополнительно +# секунду"
+ },
+ {
   "id": "additional_spell_casting_totems_allowed",
   "text": "+# to maximum number of Summoned Totems which cast Spells",
   "group": "misc",
@@ -9392,6 +9863,14 @@
   "target": "aggravate_bleeding_on_enemies_when_they_enter_your_presence",
   "kind": "flag",
   "textRu": "Усугубляет кровотечение на врагах, когда они появляются в вашем присутствии"
+ },
+ {
+  "id": "aggravate_bleeding_when_freezing_targets",
+  "text": "Aggravate Bleeding on targets you Freeze",
+  "group": "misc",
+  "target": "aggravate_bleeding_when_freezing_targets",
+  "kind": "flag",
+  "textRu": "Усугубляет кровотечение на замораживаемых вами врагах"
  },
  {
   "id": "aggravate_bleeding_when_inflicted_vs_enemies_on_jagged_ground_chance_%",
@@ -9572,6 +10051,14 @@
   "textRu": "Союзники в вашем присутствии разделяют снаряды вместе с вами"
  },
  {
+  "id": "always_coated_in_blood",
+  "text": "You are Blood-Soaked",
+  "group": "misc",
+  "target": "always_coated_in_blood",
+  "kind": "flag",
+  "textRu": "Вы обагрены кровью"
+ },
+ {
   "id": "always_deflect_if_you_havent_been_hit_recently",
   "text": "Deflect Hits you take if you haven't Deflected Recently",
   "group": "misc",
@@ -9680,6 +10167,14 @@
   "target": "arcane_surge_while_on_cursed_ground",
   "kind": "flag",
   "textRu": "На вас действует Колдовской выброс, пока вы находитесь на проклятой земле"
+ },
+ {
+  "id": "archmage_affects_attacks",
+  "text": "Benefits granted by Archmage also apply to Attacks",
+  "group": "misc",
+  "target": "archmage_affects_attacks",
+  "kind": "flag",
+  "textRu": "Даруемые Архимагом бонусы также применяются к атакам"
  },
  {
   "id": "archon_delay_expires_x%_faster",
@@ -10187,6 +10682,14 @@
   "textRu": "Невозможно уклониться от вражеских атак"
  },
  {
+  "id": "base_chance_to_avoid_cooldown_%",
+  "text": "Skills have #% chance to not expend their Cooldowns when used",
+  "group": "misc",
+  "target": "chance_to_avoid_cooldown",
+  "kind": "flat",
+  "textRu": "Умения с #% шансом не потратят свои заряды во время использования при их наличии"
+ },
+ {
   "id": "base_chance_to_daze_%",
   "text": "Dazes on Hit",
   "group": "misc",
@@ -10665,12 +11168,28 @@
   "textRu": "Колокола бури уничтожаются после # дополнительных ударов"
  },
  {
+  "id": "bell_limit_+",
+  "text": "Skills which create Bells have +# to Limit",
+  "group": "misc",
+  "target": "bell_limit",
+  "kind": "flat",
+  "textRu": "+# к лимиту умений, создающих колокола"
+ },
+ {
   "id": "bleed_chance_+%",
   "text": "#% increased chance to inflict Bleeding",
   "group": "misc",
   "target": "bleed_chance",
   "kind": "increased",
   "textRu": "#% увеличение шанса наложения кровотечения"
+ },
+ {
+  "id": "bleed_on_crit_%_with_spells",
+  "text": "#% chance to inflict Bleeding on Critical Hit with Spells",
+  "group": "misc",
+  "target": "bleed_on_crit_%_with_spells",
+  "kind": "flat",
+  "textRu": "#% шанс наложить кровотечение при нанесении критического удара чарами"
  },
  {
   "id": "bleed_on_hit_with_attacks_%+attacks_inflict_bleeding_on_hit+cannot_cause_bleeding@3",
@@ -10973,6 +11492,14 @@
   "textRu": "На вас нельзя наложить эффект Оскверненной крови"
  },
  {
+  "id": "cannot_be_knocked_back",
+  "text": "Cannot be Knocked Back",
+  "group": "misc",
+  "target": "cannot_be_knocked_back",
+  "kind": "flag",
+  "textRu": "Не может быть отброшен"
+ },
+ {
   "id": "cannot_be_leeched_from_while_totem_active",
   "text": "Enemies Cannot Leech Life From you while you have a Totem",
   "group": "misc",
@@ -11050,6 +11577,14 @@
   "target": "cannot_immobilise_enemies",
   "kind": "flag",
   "textRu": "Не может обездвиживать врагов"
+ },
+ {
+  "id": "cannot_increase_rarity_of_dropped_items",
+  "text": "You cannot increase the Rarity of Items found",
+  "group": "misc",
+  "target": "cannot_increase_rarity_of_dropped_items",
+  "kind": "flag",
+  "textRu": "Вы не можете повышать редкость найденных предметов"
  },
  {
   "id": "cannot_inflict_elemental_ailments",
@@ -11781,6 +12316,18 @@
   "textRu": "Ваши Критические удары] имеют эффект Добивание"
  },
  {
+  "id": "crossbow_attack_%_chance_to_not_consume_ammo_for_4_seconds_after_reloading_an_empty_clip",
+  "text": "#% chance when you Reload an empty clip for that Crossbow skill to not expend Ammunition for 4 seconds",
+  "group": "misc",
+  "target": "crossbow_attack_%_chance_to_not_consume_ammo_for_4_seconds_after_reloading_an_empty_clip",
+  "kind": "flat",
+  "textRu": "#% шанс для умения самострелов не тратить боеприпасы в течение 4 секунд после перезарядки вами пустой обоймы",
+  "tags": [
+   "attack",
+   "crossbow"
+  ]
+ },
+ {
   "id": "crossbow_attack_%_chance_to_not_consume_ammo_if_reloaded_recently",
   "text": "Bolts fired by Crossbow Attacks have #% chance to not / expend Ammunition if you've Reloaded Recently",
   "group": "misc",
@@ -12020,6 +12567,14 @@
   "target": "deflect_all_hits_while_in_stealth",
   "kind": "flag",
   "textRu": "Отклоняет все удары во время скрытности"
+ },
+ {
+  "id": "deflect_chance_is_lucky_if_stealth_has_broken_recently",
+  "text": "Chance to Deflect Hits is Lucky if Stealth has broken Recently",
+  "group": "misc",
+  "target": "deflect_chance_is_lucky_if_stealth_has_broken_recently",
+  "kind": "flag",
+  "textRu": "Шанс отклонить удары удачлив, если недавно вы выходили из состояния скрытности"
  },
  {
   "id": "deflected_hits_cannot_directly_inflict_maim_on_self",
@@ -12673,6 +13228,14 @@
   "textRu": "Электризуемые вами враги получают шок"
  },
  {
+  "id": "enemies_blinded_by_you_cannot_inflict_damaging_ailments",
+  "text": "Targets Blinded by you cannot inflict Damaging Ailments",
+  "group": "misc",
+  "target": "enemies_blinded_by_you_cannot_inflict_damaging_ailments",
+  "kind": "flag",
+  "textRu": "Ослепленные вами враги не могут накладывать наносящие урон состояния"
+ },
+ {
   "id": "enemies_in_10m_stealth_detection_radius_+%",
   "text": "Enemies within 10 metres have #% increased Stealth detection range",
   "group": "misc",
@@ -12822,12 +13385,28 @@
   "textRu": "Враги, которых вы сильно оглушаете будучи превращенным, устрашаются на # секунд(-ы)"
  },
  {
+  "id": "enemies_you_hinder_are_dazed",
+  "text": "Enemies you Hinder are Dazed",
+  "group": "misc",
+  "target": "enemies_you_hinder_are_dazed",
+  "kind": "flag",
+  "textRu": "Скованные вами враги получают оцепенение"
+ },
+ {
   "id": "enemies_you_ignite_wither_does_not_expire",
   "text": "Withered does not expire on Enemies Ignited by you",
   "group": "misc",
   "target": "enemies_you_ignite_wither_does_not_expire",
   "kind": "flag",
   "textRu": "Истощение не истекает на подожженных вами врагах"
+ },
+ {
+  "id": "enemies_you_pin_are_pacified",
+  "text": "Enemies Pinned by you are Pacified",
+  "group": "misc",
+  "target": "enemies_you_pin_are_pacified",
+  "kind": "flag",
+  "textRu": "Пригвожденные вами враги усмиряются"
  },
  {
   "id": "enemy_hits_are_unlucky_vs_rare_and_unique_enemies",
@@ -12910,6 +13489,16 @@
   "textRu": "#% увеличение количества получаемого опыта"
  },
  {
+  "id": "experience_gain_+%_per_5_levels",
+  "text": "#% increased Experience gained per 5 Player levels",
+  "group": "misc",
+  "target": "experience_gain_+%_per_5_levels",
+  "kind": "increased",
+  "textRu": "#% увеличение получаемого опыта за каждые 5 уровней игрока",
+  "textNegative": "#% reduced Experience gained per 5 Player levels",
+  "textNegativeRu": "#% уменьшение получаемого опыта за каждые 5 уровней игрока"
+ },
+ {
   "id": "exposure_does_not_expire_on_enemies_affected_by_elemental_ailments",
   "text": "Exposure you inflict does not expire on Enemies affected by an Elemental Ailment",
   "group": "misc",
@@ -12926,6 +13515,14 @@
   "target": "exposure_effect",
   "kind": "increased",
   "textRu": "#% усиление эффекта восприимчивости"
+ },
+ {
+  "id": "extra_gore",
+  "text": "Extra gore",
+  "group": "misc",
+  "target": "extra_gore",
+  "kind": "flag",
+  "textRu": "Больше крови"
  },
  {
   "id": "fangs_of_agnar_attacks_inflict_bleeding_on_hit",
@@ -13097,6 +13694,22 @@
   "textRu": "Заморозка, которую вы накладываете с помощью помех, может быть поглощена еще раз"
  },
  {
+  "id": "freeze_buildup_+%_against_parried_enemy",
+  "text": "#% increased Freeze Buildup inflicted on Parried targets",
+  "group": "misc",
+  "target": "freeze_buildup_+%_against_parried_enemy",
+  "kind": "increased",
+  "textRu": "#% увеличение накопления шкалы заморозки, накладываемой на парированные цели"
+ },
+ {
+  "id": "freeze_buildup_+%_per_rage",
+  "text": "Every Rage also Grants #% increased Freeze Buildup",
+  "group": "misc",
+  "target": "freeze_buildup_+%_per_rage",
+  "kind": "increased",
+  "textRu": "Каждая единица свирепости также дарует #% увеоичение накопления шкалы заморозки"
+ },
+ {
   "id": "freeze_consumptions_+",
   "text": "Freeze you inflict can be Consumed +# times before being removed",
   "group": "misc",
@@ -13171,6 +13784,14 @@
   "textRu": "Копирует случайное свойство каждого врага в вашем присутствии когда вы принимаете животную форму / Полученные таким образом свойства пропадают через # секунд(-ы) или при вашем следующем превращении"
  },
  {
+  "id": "gain_a_power_charge_every_x_ms_while_sprinting",
+  "text": "Gain a Power Charge every # seconds while Sprinting",
+  "group": "misc",
+  "target": "gain_a_power_charge_every_x_ms_while_sprinting",
+  "kind": "flat",
+  "textRu": "Дарует заряд энергии каждые # секунд(-ы) во время бега"
+ },
+ {
   "id": "gain_a_power_charge_when_you_consume_an_elemental_infusion",
   "text": "Gain a Power Charge when you consume an Elemental Infusion",
   "group": "misc",
@@ -13180,6 +13801,14 @@
   "tags": [
    "elemental"
   ]
+ },
+ {
+  "id": "gain_a_stack_of_entropic_wasting_every_x_ms_unless_you_have_perfectly_timed_a_skill_recently",
+  "text": "Gain 1 Entropic Wasting every # seconds if you haven't Perfectly Timed a Skill Recently",
+  "group": "misc",
+  "target": "gain_a_stack_of_entropic_wasting_every_x_ms_unless_you_have_perfectly_timed_a_skill_recently",
+  "kind": "flat",
+  "textRu": "Накладывает 1 заряд Энтропийного истощения каждые # секунд(-ы), если вы не использовали недавно умение в идеальный момент"
  },
  {
   "id": "gain_additional_crit_chance_from_%_chance_to_hit_over_100@1",
@@ -13225,6 +13854,14 @@
   "textRu": "Дарует Чемпионство Теополиса на # секунд(-ы) когда вы принимаете стойку крови"
  },
  {
+  "id": "gain_coated_in_sand_after_readied_skill_use",
+  "text": "Gain Sand-Ingrained after using a Skill from Ready Stance",
+  "group": "misc",
+  "target": "gain_coated_in_sand_after_readied_skill_use",
+  "kind": "flag",
+  "textRu": "Дарует Испещренность песком после использования умения с оружием наизготовку"
+ },
+ {
   "id": "gain_dark_whispers_every_second_there_is_a_cursed_enemy_in_presence",
   "text": "Gain 1 Dark Whisper every second there is a Cursed Enemy in your Presence",
   "group": "misc",
@@ -13257,12 +13894,28 @@
   "textRu": "Дарует Развязку на # секунд(-ы) за каждое затрачиваемое комбо при использовании умений"
  },
  {
+  "id": "gain_frenzy_charge_every_x_ms_at_maximum_sacrificial_flame",
+  "text": "Gain 1 Frenzy Charge every # second while at maximum Sacrificial Flame",
+  "group": "misc",
+  "target": "gain_frenzy_charge_every_x_ms_at_maximum_sacrificial_flame",
+  "kind": "flat",
+  "textRu": "Дарует 1 заряд ярости каждую # секунду при максимуме жертвенного пламени"
+ },
+ {
   "id": "gain_gladiators_prowess_for_x_ms_when_you_have_both_bloodthirsty_gladiator_and_skilled_gladiator",
   "text": "When you have both Champion of Sarn and Champion of Theopolis become a Master of the Arena for # seconds instead",
   "group": "misc",
   "target": "gain_gladiators_prowess_for_x_ms_when_you_have_both_bloodthirsty_gladiator_and_skilled_gladiator",
   "kind": "flat",
   "textRu": "Когда на вас действует Чемпионство Сарна и Чемпионство Теополиса, вы вместо этого становитесь Мастером арены на # секунд(-ы)"
+ },
+ {
+  "id": "gain_magic_barrier_when_you_inflict_parried",
+  "text": "Gain 1 Magic Barrier when you inflict Parried",
+  "group": "misc",
+  "target": "gain_magic_barrier_when_you_inflict_parried",
+  "kind": "flag",
+  "textRu": "Накладывает 1 заряд Волшебного барьера, когда вы накладываете парирован"
  },
  {
   "id": "gain_max_rage_on_rage_gain_from_hit_%_chance",
@@ -13374,6 +14027,14 @@
   ]
  },
  {
+  "id": "gain_sand_ingrained_after_applying_x_wind_blades",
+  "text": "Gain Sand-Ingrained after inflicting a total of # Wind Blades",
+  "group": "misc",
+  "target": "gain_sand_ingrained_after_applying_x_wind_blades",
+  "kind": "flat",
+  "textRu": "Дарует испещренность песком после наложения суммарно # клинков ветра"
+ },
+ {
   "id": "gain_skilled_gladiator_for_x_ms_when_enterring_sand_stance",
   "text": "Gain Champion of Sarn for # seconds when you enter a Sand Stance",
   "group": "misc",
@@ -13429,12 +14090,28 @@
   "textRu": "Дарует Попутный ветер при использовании умения"
  },
  {
+  "id": "gain_unholy_might_for_X_ms_when_one_of_your_minions_is_revived@1",
+  "text": "Gain Unholy Might for # seconds when your Minions Revive",
+  "group": "misc",
+  "target": "gain_unholy_might_for_X_ms_when_one_of_your_minions_is_revived",
+  "kind": "flat",
+  "textRu": "Дарует Нечестивое могуществво на # секунд(-ы) при воскрешении ваших приспешников"
+ },
+ {
   "id": "gain_wildwood_empowerment_bonus_per_charm",
   "text": "Grants Wildwood Empowerment Bonuses based on your Charms",
   "group": "misc",
   "target": "gain_wildwood_empowerment_bonus_per_charm",
   "kind": "flag",
   "textRu": "Дарует бонусы усиления Диколесьем в зависимости от ваших оберегов"
+ },
+ {
+  "id": "gain_x_daressos_dance_when_you_consume_a_frenzy_charge",
+  "text": "Gain # Daresso's Dance whenever you Consume a Frenzy Charge",
+  "group": "misc",
+  "target": "gain_x_daressos_dance_when_you_consume_a_frenzy_charge",
+  "kind": "flat",
+  "textRu": "Дарует # заряда(-ов) Танца Дарессо, когда вы поглощаете заряд ярости"
  },
  {
   "id": "gain_X_darkness_on_hit_with_chaos_skills",
@@ -13551,6 +14228,14 @@
   "textRu": "Получает # Череды убийств за каждый уровень угрозы убитых врагов"
  },
  {
+  "id": "gain_X_leviathan_plate_stacks_per_endurance_charge_consumed",
+  "text": "Gain # Leviathan Scales for each Endurance Charge you consume",
+  "group": "misc",
+  "target": "gain_X_leviathan_plate_stacks_per_endurance_charge_consumed",
+  "kind": "flat",
+  "textRu": "Дарует зарядов брони Левиафана за каждый поглощаемый вами заряд выносливости: #"
+ },
+ {
   "id": "gain_x_rage_on_hit_with_axes",
   "text": "Gain # Rage on Melee Axe Hit",
   "group": "misc",
@@ -13604,6 +14289,14 @@
   "tags": [
    "melee"
   ]
+ },
+ {
+  "id": "gain_x_rage_per_minute_while_sprinting",
+  "text": "Gain # Rage per second while Sprinting",
+  "group": "misc",
+  "target": "gain_x_rage_per_minute_while_sprinting",
+  "kind": "flat",
+  "textRu": "Дарует # свирепости во время бега"
  },
  {
   "id": "gain_x_rage_when_hit",
@@ -13832,6 +14525,14 @@
   "target": "grant_fear_overwhelming_stack_on_culling_enemies",
   "kind": "flag",
   "textRu": "Дарует 1 заряд Преодоления страха, когда вы добиваете цель"
+ },
+ {
+  "id": "grant_unholy_might_to_minions_for_X_ms_when_they_revive@1",
+  "text": "Your Minions Gain Unholy Might for # seconds when they Revive",
+  "group": "misc",
+  "target": "grant_unholy_might_to_minions_for_X_ms_when_they_revive",
+  "kind": "flat",
+  "textRu": "Ваши приспешники получают Нечестивое могущество на # секунд(-ы) при свойм возрождении"
  },
  {
   "id": "grenade_fuse_duration_+%",
@@ -14094,6 +14795,14 @@
   "textRu": "Сильно оглушенные враги не могут уклоняться от ваших ударов"
  },
  {
+  "id": "hits_that_freeze_enemies_always_inflict_bleeding",
+  "text": "Hits that Freeze targets always inflict Bleeding",
+  "group": "misc",
+  "target": "hits_that_freeze_enemies_always_inflict_bleeding",
+  "kind": "flag",
+  "textRu": "Замораживающие врагов удары всегда накладывабт кровотечение"
+ },
+ {
   "id": "honourbound_blade_gain_shrine_buff_for_x_seconds_when_honourbound",
   "text": "When you become Honourbound, gain a random non-damaging Shrine buff for # seconds",
   "group": "misc",
@@ -14345,6 +15054,17 @@
   "target": "impales_are_spectral",
   "kind": "flag",
   "textRu": "Накладываемые проколы будут призрачными"
+ },
+ {
+  "id": "inactive_crossbow_ammo_skills_overload_a_bolt_every_X_ms",
+  "text": "Inactive Ammunition Skills Overload a bolt every second",
+  "group": "misc",
+  "target": "inactive_crossbow_ammo_skills_overload_a_bolt_every_X_ms",
+  "kind": "flag",
+  "textRu": "Неактивные умения с боеприпасами перезаряжают болт каждую секунду",
+  "tags": [
+   "crossbow"
+  ]
  },
  {
   "id": "inflict_%_of_killed_targets_decay_to_another_target",
@@ -14687,6 +15407,14 @@
   "textRu": "Вечное жертвоприношение"
  },
  {
+  "id": "keystone_feral",
+  "text": "Feral",
+  "group": "misc",
+  "target": "keystone_feral",
+  "kind": "flag",
+  "textRu": "Зверь"
+ },
+ {
   "id": "keystone_fire_spells_become_chaos_spells",
   "text": "Blackflame Covenant",
   "group": "misc",
@@ -14809,6 +15537,14 @@
   "target": "keystone_vaal_pact",
   "kind": "flag",
   "textRu": "Соглашение с ваал"
+ },
+ {
+  "id": "keystone_wayfarer",
+  "text": "Wayfarer",
+  "group": "misc",
+  "target": "keystone_wayfarer",
+  "kind": "flag",
+  "textRu": "Путник"
  },
  {
   "id": "keystone_wildsurge_incantation",
@@ -14965,6 +15701,17 @@
   "target": "lose_all_rage_on_reaching_maximum_rage",
   "kind": "flag",
   "textRu": "Теряет всю свирепость при достижении максимума свирепости"
+ },
+ {
+  "id": "lose_all_rage_on_warcry_use_to_empower_1_additional_attack_per_x_rage_lost",
+  "text": "Lose all Rage when you use a Warcry to empower 1 additional Attack per # Rage Lost",
+  "group": "misc",
+  "target": "lose_all_rage_on_warcry_use_to_empower_1_additional_attack_per_x_rage_lost",
+  "kind": "flat",
+  "textRu": "Теряет всю свирепость, когда вы используете боевой клич и улучшает 1 дополнительную атаку за каждые # утраченной свирепости",
+  "tags": [
+   "attack"
+  ]
  },
  {
   "id": "lose_all_tailwind_when_hit",
@@ -15354,6 +16101,17 @@
   ]
  },
  {
+  "id": "minion_resummon_time_ms_removed_on_bunkerbuster_use",
+  "text": "-# seconds to Minion Revival timer when you cast Bunkerbuster",
+  "group": "misc",
+  "target": "minion_resummon_time_ms_removed_on_bunkerbuster_use",
+  "kind": "flat",
+  "textRu": "-# секунд(-ы) к таймеру возрождения приспешника, когда вы сотворяете Брандер",
+  "tags": [
+   "minion"
+  ]
+ },
+ {
   "id": "minion_skill_area_of_effect_+%",
   "text": "Minions have #% increased Area of Effect",
   "group": "misc",
@@ -15487,6 +16245,17 @@
   "textRu": "Каждые # секунд(-ы) следующие сотворяемые вами чары игнорируют мгновенный расход ресурсов",
   "tags": [
    "spell"
+  ]
+ },
+ {
+  "id": "next_X_fire_spells_are_ancestrally_boosted_after_gaining_a_fire_infusion@1",
+  "text": "The next # Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted",
+  "group": "misc",
+  "target": "next_X_fire_spells_are_ancestrally_boosted_after_gaining_a_fire_infusion",
+  "kind": "flat",
+  "textRu": "Следующие # чар огня, которые вы сотворяете после получения насыщения огнем, усиливаются предками",
+  "tags": [
+   "fire"
   ]
  },
  {
@@ -16112,6 +16881,30 @@
   "textRu": "Поднятие щита накладывает эффект парирован при нанесении удара"
  },
  {
+  "id": "raise_zombie_does_not_consume_corpse_or_power_charge",
+  "text": "Raise Zombie does not Consume a Corpse or Power Charge",
+  "group": "misc",
+  "target": "raise_zombie_does_not_consume_corpse_or_power_charge",
+  "kind": "flag",
+  "textRu": "Поднятие зомби не поглощает труп или заряд энергии"
+ },
+ {
+  "id": "raised_zombies_are_always_empowered",
+  "text": "Raised Zombies are always empowered",
+  "group": "misc",
+  "target": "raised_zombies_are_always_empowered",
+  "kind": "flag",
+  "textRu": "Поднятые зомби навсегда усиливаются"
+ },
+ {
+  "id": "raised_zombies_have_infinite_duration",
+  "text": "Raised Zombies have infinite Duration",
+  "group": "misc",
+  "target": "raised_zombies_have_infinite_duration",
+  "kind": "flag",
+  "textRu": "У поднятых зомби бесконечная длительность"
+ },
+ {
   "id": "randomly_curse_self_on_skill_use",
   "text": "A random Curse is inflicted on you when you use a Skill, ignoring Curse Limit",
   "group": "misc",
@@ -16190,6 +16983,22 @@
   "target": "remove_all_damaging_ailments_when_you_place_a_banner",
   "kind": "flag",
   "textRu": "Удаляет все наносящие урон состояния на вас, когда вы устанавливаете знамя"
+ },
+ {
+  "id": "remove_all_entropic_wasting_on_perfectly_timing_a_skill",
+  "text": "Lose all Entropic Wasting when you Perfectly Time a Skill",
+  "group": "misc",
+  "target": "remove_all_entropic_wasting_on_perfectly_timing_a_skill",
+  "kind": "flag",
+  "textRu": "Теряет все заряды Энтропийного истощения, когда вы используете умение в идеальный момент"
+ },
+ {
+  "id": "remove_corrupted_blood_when_corrupted_blood_reaches_maximum_to_gain_petrified_blood",
+  "text": "When Corrupted Blood reaches half your maximum Life, remove it to gain Petrified Blood",
+  "group": "misc",
+  "target": "remove_corrupted_blood_when_corrupted_blood_reaches_maximum_to_gain_petrified_blood",
+  "kind": "flag",
+  "textRu": "Когда количество оскверненной крови достигает половины от вашего максимума здоровья, удаляет ее и дарует Окаменелую кровь"
  },
  {
   "id": "remove_damaging_ailment_on_using_command_skill",
@@ -16383,6 +17192,30 @@
   "textRu": "Дарует 1 заряд Бахвальства Рунного Отца за каждый уровень угрозы врагов под действием Испытания Рунного Отца, которых вы убиваете"
  },
  {
+  "id": "sacrifice_minion_to_fire_X_additional_arrows",
+  "text": "Bow Attacks Sacrifice a random Reviving Minion to fire # additional Arrows",
+  "group": "misc",
+  "target": "sacrifice_minion_to_fire_X_additional_arrows",
+  "kind": "flat",
+  "textRu": "Атаки луком приносят в жертву случайного возрождающегося приспешника и выпускают дополнительных стрел: #",
+  "tags": [
+   "fire",
+   "minion"
+  ]
+ },
+ {
+  "id": "sacrificed_minion_bow_attacks_are_pinning",
+  "text": "Bow Attacks that Sacrifice a Minion are Pinning",
+  "group": "misc",
+  "target": "sacrificed_minion_bow_attacks_are_pinning",
+  "kind": "flag",
+  "textRu": "Приносящие в жертву приспешника атаки луком пригвождают",
+  "tags": [
+   "minion",
+   "bow"
+  ]
+ },
+ {
   "id": "sand_disk_apply_x_wind_blade_stacks_on_hit",
   "text": "Hits from your Sand Disks inflict # Wind Blade",
   "group": "misc",
@@ -16472,6 +17305,14 @@
   "target": "shade_duration",
   "kind": "increased",
   "textRu": "#% увеличение длительности тени"
+ },
+ {
+  "id": "shades_do_not_expire",
+  "text": "Shade duration is infinite",
+  "group": "misc",
+  "target": "shades_do_not_expire",
+  "kind": "flag",
+  "textRu": "Длительность теней бесконечна"
  },
  {
   "id": "shapeshift_form_stats_effect_+%",
@@ -16910,6 +17751,17 @@
   "textRu": "Чары с #% шансом могут наложить Истощение на 4 секунды при нанесении удара"
  },
  {
+  "id": "spells_trigger_raise_husk_when_they_kill_a_nearby_minion",
+  "text": "Trigger Raise Husk if a Minion is killed this way",
+  "group": "misc",
+  "target": "spells_trigger_raise_husk_when_they_kill_a_nearby_minion",
+  "kind": "flag",
+  "textRu": "Вызывает срабатывание Поднятия оболочки при убийстве приспешника таким образом",
+  "tags": [
+   "minion"
+  ]
+ },
+ {
   "id": "spend_endurance_charge_to_trigger_crater_on_slam_landing",
   "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
   "group": "misc",
@@ -17133,6 +17985,14 @@
   "textRu": "#% к превосходящему шансу получить заряд Кукловода, когда вы используете умение-приказ"
  },
  {
+  "id": "surprise_enemies_in_presence_when_you_lose_stealth",
+  "text": "Surprise enemies in your Presence when you break Stealth",
+  "group": "misc",
+  "target": "surprise_enemies_in_presence_when_you_lose_stealth",
+  "kind": "flag",
+  "textRu": "Застает врасплох врагов в вашем присутствии, когда вы выходите из состояния скрытности"
+ },
+ {
   "id": "surrounded_area_of_effect_+%",
   "text": "#% increased Surrounded Area of Effect",
   "group": "misc",
@@ -17261,6 +18121,14 @@
   "textRu": "#% увеличение дальности установки тотема"
  },
  {
+  "id": "totem_reservation_efficiency_+%",
+  "text": "#% increased Reservation Efficiency of Totem Skills",
+  "group": "misc",
+  "target": "totem_reservation_efficiency",
+  "kind": "increased",
+  "textRu": "#% увеличение эффективности удержания ресурсов умениями тотемов"
+ },
+ {
   "id": "totem_skill_area_of_effect_+%",
   "text": "#% increased Area of Effect for Skills used by Totems",
   "group": "misc",
@@ -17337,6 +18205,14 @@
   "textRu": "Боевые кличи не могут улучшать умения смещения"
  },
  {
+  "id": "trigger_blood_moon_crystals_on_hitting_bleeding_frozen_enemy",
+  "text": "Trigger Blood Moon Crystals on Hitting a Bleeding and Frozen target",
+  "group": "misc",
+  "target": "trigger_blood_moon_crystals_on_hitting_bleeding_frozen_enemy",
+  "kind": "flag",
+  "textRu": "Вызывает срабатывание кристаллов Кровавой луны при нанесении удара по истекающей кровью замороженной цели"
+ },
+ {
   "id": "trigger_elemental_discharge_on_consume_ignite",
   "text": "Trigger Elemental Discharge when you Consume Ignite",
   "group": "misc",
@@ -17369,6 +18245,14 @@
   ]
  },
  {
+  "id": "trigger_eternal_screams_on_applying_pin",
+  "text": "Trigger Eternal Screams when you Pin a target",
+  "group": "misc",
+  "target": "trigger_eternal_screams_on_applying_pin",
+  "kind": "flag",
+  "textRu": "Вызывает срабатывание Вечных криков, когда вы пригвождаете цель"
+ },
+ {
   "id": "trigger_skills_refund_half_energy_spent_chance_%",
   "text": "#% chance for Trigger skills to refund half of Energy Spent",
   "group": "misc",
@@ -17383,6 +18267,17 @@
   "target": "trigger_skills_refund_half_energy_spent_chance",
   "kind": "flag",
   "textRu": "Срабатывающие умения возвращают половину потраченной энергии"
+ },
+ {
+  "id": "trigger_suspend_in_time_on_spell_cast",
+  "text": "Trigger Suspend in Time on casting a Spell",
+  "group": "misc",
+  "target": "trigger_suspend_in_time_on_spell_cast",
+  "kind": "flag",
+  "textRu": "Вызывает срабатывание Застывания во времени при сотворении чар",
+  "tags": [
+   "spell"
+  ]
  },
  {
   "id": "trigger_wild_strike_on_attack_crit",
@@ -17519,6 +18414,38 @@
   "textRu": "Активирует # зловещих гнезда для самоцветов"
  },
  {
+  "id": "unique_kaoms_roots_gain_unyielding_stance_every_X_ms_while_not_moving",
+  "text": "Gain 1 Crushing Pressure every # seconds while stationary, up to a maximum of 15",
+  "group": "misc",
+  "target": "unique_kaoms_roots_gain_unyielding_stance_every_X_ms_while_not_moving",
+  "kind": "flat",
+  "textRu": "Дарует 1 заряд Сокрушительного давления каждые # секунд(-ы), пока вы стоите на месте, вплоть до максимума в 15"
+ },
+ {
+  "id": "unique_kaoms_roots_trigger_mountains_wake_every_X_ms_while_moving",
+  "text": "Consume 1 Crushing Pressure to Trigger Mountain's Wake every # seconds while moving",
+  "group": "misc",
+  "target": "unique_kaoms_roots_trigger_mountains_wake_every_X_ms_while_moving",
+  "kind": "flat",
+  "textRu": "Поглощает 1 заряд Сокрушительного давления для активации Пробуждения горы каждые # секунд(-ы) во время передвижения"
+ },
+ {
+  "id": "unique_local_flask_consumes_all_charges_on_use_to_grant_bloodwell_for_x_seconds",
+  "text": "Consumes all charges when used to grant Bloodwell for # seconds",
+  "group": "misc",
+  "target": "unique_local_flask_consumes_all_charges_on_use_to_grant_bloodwell_for_x_seconds",
+  "kind": "flat",
+  "textRu": "Поглощает все заряд при использовании и дарует Колодец крови на # секунд(-ы)"
+ },
+ {
+  "id": "unique_local_flask_uses_no_charges",
+  "text": "Requires no charge to use",
+  "group": "misc",
+  "target": "unique_local_flask_uses_no_charges",
+  "kind": "flag",
+  "textRu": "Не требует зарядов для использования"
+ },
+ {
   "id": "unique_no_curse_delay",
   "text": "Curses have no Activation Delay",
   "group": "misc",
@@ -17544,6 +18471,14 @@
   "tags": [
    "elemental"
   ]
+ },
+ {
+  "id": "unique_trigger_hold_your_applause_when_mark_activates",
+  "text": "Trigger Curtain Call when your Marks Activate",
+  "group": "misc",
+  "target": "unique_trigger_hold_your_applause_when_mark_activates",
+  "kind": "flag",
+  "textRu": "Вызывает срабатывание Выхода на поклон при активации ваших меток"
  },
  {
   "id": "unique_volkuurs_clutch_poison_duration_+%_final",
@@ -17768,12 +18703,28 @@
   "textRu": "Позволяет получать свойства Разрушения"
  },
  {
+  "id": "when_placing_a_ballista_totem_place_totems_equal_to_your_max_totem_count",
+  "text": "Place up to your Totem Limit when placing a Ballista Totem",
+  "group": "misc",
+  "target": "when_placing_a_ballista_totem_place_totems_equal_to_your_max_totem_count",
+  "kind": "flag",
+  "textRu": "При размещении тотема-баллисты размещает вплоть до вашего лимита тотемов"
+ },
+ {
   "id": "while_curse_is_50%_expired_curse_effect_+%",
   "text": "Your Curses have #% increased Effect if 50% of Curse Duration expired",
   "group": "misc",
   "target": "while_curse_is_50%_expired_curse_effect",
   "kind": "increased",
   "textRu": "Ваши проклятия имеют #% усиление эффекта, если истекло 50% длительности проклятия"
+ },
+ {
+  "id": "wind_blade_skills_apply_x_additional_wind_blades_to_unique_enemies",
+  "text": "Hits which inflict Wind Blades on Unique targets inflict +# Wind Blade",
+  "group": "misc",
+  "target": "wind_blade_skills_apply_x_additional_wind_blades_to_unique_enemies",
+  "kind": "flat",
+  "textRu": "Накладывающие Клинки ветра на уникальных врагов удары накладывают +# Клинок ветра"
  },
  {
   "id": "wind_skills_count_as_empowered_by_chilled_ground+wind_skills_count_as_empowered_by_ignited_ground+wind_skills_count_as_empowered_by_shocked_ground",
@@ -17891,6 +18842,25 @@
   "target": "your_aftershock_area_of_effect",
   "kind": "increased",
   "textRu": "#% увеличение области действия остаточной волны используемыми вами умениями мощных ударов"
+ },
+ {
+  "id": "your_bell_skills_are_ancestrally_boosted",
+  "text": "Strike skills which create Bells are Ancestrally Boosted",
+  "group": "misc",
+  "target": "your_bell_skills_are_ancestrally_boosted",
+  "kind": "flag",
+  "textRu": "Создающие колокола умения ударов подпитываются предками"
+ },
+ {
+  "id": "your_bells_are_immune_to_elemental_ailments",
+  "text": "Bells you create are Immune to Elemental Ailments",
+  "group": "misc",
+  "target": "your_bells_are_immune_to_elemental_ailments",
+  "kind": "flag",
+  "textRu": "Создаваемые вами колокола иммунны к стихийным состояниям",
+  "tags": [
+   "elemental"
+  ]
  },
  {
   "id": "your_impale_explosions_apply_paralysis",
@@ -19470,6 +20440,14 @@
   "textRu": "Предотвращает +#% урона от отклоненных ударов"
  },
  {
+  "id": "base_damage_%_deflected_if_you_have_magic_barrier",
+  "text": "Prevent +#% of Damage from Deflected Hits while you have a Magic Barrier",
+  "group": "offence",
+  "target": "damage_%_deflected_if_you_have_magic_barrier",
+  "kind": "flat",
+  "textRu": "Предотвращает +#% урона от отклоненных ударов, пока у вас есть волшебный барьер"
+ },
+ {
   "id": "base_damage_%_deflected_if_you_have_not_deflected_recently",
   "text": "Prevent +#% of Damage from Deflected Hits if you've / Deflected no Hits Recently",
   "group": "offence",
@@ -20676,6 +21654,14 @@
   "target": "dagger_damage",
   "kind": "increased",
   "textRu": "#% увеличение урона кинжалами"
+ },
+ {
+  "id": "dagger_skill_projectiles_always_chain_from_bleeding_enemies",
+  "text": "Projectiles from Dagger Skills can Chain from any number of Bleeding targets",
+  "group": "offence",
+  "target": "dagger_skill_projectiles_always_chain_from_bleeding_enemies",
+  "kind": "flag",
+  "textRu": "Снаряды от умений кинжалов могут наносить удар по цепи по любому количеству истекающих кровью врагов"
  },
  {
   "id": "dagger_skills_%_chance_to_fire_doubled_amount_of_projectiles",
@@ -22247,6 +23233,14 @@
   "textRu": "Враги в вашем присутствии поджигаются, как если бы по ним нанесли # базового урона от огня"
  },
  {
+  "id": "ignites_you_inflict_on_blinded_targets_deal_damage_+%_faster",
+  "text": "Ignites you inflict on Blinded targets deal Damage #% faster",
+  "group": "offence",
+  "target": "ignites_you_inflict_on_blinded_targets_deal_damage_+%_faster",
+  "kind": "increased",
+  "textRu": "Наложенные вами на ослепленных врагов поджоги наносят урон на #% быстрее"
+ },
+ {
   "id": "increases_and_reductions_to_move_speed_apply_to_es_recharge_rate",
   "text": "Increases and Reductions to Movement Speed also /  apply to Energy Shield Recharge Rate",
   "group": "offence",
@@ -22501,6 +23495,14 @@
   ]
  },
  {
+  "id": "lose_x_daressos_dance_stacks_when_you_take_damage_from_a_hit",
+  "text": "Lose # Daresso's Dance when you take damage from a Hit",
+  "group": "offence",
+  "target": "lose_x_daressos_dance_stacks_when_you_take_damage_from_a_hit",
+  "kind": "flat",
+  "textRu": "Теряет # заряда(-ов) Танца Дарессо, когда вы получаете урон от удара"
+ },
+ {
   "id": "mace_damage_+%",
   "text": "#% increased Damage with Maces",
   "group": "offence",
@@ -22724,6 +23726,17 @@
   "kind": "flat",
   "tags": [
    "fire"
+  ]
+ },
+ {
+  "id": "minion_all_damage_can_freeze",
+  "text": "All Damage dealt by Minions Contributes to Freeze Buildup",
+  "group": "offence",
+  "target": "minion_all_damage_can_freeze",
+  "kind": "flag",
+  "textRu": "Весь урон, наносимый приспешниками, влияет на накопление шкалы заморозки",
+  "tags": [
+   "minion"
   ]
  },
  {
@@ -23025,7 +24038,9 @@
   "textRu": "Приспешники воскрешаются на #% быстрее",
   "tags": [
    "minion"
-  ]
+  ],
+  "textNegative": "Minions Revive #% slower",
+  "textNegativeRu": "Приспешники воскрешаются на #% медленнее"
  },
  {
   "id": "minion_resummon_speed_+%_if_all_active_minions_are_companions",
@@ -23266,6 +24281,17 @@
   ]
  },
  {
+  "id": "non_skill_all_damage_%_to_gain_as_cold_vs_frozen_enemies",
+  "text": "Gain #% of Damage as Extra Cold Damage against Frozen targets",
+  "group": "offence",
+  "target": "non_skill_all_damage_%_to_gain_as_cold_vs_frozen_enemies",
+  "kind": "flat",
+  "textRu": "Наносит #% от урона в виде дополнительного урона от холода по замороженным врагам",
+  "tags": [
+   "cold"
+  ]
+ },
+ {
   "id": "non_skill_base_all_damage_%_to_gain_as_chaos",
   "text": "Gain #% of Damage as Extra Chaos Damage",
   "group": "offence",
@@ -23438,6 +24464,17 @@
   "target": "non_skill_base_all_damage_%_to_gain_as_fire_per_different_grenade_type_fired_in_past_8_seconds",
   "kind": "flat",
   "textRu": "Наносит #% от урона в виде дополнительного урона от огня за каждую отдельную гранату, выпущенную за последние 8 секунд",
+  "tags": [
+   "fire"
+  ]
+ },
+ {
+  "id": "non_skill_base_all_damage_%_to_gain_as_fire_per_sacrificial_flame",
+  "text": "Gain #% of Damage as Extra Fire Damage per Sacrificial Flame",
+  "group": "offence",
+  "target": "non_skill_base_all_damage_%_to_gain_as_fire_per_sacrificial_flame",
+  "kind": "flat",
+  "textRu": "Наносит #% от урона в виде дополнительного урона от огня за каждое жертвенное пламя",
   "tags": [
    "fire"
   ]
@@ -24517,6 +25554,17 @@
   ]
  },
  {
+  "id": "physical_damage_taken_+%_per_rage",
+  "text": "Every Rage also grants #% increased physical Damage Taken",
+  "group": "offence",
+  "target": "physical_damage_taken_+%_per_rage",
+  "kind": "increased",
+  "textRu": "Каждая единица свирепости также дарует #% увеличение получаемого физического урона",
+  "tags": [
+   "physical"
+  ]
+ },
+ {
   "id": "physical_damage_taken_on_minion_death",
   "text": "# Physical Damage taken on Minion Death",
   "group": "offence",
@@ -24585,6 +25633,19 @@
   "tags": [
    "lightning",
    "physical"
+  ]
+ },
+ {
+  "id": "physical_melee_attack_damage_+_per_rage",
+  "text": "Every Rage also grants # to # Added Physical Damage to Melee Attacks",
+  "group": "offence",
+  "target": "minimum_physical_melee_attack_damage_+_per_rage",
+  "kind": "flat",
+  "textRu": "Каждая единица свирепости также дарует от # до # добавленного физического урона атакам ближнего боя",
+  "tags": [
+   "physical",
+   "attack",
+   "melee"
   ]
  },
  {
@@ -25021,6 +26082,19 @@
   "textRu": "#% повышение скорости перезарядки самострела"
  },
  {
+  "id": "sacrificed_minion_bow_attacks_gain_%_of_damage_as_extra_physical",
+  "text": "Bow Attacks that Sacrifice a Minion Gain #% of Damage as Extra Physical Damage",
+  "group": "offence",
+  "target": "sacrificed_minion_bow_attacks_gain_%_of_damage_as_extra_physical",
+  "kind": "flat",
+  "textRu": "Приносящие в жертву приспешника атаки луком наносят #% от урона в виде дополнительного физического урона",
+  "tags": [
+   "physical",
+   "minion",
+   "bow"
+  ]
+ },
+ {
   "id": "sand_disk_damage_+%_final_against_frozen_enemies",
   "text": "Your Sand Disks deal #% more Damage against Frozen enemies",
   "group": "offence",
@@ -25072,6 +26146,14 @@
   "target": "shade_takes_%_damage_before_you",
   "kind": "flat",
   "textRu": "#% получаемого урона от ударов берется из здоровья ближайшей к вам тени вместо вашего"
+ },
+ {
+  "id": "shades_cannot_be_damaged_by_enemies_while_no_helmet",
+  "text": "Shades cannot be damaged by enemies while you have no Equipped Helmet",
+  "group": "offence",
+  "target": "shades_cannot_be_damaged_by_enemies_while_no_helmet",
+  "kind": "flag",
+  "textRu": "Тени не могут получить урон от врагов, пока на вас не надет шлем"
  },
  {
   "id": "shock_effect_+%_with_critical_strikes",
@@ -25186,6 +26268,17 @@
   "target": "skills_gain_skill_speed_+%_per_sockted_or_adjacent_green_support_gem",
   "kind": "increased",
   "textRu": "Умения имеют #% повышение скорости умений за каждый связанный зеленый камень поддержки"
+ },
+ {
+  "id": "skills_that_consume_coatings_added_physical_damage_per_10_blood_loss_you_have",
+  "text": "Attacks that consume Blood-Soaked deal # to # Added Physical  / Damage per 10 Blood Loss on you",
+  "group": "offence",
+  "target": "skills_that_consume_coatings_added_physical_damage_per_10_blood_loss_you_have",
+  "kind": "flat",
+  "textRu": "Атаки, поглощающие обагренность кровью, наносят от # до # дополнительного физического / урона за каждые 10 кровопотери на вас",
+  "tags": [
+   "physical"
+  ]
  },
  {
   "id": "slam_skill_gem_level_+",
@@ -25543,6 +26636,30 @@
   "kind": "more",
   "textRu": "На #% больше урона от чар",
   "tags": [
+   "spell"
+  ]
+ },
+ {
+  "id": "staff_mod_fire_spell_damage_+%_final",
+  "text": "#% more Spell Fire Damage",
+  "group": "offence",
+  "target": "staff_mod_fire_spell_damage",
+  "kind": "more",
+  "textRu": "На #% больше урона от огня от чар",
+  "tags": [
+   "fire",
+   "spell"
+  ]
+ },
+ {
+  "id": "staff_mod_physical_spell_damage_+%_final",
+  "text": "#% more Spell Physical Damage",
+  "group": "offence",
+  "target": "staff_mod_physical_spell_damage",
+  "kind": "more",
+  "textRu": "На #% больше физического урона от чар",
+  "tags": [
+   "physical",
    "spell"
   ]
  },
@@ -25923,14 +27040,6 @@
   "kind": "flat"
  },
  {
-  "id": "unique_jewel_specific_skill_level_+:ArcticCyclonePlayer",
-  "text": "+# to Level of all Arctic Cyclone Skills",
-  "textRu": "+# к уровню всех умений Северный вихрь",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
   "id": "unique_jewel_specific_skill_level_+:ArmourBreakerPlayer",
   "text": "+# to Level of all Armour Breaker Skills",
   "textRu": "+# к уровню всех умений Разрушитель брони",
@@ -25987,25 +27096,9 @@
   "kind": "flat"
  },
  {
-  "id": "unique_jewel_specific_skill_level_+:BatwingBrumePlayer",
-  "text": "+# to Level of all Batwing Brume Skills",
-  "textRu": "+# к уровню всех умений Летучий морок",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
   "id": "unique_jewel_specific_skill_level_+:BearFuryOfTheMountainPlayer",
   "text": "+# to Level of all Fury of the Mountain Skills",
   "textRu": "+# к уровню всех умений Ярость горы",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
-  "id": "unique_jewel_specific_skill_level_+:BearMaulPlayer",
-  "text": "+# to Level of all Maul Skills",
-  "textRu": "+# к уровню всех умений Трёпка",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"
@@ -26078,14 +27171,6 @@
   "id": "unique_jewel_specific_skill_level_+:BlasphemyPlayer",
   "text": "+# to Level of all Blasphemy Skills",
   "textRu": "+# к уровню всех умений Богохульство",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
-  "id": "unique_jewel_specific_skill_level_+:BlazingVortexPlayer",
-  "text": "+# to Level of all Blazing Vortex Skills",
-  "textRu": "+# к уровню всех умений Пылающий вихрь",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"
@@ -26166,14 +27251,6 @@
   "id": "unique_jewel_specific_skill_level_+:BriarpatchPlayer",
   "text": "+# to Level of all Briarpatch Skills",
   "textRu": "+# к уровню всех умений Колючие кусты",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
-  "id": "unique_jewel_specific_skill_level_+:BunkerbusterPlayer",
-  "text": "+# to Level of all Bunkerbuster Skills",
-  "textRu": "+# к уровню всех умений Брандер",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"
@@ -26579,14 +27656,6 @@
   "kind": "flat"
  },
  {
-  "id": "unique_jewel_specific_skill_level_+:EternalScreamsPlayer",
-  "text": "+# to Level of all Eternal Screams Skills",
-  "textRu": "+# к уровню всех умений Вечные крики",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
   "id": "unique_jewel_specific_skill_level_+:EtherealKnivesPlayer",
   "text": "+# to Level of all Ethereal Knives Skills",
   "textRu": "+# к уровню всех умений Бесплотные ножи",
@@ -26646,14 +27715,6 @@
   "id": "unique_jewel_specific_skill_level_+:FallingThunderPlayer",
   "text": "+# to Level of all Falling Thunder Skills",
   "textRu": "+# к уровню всех умений Раскаты грома",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
-  "id": "unique_jewel_specific_skill_level_+:FangsOfAgnarDividePlayer",
-  "text": "+# to Level of all Fangs of Agnar Skills",
-  "textRu": "+# к уровню всех умений Клыки Агнара",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"
@@ -27115,14 +28176,6 @@
   "kind": "flat"
  },
  {
-  "id": "unique_jewel_specific_skill_level_+:InfernalStepPlayer",
-  "text": "+# to Level of all Infernal Step Skills",
-  "textRu": "+# к уровню всех умений Адский шаг",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
   "id": "unique_jewel_specific_skill_level_+:IntimidatePlayer",
   "text": "+# to Level of all Intimidate Skills",
   "textRu": "+# к уровню всех умений Устрашение",
@@ -27531,22 +28584,6 @@
   "kind": "flat"
  },
  {
-  "id": "unique_jewel_specific_skill_level_+:PerfectDrawPlayer",
-  "text": "+# to Level of all Perfect Draw Skills",
-  "textRu": "+# к уровню всех умений Идеальный натяг",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
-  "id": "unique_jewel_specific_skill_level_+:PerfectSquallPlayer",
-  "text": "+# to Level of all Perfect Squall Skills",
-  "textRu": "+# к уровню всех умений Идеальный шквал",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
   "id": "unique_jewel_specific_skill_level_+:PerfectStrikePlayer",
   "text": "+# to Level of all Perfect Strike Skills",
   "textRu": "+# к уровню всех умений Совершенный удар",
@@ -27939,14 +28976,6 @@
   "kind": "flat"
  },
  {
-  "id": "unique_jewel_specific_skill_level_+:SiegeOfSandsPlayer",
-  "text": "+# to Level of all Siege of Sands Skills",
-  "textRu": "+# к уровню всех умений Песчаная осада",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
   "id": "unique_jewel_specific_skill_level_+:SiegeOfTimePlayer",
   "text": "+# to Level of all Siege of Time Skills",
   "textRu": "+# к уровню всех умений Осада времени",
@@ -28235,14 +29264,6 @@
   "kind": "flat"
  },
  {
-  "id": "unique_jewel_specific_skill_level_+:TasaliosChargePlayer",
-  "text": "+# to Level of all Tasalio's Charge Skills",
-  "textRu": "+# к уровню всех умений Раж Тасалио",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
   "id": "unique_jewel_specific_skill_level_+:TempestBellPlayer",
   "text": "+# to Level of all Tempest Bell Skills",
   "textRu": "+# к уровню всех умений Колокол бури",
@@ -28422,14 +29443,6 @@
   "id": "unique_jewel_specific_skill_level_+:TriggeredMoonbeamFromPowerChargePlayer",
   "text": "+# to Level of all Moonbeams Skills",
   "textRu": "+# к уровню всех умений Moonbeams",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
-  "id": "unique_jewel_specific_skill_level_+:TriggeredMountainsWakePlayer",
-  "text": "+# to Level of all Mountain's Wake Skills",
-  "textRu": "+# к уровню всех умений Пробуждение горы",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"
@@ -28715,14 +29728,6 @@
   "kind": "flat"
  },
  {
-  "id": "unique_jewel_specific_skill_level_+:WolfShredPlayer",
-  "text": "+# to Level of all Shred Skills",
-  "textRu": "+# к уровню всех умений Раздирание",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
   "id": "unique_jewel_specific_skill_level_+:WorldcutterPlayer",
   "text": "+# to Level of all Worldcutter Skills",
   "textRu": "+# к уровню всех умений Разрубатель миров",
@@ -28742,14 +29747,6 @@
   "id": "unique_jewel_specific_skill_level_+:WyvernFlameBreathPlayer",
   "text": "+# to Level of all Flame Breath Skills",
   "textRu": "+# к уровню всех умений Пламенное дыхание",
-  "group": "offence",
-  "target": "skill_level",
-  "kind": "flat"
- },
- {
-  "id": "unique_jewel_specific_skill_level_+:WyvernRendPlayer",
-  "text": "+# to Level of all Rend Skills",
-  "textRu": "+# к уровню всех умений Рваная рана",
   "group": "offence",
   "target": "skill_level",
   "kind": "flat"
@@ -28814,6 +29811,18 @@
   "textNegativeRu": "На #% меньше минимума физического урона от атак"
  },
  {
+  "id": "unique_sword_physical_damage_with_sword_skills_%_to_convert_to_chaos",
+  "text": "Sword Skills Convert #% of Physical Damage to Chaos Damage",
+  "group": "offence",
+  "target": "unique_sword_physical_damage_with_sword_skills_%_to_convert_to_chaos",
+  "kind": "flat",
+  "textRu": "Умения мечей преобразуют #% физического урона в урон хаосом",
+  "tags": [
+   "chaos",
+   "physical"
+  ]
+ },
+ {
   "id": "vivid_stag_damage_%_final_per_cascade",
   "text": "More damage per leap@#%",
   "group": "offence",
@@ -28861,6 +29870,18 @@
   "kind": "more",
   "textRu": "На #% больше урона от чар",
   "tags": [
+   "spell"
+  ]
+ },
+ {
+  "id": "wand_mod_cold_spell_damage_+%_final",
+  "text": "#% more Spell Cold Damage",
+  "group": "offence",
+  "target": "wand_mod_cold_spell_damage",
+  "kind": "more",
+  "textRu": "На #% больше урона от холода от чар",
+  "tags": [
+   "cold",
    "spell"
   ]
  },
@@ -30303,6 +31324,17 @@
   "textRu": "У вам нет сопротивлений к стихиям",
   "tags": [
    "elemental"
+  ]
+ },
+ {
+  "id": "your_lightning_resistance_does_not_exist",
+  "text": "You have no Lightning Resistance",
+  "group": "resistances",
+  "target": "your_lightning_resistance_does_not_exist",
+  "kind": "flag",
+  "textRu": "У вас отсутствует сопротивление молнии",
+  "tags": [
+   "lightning"
   ]
  },
  {
