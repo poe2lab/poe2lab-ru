@@ -25146,6 +25146,13 @@
   "type": "ChaosResistance",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelRadiusDiamond"
+  ],
+  "vessel": {
+   "en": "Ancient Potent Liquid Ferocity",
+   "ru": "Древняя густая жидкая свирепость"
+  },
   "level": 1,
   "mods": [
    {
@@ -29559,45 +29566,6 @@
   ]
  },
  {
-  "id": "ColdDamageCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "ColdDamagePercentage",
-  "type": "ColdDamagePercentage",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "cold_damage_+%",
-    "values": [
-     24
-    ],
-    "ranges": [
-     [
-      20,
-      24
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "elemental_damage",
-   "damage",
-   "elemental",
-   "cold"
-  ]
- },
- {
   "id": "ColdDamagePercent1",
   "name": "Bitter",
   "generation": "prefix",
@@ -29972,6 +29940,13 @@
   "type": "ColdResistance",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelRadiusInt"
+  ],
+  "vessel": {
+   "en": "Ancient Potent Liquid Ferocity",
+   "ru": "Древняя густая жидкая свирепость"
+  },
   "level": 1,
   "mods": [
    {
@@ -30072,46 +30047,6 @@
      [
       5,
       10
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "cold_resistance",
-   "elemental_resistance",
-   "elemental",
-   "cold",
-   "resistance"
-  ]
- },
- {
-  "id": "ColdResistanceCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "ColdResistance",
-  "type": "ColdResistance",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "base_cold_damage_resistance_%",
-    "values": [
-     33
-    ],
-    "ranges": [
-     [
-      27,
-      33
      ]
     ]
    }
@@ -32536,79 +32471,6 @@
   ]
  },
  {
-  "id": "LocalCriticalStrikeChanceCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "CriticalStrikeChanceIncrease",
-  "type": "LocalCriticalStrikeChance",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "local_critical_strike_chance_+%",
-    "values": [
-     26
-    ],
-    "ranges": [
-     [
-      22,
-      26
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "attack",
-   "critical"
-  ]
- },
- {
-  "id": "GlobalCriticalStrikeChanceCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "CriticalStrikeChanceIncrease",
-  "type": "CriticalStrikeChance",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "critical_strike_chance_+%",
-    "values": [
-     26
-    ],
-    "ranges": [
-     [
-      22,
-      26
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "critical"
-  ]
- },
- {
   "id": "CriticalStrikeChance1",
   "name": "of Menace",
   "generation": "suffix",
@@ -33998,43 +33860,6 @@
    [
     "default",
     0
-   ]
-  ],
-  "tags": [
-   "damage",
-   "critical"
-  ]
- },
- {
-  "id": "LocalCriticalStrikeMultiplierCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "CriticalStrikeMultiplier",
-  "type": "CriticalStrikeMultiplier",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "base_critical_strike_multiplier_+",
-    "values": [
-     26
-    ],
-    "ranges": [
-     [
-      22,
-      26
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
    ]
   ],
   "tags": [
@@ -39785,231 +39610,6 @@
   ]
  },
  {
-  "id": "ArmourPercentCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "DefencesPercent",
-  "type": "LocalPhysicalDamageReductionRatingPercent",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "local_physical_damage_reduction_rating_+%",
-    "values": [
-     78
-    ],
-    "ranges": [
-     [
-      70,
-      78
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "defences",
-   "armour"
-  ]
- },
- {
-  "id": "EvasionPercentCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "DefencesPercent",
-  "type": "LocalEvasionRatingIncreasePercent",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "local_evasion_rating_+%",
-    "values": [
-     78
-    ],
-    "ranges": [
-     [
-      70,
-      78
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "defences",
-   "evasion"
-  ]
- },
- {
-  "id": "EnergyShieldPercentCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "DefencesPercent",
-  "type": "LocalEnergyShieldPercent",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "local_energy_shield_+%",
-    "values": [
-     78
-    ],
-    "ranges": [
-     [
-      70,
-      78
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "defences",
-   "energy_shield"
-  ]
- },
- {
-  "id": "ArmourAndEvasionPercentCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "DefencesPercent",
-  "type": "LocalArmourAndEvasion",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "local_armour_and_evasion_+%",
-    "values": [
-     78
-    ],
-    "ranges": [
-     [
-      70,
-      78
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "defences",
-   "armour",
-   "evasion"
-  ]
- },
- {
-  "id": "ArmourAndEnergyShieldPercentCrafted_",
-  "name": "",
-  "generation": "suffix",
-  "group": "DefencesPercent",
-  "type": "LocalArmourAndEnergyShield",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "local_armour_and_energy_shield_+%",
-    "values": [
-     78
-    ],
-    "ranges": [
-     [
-      70,
-      78
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "defences",
-   "armour",
-   "energy_shield"
-  ]
- },
- {
-  "id": "EvasionAndEnergyShieldPercentCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "DefencesPercent",
-  "type": "LocalEvasionAndEnergyShield",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "local_evasion_and_energy_shield_+%",
-    "values": [
-     78
-    ],
-    "ranges": [
-     [
-      70,
-      78
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "defences",
-   "evasion",
-   "energy_shield"
-  ]
- },
- {
   "id": "LocalIncreasedPhysicalDamageReductionRatingPercent1",
   "name": "Reinforced",
   "generation": "prefix",
@@ -44902,42 +44502,6 @@
   ]
  },
  {
-  "id": "DexterityCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "Dexterity",
-  "type": "Dexterity",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "additional_dexterity",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      25,
-      30
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "attribute"
-  ]
- },
- {
   "id": "Dexterity2",
   "name": "of the Lynx",
   "generation": "suffix",
@@ -47368,43 +46932,6 @@
   ]
  },
  {
-  "id": "EnergyShieldPercentOffSlot",
-  "name": "of Fearlessness",
-  "generation": "suffix",
-  "group": "EnergyShieldPercent",
-  "type": "GlobalEnergyShieldPercent",
-  "domain": "item",
-  "source": "crafted",
-  "level": 50,
-  "mods": [
-   {
-    "stat": "maximum_energy_shield_+%",
-    "values": [
-     20
-    ],
-    "ranges": [
-     [
-      5,
-      20
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "defences",
-   "energy_shield"
-  ]
- },
- {
   "id": "IncreasedEnergyShieldPercent5",
   "name": "Dauntless",
   "generation": "prefix",
@@ -48561,43 +48088,6 @@
    [
     "default",
     0
-   ]
-  ],
-  "tags": [
-   "defences",
-   "evasion"
-  ]
- },
- {
-  "id": "StrIntMasterCraftedEvasionRating",
-  "name": "of Blurring",
-  "generation": "suffix",
-  "group": "EvasionRatingPercent",
-  "type": "GlobalEvasionRatingPercent",
-  "domain": "item",
-  "source": "crafted",
-  "level": 50,
-  "mods": [
-   {
-    "stat": "evasion_rating_+%",
-    "values": [
-     20
-    ],
-    "ranges": [
-     [
-      5,
-      20
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
    ]
   ],
   "tags": [
@@ -52923,45 +52413,6 @@
   ]
  },
  {
-  "id": "FireDamageCrafted",
-  "name": "Scalding",
-  "generation": "suffix",
-  "group": "FireDamagePercentage",
-  "type": "FireDamagePercentage",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "fire_damage_+%",
-    "values": [
-     24
-    ],
-    "ranges": [
-     [
-      20,
-      24
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "elemental_damage",
-   "damage",
-   "elemental",
-   "fire"
-  ]
- },
- {
   "id": "FireDamagePercent1",
   "name": "Searing",
   "generation": "prefix",
@@ -53336,6 +52787,13 @@
   "type": "FireResistance",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelRadiusStr"
+  ],
+  "vessel": {
+   "en": "Ancient Potent Liquid Ferocity",
+   "ru": "Древняя густая жидкая свирепость"
+  },
   "level": 1,
   "mods": [
    {
@@ -53436,46 +52894,6 @@
      [
       5,
       10
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "elemental_resistance",
-   "fire_resistance",
-   "elemental",
-   "fire",
-   "resistance"
-  ]
- },
- {
-  "id": "FireResistanceCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "FireResistance",
-  "type": "FireResistance",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "base_fire_damage_resistance_%",
-    "values": [
-     33
-    ],
-    "ranges": [
-     [
-      27,
-      33
      ]
     ]
    }
@@ -74507,43 +73925,6 @@
   ]
  },
  {
-  "id": "AttackSpeedCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "IncreasedAttackSpeed",
-  "type": "LocalIncreasedAttackSpeed",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "local_attack_speed_+%",
-    "values": [
-     21
-    ],
-    "ranges": [
-     [
-      18,
-      21
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "attack",
-   "speed"
-  ]
- },
- {
   "id": "NearbyAlliesIncreasedAttackSpeed1",
   "name": "of Skill",
   "generation": "suffix",
@@ -75470,76 +74851,6 @@
    [
     "default",
     0
-   ]
-  ],
-  "tags": [
-   "caster_speed",
-   "caster",
-   "speed"
-  ]
- },
- {
-  "id": "CastSpeedCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "IncreasedCastSpeed",
-  "type": "IncreasedCastSpeed",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "base_cast_speed_+%",
-    "values": [
-     15
-    ],
-    "ranges": [
-     [
-      12,
-      15
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "caster_speed",
-   "caster",
-   "speed"
-  ]
- },
- {
-  "id": "CastSpeedOffSlotCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "IncreasedCastSpeed",
-  "type": "IncreasedCastSpeed",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "base_cast_speed_+%",
-    "values": [
-     6
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
    ]
   ],
   "tags": [
@@ -78450,43 +77761,6 @@
   ]
  },
  {
-  "id": "LifeCrafted1__",
-  "name": "Vital",
-  "generation": "suffix",
-  "group": "IncreasedLife",
-  "type": "IncreasedLife",
-  "domain": "item",
-  "source": "crafted",
-  "level": 36,
-  "mods": [
-   {
-    "stat": "base_maximum_life",
-    "values": [
-     64
-    ],
-    "ranges": [
-     [
-      55,
-      64
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "resource",
-   "life"
-  ]
- },
- {
   "id": "IncreasedLife6",
   "name": "Robust",
   "generation": "prefix",
@@ -81294,43 +80568,6 @@
   ]
  },
  {
-  "id": "StrIntMasterCraftedArmourRating",
-  "name": "of Reinforcement",
-  "generation": "suffix",
-  "group": "IncreasedPhysicalDamageReductionRatingPercent",
-  "type": "GlobalPhysicalDamageReductionRatingPercentUnused",
-  "domain": "item",
-  "source": "crafted",
-  "level": 50,
-  "mods": [
-   {
-    "stat": "physical_damage_reduction_rating_+%",
-    "values": [
-     20
-    ],
-    "ranges": [
-     [
-      5,
-      20
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "defences",
-   "armour"
-  ]
- },
- {
   "id": "IncreasedPhysicalDamageReductionRatingPercent5",
   "name": "Thickened",
   "generation": "prefix",
@@ -82218,48 +81455,6 @@
   ]
  },
  {
-  "id": "WeaponElementalDamageCrafted_",
-  "name": "",
-  "generation": "suffix",
-  "group": "IncreasedWeaponElementalDamagePercent",
-  "type": "IncreasedWeaponElementalDamagePercent",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "elemental_damage_with_attack_skills_+%",
-    "values": [
-     25
-    ],
-    "ranges": [
-     [
-      15,
-      25
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "elemental_damage",
-   "has_attack_mod",
-   "damage",
-   "elemental",
-   "fire",
-   "cold",
-   "lightning"
-  ]
- },
- {
   "id": "WeaponElementalDamage1",
   "name": "Catalysing",
   "generation": "prefix",
@@ -82445,48 +81640,6 @@
    [
     "default",
     0
-   ]
-  ],
-  "tags": [
-   "elemental_damage",
-   "has_attack_mod",
-   "damage",
-   "elemental",
-   "fire",
-   "cold",
-   "lightning"
-  ]
- },
- {
-  "id": "WeaponElementalDamageOffslotCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "IncreasedWeaponElementalDamagePercent",
-  "type": "IncreasedWeaponElementalDamagePercent",
-  "domain": "item",
-  "source": "crafted",
-  "level": 30,
-  "mods": [
-   {
-    "stat": "elemental_damage_with_attack_skills_+%",
-    "values": [
-     8
-    ],
-    "ranges": [
-     [
-      4,
-      8
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
    ]
   ],
   "tags": [
@@ -87553,42 +86706,6 @@
   ]
  },
  {
-  "id": "IntelligenceCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "Intelligence",
-  "type": "Intelligence",
-  "domain": "item",
-  "source": "crafted",
-  "level": 40,
-  "mods": [
-   {
-    "stat": "additional_intelligence",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      25,
-      30
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "attribute"
-  ]
- },
- {
   "id": "Intelligence5",
   "name": "of the Philosopher",
   "generation": "suffix",
@@ -88562,131 +87679,6 @@
   ]
  },
  {
-  "id": "StrIntMasterItemGenerationCanHaveMultipleCraftedMods",
-  "name": "of Crafting",
-  "generation": "suffix",
-  "group": "ItemGenerationCanHaveMultipleCraftedMods",
-  "type": "ItemGenerationCanHaveMultipleCraftedMods",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "item_generation_can_have_multiple_crafted_mods",
-    "values": []
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ]
- },
- {
-  "id": "StrMasterItemGenerationCannotChangePrefixes",
-  "name": "of Prefixes",
-  "generation": "suffix",
-  "group": "ItemGenerationCannotChangePrefixes",
-  "type": "ItemGenerationCannotChangePrefixes",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "item_generation_cannot_change_prefixes",
-    "values": []
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ]
- },
- {
-  "id": "DexMasterItemGenerationCannotChangeSuffixes",
-  "name": "Suffixed",
-  "generation": "prefix",
-  "group": "ItemGenerationCannotChangeSuffixes",
-  "type": "ItemGenerationCannotChangeSuffixes",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "item_generation_cannot_change_suffixes",
-    "values": []
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ]
- },
- {
-  "id": "IntMasterItemGenerationCannotRollAttackAffixes",
-  "name": "of Spellcraft",
-  "generation": "suffix",
-  "group": "ItemGenerationCannotRollAttackAffixes",
-  "type": "ItemGenerationCannotRollAttackAffixes",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "item_generation_cannot_roll_attack_affixes",
-    "values": []
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ]
- },
- {
-  "id": "StrDexMasterItemGenerationCannotRollCasterAffixes",
-  "name": "of Weaponcraft",
-  "generation": "suffix",
-  "group": "ItemGenerationCannotRollCasterAffixes",
-  "type": "ItemGenerationCannotRollCasterAffixes",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "item_generation_cannot_roll_caster_affixes",
-    "values": []
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ]
- },
- {
   "id": "JewelRadiusMediumSize",
   "name": "Greater",
   "generation": "prefix",
@@ -88761,6 +87753,7 @@
   "type": "JewelRadiusLargerRadius",
   "domain": "misc",
   "source": "crafted",
+  "genesis": "legacy_crafted_mod",
   "radiusBonus": 300,
   "level": 1,
   "mods": [
@@ -88770,11 +87763,11 @@
    }
   ],
   "spawnTags": [
-   "radius_jewel"
+   "legacy_crafted_mod"
   ],
   "spawnWeights": [
    [
-    "radius_jewel",
+    "legacy_crafted_mod",
     1
    ]
   ]
@@ -88863,6 +87856,13 @@
   "type": "DebilitateOnHitWhileEmeraldSapphireForJewel",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelStr"
+  ],
+  "vessel": {
+   "en": "Potent Liquid Melancholy",
+   "ru": "Густая жидкая меланхолия"
+  },
   "level": 1,
   "mods": [
    {
@@ -88888,6 +87888,13 @@
   "type": "BlindOnHitWhileRubySapphireForJewel",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelDex"
+  ],
+  "vessel": {
+   "en": "Potent Liquid Melancholy",
+   "ru": "Густая жидкая меланхолия"
+  },
   "level": 1,
   "mods": [
    {
@@ -88913,6 +87920,13 @@
   "type": "ExposureOnHitWhileRubyEmeraldForJewel",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelInt"
+  ],
+  "vessel": {
+   "en": "Potent Liquid Melancholy",
+   "ru": "Густая жидкая меланхолия"
+  },
   "level": 1,
   "mods": [
    {
@@ -95530,45 +94544,6 @@
   ]
  },
  {
-  "id": "LightningDamageCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "LightningDamagePercentage",
-  "type": "LightningDamagePercentage",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "lightning_damage_+%",
-    "values": [
-     24
-    ],
-    "ranges": [
-     [
-      20,
-      24
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "elemental_damage",
-   "damage",
-   "elemental",
-   "lightning"
-  ]
- },
- {
   "id": "LightningDamagePercent1",
   "name": "Charged",
   "generation": "prefix",
@@ -95943,6 +94918,13 @@
   "type": "LightningResistance",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelRadiusDex"
+  ],
+  "vessel": {
+   "en": "Ancient Potent Liquid Ferocity",
+   "ru": "Древняя густая жидкая свирепость"
+  },
   "level": 1,
   "mods": [
    {
@@ -96043,46 +95025,6 @@
      [
       5,
       10
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "elemental_resistance",
-   "lightning_resistance",
-   "elemental",
-   "lightning",
-   "resistance"
-  ]
- },
- {
-  "id": "LigtningResistanceCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "LightningResistance",
-  "type": "LightningResistance",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "base_lightning_damage_resistance_%",
-    "values": [
-     33
-    ],
-    "ranges": [
-     [
-      27,
-      33
      ]
     ]
    }
@@ -99251,6 +98193,16 @@
   "type": "LocalPrefixEffect",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelDex",
+   "JewelDiamond",
+   "JewelInt",
+   "JewelStr"
+  ],
+  "vessel": {
+   "en": "Potent Liquid Ferocity",
+   "ru": "Густая жидкая свирепость"
+  },
   "level": 1,
   "mods": [
    {
@@ -99284,6 +98236,16 @@
   "type": "LocalSuffixEffect",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelDex",
+   "JewelDiamond",
+   "JewelInt",
+   "JewelStr"
+  ],
+  "vessel": {
+   "en": "Potent Liquid Ferocity",
+   "ru": "Густая жидкая свирепость"
+  },
   "level": 1,
   "mods": [
    {
@@ -100508,45 +99470,6 @@
    [
     "default",
     0
-   ]
-  ],
-  "tags": [
-   "resource",
-   "mana",
-   "physical",
-   "attack"
-  ]
- },
- {
-  "id": "ManaLeechPermyriadCrafted",
-  "name": "Yearning",
-  "generation": "suffix",
-  "group": "ManaLeech",
-  "type": "ManaLeechPermyriad",
-  "domain": "item",
-  "source": "crafted",
-  "level": 30,
-  "mods": [
-   {
-    "stat": "base_mana_leech_from_physical_attack_damage_permyriad",
-    "values": [
-     0.4
-    ],
-    "ranges": [
-     [
-      0.2,
-      0.4
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
    ]
   ],
   "tags": [
@@ -102366,6 +101289,13 @@
   "type": "MaximumChaosResistance",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelDiamond"
+  ],
+  "vessel": {
+   "en": "Concentrated Liquid Isolation",
+   "ru": "Концентрированное жидкое отчуждение"
+  },
   "level": 1,
   "mods": [
    {
@@ -103387,6 +102317,89 @@
   ]
  },
  {
+  "id": "JewelLifeonKill@crafted",
+  "name": "of Success",
+  "generation": "suffix",
+  "group": "MaximumLifeOnKillPercent",
+  "type": "MaximumLifeOnKillPercent",
+  "domain": "misc",
+  "source": "crafted",
+  "baseIds": [
+   "JewelDex"
+  ],
+  "vessel": {
+   "en": "Liquid Disgust",
+   "ru": "Жидкое отвращение"
+  },
+  "level": 1,
+  "mods": [
+   {
+    "stat": "recover_%_maximum_life_on_kill",
+    "values": [
+     2
+    ],
+    "ranges": [
+     [
+      1,
+      2
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "jewel"
+  ],
+  "spawnWeights": [
+   [
+    "jewel",
+    1
+   ]
+  ],
+  "tags": [
+   "resource",
+   "life"
+  ]
+ },
+ {
+  "id": "JewelRadiusLifeonKill@crafted",
+  "name": "of Success",
+  "generation": "suffix",
+  "group": "MaximumLifeOnKillPercent",
+  "type": "MaximumLifeOnKillPercent",
+  "domain": "misc",
+  "source": "crafted",
+  "baseIds": [
+   "JewelRadiusDex"
+  ],
+  "vessel": {
+   "en": "Ancient Liquid Disgust",
+   "ru": "Древнее жидкое отвращение"
+  },
+  "radius": "notable",
+  "level": 1,
+  "mods": [
+   {
+    "stat": "recover_%_maximum_life_on_kill",
+    "values": [
+     1
+    ]
+   }
+  ],
+  "spawnTags": [
+   "jewel"
+  ],
+  "spawnWeights": [
+   [
+    "jewel",
+    1
+   ]
+  ],
+  "tags": [
+   "resource",
+   "life"
+  ]
+ },
+ {
   "id": "JewelMaximumLightningResistance",
   "name": "of the Leviathan",
   "generation": "suffix",
@@ -104324,6 +103337,20 @@
   "type": "PrefixSuffixAllowed",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelDex",
+   "JewelDiamond",
+   "JewelInt",
+   "JewelRadiusDex",
+   "JewelRadiusDiamond",
+   "JewelRadiusInt",
+   "JewelRadiusStr",
+   "JewelStr"
+  ],
+  "vessel": {
+   "en": "Potent Liquid Contempt / Ancient Potent Liquid Contempt",
+   "ru": "Густое жидкое презрение / Древнее густое жидкое презрение"
+  },
   "level": 1,
   "mods": [
    {
@@ -104357,6 +103384,20 @@
   "type": "PrefixSuffixAllowed",
   "domain": "misc",
   "source": "crafted",
+  "baseIds": [
+   "JewelDex",
+   "JewelDiamond",
+   "JewelInt",
+   "JewelRadiusDex",
+   "JewelRadiusDiamond",
+   "JewelRadiusInt",
+   "JewelRadiusStr",
+   "JewelStr"
+  ],
+  "vessel": {
+   "en": "Potent Liquid Contempt / Ancient Potent Liquid Contempt",
+   "ru": "Густое жидкое презрение / Древнее густое жидкое презрение"
+  },
   "level": 1,
   "mods": [
    {
@@ -109386,42 +108427,6 @@
   ]
  },
  {
-  "id": "MovementVelocityCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "MovementVelocity",
-  "type": "MovementVelocity",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "base_movement_velocity_+%",
-    "values": [
-     25
-    ],
-    "ranges": [
-     [
-      15,
-      25
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "speed"
-  ]
- },
- {
   "id": "MovementVelocity2",
   "name": "Sprinter's",
   "generation": "prefix",
@@ -111015,50 +110020,6 @@
    [
     "default",
     0
-   ]
-  ],
-  "tags": [
-   "physical_damage",
-   "damage",
-   "physical",
-   "attack"
-  ]
- },
- {
-  "id": "PhysicalDamageCrafted1",
-  "name": "",
-  "generation": "suffix",
-  "group": "PhysicalDamage",
-  "type": "LocalPhysicalDamage",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "local_added_physical_damage",
-    "values": [
-     10,
-     17
-    ],
-    "ranges": [
-     [
-      6,
-      10
-     ],
-     [
-      14,
-      17
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
    ]
   ],
   "tags": [
@@ -124252,42 +123213,6 @@
   ]
  },
  {
-  "id": "StrengthCrafted",
-  "name": "",
-  "generation": "suffix",
-  "group": "Strength",
-  "type": "Strength",
-  "domain": "item",
-  "source": "crafted",
-  "level": 40,
-  "mods": [
-   {
-    "stat": "additional_strength",
-    "values": [
-     30
-    ],
-    "ranges": [
-     [
-      25,
-      30
-     ]
-    ]
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
-   ]
-  ],
-  "tags": [
-   "attribute"
-  ]
- },
- {
   "id": "Strength5",
   "name": "of the Gorilla",
   "generation": "suffix",
@@ -127200,6 +126125,123 @@
   ]
  },
  {
+  "id": "JewelRadiusIncLightningColdToFire",
+  "name": "Anger",
+  "generation": "prefix",
+  "group": "TransformIncreasedDamageInRadius",
+  "type": "IncreasedLightningColdToFire",
+  "domain": "misc",
+  "source": "crafted",
+  "baseIds": [
+   "JewelRadiusStr"
+  ],
+  "vessel": {
+   "en": "Ancient Concentrated Liquid Isolation",
+   "ru": "Древнее концентрированное жидкое отчуждение"
+  },
+  "radius": "self",
+  "level": 1,
+  "mods": [
+   {
+    "stat": "local_jewel_transform_damage_increases_from_cold_lightning_to_fire",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "jewel"
+  ],
+  "spawnWeights": [
+   [
+    "jewel",
+    1
+   ]
+  ],
+  "tags": [
+   "elemental",
+   "fire",
+   "cold",
+   "lightning"
+  ]
+ },
+ {
+  "id": "JewelRadiusIncColdFreToLightning",
+  "name": "Wrath",
+  "generation": "prefix",
+  "group": "TransformIncreasedDamageInRadius",
+  "type": "IncreasedColdFreToLightning",
+  "domain": "misc",
+  "source": "crafted",
+  "baseIds": [
+   "JewelRadiusDex"
+  ],
+  "vessel": {
+   "en": "Ancient Concentrated Liquid Isolation",
+   "ru": "Древнее концентрированное жидкое отчуждение"
+  },
+  "radius": "self",
+  "level": 1,
+  "mods": [
+   {
+    "stat": "local_jewel_transform_damage_increases_from_cold_fire_to_lightning",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "jewel"
+  ],
+  "spawnWeights": [
+   [
+    "jewel",
+    1
+   ]
+  ],
+  "tags": [
+   "elemental",
+   "fire",
+   "cold",
+   "lightning"
+  ]
+ },
+ {
+  "id": "JewelRadiusIncLightningFireToCold",
+  "name": "Hatred",
+  "generation": "prefix",
+  "group": "TransformIncreasedDamageInRadius",
+  "type": "IncreasedLightningFireToCold",
+  "domain": "misc",
+  "source": "crafted",
+  "baseIds": [
+   "JewelRadiusInt"
+  ],
+  "vessel": {
+   "en": "Ancient Concentrated Liquid Isolation",
+   "ru": "Древнее концентрированное жидкое отчуждение"
+  },
+  "radius": "self",
+  "level": 1,
+  "mods": [
+   {
+    "stat": "local_jewel_transform_damage_increases_from_fire_lightning_to_cold",
+    "values": []
+   }
+  ],
+  "spawnTags": [
+   "jewel"
+  ],
+  "spawnWeights": [
+   [
+    "jewel",
+    1
+   ]
+  ],
+  "tags": [
+   "elemental",
+   "fire",
+   "cold",
+   "lightning"
+  ]
+ },
+ {
   "id": "AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
   "name": "Kurgal's",
   "generation": "prefix",
@@ -127666,31 +126708,6 @@
    [
     "default",
     0
-   ]
-  ]
- },
- {
-  "id": "CraftedTravelSkillsCannotBeExerted",
-  "name": "of Control",
-  "generation": "suffix",
-  "group": "TravelSkillsCannotBeExerted",
-  "type": "TravelSkillsCannotBeExerted",
-  "domain": "item",
-  "source": "crafted",
-  "level": 1,
-  "mods": [
-   {
-    "stat": "travel_skills_cannot_be_exerted",
-    "values": []
-   }
-  ],
-  "spawnTags": [
-   "default"
-  ],
-  "spawnWeights": [
-   [
-    "default",
-    1
    ]
   ]
  },
@@ -130134,6 +129151,46 @@
   ]
  },
  {
+  "id": "CriticalMultiplier4@essence",
+  "name": "of Fury",
+  "generation": "suffix",
+  "group": "CriticalStrikeMultiplier",
+  "type": "CriticalStrikeMultiplier",
+  "domain": "item",
+  "level": 45,
+  "mods": [
+   {
+    "stat": "base_critical_strike_multiplier_+",
+    "values": [
+     29
+    ],
+    "ranges": [
+     [
+      25,
+      29
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "default"
+  ],
+  "spawnWeights": [
+   [
+    "default",
+    1
+   ]
+  ],
+  "tags": [
+   "damage",
+   "critical"
+  ],
+  "source": "essence",
+  "classes": [
+   "gloves"
+  ]
+ },
+ {
   "id": "EssenceGrantedPassive",
   "name": "Essence's",
   "generation": "prefix",
@@ -130269,6 +129326,46 @@
     "default",
     1
    ]
+  ]
+ },
+ {
+  "id": "IncreasedLife3@essence",
+  "name": "Sanguine",
+  "generation": "prefix",
+  "group": "IncreasedLife",
+  "type": "IncreasedLife",
+  "domain": "item",
+  "level": 16,
+  "mods": [
+   {
+    "stat": "base_maximum_life",
+    "values": [
+     39
+    ],
+    "ranges": [
+     [
+      30,
+      39
+     ]
+    ]
+   }
+  ],
+  "spawnTags": [
+   "default"
+  ],
+  "spawnWeights": [
+   [
+    "default",
+    1
+   ]
+  ],
+  "tags": [
+   "resource",
+   "life"
+  ],
+  "source": "essence",
+  "classes": [
+   "focus"
   ]
  },
  {

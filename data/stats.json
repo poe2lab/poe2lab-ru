@@ -8896,6 +8896,48 @@
   "textNegativeRu": "#% ослабление эффекта малых пассивных умений в радиусе"
  },
  {
+  "id": "local_jewel_transform_damage_increases_from_cold_fire_to_lightning",
+  "text": "Increases and Reductions to /  Cold and Fire Damage in Radius are transformed to apply to Lightning Damage",
+  "group": "local",
+  "target": "jewel_transform_damage_increases_from_cold_fire_to_lightning",
+  "kind": "flag",
+  "textRu": "Увеличения и уменьшения / урона от холода и огня в радиусе применяются к урону от молнии",
+  "local": true,
+  "tags": [
+   "fire",
+   "cold",
+   "lightning"
+  ]
+ },
+ {
+  "id": "local_jewel_transform_damage_increases_from_cold_lightning_to_fire",
+  "text": "Increases and Reductions to /  Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+  "group": "local",
+  "target": "jewel_transform_damage_increases_from_cold_lightning_to_fire",
+  "kind": "flag",
+  "textRu": "Увеличения и уменьшения / урона от холода и молнии в радиусе применяются к урону от огня",
+  "local": true,
+  "tags": [
+   "fire",
+   "cold",
+   "lightning"
+  ]
+ },
+ {
+  "id": "local_jewel_transform_damage_increases_from_fire_lightning_to_cold",
+  "text": "Increases and Reductions to /  Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+  "group": "local",
+  "target": "jewel_transform_damage_increases_from_fire_lightning_to_cold",
+  "kind": "flag",
+  "textRu": "Увеличения и уменьшения / урона от огня и молнии в радиусе применяются к урону от холода",
+  "local": true,
+  "tags": [
+   "fire",
+   "cold",
+   "lightning"
+  ]
+ },
+ {
   "id": "local_jewel_variable_ring_radius_value",
   "text": "Only affects Passives in Very Small Ring",
   "group": "local",
@@ -15453,49 +15495,6 @@
   "textRu": "На этот предмет можно применять катализаторы"
  },
  {
-  "id": "item_generation_can_have_multiple_crafted_mods",
-  "text": "Can have up to 3 Crafted Modifiers",
-  "group": "misc",
-  "target": "item_generation_can_have_multiple_crafted_mods",
-  "kind": "flag",
-  "textRu": "Может иметь до 3 ремесленных свойств"
- },
- {
-  "id": "item_generation_cannot_change_prefixes",
-  "text": "Prefixes Cannot Be Changed",
-  "group": "misc",
-  "target": "item_generation_cannot_change_prefixes",
-  "kind": "flag",
-  "textRu": "Префиксы нельзя изменить"
- },
- {
-  "id": "item_generation_cannot_change_suffixes",
-  "text": "Suffixes Cannot Be Changed",
-  "group": "misc",
-  "target": "item_generation_cannot_change_suffixes",
-  "kind": "flag",
-  "textRu": "Суффиксы нельзя изменить"
- },
- {
-  "id": "item_generation_cannot_roll_attack_affixes",
-  "text": "Cannot roll Attack Modifiers",
-  "group": "misc",
-  "target": "item_generation_cannot_roll_attack_affixes",
-  "kind": "flag",
-  "textRu": "Не может иметь свойства атак",
-  "tags": [
-   "attack"
-  ]
- },
- {
-  "id": "item_generation_cannot_roll_caster_affixes",
-  "text": "Cannot roll Caster Modifiers",
-  "group": "misc",
-  "target": "item_generation_cannot_roll_caster_affixes",
-  "kind": "flag",
-  "textRu": "Не может иметь свойства чар"
- },
- {
   "id": "jagged_ground_duration_+%",
   "text": "#% increased Jagged Ground Duration",
   "group": "misc",
@@ -18493,14 +18492,6 @@
   "target": "trap_skill_added_cooldown_count",
   "kind": "flat",
   "textRu": "Бросающие ловушки умения имеют +# к зарядам"
- },
- {
-  "id": "travel_skills_cannot_be_exerted",
-  "text": "Warcries cannot Empower Travel Skills",
-  "group": "misc",
-  "target": "travel_skills_cannot_be_exerted",
-  "kind": "flag",
-  "textRu": "Боевые кличи не могут улучшать умения смещения"
  },
  {
   "id": "trigger_anchor_drop_on_heavy_stunning_rare_or_unique_enemy",
