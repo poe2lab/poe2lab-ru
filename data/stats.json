@@ -1829,6 +1829,22 @@
   "textRu": "Нательный доспех дарует #% увеличение силы"
  },
  {
+  "id": "body_armour_implicit_gain_frenzy_charge_every_x_ms",
+  "text": "Gain a Frenzy Charge every # seconds",
+  "group": "defence",
+  "target": "body_armour_implicit_gain_frenzy_charge_every_x_ms",
+  "kind": "flat",
+  "textRu": "Дарует заряд ярости каждые # секунд(-ы)"
+ },
+ {
+  "id": "body_armour_implicit_gain_power_charge_every_x_ms",
+  "text": "Gain a Power Charge every # seconds",
+  "group": "defence",
+  "target": "body_armour_implicit_gain_power_charge_every_x_ms",
+  "kind": "flat",
+  "textRu": "Дарует заряд энергии каждые # секунд(-ы)"
+ },
+ {
   "id": "break_armour_on_attack_hit_%_of_max_ward",
   "text": "Attacks Break Armour equal to #% of maximum Runic Ward",
   "group": "defence",
@@ -6744,6 +6760,17 @@
   "textRu": "Постепенный урон не обходит энергетический щит"
  },
  {
+  "id": "unique_boots_secondary_ground_ignite_while_moving_base_fire_damage_%_of_life",
+  "text": "Drop Ignited Ground while moving, which lasts 8 seconds and Ignites as though dealing Fire Damage equal to #% of your maximum Life",
+  "group": "defence",
+  "target": "unique_boots_secondary_ground_ignite_while_moving_base_fire_damage_%_of_life",
+  "kind": "flat",
+  "textRu": "Оставляет поджигающую землю при движении, которая длится 8 секунд и поджигает врагов как при нанесении урона от огня в размере #% от вашего здоровья",
+  "tags": [
+   "fire"
+  ]
+ },
+ {
   "id": "unique_count_as_low_life_for_X_ms_on_reaching_low_life@1",
   "text": "You count as on Low Life if you reached Low Life in the past # seconds",
   "group": "defence",
@@ -7039,6 +7066,17 @@
   "kind": "flat",
   "tags": [
    "elemental"
+  ]
+ },
+ {
+  "id": "x%_of_chaos_damage_from_hits_prevented_recouped_as_life_and_mana",
+  "text": "#% of Chaos damage you prevent when Hit Recouped as Life and Mana",
+  "group": "defence",
+  "target": "x%_of_chaos_damage_from_hits_prevented_recouped_as_life_and_mana",
+  "kind": "flat",
+  "textRu": "#% от предотвращаемого вами урона хаосом при получении удара восполняется в виде здоровья и маны",
+  "tags": [
+   "chaos"
   ]
  },
  {
@@ -12091,6 +12129,14 @@
   "target": "chance_to_gain_3_additional_exerted_attacks",
   "kind": "flat",
   "textRu": "Боевые кличи с #% шансом могут улучшить 3 дополнительные атаки"
+ },
+ {
+  "id": "chance_to_gain_onslaught_on_kill_%+onslaught_time_granted_on_kill_ms",
+  "text": "#% chance to gain Onslaught for 4 seconds on Kill",
+  "group": "misc",
+  "target": "chance_to_gain_onslaught_on_kill",
+  "kind": "flat",
+  "textRu": "#% шанс получить эффект Боевого ража на 4 секунды при убийстве"
  },
  {
   "id": "chance_to_gain_onslaught_on_kill_with_axes_%",
@@ -17212,6 +17258,14 @@
   "target": "randomly_cursed_when_totems_die_curse_level",
   "kind": "flag",
   "textRu": "Накладывает случайное проклятие на вас, когда ваши тотемы умирают, игнорируя предел проклятий"
+ },
+ {
+  "id": "randomly_possessed_every_x_ms@1",
+  "text": "You are Possessed by random Azmeri Spirits, changing every # seconds",
+  "group": "misc",
+  "target": "randomly_possessed_every_x_ms",
+  "kind": "flat",
+  "textRu": "Вы одерижимы случайными духами азмири, меняющимися каждые # секунд(-ы)"
  },
  {
   "id": "reapply_enemy_shock_on_consuming_enemy_shock_chance_%",
@@ -30332,6 +30386,16 @@
    "lightning",
    "attack"
   ]
+ },
+ {
+  "id": "wildwood_empowerment_damage_over_time_taken_+%_final_while_poisoned",
+  "text": "#% more Damage over Time taken while Poisoned",
+  "group": "offence",
+  "target": "wildwood_empowerment_damage_over_time_taken_+%_final_while_poisoned",
+  "kind": "increased",
+  "textRu": "На #% больше получаемого постепенного урона, пока вы отравлены",
+  "textNegative": "#% less Damage over Time taken while Poisoned",
+  "textNegativeRu": "На #% меньше получаемого постепенного урона, пока вы отравлены"
  },
  {
   "id": "wind_skill_gem_level_+",
