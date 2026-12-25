@@ -25,9 +25,6 @@
   <url><loc>https://poe2lab.net/items/FourAmuletUnique2</loc></url>
   <url><loc>https://poe2lab.net/items/FourAmuletVampire2</loc></url>
   <url><loc>https://poe2lab.net/items/FourAmuletVampire1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourAmuletUnique1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourAmuletUnique1VerisiumUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourAmuletUnique1VerisiumUnique3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBelt2</loc></url>
   <url><loc>https://poe2lab.net/items/FourBelt1</loc></url>
   <url><loc>https://poe2lab.net/items/BeltDemigods1</loc></url>
@@ -45,129 +42,51 @@
   <url><loc>https://poe2lab.net/items/FourBelt10</loc></url>
   <url><loc>https://poe2lab.net/items/FourBeltUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBelt11</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBelt9VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBelt9VerisiumUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBelt9VerisiumUnique3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBelt9VerisiumUnique4</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDexIntBase</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDemigod</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexIntBaseVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex1VerisiumUnique2</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr2</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt2</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt4</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex3Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex4</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex3</loc></url>
   <url><loc>https://poe2lab.net/items/BodyDemigods1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr5Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt5Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt5</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex6Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr6Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr6</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt4</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt4</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt5</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex5</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr7</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt7Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex7</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex8Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt6</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr8Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex6</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexIntBaseVerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt6Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt6</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt4VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrIntUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt1Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt2Cruel</loc></url>
@@ -179,13 +98,6 @@
   <url><loc>https://poe2lab.net/items/FourBodyStrDex7</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex1Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr7VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt7</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt1Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt2Cruel</loc></url>
@@ -195,19 +107,12 @@
   <url><loc>https://poe2lab.net/items/FourBodyStr3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt10Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex8</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr10Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt8</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex5Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex10Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt8Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex10</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt8</loc></url>
@@ -223,56 +128,17 @@
   <url><loc>https://poe2lab.net/items/FourBodyStrDex4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt6Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr11Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr6CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt11Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex6CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt6CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex11Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex11</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt7VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt9VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex7VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrIntUnique1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex7VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt7VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt10</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr12</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex10</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex12</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr12Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex10Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex12Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt10Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt12Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt10Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt12</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt5Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt7CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr7CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex7CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex5CruelVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex13</loc></url>
@@ -281,62 +147,16 @@
   <url><loc>https://poe2lab.net/items/FourBodyStrDex11</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt11</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt11</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex13Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr13Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt13Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex11Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt11Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt11Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt8Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex6Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt6Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt6Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex8Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt8CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex6CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt6CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt6CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex8CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr8CruelVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr8Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDexInt1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDexInt3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDexUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt3Verisium9</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt3Verisium1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt3Verisium2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt3Verisium3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt3Verisium4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt2Verisium1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt2Verisium2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt2Verisium3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt2Verisium4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr3EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex3EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt3EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr10VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt9VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex10VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt3Verisium5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt3Verisium6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt3Verisium7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt3Verisium8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex11VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex9VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexVerisium1Unique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDexInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt12VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex10VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt11VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDexInt2</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr3Endgame</loc></url>
@@ -347,17 +167,7 @@
   <url><loc>https://poe2lab.net/items/FourBodyDex14</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr14</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt12</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt14Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex14Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr14Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt12Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex12aVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex12bVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex12cVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt12Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex12a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex12b</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex12c</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt12</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrIntUnique2</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt4Endgame</loc></url>
@@ -365,64 +175,23 @@
   <url><loc>https://poe2lab.net/items/FourBodyStr6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexIntUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt4Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexIntUnique1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex4aEndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex4bEndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex4cEndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrIntUnique2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt12VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex13VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt13VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt11VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt11VerisiumUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt11VerisiumUnique3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex11VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex4aEndgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex4bEndgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex4cEndgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr15</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex15</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt13</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt15</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex13</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr15Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex15Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt13Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt15Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex13Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt13Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt13VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt13</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt6Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt8EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr8EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex8EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt14VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt8Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr8Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex8Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDexInt8Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyDex10Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyInt10Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexInt8EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex10EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyInt10EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrInt8EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStrDex8EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyStr10EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDex15VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBodyDexIntUnique1VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrInt8Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStrDex8Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBodyStr10Endgame</loc></url>
@@ -430,72 +199,29 @@
   <url><loc>https://poe2lab.net/items/FourBootsDemigod</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexUnique1VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDexInt1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt1Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDex1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex1Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr2</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt2</loc></url>
   <url><loc>https://poe2lab.net/items/BootsDemigods1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDex2</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt2</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDexInt2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt4</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex4</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt5</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDexInt3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex5</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr5Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDex3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr4VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt1Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDex4</loc></url>
@@ -504,18 +230,10 @@
   <url><loc>https://poe2lab.net/items/FourBootsInt2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDex1Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDexInt4</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDexInt1Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex4VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDex2Cruel</loc></url>
@@ -528,29 +246,11 @@
   <url><loc>https://poe2lab.net/items/FourBootsStrInt5</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex7</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt7</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDexInt5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr5VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDex3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt5Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex3CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt3CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt3CruelVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDexInt3Cruel</loc></url>
@@ -559,12 +259,6 @@
   <url><loc>https://poe2lab.net/items/FourBootsInt8</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex8</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr8Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr8</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrIntUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt2Endgame</loc></url>
@@ -572,20 +266,6 @@
   <url><loc>https://poe2lab.net/items/FourBootsDex2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt1Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDexInt1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt1EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDexInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex1EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt1EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrIntVerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex2EndgameVerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDexInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr7VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt5VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDex1Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDexInt1Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt2Endgame</loc></url>
@@ -594,21 +274,9 @@
   <url><loc>https://poe2lab.net/items/FourBootsInt4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDex2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr4Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr4EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrDex3Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDexInt3Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex3EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt3EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt3EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStrInt3Endgame</loc></url>
@@ -616,12 +284,6 @@
   <url><loc>https://poe2lab.net/items/FourBootsStrInt4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDexInt4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsDex6Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrDex4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStrInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDexInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsDex6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsInt6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBootsStr6EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsInt6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBootsStr6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow1</loc></url>
@@ -631,10 +293,7 @@
   <url><loc>https://poe2lab.net/items/FourBow5</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow6</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBowVerisium2a</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBowVerisium4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBowVerisium3</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow9</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow3Cruel</loc></url>
@@ -642,11 +301,6 @@
   <url><loc>https://poe2lab.net/items/FourBow5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow11</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow6Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBowVerisium5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBowVerisium1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBowVerisium6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBowVerisium2b</loc></url>
-  <url><loc>https://poe2lab.net/items/FourBowVerisium8</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow12</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow13</loc></url>
@@ -662,57 +316,27 @@
   <url><loc>https://poe2lab.net/items/FourBow9Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourBow7Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex2</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex3Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex6Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex6</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex2VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex6VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex9</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex2Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex9Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex10Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex11</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex11Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex6CruelVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex6Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex11VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex12</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex7Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex12Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex7CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex12VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex13</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex8Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex13Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex8CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex3Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex3EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex9VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex6Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex6EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex8Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex8EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDex9Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldDex9EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourCharm8</loc></url>
   <url><loc>https://poe2lab.net/items/FourCharm9</loc></url>
   <url><loc>https://poe2lab.net/items/FourCharm10</loc></url>
@@ -746,10 +370,6 @@
   <url><loc>https://poe2lab.net/items/FourCrossbow6</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow7</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourCrossbowVerisium1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourCrossbowVerisium3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourCrossbowVerisium2a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourCrossbowVerisium5a</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow9</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow3Cruel</loc></url>
@@ -757,15 +377,11 @@
   <url><loc>https://poe2lab.net/items/FourCrossbow4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow11</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow5Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourCrossbowVerisium7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourCrossbowVerisium2b</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow12</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow13</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow8Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbowUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourCrossbowVerisium10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourCrossbowVerisium5b</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow14Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourCrossbow3Endgame</loc></url>
@@ -786,10 +402,7 @@
   <url><loc>https://poe2lab.net/items/FourDagger7</loc></url>
   <url><loc>https://poe2lab.net/items/FourDagger8</loc></url>
   <url><loc>https://poe2lab.net/items/FourDagger9</loc></url>
-  <url><loc>https://poe2lab.net/items/FourDaggerVerisium2</loc></url>
   <url><loc>https://poe2lab.net/items/FourDagger10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourDaggerVerisium8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourDaggerVerisium1</loc></url>
   <url><loc>https://poe2lab.net/items/FourDagger11</loc></url>
   <url><loc>https://poe2lab.net/items/FourDagger12</loc></url>
   <url><loc>https://poe2lab.net/items/FourDagger13</loc></url>
@@ -816,127 +429,55 @@
   <url><loc>https://poe2lab.net/items/FourFlail11</loc></url>
   <url><loc>https://poe2lab.net/items/FourFlail12</loc></url>
   <url><loc>https://poe2lab.net/items/FourFlail13</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus1Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus2</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus3Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus5Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus5</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus7Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus7</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus6VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus9</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus9Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus5Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus10Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus10</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus6Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus11</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus6CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus11Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus7VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus12</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus12Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus7Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus7CruelVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus8Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus13</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus8CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus13Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus3Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus3EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus6Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus8EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus8VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus8Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourFocus10EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourFocus10Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexIntAscendancy</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDemigod</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexIntAscendancyVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt1Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr1</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex1</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt1</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexInt1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt1Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrInt1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt1Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex1Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex2</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/GlovesDemigods1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt2</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrInt2</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex3</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex2</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexInt2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr3Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt3</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr3</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex4</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex3</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrInt3</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt5</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt3Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex5</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexInt3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt2VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexInt1Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrInt1Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexInt4</loc></url>
@@ -949,22 +490,12 @@
   <url><loc>https://poe2lab.net/items/FourGlovesInt6</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex4</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr2Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt3VerisiumUnique2</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexInt2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrInt2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex3Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt7VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex5</loc></url>
@@ -973,65 +504,23 @@
   <url><loc>https://poe2lab.net/items/FourGlovesDex7</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrInt5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr7Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt4VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexInt3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrInt3Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt3CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt3CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex3CruelVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt8</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr8</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex8</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt6Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrInt6</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexInt6</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrInt1Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDexInt1</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr2Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt1EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDexInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex1EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt1EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDexInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr7VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt6VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex1Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrIntUnique1</loc></url>
@@ -1043,21 +532,9 @@
   <url><loc>https://poe2lab.net/items/FourGlovesDex4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr4Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr4EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex3Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStrInt3Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex3EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt3EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt3EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexInt3Endgame</loc></url>
@@ -1065,107 +542,43 @@
   <url><loc>https://poe2lab.net/items/FourGlovesStrDex4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesStr6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDex6Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStrDex4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesStr6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDex6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesDexInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourGlovesInt6EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesDexInt4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourGlovesInt6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDemigod</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt1Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt1Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt2</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex2</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt2</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/HelmetDemigods1</loc></url>
   <url><loc>https://poe2lab.net/items/HelmetWreath1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr2</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt3</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt3</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt3</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr3Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex3</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr3</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt4</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr4</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt4</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr5</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt5</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt5</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt5Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex5</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr6Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr3VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex6</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt4VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex6</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr7</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr1Cruel</loc></url>
@@ -1175,12 +588,6 @@
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt1Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt1Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex1Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt7Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt6</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt6</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt7</loc></url>
@@ -1192,17 +599,13 @@
   <url><loc>https://poe2lab.net/items/FourHelmetDex2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt8</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex8Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr8</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex3Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr8Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt3Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt5VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex7</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr4Cruel</loc></url>
@@ -1210,53 +613,19 @@
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt7</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt9</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt4Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex4CruelVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr9</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt7</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex9</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex4Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex7VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt7VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex10VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex10Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr10Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr5Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt10Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt10</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt8</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt8</loc></url>
@@ -1264,40 +633,10 @@
   <url><loc>https://poe2lab.net/items/FourHelmetStr11</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt11</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex11</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr11Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt11Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex11Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDexUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDexInt1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDexInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDexVerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex7VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr10VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDexInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt7VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex8VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt11VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex11VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt7VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt6VerisiumUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt6VerisiumUnique3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrIntVerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt10VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex9VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrIntUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex2Endgame</loc></url>
@@ -1307,24 +646,12 @@
   <url><loc>https://poe2lab.net/items/FourHelmetDex4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr4Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt4EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStrInt5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr5Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt5EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex5EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDex5Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetInt8Endgame</loc></url>
@@ -1333,12 +660,6 @@
   <url><loc>https://poe2lab.net/items/FourHelmetStrDex6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetDexInt6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourHelmetStr7Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetInt8EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrInt6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDex7EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStrDex6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetDexInt6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourHelmetStr7EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/JewelDiamond</loc></url>
   <url><loc>https://poe2lab.net/items/JewelDex</loc></url>
   <url><loc>https://poe2lab.net/items/JewelStr</loc></url>
@@ -1388,10 +709,6 @@
   <url><loc>https://poe2lab.net/items/FourOneHandMace6</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace7</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMaceVerisium3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMaceVerisium5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMaceVerisium1a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMaceVerisium4</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace9</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace14</loc></url>
@@ -1400,23 +717,10 @@
   <url><loc>https://poe2lab.net/items/FourOneHandMace5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace11</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace6Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMaceVerisium1b</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace12</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace13</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace8Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace14Verisium1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace14Verisium2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace14Verisium3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace14Verisium4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace6CruelVerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMaceVerisium9</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace13VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace13VerisiumUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace13VerisiumUnique3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace13VerisiumUnique4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace13VerisiumUnique5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandMace13VerisiumUnique6</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace3Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandMace7Endgame</loc></url>
@@ -1426,7 +730,6 @@
   <url><loc>https://poe2lab.net/items/FourOneHandMace8Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/StormBladeOneHand</loc></url>
   <url><loc>https://poe2lab.net/items/OneHandSwordDemigods1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandSwordDemigod</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandSword1</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandSword2</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandSword3</loc></url>
@@ -1436,10 +739,7 @@
   <url><loc>https://poe2lab.net/items/FourOneHandSword7</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandSword8</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandSword9</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandSwordVerisium1a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandSwordVerisium1b</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandSword10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourOneHandSwordVerisium3</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandSword11</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandSword12</loc></url>
   <url><loc>https://poe2lab.net/items/FourOneHandSword13</loc></url>
@@ -1481,8 +781,6 @@
   <url><loc>https://poe2lab.net/items/FourRing8</loc></url>
   <url><loc>https://poe2lab.net/items/FourRing9</loc></url>
   <url><loc>https://poe2lab.net/items/FourRing13a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourRing13b</loc></url>
-  <url><loc>https://poe2lab.net/items/FourRing13c</loc></url>
   <url><loc>https://poe2lab.net/items/FourRing12</loc></url>
   <url><loc>https://poe2lab.net/items/FourRingBreach</loc></url>
   <url><loc>https://poe2lab.net/items/FourRing10</loc></url>
@@ -1500,9 +798,6 @@
   <url><loc>https://poe2lab.net/items/FourSceptre4</loc></url>
   <url><loc>https://poe2lab.net/items/FourSceptre5</loc></url>
   <url><loc>https://poe2lab.net/items/FourSceptre6a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSceptre6b</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSceptre6c</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSceptreUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourSceptre7</loc></url>
   <url><loc>https://poe2lab.net/items/FourSceptre8</loc></url>
   <url><loc>https://poe2lab.net/items/FourSceptre9</loc></url>
@@ -1513,154 +808,71 @@
   <url><loc>https://poe2lab.net/items/FourShieldStrInt1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldDemigod</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex1Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr1Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr2Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt2</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex2Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr3Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/ShieldDemigods</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr4</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt3Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex3Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex3</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr5Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex4Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt4</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt4Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr6Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex5</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex5Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr7Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt5Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt5</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr8Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr8</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex6Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr5VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt3VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt4VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr6VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt2VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr9</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex1Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt1Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt7Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex7</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex7Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr3Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt6VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr10Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt8Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr7VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt8</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex8</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt3Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex3Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex8Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr6Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex9</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr11</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex4Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr6CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex9Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr11Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex4CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt9Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt9</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex10</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex10Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt10Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr12</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr12Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt5Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr7CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt5CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex5CruelVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr13</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt11</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr8Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex11</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr13Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt11Verisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr8CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex11Verisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex6Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt6Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex6CruelVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt6CruelVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDexUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr3Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex2EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr3EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr13VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr9VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr9VerisiumUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr9VerisiumUnique3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr9VerisiumUnique4</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt11VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt2EndgameVerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDexUnique1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDexUnique1VerisiumUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDexUnique1VerisiumUnique3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDexUnique1VerisiumUnique4</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt4EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrUnique1VerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt4Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt6EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr8EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr8EndgameVerisiumUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr8Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrInt7Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStrDex10Endgame</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrInt7EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStrDex10EndgameVerisium</loc></url>
-  <url><loc>https://poe2lab.net/items/FourShieldStr10EndgameVerisium</loc></url>
   <url><loc>https://poe2lab.net/items/FourShieldStr10Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear1</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear2</loc></url>
@@ -1669,12 +881,7 @@
   <url><loc>https://poe2lab.net/items/FourSpear5</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear6</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSpearVerisium3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSpearVerisium2a</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSpearVerisium1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSpearVerisium5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSpearVerisium4</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear9</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear3Cruel</loc></url>
@@ -1682,9 +889,6 @@
   <url><loc>https://poe2lab.net/items/FourSpear5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear11</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear6Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSpearVerisium7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSpearVerisium6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourSpearVerisium2b</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear12</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourSpear13</loc></url>
@@ -1724,21 +928,15 @@
   <url><loc>https://poe2lab.net/items/Talisman5</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman6</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman7</loc></url>
-  <url><loc>https://poe2lab.net/items/TalismanVerisium1</loc></url>
-  <url><loc>https://poe2lab.net/items/TalismanVerisium4a</loc></url>
-  <url><loc>https://poe2lab.net/items/TalismanVerisium2a</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman8</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman9</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman10</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman11</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman6Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/TalismanVerisium4b</loc></url>
-  <url><loc>https://poe2lab.net/items/TalismanVerisium2b</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman12</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman13</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman8Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/TalismanVerisium8</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman8Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/Talisman3Endgame</loc></url>
@@ -1791,11 +989,6 @@
   <url><loc>https://poe2lab.net/items/FourTwoHandMace6</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace7</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium1a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium2a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium4a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium3</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace9</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace3Cruel</loc></url>
@@ -1803,23 +996,12 @@
   <url><loc>https://poe2lab.net/items/FourTwoHandMace5Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace11</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace6Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium7</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium1b</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium2b</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium4b</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace12</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace13</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace8Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceVerisium9</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace3Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMaceUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceUnique1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceUnique1VerisiumUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceUnique1VerisiumUnique3</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandMaceUnique1VerisiumUnique4</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace6Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace2Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandMace7Endgame</loc></url>
@@ -1836,22 +1018,14 @@
   <url><loc>https://poe2lab.net/items/FourTwoHandSword7</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword8</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword9</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandSwordVerisium2</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword10</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandSwordVerisium6</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandSwordVerisium6b</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword11</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword12</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword13</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandSword17</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword14</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword15</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSwordUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSwordUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandSwordVerisium3a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandSwordVerisium3b</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandSwordVerisium3c</loc></url>
-  <url><loc>https://poe2lab.net/items/FourTwoHandSwordVerisium3d</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword3Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword4Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourTwoHandSword6Endgame</loc></url>
@@ -1877,9 +1051,6 @@
   <url><loc>https://poe2lab.net/items/FourWand11</loc></url>
   <url><loc>https://poe2lab.net/items/FourWand12</loc></url>
   <url><loc>https://poe2lab.net/items/FourWand13</loc></url>
-  <url><loc>https://poe2lab.net/items/FourWandUnique2VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourWandUnique2VerisiumUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourWandUnique2VerisiumUnique3</loc></url>
   <url><loc>https://poe2lab.net/items/FourWandUnique2</loc></url>
   <url><loc>https://poe2lab.net/items/FourWandUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff1</loc></url>
@@ -1890,11 +1061,6 @@
   <url><loc>https://poe2lab.net/items/FourQuarterstaff6</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff7</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff8</loc></url>
-  <url><loc>https://poe2lab.net/items/FourQuarterstaffVerisium3a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourQuarterstaffVerisium2a</loc></url>
-  <url><loc>https://poe2lab.net/items/FourQuarterstaffVerisium1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourQuarterstaffVerisium5</loc></url>
-  <url><loc>https://poe2lab.net/items/FourQuarterstaffVerisium6</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff9</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff2Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff3Cruel</loc></url>
@@ -1902,15 +1068,10 @@
   <url><loc>https://poe2lab.net/items/FourQuarterstaff4Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff11</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff5Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourQuarterstaffVerisium3b</loc></url>
-  <url><loc>https://poe2lab.net/items/FourQuarterstaffVerisium2b</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff12</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff7Cruel</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff13</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff8Cruel</loc></url>
-  <url><loc>https://poe2lab.net/items/FourQuarterstaffUnique1VerisiumUnique1</loc></url>
-  <url><loc>https://poe2lab.net/items/FourQuarterstaffUnique1VerisiumUnique2</loc></url>
-  <url><loc>https://poe2lab.net/items/FourQuarterstaffUnique1VerisiumUnique3</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaffUnique1</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff3Endgame</loc></url>
   <url><loc>https://poe2lab.net/items/FourQuarterstaff5Endgame</loc></url>
