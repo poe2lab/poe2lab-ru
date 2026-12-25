@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Вестник крови (Herald of Blood) — умение — poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Вестник крови (Herald of Blood) — умение. Пока умение активно, кровотечение наносит дополнительный урон и убийство врага под действием кровопотери вызывает кровавый взрыв, наносящий физический урон…" />
+    <link rel="canonical" href="https://poe2lab.net/skills/herald-of-blood" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Камни умений и поддержки / Skill gems and supports","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Вестник крови (Herald of Blood)","item":"https://poe2lab.net/skills/herald-of-blood"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/skills/herald-of-blood" />
+    <meta property="og:title" content="Вестник крови (Herald of Blood) — умение — poe2lab" />
+    <meta property="og:description" content="Вестник крови (Herald of Blood) — умение. Пока умение активно, кровотечение наносит дополнительный урон и убийство врага под действием кровопотери вызывает кровавый взрыв, наносящий физический урон…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-qgDfH0p6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-mPZbBQVu.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Вестник крови</h1><p>Пока умение активно, кровотечение наносит дополнительный урон и убийство врага под действием кровопотери вызывает кровавый взрыв, наносящий физический урон от атак окружающим противникам. Этот урон не основывается на оружии героя, но частично основывается на накопленной кровопотере взорвавшегося врага.</p><ul><li>Полож. эффект, Атака, Постоянное, Область, Физический, Вестник, Расплата</li><li>Резерв: 30 духа</li></ul></section><section lang="en"><h2>Herald of Blood</h2><p>While active, Bleeding deals increased damage and killing an enemy with Blood Loss will cause a bloody explosion that deals Physical Attack damage to surrounding enemies. This damage is not based on your Weapon, but is partially based on their accumulated Blood Loss.</p><ul><li>Buff, Attack, Persistent, AoE, Physical, Herald, Payoff</li><li>Reservation: 30 Spirit</li></ul></section><h3>Рекомендуемые поддержки / Recommended supports</h3><ul><li><a href="/skills/pin">Пригвождение (Pin)</a></li><li><a href="/skills/magnified-area-i">Увеличенная область I (Magnified Area I)</a></li><li><a href="/skills/bounty">Щедрость (Bounty)</a></li><li><a href="/skills/vitality-i">Живучесть I (Vitality I)</a></li><li><a href="/skills/maim">Увечье (Maim)</a></li><li><a href="/skills/strong-hearted">Крепость духа (Strong Hearted)</a></li><li><a href="/skills/magnified-area-ii">Увеличенная область II (Magnified Area II)</a></li><li><a href="/skills/culling-strike-i">Добивание I (Culling Strike I)</a></li><li><a href="/skills/stun-i">Оглушение I (Stun I)</a></li><li><a href="/skills/stun-ii">Оглушение II (Stun II)</a></li><li><a href="/skills/physical-mastery">Мастерство физического урона (Physical Mastery)</a></li><li><a href="/skills/life-leech-iii">Похищение здоровья III (Life Leech III)</a></li><li><a href="/skills/life-leech-ii">Похищение здоровья II (Life Leech II)</a></li></ul><p><a href="/">Билд-планировщик: примерочная, урон и защита / Build planner: gear, damage and defences</a> · <a href="/tree">Дерево пассивок — планировщик / Passive tree planner</a> · <a href="/items">База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers</a> · <a href="/runes">Руны, ядра душ и идолы — все эффекты / Runes, soul cores and idols — all effects</a> · <a href="/skills">Камни умений и поддержки / Skill gems and supports</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Дерево Атласа — планировщик / Atlas tree planner</a> · <a href="/about">О сайте и новости / About and news</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
+  </body>
+</html>

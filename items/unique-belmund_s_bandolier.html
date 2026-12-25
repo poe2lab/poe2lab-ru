@@ -7,34 +7,7 @@
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
-    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
-         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
-    <script>
-      window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
-        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
-    </script>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Бандольер Бельмунда (Belmund's Bandolier) — poe2lab</title>
-    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
-    <meta name="description" content="Бандольер Бельмунда — уникальный, Разгрузочный ремень. +1 заряд использования умений гранат; Умения боеприпасов загружают увеличенное на (100-150)% количество болтов; Имеет (1-2) ячейки для оберегов; +(15-25) к силе и ловкости" />
-    <link rel="canonical" href="https://poe2lab.net/items/unique-belmund_s_bandolier" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="poe2lab" />
-    <meta property="og:url" content="https://poe2lab.net/items/unique-belmund_s_bandolier" />
-    <meta property="og:title" content="Бандольер Бельмунда (Belmund's Bandolier) — poe2lab" />
-    <meta property="og:description" content="Бандольер Бельмунда — уникальный, Разгрузочный ремень. +1 заряд использования умений гранат; Умения боеприпасов загружают увеличенное на (100-150)% количество болтов; Имеет (1-2) ячейки для оберегов; +(15-25) к силе и ловкости" />
-    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
-    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DHG9JIfI.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-AL4wrdJ2.css">
-  </head>
-  <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Бандольер Бельмунда</h1><p>Разгрузочный ремень · Пояс</p><ul><li>Требуется: Уровень 65</li></ul><ul><li>+1 заряд использования умений гранат</li><li>Умения боеприпасов загружают увеличенное на (100-150)% количество болтов</li><li>Имеет (1-2) ячейки для оберегов</li><li>+(15-25) к силе и ловкости</li><li>+(200-300) к броне и уклонению</li><li>25% шанс для умения самострелов не тратить боеприпасы в течение 4 секунд после перезарядки вами пустой обоймы</li><li>(50-75)% повышение скорости перезарядки самострела</li></ul></section><section lang="en"><h1>Belmund's Bandolier</h1><p>Loaded Belt · Belt</p><ul><li>Requires: Level 65</li></ul><ul><li>Grenade Skills have +1 Cooldown Use</li><li>Ammunition Skills load (100-150)% increased number of Bolts</li><li>Has (1-2) Charm Slots</li><li>+(15-25) to Strength and Dexterity</li><li>+(200-300) to Armour and Evasion Rating</li><li>25% chance when you Reload an empty clip for that Crossbow skill to not expend Ammunition for 4 seconds</li><li>(50-75)% increased Crossbow Reload speed</li></ul></section><p><a href="/items">База предметов / Item database</a> · <a href="/">Примерочная / Build planner</a></p></main></div>
-    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
          Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
     <script>
       if (location.hostname === "poe2lab.net") setTimeout(function () {
@@ -45,6 +18,35 @@
         document.body.appendChild(m);
         location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
       }, 15000);
-    </script>
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Бандольер Бельмунда (Belmund's Bandolier) — уникальный, Пояс — poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Бандольер Бельмунда (Belmund's Bandolier) — уникальный, Пояс. +1 заряд использования умений гранат; Умения боеприпасов загружают увеличенное на (100-150)% количество болтов; Имеет (1-2) ячейки для…" />
+    <link rel="canonical" href="https://poe2lab.net/items/unique-belmund_s_bandolier" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Бандольер Бельмунда (Belmund's Bandolier)","item":"https://poe2lab.net/items/unique-belmund_s_bandolier"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/items/unique-belmund_s_bandolier" />
+    <meta property="og:title" content="Бандольер Бельмунда (Belmund's Bandolier) — уникальный, Пояс — poe2lab" />
+    <meta property="og:description" content="Бандольер Бельмунда (Belmund's Bandolier) — уникальный, Пояс. +1 заряд использования умений гранат; Умения боеприпасов загружают увеличенное на (100-150)% количество болтов; Имеет (1-2) ячейки для…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-qgDfH0p6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-mPZbBQVu.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Бандольер Бельмунда</h1><p>Разгрузочный ремень · Пояс</p><ul><li>Требуется: Уровень 65</li></ul><ul><li>+1 заряд использования умений гранат</li><li>Умения боеприпасов загружают увеличенное на (100-150)% количество болтов</li><li>Имеет (1-2) ячейки для оберегов</li><li>+(15-25) к силе и ловкости</li><li>+(200-300) к броне и уклонению</li><li>25% шанс для умения самострелов не тратить боеприпасы в течение 4 секунд после перезарядки вами пустой обоймы</li><li>(50-75)% повышение скорости перезарядки самострела</li></ul></section><section lang="en"><h2>Belmund's Bandolier</h2><p>Loaded Belt · Belt</p><ul><li>Requires: Level 65</li></ul><ul><li>Grenade Skills have +1 Cooldown Use</li><li>Ammunition Skills load (100-150)% increased number of Bolts</li><li>Has (1-2) Charm Slots</li><li>+(15-25) to Strength and Dexterity</li><li>+(200-300) to Armour and Evasion Rating</li><li>25% chance when you Reload an empty clip for that Crossbow skill to not expend Ammunition for 4 seconds</li><li>(50-75)% increased Crossbow Reload speed</li></ul></section><p>База / Base: <a href="/items/FourBeltUnique1">Разгрузочный ремень (Loaded Belt)</a></p><p><a href="/">Билд-планировщик: примерочная, урон и защита / Build planner: gear, damage and defences</a> · <a href="/tree">Дерево пассивок — планировщик / Passive tree planner</a> · <a href="/items">База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers</a> · <a href="/runes">Руны, ядра душ и идолы — все эффекты / Runes, soul cores and idols — all effects</a> · <a href="/skills">Камни умений и поддержки / Skill gems and supports</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Дерево Атласа — планировщик / Atlas tree planner</a> · <a href="/about">О сайте и новости / About and news</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
   </body>
 </html>

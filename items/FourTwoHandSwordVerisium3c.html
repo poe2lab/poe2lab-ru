@@ -7,34 +7,7 @@
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
-    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
-         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
-    <script>
-      window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
-        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
-    </script>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Рунномастерский длинный меч-кровопийца (Runemastered Vampiric Longsword) — poe2lab</title>
-    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
-    <meta name="description" content="Рунномастерский длинный меч-кровопийца — Двуручный меч. (8-12)% физического урона от атак похищается в виде здоровья; Ваши песчаные диски наносят на (25-35)% больше урона по замороженным врагам" />
-    <link rel="canonical" href="https://poe2lab.net/items/FourTwoHandSwordVerisium3c" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="poe2lab" />
-    <meta property="og:url" content="https://poe2lab.net/items/FourTwoHandSwordVerisium3c" />
-    <meta property="og:title" content="Рунномастерский длинный меч-кровопийца (Runemastered Vampiric Longsword) — poe2lab" />
-    <meta property="og:description" content="Рунномастерский длинный меч-кровопийца — Двуручный меч. (8-12)% физического урона от атак похищается в виде здоровья; Ваши песчаные диски наносят на (25-35)% больше урона по замороженным врагам" />
-    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
-    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DHG9JIfI.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-AL4wrdJ2.css">
-  </head>
-  <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Рунномастерский длинный меч-кровопийца</h1><p>Двуручный меч</p><ul><li>Физический урон: 55–92</li><li>Шанс крита: 5%</li><li>Атак в секунду: 1.25</li><li>Требуется: Уровень 65, Сила 94, Ловкость 52</li></ul><ul><li>(8-12)% физического урона от атак похищается в виде здоровья</li><li>Ваши песчаные диски наносят на (25-35)% больше урона по замороженным врагам</li></ul></section><section lang="en"><h1>Runemastered Vampiric Longsword</h1><p>Two Hand Sword</p><ul><li>Physical Damage: 55–92</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.25</li><li>Requires: Level 65, Str 94, Dex 52</li></ul><ul><li>Leeches (8-12)% of Physical Damage as Life</li><li>Your Sand Disks deal (25-35)% more Damage against Frozen enemies</li></ul></section><p><a href="/items">База предметов / Item database</a> · <a href="/">Примерочная / Build planner</a></p></main></div>
-    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
          Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
     <script>
       if (location.hostname === "poe2lab.net") setTimeout(function () {
@@ -45,6 +18,35 @@
         document.body.appendChild(m);
         location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
       }, 15000);
-    </script>
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Рунномастерский длинный меч-кровопийца (Runemastered Vampiric Longsword) — Двуручный меч — poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Рунномастерский длинный меч-кровопийца (Runemastered Vampiric Longsword) — Двуручный меч. (8-12)% физического урона от атак похищается в виде здоровья; Ваши песчаные диски наносят на (25-35)% больше…" />
+    <link rel="canonical" href="https://poe2lab.net/items/FourTwoHandSwordVerisium3c" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Рунномастерский длинный меч-кровопийца (Runemastered Vampiric Longsword)","item":"https://poe2lab.net/items/FourTwoHandSwordVerisium3c"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/items/FourTwoHandSwordVerisium3c" />
+    <meta property="og:title" content="Рунномастерский длинный меч-кровопийца (Runemastered Vampiric Longsword) — Двуручный меч — poe2lab" />
+    <meta property="og:description" content="Рунномастерский длинный меч-кровопийца (Runemastered Vampiric Longsword) — Двуручный меч. (8-12)% физического урона от атак похищается в виде здоровья; Ваши песчаные диски наносят на (25-35)% больше…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-qgDfH0p6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-mPZbBQVu.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Рунномастерский длинный меч-кровопийца</h1><p>Двуручный меч</p><ul><li>Физический урон: 55–92</li><li>Шанс крита: 5%</li><li>Атак в секунду: 1.25</li><li>Требуется: Уровень 65, Сила 94, Ловкость 52</li></ul><ul><li>(8-12)% физического урона от атак похищается в виде здоровья</li><li>Ваши песчаные диски наносят на (25-35)% больше урона по замороженным врагам</li></ul></section><section lang="en"><h2>Runemastered Vampiric Longsword</h2><p>Two Hand Sword</p><ul><li>Physical Damage: 55–92</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.25</li><li>Requires: Level 65, Str 94, Dex 52</li></ul><ul><li>Leeches (8-12)% of Physical Damage as Life</li><li>Your Sand Disks deal (25-35)% more Damage against Frozen enemies</li></ul></section><p><a href="/">Билд-планировщик: примерочная, урон и защита / Build planner: gear, damage and defences</a> · <a href="/tree">Дерево пассивок — планировщик / Passive tree planner</a> · <a href="/items">База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers</a> · <a href="/runes">Руны, ядра душ и идолы — все эффекты / Runes, soul cores and idols — all effects</a> · <a href="/skills">Камни умений и поддержки / Skill gems and supports</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Дерево Атласа — планировщик / Atlas tree planner</a> · <a href="/about">О сайте и новости / About and news</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
   </body>
 </html>

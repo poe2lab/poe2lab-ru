@@ -7,34 +7,7 @@
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
-    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
-         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
-    <script>
-      window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
-        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
-    </script>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Хрупкое цветение (Dustbloom) — poe2lab</title>
-    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
-    <meta name="description" content="Хрупкое цветение — уникальный, Клёпаный нагрудник. (100-150)% увеличение уклонения; +(20-30)% к сопротивлению холоду; (10-50)% повышение скорости перезарядки энергетического щита; (10-50)% увеличение восстановления здоровья и маны от флаконов" />
-    <link rel="canonical" href="https://poe2lab.net/items/unique-dustbloom" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="poe2lab" />
-    <meta property="og:url" content="https://poe2lab.net/items/unique-dustbloom" />
-    <meta property="og:title" content="Хрупкое цветение (Dustbloom) — poe2lab" />
-    <meta property="og:description" content="Хрупкое цветение — уникальный, Клёпаный нагрудник. (100-150)% увеличение уклонения; +(20-30)% к сопротивлению холоду; (10-50)% повышение скорости перезарядки энергетического щита; (10-50)% увеличение восстановления здоровья и маны от флаконов" />
-    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
-    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DHG9JIfI.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-AL4wrdJ2.css">
-  </head>
-  <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Хрупкое цветение</h1><p>Клёпаный нагрудник · Нательный доспех</p><ul><li>Уклонение: 485</li><li>Требуется: Уровень 26, Ловкость 43</li></ul><ul><li>(100-150)% увеличение уклонения</li><li>+(20-30)% к сопротивлению холоду</li><li>(10-50)% повышение скорости перезарядки энергетического щита</li><li>(10-50)% увеличение восстановления здоровья и маны от флаконов</li><li>Дарует 1 эффект(-а) Хрупкого восстановления каждую секунду</li><li>(10-50)% повышение скорости регенерации здоровья и маны</li><li>(10-50)% повышение скорости эффектов восполнения</li></ul></section><section lang="en"><h1>Dustbloom</h1><p>Studded Vest · Body Armour</p><ul><li>Evasion Rating: 485</li><li>Requires: Level 26, Dex 43</li></ul><ul><li>(100-150)% increased Evasion Rating</li><li>+(20-30)% to Cold Resistance</li><li>(10-50)% increased Energy Shield Recharge Rate</li><li>(10-50)% increased Life and Mana Recovery from Flasks</li><li>Gain 1 Fragile Regrowth each second</li><li>(10-50)% increased Life and Mana Regeneration Rate</li><li>(10-50)% increased speed of Recoup Effects</li></ul></section><p><a href="/items">База предметов / Item database</a> · <a href="/">Примерочная / Build planner</a></p></main></div>
-    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
          Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
     <script>
       if (location.hostname === "poe2lab.net") setTimeout(function () {
@@ -45,6 +18,35 @@
         document.body.appendChild(m);
         location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
       }, 15000);
-    </script>
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Хрупкое цветение (Dustbloom) — уникальный, Нательный доспех — poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Хрупкое цветение (Dustbloom) — уникальный, Нательный доспех. (100-150)% увеличение уклонения; +(20-30)% к сопротивлению холоду; (10-50)% повышение скорости перезарядки энергетического щита" />
+    <link rel="canonical" href="https://poe2lab.net/items/unique-dustbloom" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Хрупкое цветение (Dustbloom)","item":"https://poe2lab.net/items/unique-dustbloom"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/items/unique-dustbloom" />
+    <meta property="og:title" content="Хрупкое цветение (Dustbloom) — уникальный, Нательный доспех — poe2lab" />
+    <meta property="og:description" content="Хрупкое цветение (Dustbloom) — уникальный, Нательный доспех. (100-150)% увеличение уклонения; +(20-30)% к сопротивлению холоду; (10-50)% повышение скорости перезарядки энергетического щита" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-qgDfH0p6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-mPZbBQVu.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Хрупкое цветение</h1><p>Клёпаный нагрудник · Нательный доспех</p><ul><li>Уклонение: 485</li><li>Требуется: Уровень 26, Ловкость 43</li></ul><ul><li>(100-150)% увеличение уклонения</li><li>+(20-30)% к сопротивлению холоду</li><li>(10-50)% повышение скорости перезарядки энергетического щита</li><li>(10-50)% увеличение восстановления здоровья и маны от флаконов</li><li>Дарует 1 эффект(-а) Хрупкого восстановления каждую секунду</li><li>(10-50)% повышение скорости регенерации здоровья и маны</li><li>(10-50)% повышение скорости эффектов восполнения</li></ul></section><section lang="en"><h2>Dustbloom</h2><p>Studded Vest · Body Armour</p><ul><li>Evasion Rating: 485</li><li>Requires: Level 26, Dex 43</li></ul><ul><li>(100-150)% increased Evasion Rating</li><li>+(20-30)% to Cold Resistance</li><li>(10-50)% increased Energy Shield Recharge Rate</li><li>(10-50)% increased Life and Mana Recovery from Flasks</li><li>Gain 1 Fragile Regrowth each second</li><li>(10-50)% increased Life and Mana Regeneration Rate</li><li>(10-50)% increased speed of Recoup Effects</li></ul></section><p>База / Base: <a href="/items/FourBodyDex6">Клёпаный нагрудник (Studded Vest)</a></p><p><a href="/">Билд-планировщик: примерочная, урон и защита / Build planner: gear, damage and defences</a> · <a href="/tree">Дерево пассивок — планировщик / Passive tree planner</a> · <a href="/items">База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers</a> · <a href="/runes">Руны, ядра душ и идолы — все эффекты / Runes, soul cores and idols — all effects</a> · <a href="/skills">Камни умений и поддержки / Skill gems and supports</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Дерево Атласа — планировщик / Atlas tree planner</a> · <a href="/about">О сайте и новости / About and news</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
   </body>
 </html>

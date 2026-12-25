@@ -7,34 +7,7 @@
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
-    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
-         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
-    <script>
-      window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
-        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
-    </script>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Молот веры (The Hammer of Faith) — poe2lab</title>
-    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
-    <meta name="description" content="Молот веры — уникальный, Огромный молот. (300-350)% увеличение физического урона; 10% снижение скорости атаки; +10% к сопротивлению всем стихиям; 50% повышение скорости регенерации маны" />
-    <link rel="canonical" href="https://poe2lab.net/items/unique-the_hammer_of_faith" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="poe2lab" />
-    <meta property="og:url" content="https://poe2lab.net/items/unique-the_hammer_of_faith" />
-    <meta property="og:title" content="Молот веры (The Hammer of Faith) — poe2lab" />
-    <meta property="og:description" content="Молот веры — уникальный, Огромный молот. (300-350)% увеличение физического урона; 10% снижение скорости атаки; +10% к сопротивлению всем стихиям; 50% повышение скорости регенерации маны" />
-    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
-    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DHG9JIfI.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-AL4wrdJ2.css">
-  </head>
-  <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Молот веры</h1><p>Огромный молот · Двуручная булава</p><ul><li>Физический урон: 468–702</li><li>Шанс крита: 5%</li><li>Атак в секунду: 0.9</li><li>Требуется: Уровень 61, Сила 108</li></ul><ul><li>(300-350)% увеличение физического урона</li><li>10% снижение скорости атаки</li><li>+10% к сопротивлению всем стихиям</li><li>50% повышение скорости регенерации маны</li><li>Каждые 10 секунд получает случайный не наносящий урон положительный эффект алтаря на 20 секунд</li></ul></section><section lang="en"><h1>The Hammer of Faith</h1><p>Giant Maul · Two Hand Mace</p><ul><li>Physical Damage: 468–702</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 0.9</li><li>Requires: Level 61, Str 108</li></ul><ul><li>(300-350)% increased Physical Damage</li><li>10% reduced Attack Speed</li><li>+10% to all Elemental Resistances</li><li>50% increased Mana Regeneration Rate</li><li>Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds</li></ul></section><p><a href="/items">База предметов / Item database</a> · <a href="/">Примерочная / Build planner</a></p></main></div>
-    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
          Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
     <script>
       if (location.hostname === "poe2lab.net") setTimeout(function () {
@@ -45,6 +18,35 @@
         document.body.appendChild(m);
         location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
       }, 15000);
-    </script>
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Молот веры (The Hammer of Faith) — уникальный, Двуручная булава — poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Молот веры (The Hammer of Faith) — уникальный, Двуручная булава. (300-350)% увеличение физического урона; 10% снижение скорости атаки; +10% к сопротивлению всем стихиям" />
+    <link rel="canonical" href="https://poe2lab.net/items/unique-the_hammer_of_faith" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Молот веры (The Hammer of Faith)","item":"https://poe2lab.net/items/unique-the_hammer_of_faith"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/items/unique-the_hammer_of_faith" />
+    <meta property="og:title" content="Молот веры (The Hammer of Faith) — уникальный, Двуручная булава — poe2lab" />
+    <meta property="og:description" content="Молот веры (The Hammer of Faith) — уникальный, Двуручная булава. (300-350)% увеличение физического урона; 10% снижение скорости атаки; +10% к сопротивлению всем стихиям" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-qgDfH0p6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-mPZbBQVu.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Молот веры</h1><p>Огромный молот · Двуручная булава</p><ul><li>Физический урон: 468–702</li><li>Шанс крита: 5%</li><li>Атак в секунду: 0.9</li><li>Требуется: Уровень 61, Сила 108</li></ul><ul><li>(300-350)% увеличение физического урона</li><li>10% снижение скорости атаки</li><li>+10% к сопротивлению всем стихиям</li><li>50% повышение скорости регенерации маны</li><li>Каждые 10 секунд получает случайный не наносящий урон положительный эффект алтаря на 20 секунд</li></ul></section><section lang="en"><h2>The Hammer of Faith</h2><p>Giant Maul · Two Hand Mace</p><ul><li>Physical Damage: 468–702</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 0.9</li><li>Requires: Level 61, Str 108</li></ul><ul><li>(300-350)% increased Physical Damage</li><li>10% reduced Attack Speed</li><li>+10% to all Elemental Resistances</li><li>50% increased Mana Regeneration Rate</li><li>Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds</li></ul></section><p>База / Base: <a href="/items/FourTwoHandMace13">Огромный молот (Giant Maul)</a></p><p><a href="/">Билд-планировщик: примерочная, урон и защита / Build planner: gear, damage and defences</a> · <a href="/tree">Дерево пассивок — планировщик / Passive tree planner</a> · <a href="/items">База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers</a> · <a href="/runes">Руны, ядра душ и идолы — все эффекты / Runes, soul cores and idols — all effects</a> · <a href="/skills">Камни умений и поддержки / Skill gems and supports</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Дерево Атласа — планировщик / Atlas tree planner</a> · <a href="/about">О сайте и новости / About and news</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
   </body>
 </html>

@@ -7,34 +7,7 @@
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
-    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
-         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
-    <script>
-      window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
-        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
-    </script>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Глаза Рунного отца (Eyes of the Runefather) — poe2lab</title>
-    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
-    <meta name="description" content="Глаза Рунного отца — уникальный, Почётный защитник. (300-400)% повышение брони и уклонения; +(40-50)% к сопротивлению холоду; Удары левой рукой накладывают Испытание Рунного Отца; Накладывает Испытание Рунного Отца на врагов в 6 м перед вами при поднятии, но не чаще одного раза в 2 секунды" />
-    <link rel="canonical" href="https://poe2lab.net/items/unique-%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0_%D1%80%D1%83%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D1%82%D1%86%D0%B0" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="poe2lab" />
-    <meta property="og:url" content="https://poe2lab.net/items/unique-%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0_%D1%80%D1%83%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D1%82%D1%86%D0%B0" />
-    <meta property="og:title" content="Глаза Рунного отца (Eyes of the Runefather) — poe2lab" />
-    <meta property="og:description" content="Глаза Рунного отца — уникальный, Почётный защитник. (300-400)% повышение брони и уклонения; +(40-50)% к сопротивлению холоду; Удары левой рукой накладывают Испытание Рунного Отца; Накладывает Испытание Рунного Отца на врагов в 6 м перед вами при поднятии, но не чаще одного раза в 2 секунды" />
-    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
-    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DHG9JIfI.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-AL4wrdJ2.css">
-  </head>
-  <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Глаза Рунного отца</h1><p>Почётный защитник · Щит</p><ul><li>Броня: 483</li><li>Уклонение: 437</li><li>Шанс блока: 28%</li><li>Требуется: Уровень 62, Сила 61, Ловкость 61</li></ul><ul><li>(300-400)% повышение брони и уклонения</li><li>+(40-50)% к сопротивлению холоду</li><li>Удары левой рукой накладывают Испытание Рунного Отца</li><li>Накладывает Испытание Рунного Отца на врагов в 6 м перед вами при поднятии, но не чаще одного раза в 2 секунды</li><li>Дарует 1 заряд Бахвальства Рунного Отца за каждый уровень угрозы врагов под действием Испытания Рунного Отца, которых вы убиваете</li><li>Даёт умение: Поднять щит</li></ul></section><section lang="en"><h1>Eyes of the Runefather</h1><p>Venerable Defender · Shield</p><ul><li>Armour: 483</li><li>Evasion Rating: 437</li><li>Block chance: 28%</li><li>Requires: Level 62, Str 61, Dex 61</li></ul><ul><li>(300-400)% increased Armour and Evasion</li><li>+(40-50)% to Cold Resistance</li><li>Off-hand Hits inflict Runefather's Challenge</li><li>Inflicts Runefather's Challenge on enemies 6 metres in front of you when Raised, no more than once every 2 seconds</li><li>Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill</li><li>Grants Skill: Raise Shield</li></ul></section><p><a href="/items">База предметов / Item database</a> · <a href="/">Примерочная / Build planner</a></p></main></div>
-    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
          Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
     <script>
       if (location.hostname === "poe2lab.net") setTimeout(function () {
@@ -45,6 +18,35 @@
         document.body.appendChild(m);
         location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
       }, 15000);
-    </script>
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Глаза Рунного отца (Eyes of the Runefather) — уникальный, Щит — poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Глаза Рунного отца (Eyes of the Runefather) — уникальный, Щит. (300-400)% повышение брони и уклонения; +(40-50)% к сопротивлению холоду; Удары левой рукой накладывают Испытание Рунного Отца" />
+    <link rel="canonical" href="https://poe2lab.net/items/unique-%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0_%D1%80%D1%83%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D1%82%D1%86%D0%B0" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Глаза Рунного отца (Eyes of the Runefather)","item":"https://poe2lab.net/items/unique-%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0_%D1%80%D1%83%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D1%82%D1%86%D0%B0"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/items/unique-%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0_%D1%80%D1%83%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D1%82%D1%86%D0%B0" />
+    <meta property="og:title" content="Глаза Рунного отца (Eyes of the Runefather) — уникальный, Щит — poe2lab" />
+    <meta property="og:description" content="Глаза Рунного отца (Eyes of the Runefather) — уникальный, Щит. (300-400)% повышение брони и уклонения; +(40-50)% к сопротивлению холоду; Удары левой рукой накладывают Испытание Рунного Отца" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-qgDfH0p6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-mPZbBQVu.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Глаза Рунного отца</h1><p>Почётный защитник · Щит</p><ul><li>Броня: 483</li><li>Уклонение: 437</li><li>Шанс блока: 28%</li><li>Требуется: Уровень 62, Сила 61, Ловкость 61</li></ul><ul><li>(300-400)% повышение брони и уклонения</li><li>+(40-50)% к сопротивлению холоду</li><li>Удары левой рукой накладывают Испытание Рунного Отца</li><li>Накладывает Испытание Рунного Отца на врагов в 6 м перед вами при поднятии, но не чаще одного раза в 2 секунды</li><li>Дарует 1 заряд Бахвальства Рунного Отца за каждый уровень угрозы врагов под действием Испытания Рунного Отца, которых вы убиваете</li><li>Даёт умение: Поднять щит</li></ul></section><section lang="en"><h2>Eyes of the Runefather</h2><p>Venerable Defender · Shield</p><ul><li>Armour: 483</li><li>Evasion Rating: 437</li><li>Block chance: 28%</li><li>Requires: Level 62, Str 61, Dex 61</li></ul><ul><li>(300-400)% increased Armour and Evasion</li><li>+(40-50)% to Cold Resistance</li><li>Off-hand Hits inflict Runefather's Challenge</li><li>Inflicts Runefather's Challenge on enemies 6 metres in front of you when Raised, no more than once every 2 seconds</li><li>Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill</li><li>Grants Skill: Raise Shield</li></ul></section><p>База / Base: <a href="/items/FourShieldStrDexUnique1">Почётный защитник (Venerable Defender)</a></p><p><a href="/">Билд-планировщик: примерочная, урон и защита / Build planner: gear, damage and defences</a> · <a href="/tree">Дерево пассивок — планировщик / Passive tree planner</a> · <a href="/items">База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers</a> · <a href="/runes">Руны, ядра душ и идолы — все эффекты / Runes, soul cores and idols — all effects</a> · <a href="/skills">Камни умений и поддержки / Skill gems and supports</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Дерево Атласа — планировщик / Atlas tree planner</a> · <a href="/about">О сайте и новости / About and news</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
   </body>
 </html>

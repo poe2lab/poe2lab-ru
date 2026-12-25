@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Вихревой удар (Whirling Slash) — умение — poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Вихревой удар (Whirling Slash) — умение. Герой выполняет круговой секущий удар, который поднимает вихрь вокруг героя, замедляющий и ослепляющий врагов в области действия. Выход из области заставляет…" />
+    <link rel="canonical" href="https://poe2lab.net/skills/whirling-slash" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Камни умений и поддержки / Skill gems and supports","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Вихревой удар (Whirling Slash)","item":"https://poe2lab.net/skills/whirling-slash"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/skills/whirling-slash" />
+    <meta property="og:title" content="Вихревой удар (Whirling Slash) — умение — poe2lab" />
+    <meta property="og:description" content="Вихревой удар (Whirling Slash) — умение. Герой выполняет круговой секущий удар, который поднимает вихрь вокруг героя, замедляющий и ослепляющий врагов в области действия. Выход из области заставляет…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-qgDfH0p6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-mPZbBQVu.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Вихревой удар</h1><p>Герой выполняет круговой секущий удар, который поднимает вихрь вокруг героя, замедляющий и ослепляющий врагов в области действия. Выход из области заставляет вихрь схлопнуться, нанося урон и отбрасывая врагов.</p><ul><li>Атака, Ближний бой, Удар, Область, Стадии, Ветер</li><li>Расход на 20 ур.: 39 маны</li></ul></section><section lang="en"><h2>Whirling Slash</h2><p>Perform a circular slash that kicks up a Whirlwind around you, Slowing enemies and Blinding them in its area of effect. Leaving the area collapses the storm, dealing damage and causing Knockback.</p><ul><li>Attack, Melee, Strike, AoE, Staged, Wind</li><li>Cost at level 20: 39 mana</li></ul></section><h3>Рекомендуемые поддержки / Recommended supports</h3><ul><li><a href="/skills/rapid-attacks-i">Быстрые атаки I (Rapid Attacks I)</a></li><li><a href="/skills/rapid-attacks-ii">Быстрые атаки II (Rapid Attacks II)</a></li><li><a href="/skills/rage-i">Свирепость I (Rage I)</a></li><li><a href="/skills/rage-ii">Свирепость II (Rage II)</a></li><li><a href="/skills/cadence">Ритм (Cadence)</a></li><li><a href="/skills/maim">Увечье (Maim)</a></li><li><a href="/skills/mana-leech">Похищение маны (Mana Leech)</a></li><li><a href="/skills/punch-through">Прорыв (Punch Through)</a></li><li><a href="/skills/pursuit-i">Погоня I (Pursuit I)</a></li><li><a href="/skills/pursuit-ii">Погоня II (Pursuit II)</a></li><li><a href="/skills/pursuit-iii">Погоня III (Pursuit III)</a></li><li><a href="/skills/life-leech-ii">Похищение здоровья II (Life Leech II)</a></li><li><a href="/skills/culling-strike-i">Добивание I (Culling Strike I)</a></li><li><a href="/skills/rage-iii">Свирепость III (Rage III)</a></li><li><a href="/skills/catalysing-elements">Катализирующие стихии (Catalysing Elements)</a></li></ul><p><a href="/">Билд-планировщик: примерочная, урон и защита / Build planner: gear, damage and defences</a> · <a href="/tree">Дерево пассивок — планировщик / Passive tree planner</a> · <a href="/items">База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers</a> · <a href="/runes">Руны, ядра душ и идолы — все эффекты / Runes, soul cores and idols — all effects</a> · <a href="/skills">Камни умений и поддержки / Skill gems and supports</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Дерево Атласа — планировщик / Atlas tree planner</a> · <a href="/about">О сайте и новости / About and news</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
+  </body>
+</html>

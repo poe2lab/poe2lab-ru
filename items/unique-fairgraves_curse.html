@@ -7,34 +7,7 @@
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
-    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
-         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
-    <script>
-      window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
-        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
-    </script>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Проклятие Фейргрейвса (Fairgraves' Curse) — poe2lab</title>
-    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
-    <meta name="description" content="Проклятие Фейргрейвса — уникальный, Артиллерийский лук. Умения дождя для лука выпускают увеличенное на 50% количество снарядов; Добавляет от (76-98) до (126-193) урона от огня; (200-300)% увеличение силы Горючести; (75-100)% увеличение силы поджога" />
-    <link rel="canonical" href="https://poe2lab.net/items/unique-fairgraves_curse" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="poe2lab" />
-    <meta property="og:url" content="https://poe2lab.net/items/unique-fairgraves_curse" />
-    <meta property="og:title" content="Проклятие Фейргрейвса (Fairgraves' Curse) — poe2lab" />
-    <meta property="og:description" content="Проклятие Фейргрейвса — уникальный, Артиллерийский лук. Умения дождя для лука выпускают увеличенное на 50% количество снарядов; Добавляет от (76-98) до (126-193) урона от огня; (200-300)% увеличение силы Горючести; (75-100)% увеличение силы поджога" />
-    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
-    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DHG9JIfI.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-AL4wrdJ2.css">
-  </head>
-  <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Проклятие Фейргрейвса</h1><p>Артиллерийский лук · Лук</p><ul><li>Физический урон: 31–57</li><li>Шанс крита: 5%</li><li>Атак в секунду: 1.15</li><li>Требуется: Уровень 45, Ловкость 80</li></ul><ul><li>Умения дождя для лука выпускают увеличенное на 50% количество снарядов</li><li>Добавляет от (76-98) до (126-193) урона от огня</li><li>(200-300)% увеличение силы Горючести</li><li>(75-100)% увеличение силы поджога</li><li>30% снижение скорости восстановления здоровья</li><li>-30 входящего физического урона при получении удара</li><li>Удары атаками накладывают Призрачный огонь на 8 секунд(-ы)</li><li>Даёт умение: Фантомная стрела</li></ul></section><section lang="en"><h1>Fairgraves' Curse</h1><p>Artillery Bow · Bow</p><ul><li>Physical Damage: 31–57</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.15</li><li>Requires: Level 45, Dex 80</li></ul><ul><li>Bow Rain Skills fire 50% increased number of Projectiles</li><li>Adds (76-98) to (126-193) Fire Damage</li><li>(200-300)% increased Flammability Magnitude</li><li>(75-100)% increased Ignite Magnitude</li><li>30% reduced Life Recovery rate</li><li>-30 Physical Damage taken from Hits</li><li>Attack Hits inflict Spectral Fire for 8 seconds</li><li>Grants Skill: Phantasmal Arrow</li></ul></section><p><a href="/items">База предметов / Item database</a> · <a href="/">Примерочная / Build planner</a></p></main></div>
-    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа — эта страница, но не скрипт сайта).
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
          Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
     <script>
       if (location.hostname === "poe2lab.net") setTimeout(function () {
@@ -45,6 +18,35 @@
         document.body.appendChild(m);
         location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
       }, 15000);
-    </script>
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Проклятие Фейргрейвса (Fairgraves' Curse) — уникальный, Лук — poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имена GGG и игры сюда не пишем (правило проекта). -->
+    <meta name="description" content="Проклятие Фейргрейвса (Fairgraves' Curse) — уникальный, Лук. Умения дождя для лука выпускают увеличенное на 50% количество снарядов; Добавляет от (76-98) до (126-193) урона от огня; (200-300)%…" />
+    <link rel="canonical" href="https://poe2lab.net/items/unique-fairgraves_curse" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Проклятие Фейргрейвса (Fairgraves' Curse)","item":"https://poe2lab.net/items/unique-fairgraves_curse"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/items/unique-fairgraves_curse" />
+    <meta property="og:title" content="Проклятие Фейргрейвса (Fairgraves' Curse) — уникальный, Лук — poe2lab" />
+    <meta property="og:description" content="Проклятие Фейргрейвса (Fairgraves' Curse) — уникальный, Лук. Умения дождя для лука выпускают увеличенное на 50% количество снарядов; Добавляет от (76-98) до (126-193) урона от огня; (200-300)%…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-qgDfH0p6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-mPZbBQVu.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><section lang="ru"><h1>Проклятие Фейргрейвса</h1><p>Артиллерийский лук · Лук</p><ul><li>Физический урон: 31–57</li><li>Шанс крита: 5%</li><li>Атак в секунду: 1.15</li><li>Требуется: Уровень 45, Ловкость 80</li></ul><ul><li>Умения дождя для лука выпускают увеличенное на 50% количество снарядов</li><li>Добавляет от (76-98) до (126-193) урона от огня</li><li>(200-300)% увеличение силы Горючести</li><li>(75-100)% увеличение силы поджога</li><li>30% снижение скорости восстановления здоровья</li><li>-30 входящего физического урона при получении удара</li><li>Удары атаками накладывают Призрачный огонь на 8 секунд(-ы)</li><li>Даёт умение: Фантомная стрела</li></ul></section><section lang="en"><h2>Fairgraves' Curse</h2><p>Artillery Bow · Bow</p><ul><li>Physical Damage: 31–57</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.15</li><li>Requires: Level 45, Dex 80</li></ul><ul><li>Bow Rain Skills fire 50% increased number of Projectiles</li><li>Adds (76-98) to (126-193) Fire Damage</li><li>(200-300)% increased Flammability Magnitude</li><li>(75-100)% increased Ignite Magnitude</li><li>30% reduced Life Recovery rate</li><li>-30 Physical Damage taken from Hits</li><li>Attack Hits inflict Spectral Fire for 8 seconds</li><li>Grants Skill: Phantasmal Arrow</li></ul></section><p>База / Base: <a href="/items/FourBow9">Артиллерийский лук (Artillery Bow)</a></p><p><a href="/">Билд-планировщик: примерочная, урон и защита / Build planner: gear, damage and defences</a> · <a href="/tree">Дерево пассивок — планировщик / Passive tree planner</a> · <a href="/items">База предметов: базы, уникальные, моды и тиры / Item database: bases, uniques, mods and tiers</a> · <a href="/runes">Руны, ядра душ и идолы — все эффекты / Runes, soul cores and idols — all effects</a> · <a href="/skills">Камни умений и поддержки / Skill gems and supports</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Дерево Атласа — планировщик / Atlas tree planner</a> · <a href="/about">О сайте и новости / About and news</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
   </body>
 </html>
