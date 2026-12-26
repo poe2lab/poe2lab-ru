@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Большой шлем воина (Warrior Greathelm) — Шлем — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Большой шлем воина (Warrior Greathelm) — Шлем в Path of Exile 2. Броня: 191; Требуется: Уровень 36, Сила 52" />
+    <link rel="canonical" href="https://poe2lab.net/ru/items/FourHelmetStr6" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/items/FourHelmetStr6" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/items/FourHelmetStr6" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/items/FourHelmetStr6" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"База предметов PoE 2","item":"https://poe2lab.net/ru/items"},{"@type":"ListItem","position":3,"name":"Большой шлем воина (Warrior Greathelm)","item":"https://poe2lab.net/ru/items/FourHelmetStr6"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ru/items/FourHelmetStr6" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Большой шлем воина (Warrior Greathelm) — Шлем — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Большой шлем воина (Warrior Greathelm) — Шлем в Path of Exile 2. Броня: 191; Требуется: Уровень 36, Сила 52" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Большой шлем воина</h1><p>Шлем</p><ul><li>Броня: 191</li><li>Требуется: Уровень 36, Сила 52</li></ul><h3>О предмете: Большой шлем воина</h3><p>Большой шлем воина — база предмета в Path of Exile 2, тип: Шлем. Требуется: уровень 36, сила 52. По величине защиты — место 15 из 20 среди баз этого типа с такой же защитой. Возможные обычные свойства: префиксов — 8, суффиксов — 13.</p><h3>Лучшие префиксы (T1)</h3><ul><li>+(191-221) к броне (предмет 60 ур.)</li><li>(39-42)% повышение брони / +(42-49) к максимуму здоровья (предмет 78 ур.)</li><li>(39-42)% повышение брони / +(33-39) к максимуму маны (предмет 78 ур.)</li><li>(92-100)% повышение брони (предмет 65 ур.)</li><li>+(451-550) к меткости (предмет 76 ур.)</li><li>+(160-179) к максимуму здоровья (предмет 65 ур.)</li><li>+(125-149) к максимуму маны (предмет 65 ур.)</li><li>(16-19)% повышение редкости найденных предметов (предмет 47 ур.)</li></ul><h3>Лучшие суффиксы (T1)</h3><ul><li>+(38-43)% брони также применяется к получаемому урону от стихий (предмет 66 ур.)</li><li>+(24-27)% к сопротивлению хаосу (предмет 81 ур.)</li><li>+(41-45)% к сопротивлению холоду (предмет 82 ур.)</li><li>(30-34)% повышение шанса критического удара (предмет 58 ур.)</li><li>+(41-45)% к сопротивлению огню (предмет 82 ур.)</li><li>+2 к уровню всех камней умений приспешников (предмет 41 ур.)</li><li>+(34-36) к интеллекту (предмет 81 ур.)</li><li>(15-18)% повышение редкости найденных предметов (предмет 40 ур.)</li><li>Регенерация (18.1-23) здоровья в секунду (предмет 58 ур.)</li><li>+(41-45)% к сопротивлению молнии (предмет 82 ур.)</li><li>15% увеличение радиуса обзора / +(41-60) к меткости (предмет 30 ур.)</li><li>35% снижение требований к характеристикам (предмет 60 ур.)</li><li>+(31-33) к силе (предмет 74 ур.)</li></ul><h3>Уникальные на этой базе</h3><p><a href="/ru/items/unique-corona_of_the_red_sun">Корона красного солнца</a></p><h3>Похожие базы: Шлем</h3><p><a href="/ru/items/FourHelmetDex6">Голова гадюки</a> · <a href="/ru/items/FourHelmetStr5">Большой шлем элиты</a> · <a href="/ru/items/FourHelmetInt5">Тиара с перьями</a> · <a href="/ru/items/FourHelmetStrInt5">Тяжёлая корона</a> · <a href="/ru/items/FourHelmetDex5">Капюшон охотника</a> · <a href="/ru/items/FourHelmetStrDex5">Шлем с горжетом</a> · <a href="/ru/items/FourHelmetDexInt5">Племенная маска</a> · <a href="/ru/items/FourHelmetInt6">Венец из золота</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/FourHelmetStr6">English</a></p></main></div>
+  </body>
+</html>

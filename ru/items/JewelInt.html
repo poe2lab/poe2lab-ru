@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Сапфир (Sapphire) — Самоцвет — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Сапфир (Sapphire) — Самоцвет в Path of Exile 2. Требуется: Уровень 20" />
+    <link rel="canonical" href="https://poe2lab.net/ru/items/JewelInt" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/items/JewelInt" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/items/JewelInt" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/items/JewelInt" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"База предметов PoE 2","item":"https://poe2lab.net/ru/items"},{"@type":"ListItem","position":3,"name":"Сапфир (Sapphire)","item":"https://poe2lab.net/ru/items/JewelInt"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ru/items/JewelInt" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Сапфир (Sapphire) — Самоцвет — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Сапфир (Sapphire) — Самоцвет в Path of Exile 2. Требуется: Уровень 20" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Сапфир</h1><p>Самоцвет</p><ul><li>Требуется: Уровень 20</li></ul><h3>О предмете: Сапфир</h3><p>Сапфир — база предмета в Path of Exile 2, тип: Самоцвет. Требуется: уровень 20. Возможные обычные свойства: префиксов — 26, суффиксов — 34.</p><h3>Лучшие префиксы (T1)</h3><ul><li>(8-12)% увеличение силы накладываемых вами состояний (предмет 1 ур.)</li><li>(12-18)% увеличение урона, если вы недавно поглотили труп (предмет 1 ур.)</li><li>(4-6)% увеличение области действия (предмет 1 ур.)</li><li>(8-12)% увеличение урона от холода (предмет 1 ур.)</li><li>Урон пробивает (6-9)% сопротивления холоду (предмет 1 ур.)</li><li>(12-18)% увеличение силы наносящих урон состояний, накладываемых вашими критическими ударами (предмет 1 ур.)</li><li>(8-12)% увеличение области действия проклятий (предмет 1 ур.)</li><li>(2-4)% увеличение силы проклятий (предмет 1 ур.)</li><li>(5-15)% увеличение урона будучи превращенным (предмет 1 ур.)</li><li>(5-15)% увеличение урона умениями растений (предмет 1 ур.)</li><li>Срабатывающие чары наносят увеличенный на (12-16)% урон от чар (предмет 1 ур.)</li><li>(8-12)% увеличение урона от стихий (предмет 1 ур.)</li><li>(10-15)% ускорение начала перезарядки энергетического щита (предмет 1 ур.)</li><li>(12-18)% увеличение максимума энергетического щита (предмет 1 ур.)</li><li>(32-48)% увеличение энергетического щита от фокуса в руках (предмет 1 ур.)</li><li>(10-15)% увеличение урона умениями фрагментов (предмет 1 ур.)</li><li>(8-12)% увеличение силы поджога (предмет 1 ур.)</li><li>(8-12)% увеличение урона хаосом (предмет 1 ур.)</li><li>Приспешники имеют (8-12)% увеличение урона (предмет 1 ур.)</li><li>(16-24)% увеличение максимума здоровья подношений (предмет 1 ур.)</li><li>(16-24)% увеличение области действия присутствия (предмет 1 ур.)</li><li>(10-15)% увеличение силы накладываемого вами шока (предмет 1 ур.)</li><li>(9-12)% увеличение урона кинжалами (предмет 1 ур.)</li><li>(9-12)% увеличение урона от ловушек (предмет 1 ур.)</li><li>(8-12)% увеличение урона от чар (предмет 1 ур.)</li><li>(6-9)% увеличение силы истощения (предмет 1 ур.)</li></ul><h3>Лучшие суффиксы (T1)</h3><ul><li>(8-12)% увеличение шанса наложения состояний (предмет 1 ур.)</li><li>Добавляет (8-12)% от максимума энергетического щита к вашему порогу состояний (предмет 1 ур.)</li><li>(16-24)% увеличение длительности проклятий (предмет 1 ур.)</li><li>(12-18)% увеличение бонуса к критическому урону (предмет 1 ур.)</li><li>На 8% быстрее активация проклятия (предмет 1 ур.)</li><li>6% от получаемого урона берется сначала из маны вместо здоровья (предмет 1 ур.)</li><li>(2-3)% полученного урона восполняется в виде здоровья (предмет 1 ур.)</li><li>(6-9)% увеличение длительности наносящих урон состояний на врагах (предмет 1 ур.)</li><li>Отрицательные эффекты на вас заканчиваются на (6-9)% быстрее (предмет 1 ур.)</li><li>Мета-умения получают увеличенное на (4-8)% количество энергии (предмет 1 ур.)</li><li>Наносящие урон состояния наносят урон на (4-6)% быстрее (предмет 1 ур.)</li><li>(12-18)% повышение скорости накопления шкалы заморозки (предмет 1 ур.)</li><li>(20-30)% увеличение порога заморозки (предмет 1 ур.)</li><li>Помехи с (4-6)%превосходящим шансом могут повторно зарядиться (предмет 1 ур.)</li><li>(12-18)% увеличение силы Горючести (предмет 1 ур.)</li><li>(2-4)% повышение скорости сотворения чар (предмет 1 ур.)</li><li>(16-24)% увеличение длительности охлаждения на врагах (предмет 1 ур.)</li><li>Восстанавливает (1-2)% маны при убийстве (предмет 1 ур.)</li><li>(8-12)% повышение скорости регенерации маны (предмет 1 ур.)</li><li>+1% к максимальному сопротивлению холоду (предмет 1 ур.)</li><li>Восстанавливает (1-2)% здоровья при убийстве (предмет 1 ур.)</li><li>Приспешники имеют (2-4)% повышение скорости атаки и сотворения чар (предмет 1 ур.)</li><li>Приспешники имеют +(8-12)% к сопротивлению хаосу (предмет 1 ур.)</li><li>(16-24)% увеличение бонуса к критическому урону приспешников (предмет 1 ур.)</li><li>Приспешники имеют +(6-9)% к сопротивлению всем стихиям (предмет 1 ур.)</li><li>(16-24)% увеличение длительности умений подношений (предмет 1 ур.)</li><li>(12-18)% повышение скорости накопления шкалы заморозки боевыми посохами (предмет 1 ур.)</li><li>(10-15)% увеличение длительности тени (предмет 1 ур.)</li><li>(10-15)% увеличение максимума здоровья теней (предмет 1 ур.)</li><li>(12-18)% увеличение шанса наложения шока (предмет 1 ур.)</li><li>(16-24)% увеличение длительности шока (предмет 1 ур.)</li><li>(6-9)% увеличение длительности эффекта умения (предмет 1 ур.)</li><li>Добавляет (8-12)% от максимума энергетического щита к вашему порогу оглушения (предмет 1 ур.)</li><li>(6-10)% повышение скорости перезарядки броска ловушек (предмет 1 ур.)</li></ul><h3>Уникальные на этой базе</h3><p><a href="/ru/items/unique-voices">Голоса</a></p><h3>Похожие базы: Самоцвет</h3><p><a href="/ru/items/JewelDiamond">Алмаз</a> · <a href="/ru/items/JewelDex">Изумруд</a> · <a href="/ru/items/JewelStr">Рубин</a> · <a href="/ru/items/JewelRadiusDiamond">Утерянный алмаз</a> · <a href="/ru/items/JewelRadiusDex">Утерянный изумруд</a> · <a href="/ru/items/JewelRadiusStr">Утерянный рубин</a> · <a href="/ru/items/JewelRadiusInt">Утерянный сапфир</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/JewelInt">English</a></p></main></div>
+  </body>
+</html>

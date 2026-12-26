@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Осколки снов (Dream Fragments) — уникальный, Кольцо — PoE 2</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Осколки снов (Dream Fragments) — уникальный, Кольцо в Path of Exile 2. +(20-30)% к сопротивлению холоду; (10-15)% увеличение максимума маны; (30-50)%…" />
+    <link rel="canonical" href="https://poe2lab.net/ru/items/unique-dream_fragments" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/items/unique-dream_fragments" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/items/unique-dream_fragments" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/items/unique-dream_fragments" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"База предметов PoE 2","item":"https://poe2lab.net/ru/items"},{"@type":"ListItem","position":3,"name":"Осколки снов (Dream Fragments)","item":"https://poe2lab.net/ru/items/unique-dream_fragments"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ru/items/unique-dream_fragments" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Осколки снов (Dream Fragments) — уникальный, Кольцо — PoE 2" />
+    <meta property="og:description" content="Осколки снов (Dream Fragments) — уникальный, Кольцо в Path of Exile 2. +(20-30)% к сопротивлению холоду; (10-15)% увеличение максимума маны; (30-50)%…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Осколки снов</h1><p>Кольцо с сапфиром · Кольцо</p><ul><li>Требуется: Уровень 12</li></ul><ul><li>+(20-30)% к сопротивлению холоду</li><li>(10-15)% увеличение максимума маны</li><li>(30-50)% повышение скорости регенерации маны</li><li>Не может быть охлажден или заморожен</li></ul><h3>О предмете: Осколки снов</h3><p>Осколки снов — уникальный предмет в Path of Exile 2 на базе «Кольцо с сапфиром», тип: Кольцо. Требуется: уровень 12. Культивирующая сфера ваал может дать одно из дополнительных свойств, всего их 4.</p><h3>База предмета</h3><p><a href="/ru/items/FourRing4">Кольцо с сапфиром</a></p><h3>Другие уникальные: Кольцо</h3><p><a href="/ru/items/unique-polcirkeln">Полярный круг</a> · <a href="/ru/items/unique-blistering_bond">Жгучий перстень</a> · <a href="/ru/items/unique-cracklecreep">Трескучий пожар</a> · <a href="/ru/items/unique-levinstone">Молнекамень</a> · <a href="/ru/items/unique-the_burrower">Землекоп</a> · <a href="/ru/items/unique-blackflame">Чёрное пламя</a> · <a href="/ru/items/unique-ming_s_heart">Сердце Мина</a> · <a href="/ru/items/unique-original_sin">Первородный грех</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-dream_fragments">English</a></p></main></div>
+  </body>
+</html>

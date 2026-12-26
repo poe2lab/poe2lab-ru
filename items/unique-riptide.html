@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
     <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
@@ -27,26 +40,30 @@
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Быстрина (Riptide) — уникальный, Копьё — PoE 2 | poe2lab</title>
+    <title>Riptide — Unique Spear — PoE 2 | poe2lab</title>
     <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
     <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
-    <meta name="description" content="Быстрина (Riptide) — уникальный, Копьё в Path of Exile 2. Подпитывает предками умения ударов, но не чаще одного раза каждые 6 секунд(-ы); Добавляет от…" />
+    <meta name="description" content="Riptide — Unique Spear in Path of Exile 2. Strikes are Ancestrally Boosted, no more than once every 6 seconds; Adds (118-138) to (212-242) Cold Damage; Gain…" />
     <link rel="canonical" href="https://poe2lab.net/items/unique-riptide" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"База предметов PoE 2 — Path of Exile 2 Item Database","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Быстрина (Riptide)","item":"https://poe2lab.net/items/unique-riptide"}]}</script>
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/items/unique-riptide" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/items/unique-riptide" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/items/unique-riptide" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Item Database","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Riptide","item":"https://poe2lab.net/items/unique-riptide"}]}</script>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="poe2lab" />
     <meta property="og:url" content="https://poe2lab.net/items/unique-riptide" />
-    <meta property="og:title" content="Быстрина (Riptide) — уникальный, Копьё — PoE 2 | poe2lab" />
-    <meta property="og:description" content="Быстрина (Riptide) — уникальный, Копьё в Path of Exile 2. Подпитывает предками умения ударов, но не чаще одного раза каждые 6 секунд(-ы); Добавляет от…" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Riptide — Unique Spear — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Riptide — Unique Spear in Path of Exile 2. Strikes are Ancestrally Boosted, no more than once every 6 seconds; Adds (118-138) to (212-242) Cold Damage; Gain…" />
     <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
     <meta property="og:image" content="https://poe2lab.net/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-VtlqgmBO.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CkRswu6H.css">
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Быстрина</h1><p>Копьё из морского стекла · Копьё</p><ul><li>Физический урон: 26–49</li><li>Шанс крита: 13.01%</li><li>Атак в секунду: 1.55</li><li>Требуется: Уровень 51, Сила 29, Ловкость 71, Интеллект 50</li></ul><ul><li>Подпитывает предками умения ударов, но не чаще одного раза каждые 6 секунд(-ы)</li><li>Добавляет от (118-138) до (212-242) урона от холода</li><li>Наносит (15-25)% от урона в виде дополнительного урона от холода по замороженным врагам</li><li>+(5-7)% к шансу критического удара</li><li>+(20-30) к ловкости</li><li>(200-300)% увеличение накопления шкалы заморозки, накладываемой на парированные цели</li><li>Даёт умение: Бросок копья</li><li>Даёт умение: Раж Тасалио</li></ul><h3>О предмете: Быстрина</h3><p>Быстрина — уникальный предмет в Path of Exile 2 на базе «Копьё из морского стекла», тип: Копьё. Требуется: уровень 51, сила 29, ловкость 71, интеллект 50.</p><h3>Даёт умение: Бросок копья</h3><p>Герой с силой метает копьё. Поглощает заряд ярости при его наличии, чтобы копьё взорвалось в конце полёта.</p><h3>Даёт умение: Раж Тасалио</h3><p>Герой совершает выпад к врагу и наносит ему колющий удар. Попадание по замороженному противнику поглощает заморозку и вызывает направленный вовнутрь взрыв, притягивающий врагов поблизости, за которым следует второй взрыв с уроном от холода. Это умение нельзя подпитать предками.</p><h3>База предмета</h3><p><a href="/items/FourSpear10">Копьё из морского стекла</a></p><h3>Другие уникальные: Копьё</h3><p><a href="/items/unique-spire_of_ire">Виток гнева</a> · <a href="/items/unique-saitha_s_spear">Копьё Саитхи</a> · <a href="/items/unique-atziri_s_contempt">Пренебрежение Атзири</a> · <a href="/items/unique-tangletongue">Плетёный язык</a> · <a href="/items/unique-the_ordained">Рукоположенные</a> · <a href="/items/unique-daevata_s_wind">Ветер Дэваты</a> · <a href="/items/unique-skysliver">Небесный осколок</a> · <a href="/items/unique-chainsting">Цепное жало</a></p></section><section lang="en"><h2>Riptide</h2><p>Seaglass Spear · Spear</p><ul><li>Physical Damage: 26–49</li><li>Critical Hit Chance: 13.01%</li><li>Attacks per Second: 1.55</li><li>Requires: Level 51, Str 29, Dex 71, Int 50</li></ul><ul><li>Strikes are Ancestrally Boosted, no more than once every 6 seconds</li><li>Adds (118-138) to (212-242) Cold Damage</li><li>Gain (15-25)% of Damage as Extra Cold Damage against Frozen targets</li><li>+(5-7)% to Critical Hit Chance</li><li>+(20-30) to Dexterity</li><li>(200-300)% increased Freeze Buildup inflicted on Parried targets</li><li>Grants Skill: Spear Throw</li><li>Grants Skill: Tasalio's Charge</li></ul><h3>About Riptide</h3><p>Riptide is a unique item in Path of Exile 2 based on Seaglass Spear, type: Spear. Requires: level 51, Strength 29, Dexterity 71, Intelligence 50.</p><h3>Grants skill: Spear Throw</h3><p>Hurl your Spear with force. Consumes a Frenzy Charge if you have one to cause the Spear to explode at the end of its flight.</p><h3>Grants skill: Tasalio's Charge</h3><p>Lunge towards an enemy to lance them. Hitting an enemy that is Frozen Consumes the Freeze causing an implosion that pulls nearby enemies followed by a secondary Cold damage explosion. This skill cannot be Ancestrally Boosted.</p><h3>Item base</h3><p><a href="/items/FourSpear10">Seaglass Spear</a></p><h3>Other uniques: Spear</h3><p><a href="/items/unique-spire_of_ire">Spire of Ire</a> · <a href="/items/unique-saitha_s_spear">Saitha's Spear</a> · <a href="/items/unique-atziri_s_contempt">Atziri's Contempt</a> · <a href="/items/unique-tangletongue">Tangletongue</a> · <a href="/items/unique-the_ordained">The Ordained</a> · <a href="/items/unique-daevata_s_wind">Daevata's Wind</a> · <a href="/items/unique-skysliver">Skysliver</a> · <a href="/items/unique-chainsting">Chainsting</a></p></section><p><a href="/">Примерочная / Fitting room</a> · <a href="/tree">Дерево / Passive tree</a> · <a href="/items">Предметы / Items</a> · <a href="/runes">Руны / Runes</a> · <a href="/skills">Умения / Skills</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Атлас / Atlas</a> · <a href="/about">О сайте / About</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Riptide</h1><p>Seaglass Spear · Spear</p><ul><li>Physical Damage: 26–49</li><li>Critical Hit Chance: 13.01%</li><li>Attacks per Second: 1.55</li><li>Requires: Level 51, Str 29, Dex 71, Int 50</li></ul><ul><li>Strikes are Ancestrally Boosted, no more than once every 6 seconds</li><li>Adds (118-138) to (212-242) Cold Damage</li><li>Gain (15-25)% of Damage as Extra Cold Damage against Frozen targets</li><li>+(5-7)% to Critical Hit Chance</li><li>+(20-30) to Dexterity</li><li>(200-300)% increased Freeze Buildup inflicted on Parried targets</li><li>Grants Skill: Spear Throw</li><li>Grants Skill: Tasalio's Charge</li></ul><h3>About Riptide</h3><p>Riptide is a unique item in Path of Exile 2 based on Seaglass Spear, type: Spear. Requires: level 51, Strength 29, Dexterity 71, Intelligence 50.</p><h3>Grants skill: Spear Throw</h3><p>Hurl your Spear with force. Consumes a Frenzy Charge if you have one to cause the Spear to explode at the end of its flight.</p><h3>Grants skill: Tasalio's Charge</h3><p>Lunge towards an enemy to lance them. Hitting an enemy that is Frozen Consumes the Freeze causing an implosion that pulls nearby enemies followed by a secondary Cold damage explosion. This skill cannot be Ancestrally Boosted.</p><h3>Item base</h3><p><a href="/items/FourSpear10">Seaglass Spear</a></p><h3>Other uniques: Spear</h3><p><a href="/items/unique-spire_of_ire">Spire of Ire</a> · <a href="/items/unique-saitha_s_spear">Saitha's Spear</a> · <a href="/items/unique-atziri_s_contempt">Atziri's Contempt</a> · <a href="/items/unique-tangletongue">Tangletongue</a> · <a href="/items/unique-the_ordained">The Ordained</a> · <a href="/items/unique-daevata_s_wind">Daevata's Wind</a> · <a href="/items/unique-skysliver">Skysliver</a> · <a href="/items/unique-chainsting">Chainsting</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-riptide">Русский</a></p></main></div>
   </body>
 </html>

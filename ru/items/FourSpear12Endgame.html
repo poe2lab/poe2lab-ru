@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Храмовое копьё (Temple Spear) — Копьё — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Храмовое копьё (Temple Spear) — Копьё в Path of Exile 2. +20 к духу; Даёт умение: Бросок копья" />
+    <link rel="canonical" href="https://poe2lab.net/ru/items/FourSpear12Endgame" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/items/FourSpear12Endgame" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/items/FourSpear12Endgame" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/items/FourSpear12Endgame" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"База предметов PoE 2","item":"https://poe2lab.net/ru/items"},{"@type":"ListItem","position":3,"name":"Храмовое копьё (Temple Spear)","item":"https://poe2lab.net/ru/items/FourSpear12Endgame"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ru/items/FourSpear12Endgame" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Храмовое копьё (Temple Spear) — Копьё — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Храмовое копьё (Temple Spear) — Копьё в Path of Exile 2. +20 к духу; Даёт умение: Бросок копья" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Храмовое копьё</h1><p>Копьё</p><ul><li>Физический урон: 17–67</li><li>Шанс крита: 5%</li><li>Атак в секунду: 1.55</li><li>Требуется: Уровень 76, Сила 44, Ловкость 124, Интеллект 50</li></ul><ul><li>+20 к духу</li><li>Даёт умение: Бросок копья</li></ul><h3>О предмете: Храмовое копьё</h3><p>Храмовое копьё — база предмета в Path of Exile 2, тип: Копьё. Требуется: уровень 76, сила 44, ловкость 124, интеллект 50. Базовый физический урон в секунду — 65,1: место 16 из 29 среди баз этого типа. Возможные обычные свойства: префиксов — 8, суффиксов — 18.</p><h3>Даёт умение: Бросок копья</h3><p>Герой с силой метает копьё. Поглощает заряд ярости при его наличии, чтобы копьё взорвалось в конце полёта.</p><h3>Лучшие префиксы (T1)</h3><ul><li>Добавляет от (72-81) до (110-123) урона от холода (предмет 81 ур.)</li><li>Добавляет от (88-101) до (133-154) урона от огня (предмет 81 ур.)</li><li>+(451-550) к меткости (предмет 76 ур.)</li><li>(87-100)% увеличение урона от стихий от умений атак (предмет 81 ур.)</li><li>Добавляет от (1-12) до (202-234) урона от молнии (предмет 81 ур.)</li><li>(75-79)% увеличение физического урона / +(175-200) к меткости (предмет 81 ур.)</li><li>(170-179)% увеличение физического урона (предмет 82 ур.)</li><li>Добавляет от (26-39) до (44-66) физического урона (предмет 75 ур.)</li></ul><h3>Лучшие суффиксы (T1)</h3><ul><li>(30-50)% шанс при получении вами заряда ярости получить дополнительный заряд ярости (предмет 50 ур.)</li><li>(31-45)% увеличение силы накладываемых вами наносящих урон состояний (предмет 70 ур.)</li><li>(57-66)% повышение шанса критического удара (предмет 73 ур.)</li><li>+(23-25)% к бонусу критического урона (предмет 73 ур.)</li><li>+(31-33) к ловкости (предмет 74 ур.)</li><li>(26-28)% повышение скорости атаки (предмет 77 ур.)</li><li>+4 к уровню всех камней умений ближнего боя (предмет 81 ур.)</li><li>+4 к уровню всех камней умений снарядов (предмет 81 ур.)</li><li>Дарует (69-84) здоровья за каждого убитого врага (предмет 77 ур.)</li><li>Дарует 5 здоровья за каждый удар по врагу (предмет 40 ур.)</li><li>(9-9.9)% физического урона от атак похищается в виде здоровья (предмет 65 ур.)</li><li>15% увеличение радиуса обзора / +(41-60) к меткости (предмет 30 ур.)</li><li>35% снижение требований к характеристикам (предмет 60 ур.)</li><li>Дарует (36-45) маны за каждого убитого врага (предмет 78 ур.)</li><li>(8-8.9)% физического урона от атак похищается в виде маны (предмет 65 ур.)</li><li>(10-20)% уменьшение штрафа к скорости передвижения при использовании умений во время движения (предмет 55 ур.)</li><li>+(31-33) к силе (предмет 74 ур.)</li><li>Вызывает увеличенное на (71-80)% накопление оглушения (предмет 74 ур.)</li></ul><h3>Похожие базы: Копьё</h3><p><a href="/ru/items/FourSpear9Endgame">Копьё защитника</a> · <a href="/ru/items/FourSpear7Endgame">Копьё с шипами</a> · <a href="/ru/items/FourSpear3Endgame">Копьё погони</a> · <a href="/ru/items/FourSpear10Endgame">Копьё Акойи</a> · <a href="/ru/items/FourSpear5Endgame">Летящее копьё</a> · <a href="/ru/items/FourSpear8Endgame">Величественное копьё</a> · <a href="/ru/items/FourSpear6Endgame">Двузубое копьё</a> · <a href="/ru/items/FourSpear4Endgame">Парящее копьё</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/FourSpear12Endgame">English</a></p></main></div>
+  </body>
+</html>

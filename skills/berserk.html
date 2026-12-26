@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
     <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
@@ -27,26 +40,30 @@
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Берсерк (Berserk) — умение — PoE 2 | poe2lab</title>
+    <title>Berserk — skill — PoE 2 | poe2lab</title>
     <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
     <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
-    <meta name="description" content="Берсерк (Berserk) — умение в Path of Exile 2. Пока активно, умение усиливает свирепость героя, но заставляет его терять здоровье, пока он не теряет…" />
+    <meta name="description" content="Berserk — skill in Path of Exile 2. While active, strengthens your Rage, but causes you to lose Life while not losing Rage." />
     <link rel="canonical" href="https://poe2lab.net/skills/berserk" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2 — Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Берсерк (Berserk)","item":"https://poe2lab.net/skills/berserk"}]}</script>
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/berserk" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/berserk" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/berserk" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Berserk","item":"https://poe2lab.net/skills/berserk"}]}</script>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="poe2lab" />
     <meta property="og:url" content="https://poe2lab.net/skills/berserk" />
-    <meta property="og:title" content="Берсерк (Berserk) — умение — PoE 2 | poe2lab" />
-    <meta property="og:description" content="Берсерк (Berserk) — умение в Path of Exile 2. Пока активно, умение усиливает свирепость героя, но заставляет его терять здоровье, пока он не теряет…" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Berserk — skill — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Berserk — skill in Path of Exile 2. While active, strengthens your Rage, but causes you to lose Life while not losing Rage." />
     <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
     <meta property="og:image" content="https://poe2lab.net/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-VtlqgmBO.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CkRswu6H.css">
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Берсерк</h1><p>Пока активно, умение усиливает свирепость героя, но заставляет его терять здоровье, пока он не теряет свирепость.</p><ul><li>Полож. эффект, Постоянное</li><li>Резерв: 30 духа</li></ul><h3>О камне: Берсерк</h3><p>Берсерк — камень духа в Path of Exile 2: постоянный эффект, который резервирует дух. Вырезается из необработанного камня, начиная с уровня 14. Подходит поддержек: 33 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Дух</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Дарует 10% усиление эффекта свирепости</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/skills/vitality-i">Живучесть I</a> · <a href="/skills/precision-i">Точность I</a> · <a href="/skills/herbalism-i">Травничество I</a> · <a href="/skills/cannibalism-i">Каннибализм I</a> · <a href="/skills/direstrike-i">Отчаянный удар I</a> · <a href="/skills/warm-blooded">Теплокровность</a> · <a href="/skills/precision-ii">Точность II</a> · <a href="/skills/vitality-ii">Живучесть II</a></p><h3>Похожие умения</h3><p><a href="/skills/arcane-parry">Колдовское парирование</a> · <a href="/skills/defiance-banner">Знамя непокорности</a> · <a href="/skills/dread-banner">Знамя страха</a> · <a href="/skills/herald-of-ash">Вестник пепла</a> · <a href="/skills/herald-of-blood">Вестник крови</a> · <a href="/skills/iron-ward">Железный барьер</a> · <a href="/skills/magma-barrier">Магматический барьер</a> · <a href="/skills/overwhelming-presence">Подавляющее присутствие</a></p></section><section lang="en"><h2>Berserk</h2><p>While active, strengthens your Rage, but causes you to lose Life while not losing Rage.</p><ul><li>Buff, Persistent</li><li>Reservation: 30 Spirit</li></ul><h3>About Berserk</h3><p>Berserk is a spirit gem in Path of Exile 2: a persistent effect that reserves Spirit. Cut from an uncut gem of level 14 or higher. Compatible supports: 33 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Spirit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Grants 10% increased Rage effect</li></ul><h3>Recommended supports</h3><p><a href="/skills/vitality-i">Vitality I</a> · <a href="/skills/precision-i">Precision I</a> · <a href="/skills/herbalism-i">Herbalism I</a> · <a href="/skills/cannibalism-i">Cannibalism I</a> · <a href="/skills/direstrike-i">Direstrike I</a> · <a href="/skills/warm-blooded">Warm Blooded</a> · <a href="/skills/precision-ii">Precision II</a> · <a href="/skills/vitality-ii">Vitality II</a></p><h3>Similar skills</h3><p><a href="/skills/arcane-parry">Arcane Parry</a> · <a href="/skills/defiance-banner">Defiance Banner</a> · <a href="/skills/dread-banner">Dread Banner</a> · <a href="/skills/herald-of-ash">Herald of Ash</a> · <a href="/skills/herald-of-blood">Herald of Blood</a> · <a href="/skills/iron-ward">Iron Ward</a> · <a href="/skills/magma-barrier">Magma Barrier</a> · <a href="/skills/overwhelming-presence">Overwhelming Presence</a></p></section><p><a href="/">Примерочная / Fitting room</a> · <a href="/tree">Дерево / Passive tree</a> · <a href="/items">Предметы / Items</a> · <a href="/runes">Руны / Runes</a> · <a href="/skills">Умения / Skills</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Атлас / Atlas</a> · <a href="/about">О сайте / About</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Berserk</h1><p>While active, strengthens your Rage, but causes you to lose Life while not losing Rage.</p><ul><li>Buff, Persistent</li><li>Reservation: 30 Spirit</li></ul><h3>About Berserk</h3><p>Berserk is a spirit gem in Path of Exile 2: a persistent effect that reserves Spirit. Cut from an uncut gem of level 14 or higher. Compatible supports: 33 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Spirit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Grants 10% increased Rage effect</li></ul><h3>Recommended supports</h3><p><a href="/skills/vitality-i">Vitality I</a> · <a href="/skills/precision-i">Precision I</a> · <a href="/skills/herbalism-i">Herbalism I</a> · <a href="/skills/cannibalism-i">Cannibalism I</a> · <a href="/skills/direstrike-i">Direstrike I</a> · <a href="/skills/warm-blooded">Warm Blooded</a> · <a href="/skills/precision-ii">Precision II</a> · <a href="/skills/vitality-ii">Vitality II</a></p><h3>Similar skills</h3><p><a href="/skills/arcane-parry">Arcane Parry</a> · <a href="/skills/defiance-banner">Defiance Banner</a> · <a href="/skills/dread-banner">Dread Banner</a> · <a href="/skills/herald-of-ash">Herald of Ash</a> · <a href="/skills/herald-of-blood">Herald of Blood</a> · <a href="/skills/iron-ward">Iron Ward</a> · <a href="/skills/magma-barrier">Magma Barrier</a> · <a href="/skills/overwhelming-presence">Overwhelming Presence</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/berserk">Русский</a></p></main></div>
   </body>
 </html>

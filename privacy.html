@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
     <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
@@ -27,26 +40,30 @@
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Конфиденциальность — Privacy | poe2lab</title>
+    <title>Privacy | poe2lab</title>
     <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
     <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
-    <meta name="description" content="Какие данные хранит poe2lab и как удалить аккаунт. What data poe2lab stores and how to delete your account." />
+    <meta name="description" content="What data poe2lab stores and how to delete your account." />
     <link rel="canonical" href="https://poe2lab.net/privacy" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Конфиденциальность — Privacy","item":"https://poe2lab.net/privacy"}]}</script>
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/privacy" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/privacy" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/privacy" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Privacy","item":"https://poe2lab.net/privacy"}]}</script>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="poe2lab" />
     <meta property="og:url" content="https://poe2lab.net/privacy" />
-    <meta property="og:title" content="Конфиденциальность — Privacy | poe2lab" />
-    <meta property="og:description" content="Какие данные хранит poe2lab и как удалить аккаунт. What data poe2lab stores and how to delete your account." />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Privacy | poe2lab" />
+    <meta property="og:description" content="What data poe2lab stores and how to delete your account." />
     <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
     <meta property="og:image" content="https://poe2lab.net/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-VtlqgmBO.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CkRswu6H.css">
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Конфиденциальность</h1><p>Какие данные хранит poe2lab и как удалить аккаунт.</p></section><section lang="en"><h2>Privacy</h2><p>What data poe2lab stores and how to delete your account.</p></section><section lang="ru"><p>Без входа сайт ничего о вас не хранит на сервере: билд лежит только в вашем браузере.</p><p>Если вы входите (Google, Discord или почта), мы храним: адрес почты, имя и аватар из Google или Discord (если вход через них) и билды, которые вы сохранили. Это нужно только, чтобы показывать вам ваши билды.</p><p>Данные хранятся у Supabase (база данных и вход), сайт размещён на Cloudflare. Мы ничего не продаём и не передаём третьим лицам, рекламы нет. Cloudflare считает анонимную статистику посещений (сколько заходов, страницы, страны) — без cookie и без слежки за вами на других сайтах.</p><p>Билд с короткой ссылкой видит любой, у кого есть ссылка; ваша почта при этом не видна. Доступ по ссылке можно закрыть кнопкой 🔒.</p><p>Удалить аккаунт и все билды можно в любой момент: меню аккаунта → «Удалить аккаунт».</p><p>Кнопка «Сообщить»: мы храним текст, скриншоты, адрес для ответа (если указали) и билд (если приложили) — только чтобы разобраться и исправить. Это видим только мы.</p></section><section lang="en"><p>Without signing in, the site stores nothing about you on a server: your build lives only in your browser.</p><p>If you sign in (Google, Discord or email), we store your email address, your name and avatar from Google or Discord (if you sign in with them) and the builds you save — only to show you your builds.</p><p>Data is stored with Supabase (database and sign-in); the site is hosted on Cloudflare. We don't sell or share anything; there are no ads. Cloudflare collects anonymous visit statistics (visits, pages, countries) — no cookies and no tracking across other sites.</p><p>A build with a short link can be viewed by anyone who has the link; your email is not shown. You can disable link access with the 🔒 button.</p><p>You can delete your account and all builds at any time: account menu → &quot;Delete account&quot;.</p><p>The &quot;Feedback&quot; button: we store the text, screenshots, a reply address (if given) and the build (if attached) — only to investigate and fix. Only we can see them.</p></section><p><a href="/">Примерочная / Fitting room</a> · <a href="/tree">Дерево / Passive tree</a> · <a href="/items">Предметы / Items</a> · <a href="/runes">Руны / Runes</a> · <a href="/skills">Умения / Skills</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Атлас / Atlas</a> · <a href="/about">О сайте / About</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Privacy</h1><p>What data poe2lab stores and how to delete your account.</p><p>Without signing in, the site stores nothing about you on a server: your build lives only in your browser.</p><p>If you sign in (Google, Discord or email), we store your email address, your name and avatar from Google or Discord (if you sign in with them) and the builds you save — only to show you your builds.</p><p>Data is stored with Supabase (database and sign-in); the site is hosted on Cloudflare. We don't sell or share anything; there are no ads. Cloudflare collects anonymous visit statistics (visits, pages, countries) — no cookies and no tracking across other sites.</p><p>A build with a short link can be viewed by anyone who has the link; your email is not shown. You can disable link access with the 🔒 button.</p><p>You can delete your account and all builds at any time: account menu → &quot;Delete account&quot;.</p><p>The &quot;Feedback&quot; button: we store the text, screenshots, a reply address (if given) and the build (if attached) — only to investigate and fix. Only we can see them.</p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/privacy">Русский</a></p></main></div>
   </body>
 </html>

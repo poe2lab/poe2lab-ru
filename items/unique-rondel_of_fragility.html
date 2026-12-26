@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
     <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
@@ -27,26 +40,30 @@
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Круг уязвимости (Rondel of Fragility) — PoE 2 | poe2lab</title>
+    <title>Rondel of Fragility — Unique Amulet — PoE 2 | poe2lab</title>
     <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
     <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
-    <meta name="description" content="Круг уязвимости (Rondel of Fragility) — уникальный, Амулет в Path of Exile 2. +(20-30) к максимуму энергетического щита; 10% повышение скорости умений;…" />
+    <meta name="description" content="Rondel of Fragility — Unique Amulet in Path of Exile 2. +(20-30) to maximum Energy Shield; 10% increased Skill Speed; (12-15)% increased Critical Hit Chance" />
     <link rel="canonical" href="https://poe2lab.net/items/unique-rondel_of_fragility" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"База предметов PoE 2 — Path of Exile 2 Item Database","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Круг уязвимости (Rondel of Fragility)","item":"https://poe2lab.net/items/unique-rondel_of_fragility"}]}</script>
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/items/unique-rondel_of_fragility" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/items/unique-rondel_of_fragility" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/items/unique-rondel_of_fragility" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Item Database","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Rondel of Fragility","item":"https://poe2lab.net/items/unique-rondel_of_fragility"}]}</script>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="poe2lab" />
     <meta property="og:url" content="https://poe2lab.net/items/unique-rondel_of_fragility" />
-    <meta property="og:title" content="Круг уязвимости (Rondel of Fragility) — PoE 2 | poe2lab" />
-    <meta property="og:description" content="Круг уязвимости (Rondel of Fragility) — уникальный, Амулет в Path of Exile 2. +(20-30) к максимуму энергетического щита; 10% повышение скорости умений;…" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Rondel of Fragility — Unique Amulet — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Rondel of Fragility — Unique Amulet in Path of Exile 2. +(20-30) to maximum Energy Shield; 10% increased Skill Speed; (12-15)% increased Critical Hit Chance" />
     <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
     <meta property="og:image" content="https://poe2lab.net/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-VtlqgmBO.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CkRswu6H.css">
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Круг уязвимости</h1><p>Лунный амулет · Амулет</p><ul><li>Требуется: Уровень 14</li></ul><ul><li>+(20-30) к максимуму энергетического щита</li><li>10% повышение скорости умений</li><li>(12-15)% повышение шанса критического удара</li><li>-10% к сопротивлению всем стихиям</li><li>(20-30)% увеличение урона</li><li>Даёт умение: Усиливающий медальон</li></ul><h3>О предмете: Круг уязвимости</h3><p>Круг уязвимости — уникальный предмет в Path of Exile 2 на базе «Лунный амулет», тип: Амулет. Требуется: уровень 14.</p><h3>Даёт умение: Усиливающий медальон</h3><p>Герой высвобождает дремлющую силу из своего амулета на короткое время, приобретая положительный эффект, который увеличивает бонусы, получаемые от надетого амулета. Поддержание накапливает стадии, делая положительный эффект сильнее и обновляя его длительность.</p><h3>База предмета</h3><p><a href="/items/FourAmulet6">Лунный амулет</a></p><h3>Другие уникальные: Амулет</h3><p><a href="/items/unique-the_anvil">Наковальня</a> · <a href="/items/unique-yoke_of_suffering">Бремя страданий</a> · <a href="/items/unique-carnage_heart">Сердце бойни</a> · <a href="/items/unique-revered_resin">Почтенная смола</a> · <a href="/items/unique-stone_of_lazhwar">Камень Лазвара</a> · <a href="/items/unique-surefooted_sigil">Медальон твёрдого шага</a> · <a href="/items/unique-idol_of_uldurn">Идол Улдурна</a> · <a href="/items/unique-astramentis">Астраментис</a></p></section><section lang="en"><h2>Rondel of Fragility</h2><p>Lunar Amulet · Amulet</p><ul><li>Requires: Level 14</li></ul><ul><li>+(20-30) to maximum Energy Shield</li><li>10% increased Skill Speed</li><li>(12-15)% increased Critical Hit Chance</li><li>-10% to all Elemental Resistances</li><li>(20-30)% increased Damage</li><li>Grants Skill: Empower Medallion</li></ul><h3>About Rondel of Fragility</h3><p>Rondel of Fragility is a unique item in Path of Exile 2 based on Lunar Amulet, type: Amulet. Requires: level 14.</p><h3>Grants skill: Empower Medallion</h3><p>Draw out latent power from your amulet for a short time, granting you a Buff that increases the bonuses gained from your equipped Amulet. Channelling gains stages, making the Buff more powerful and refreshing it's duration.</p><h3>Item base</h3><p><a href="/items/FourAmulet6">Lunar Amulet</a></p><h3>Other uniques: Amulet</h3><p><a href="/items/unique-the_anvil">The Anvil</a> · <a href="/items/unique-yoke_of_suffering">Yoke of Suffering</a> · <a href="/items/unique-carnage_heart">Carnage Heart</a> · <a href="/items/unique-revered_resin">Revered Resin</a> · <a href="/items/unique-stone_of_lazhwar">Stone of Lazhwar</a> · <a href="/items/unique-surefooted_sigil">Surefooted Sigil</a> · <a href="/items/unique-idol_of_uldurn">Idol of Uldurn</a> · <a href="/items/unique-astramentis">Astramentis</a></p></section><p><a href="/">Примерочная / Fitting room</a> · <a href="/tree">Дерево / Passive tree</a> · <a href="/items">Предметы / Items</a> · <a href="/runes">Руны / Runes</a> · <a href="/skills">Умения / Skills</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Атлас / Atlas</a> · <a href="/about">О сайте / About</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Rondel of Fragility</h1><p>Lunar Amulet · Amulet</p><ul><li>Requires: Level 14</li></ul><ul><li>+(20-30) to maximum Energy Shield</li><li>10% increased Skill Speed</li><li>(12-15)% increased Critical Hit Chance</li><li>-10% to all Elemental Resistances</li><li>(20-30)% increased Damage</li><li>Grants Skill: Empower Medallion</li></ul><h3>About Rondel of Fragility</h3><p>Rondel of Fragility is a unique item in Path of Exile 2 based on Lunar Amulet, type: Amulet. Requires: level 14.</p><h3>Grants skill: Empower Medallion</h3><p>Draw out latent power from your amulet for a short time, granting you a Buff that increases the bonuses gained from your equipped Amulet. Channelling gains stages, making the Buff more powerful and refreshing it's duration.</p><h3>Item base</h3><p><a href="/items/FourAmulet6">Lunar Amulet</a></p><h3>Other uniques: Amulet</h3><p><a href="/items/unique-the_anvil">The Anvil</a> · <a href="/items/unique-yoke_of_suffering">Yoke of Suffering</a> · <a href="/items/unique-carnage_heart">Carnage Heart</a> · <a href="/items/unique-revered_resin">Revered Resin</a> · <a href="/items/unique-stone_of_lazhwar">Stone of Lazhwar</a> · <a href="/items/unique-surefooted_sigil">Surefooted Sigil</a> · <a href="/items/unique-idol_of_uldurn">Idol of Uldurn</a> · <a href="/items/unique-astramentis">Astramentis</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-rondel_of_fragility">Русский</a></p></main></div>
   </body>
 </html>

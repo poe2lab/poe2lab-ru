@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
     <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
@@ -27,26 +40,30 @@
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Жестокое цветение (Bitterbloom) — PoE 2 | poe2lab</title>
+    <title>Bitterbloom — Unique Body Armour — PoE 2 | poe2lab</title>
     <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
     <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
-    <meta name="description" content="Жестокое цветение (Bitterbloom) — уникальный, Нательный доспех в Path of Exile 2. (50-100)% увеличение энергетического щита; +(50-100) к максимуму маны; 50%…" />
+    <meta name="description" content="Bitterbloom — Unique Body Armour in Path of Exile 2. (50-100)% increased Energy Shield; +(50-100) to maximum Mana; 50% increased Energy Shield Recharge Rate" />
     <link rel="canonical" href="https://poe2lab.net/items/unique-bitterbloom" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"База предметов PoE 2 — Path of Exile 2 Item Database","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Жестокое цветение (Bitterbloom)","item":"https://poe2lab.net/items/unique-bitterbloom"}]}</script>
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/items/unique-bitterbloom" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/items/unique-bitterbloom" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/items/unique-bitterbloom" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Item Database","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Bitterbloom","item":"https://poe2lab.net/items/unique-bitterbloom"}]}</script>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="poe2lab" />
     <meta property="og:url" content="https://poe2lab.net/items/unique-bitterbloom" />
-    <meta property="og:title" content="Жестокое цветение (Bitterbloom) — PoE 2 | poe2lab" />
-    <meta property="og:description" content="Жестокое цветение (Bitterbloom) — уникальный, Нательный доспех в Path of Exile 2. (50-100)% увеличение энергетического щита; +(50-100) к максимуму маны; 50%…" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Bitterbloom — Unique Body Armour — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Bitterbloom — Unique Body Armour in Path of Exile 2. (50-100)% increased Energy Shield; +(50-100) to maximum Mana; 50% increased Energy Shield Recharge Rate" />
     <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
     <meta property="og:image" content="https://poe2lab.net/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-VtlqgmBO.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CkRswu6H.css">
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Жестокое цветение</h1><p>Наряд из перьев · Нательный доспех</p><ul><li>Энергетический щит: 70</li><li>Требуется: Уровень 5, Интеллект 11</li></ul><ul><li>(50-100)% увеличение энергетического щита</li><li>+(50-100) к максимуму маны</li><li>50% повышение скорости перезарядки энергетического щита</li><li>Перезарядка энергетического щита начинается, когда вы используете флакон маны</li></ul><h3>О предмете: Жестокое цветение</h3><p>Жестокое цветение — уникальный предмет в Path of Exile 2 на базе «Наряд из перьев», тип: Нательный доспех. Требуется: уровень 5, интеллект 11. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/items/FourBodyInt2">Наряд из перьев</a></p><h3>Другие уникальные: Нательный доспех</h3><p><a href="/items/unique-blackbraid">Чёрное плетение</a> · <a href="/items/unique-foxshade">Лисья тень</a> · <a href="/items/unique-apron_of_emiran">Передник Эмирана</a> · <a href="/items/unique-bramblejack">Колючий панцирь</a> · <a href="/items/unique-bristleboar">Ощетинившийся вепрь</a> · <a href="/items/unique-coat_of_red">Алый покров</a> · <a href="/items/unique-enfolding_dawn">Окутывающий рассвет</a> · <a href="/items/unique-ghostwrithe">Призрачные изгибы</a></p></section><section lang="en"><h2>Bitterbloom</h2><p>Feathered Robe · Body Armour</p><ul><li>Energy Shield: 70</li><li>Requires: Level 5, Int 11</li></ul><ul><li>(50-100)% increased Energy Shield</li><li>+(50-100) to maximum Mana</li><li>50% increased Energy Shield Recharge Rate</li><li>Energy Shield Recharge starts when you use a Mana Flask</li></ul><h3>About Bitterbloom</h3><p>Bitterbloom is a unique item in Path of Exile 2 based on Feathered Robe, type: Body Armour. Requires: level 5, Intelligence 11. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourBodyInt2">Feathered Robe</a></p><h3>Other uniques: Body Armour</h3><p><a href="/items/unique-blackbraid">Blackbraid</a> · <a href="/items/unique-foxshade">Foxshade</a> · <a href="/items/unique-apron_of_emiran">Apron of Emiran</a> · <a href="/items/unique-bramblejack">Bramblejack</a> · <a href="/items/unique-bristleboar">Bristleboar</a> · <a href="/items/unique-coat_of_red">Coat of Red</a> · <a href="/items/unique-enfolding_dawn">Enfolding Dawn</a> · <a href="/items/unique-ghostwrithe">Ghostwrithe</a></p></section><p><a href="/">Примерочная / Fitting room</a> · <a href="/tree">Дерево / Passive tree</a> · <a href="/items">Предметы / Items</a> · <a href="/runes">Руны / Runes</a> · <a href="/skills">Умения / Skills</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Атлас / Atlas</a> · <a href="/about">О сайте / About</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Bitterbloom</h1><p>Feathered Robe · Body Armour</p><ul><li>Energy Shield: 70</li><li>Requires: Level 5, Int 11</li></ul><ul><li>(50-100)% increased Energy Shield</li><li>+(50-100) to maximum Mana</li><li>50% increased Energy Shield Recharge Rate</li><li>Energy Shield Recharge starts when you use a Mana Flask</li></ul><h3>About Bitterbloom</h3><p>Bitterbloom is a unique item in Path of Exile 2 based on Feathered Robe, type: Body Armour. Requires: level 5, Intelligence 11. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourBodyInt2">Feathered Robe</a></p><h3>Other uniques: Body Armour</h3><p><a href="/items/unique-blackbraid">Blackbraid</a> · <a href="/items/unique-foxshade">Foxshade</a> · <a href="/items/unique-apron_of_emiran">Apron of Emiran</a> · <a href="/items/unique-bramblejack">Bramblejack</a> · <a href="/items/unique-bristleboar">Bristleboar</a> · <a href="/items/unique-coat_of_red">Coat of Red</a> · <a href="/items/unique-enfolding_dawn">Enfolding Dawn</a> · <a href="/items/unique-ghostwrithe">Ghostwrithe</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-bitterbloom">Русский</a></p></main></div>
   </body>
 </html>

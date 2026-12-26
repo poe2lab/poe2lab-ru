@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
     <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
@@ -27,26 +40,30 @@
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Кольцо снарядов II (Burst Nova) — поддержка — PoE 2 | poe2lab</title>
+    <title>Burst Nova — support — PoE 2 | poe2lab</title>
     <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
     <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
-    <meta name="description" content="Кольцо снарядов II (Burst Nova) — поддержка в Path of Exile 2. Усиливает умения снарядов. Усиленные умения выпускают дополнительные снаряды по кругу ценой…" />
+    <meta name="description" content="Burst Nova — support in Path of Exile 2. Supports Projectile Skills, making them fire extra Projectiles in a circle, at the cost of damage and gaining a…" />
     <link rel="canonical" href="https://poe2lab.net/skills/burst-nova" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2 — Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Кольцо снарядов II (Burst Nova)","item":"https://poe2lab.net/skills/burst-nova"}]}</script>
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/burst-nova" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/burst-nova" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/burst-nova" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Burst Nova","item":"https://poe2lab.net/skills/burst-nova"}]}</script>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="poe2lab" />
     <meta property="og:url" content="https://poe2lab.net/skills/burst-nova" />
-    <meta property="og:title" content="Кольцо снарядов II (Burst Nova) — поддержка — PoE 2 | poe2lab" />
-    <meta property="og:description" content="Кольцо снарядов II (Burst Nova) — поддержка в Path of Exile 2. Усиливает умения снарядов. Усиленные умения выпускают дополнительные снаряды по кругу ценой…" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Burst Nova — support — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Burst Nova — support in Path of Exile 2. Supports Projectile Skills, making them fire extra Projectiles in a circle, at the cost of damage and gaining a…" />
     <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
     <meta property="og:image" content="https://poe2lab.net/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-VtlqgmBO.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CkRswu6H.css">
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Кольцо снарядов II</h1><p>Усиливает умения снарядов. Усиленные умения выпускают дополнительные снаряды по кругу ценой сниженного урона и появления перезарядки. Не усиливает умения, выпускающие снаряды дождём. Не может усиливать умения, уже обладающие перезарядкой.</p><ul><li>Усиленные умения выпускают дополнительных снарядов: 6</li><li>Усиленные умения выпускают снаряды кольцом</li><li>Усиленные умения наносят на 50% меньше урона</li></ul><h3>О камне: Кольцо снарядов II</h3><p>Кольцо снарядов II — камень поддержки в Path of Exile 2. Уровень камня поддержки: 4. Подходит к умениям: 37 из 314.</p><h3>Рекомендуется для умений</h3><p><a href="/skills/falling-thunder">Раскаты грома</a> · <a href="/skills/gas-arrow">Газовая стрела</a> · <a href="/skills/ice-shot">Ледяной выстрел</a> · <a href="/skills/lightning-arrow">Стрела молнии</a> · <a href="/skills/molten-blast">Магмовый взрыв</a> · <a href="/skills/poisonburst-arrow">Ядовитая взрывная стрела</a></p></section><section lang="en"><h2>Burst Nova</h2><p>Supports Projectile Skills, making them fire extra Projectiles in a circle, at the cost of damage and gaining a Cooldown. Does not Support Skills which rain down Projectiles from above. Cannot Support Skills which already have a Cooldown.</p><ul><li>Supported Skills fire 6 additional Projectiles</li><li>Supported Skills fire Projectiles in a circle</li><li>Supported Skills deal 50% less Damage</li></ul><h3>About Burst Nova</h3><p>Burst Nova is a support gem in Path of Exile 2. Support gem level: 4. Fits 37 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/falling-thunder">Falling Thunder</a> · <a href="/skills/gas-arrow">Gas Arrow</a> · <a href="/skills/ice-shot">Ice Shot</a> · <a href="/skills/lightning-arrow">Lightning Arrow</a> · <a href="/skills/molten-blast">Molten Blast</a> · <a href="/skills/poisonburst-arrow">Poisonburst Arrow</a></p></section><p><a href="/">Примерочная / Fitting room</a> · <a href="/tree">Дерево / Passive tree</a> · <a href="/items">Предметы / Items</a> · <a href="/runes">Руны / Runes</a> · <a href="/skills">Умения / Skills</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Атлас / Atlas</a> · <a href="/about">О сайте / About</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Burst Nova</h1><p>Supports Projectile Skills, making them fire extra Projectiles in a circle, at the cost of damage and gaining a Cooldown. Does not Support Skills which rain down Projectiles from above. Cannot Support Skills which already have a Cooldown.</p><ul><li>Supported Skills fire 6 additional Projectiles</li><li>Supported Skills fire Projectiles in a circle</li><li>Supported Skills deal 50% less Damage</li></ul><h3>About Burst Nova</h3><p>Burst Nova is a support gem in Path of Exile 2. Support gem level: 4. Fits 37 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/falling-thunder">Falling Thunder</a> · <a href="/skills/gas-arrow">Gas Arrow</a> · <a href="/skills/ice-shot">Ice Shot</a> · <a href="/skills/lightning-arrow">Lightning Arrow</a> · <a href="/skills/molten-blast">Molten Blast</a> · <a href="/skills/poisonburst-arrow">Poisonburst Arrow</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/burst-nova">Русский</a></p></main></div>
   </body>
 </html>

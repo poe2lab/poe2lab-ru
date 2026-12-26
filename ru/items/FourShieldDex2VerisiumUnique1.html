@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Рунномастерский деревянный баклер (Runemastered Wooden Buckler)</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Рунномастерский деревянный баклер (Runemastered Wooden Buckler) — Баклер в Path of Exile 2. Даёт умение: Парирование" />
+    <link rel="canonical" href="https://poe2lab.net/ru/items/FourShieldDex2VerisiumUnique1" />
+    <meta name="robots" content="noindex, follow" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"База предметов PoE 2","item":"https://poe2lab.net/ru/items"},{"@type":"ListItem","position":3,"name":"Рунномастерский деревянный баклер (Runemastered Wooden Buckler)","item":"https://poe2lab.net/ru/items/FourShieldDex2VerisiumUnique1"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ru/items/FourShieldDex2VerisiumUnique1" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Рунномастерский деревянный баклер (Runemastered Wooden Buckler)" />
+    <meta property="og:description" content="Рунномастерский деревянный баклер (Runemastered Wooden Buckler) — Баклер в Path of Exile 2. Даёт умение: Парирование" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Рунномастерский деревянный баклер</h1><p>Баклер</p><ul><li>Уклонение: 90</li><li>Рунический барьер: 18</li><li>Шанс блока: 20%</li><li>Требуется: Уровень 38, Ловкость 54</li></ul><ul><li>Даёт умение: Парирование</li></ul><h3>О предмете: Рунномастерский деревянный баклер</h3><p>Рунномастерский деревянный баклер — база предмета в Path of Exile 2, тип: Баклер. Требуется: уровень 38, ловкость 54. По величине защиты — место 16 из 22 среди баз этого типа с такой же защитой. Возможные обычные свойства: префиксов — 6, суффиксов — 13.</p><h3>Даёт умение: Парирование</h3><p>Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её.</p><h3>Лучшие префиксы (T1)</h3><ul><li>+(235-261) к уклонению (предмет 75 ур.)</li><li>(101-110)% увеличение уклонения (предмет 75 ур.)</li><li>(39-42)% увеличение уклонения / +(95-136) к порогу оглушения (предмет 74 ур.)</li><li>+(180-199) к максимуму здоровья (предмет 70 ур.)</li><li>(25-30)% увеличение шанса блока (предмет 65 ур.)</li><li>От (101-151) до (152-220) физического урона шипами (предмет 74 ур.)</li></ul><h3>Лучшие суффиксы (T1)</h3><ul><li>+(24-27)% к сопротивлению хаосу (предмет 81 ур.)</li><li>+(41-45)% к сопротивлению холоду (предмет 82 ур.)</li><li>+(31-33) к ловкости (предмет 74 ур.)</li><li>Дарует отклонение урона в размере (24-26)% от уклонения (предмет 81 ур.)</li><li>+(41-45)% к сопротивлению огню (предмет 82 ур.)</li><li>+(41-45)% к сопротивлению молнии (предмет 82 ур.)</li><li>35% снижение требований к характеристикам (предмет 60 ур.)</li><li>+3% к максимальному сопротивлению хаосу (предмет 81 ур.)</li><li>+3% к максимальному сопротивлению холоду (предмет 81 ур.)</li><li>+3% к максимальному сопротивлению огню (предмет 81 ур.)</li><li>+3% к максимальному сопротивлению молнии (предмет 81 ур.)</li><li>+2% к максимуму сопротивлений всем стихиям (предмет 81 ур.)</li><li>+(254-304) к порогу оглушения (предмет 72 ур.)</li></ul><h3>Похожие базы: Баклер</h3><p><a href="/ru/items/FourShieldDex8">Баклер с остриём</a> · <a href="/ru/items/FourShieldDex7">Баклер с кольцами</a> · <a href="/ru/items/FourShieldDex9">Витой баклер</a> · <a href="/ru/items/FourShieldDex2Cruel">Дубовый баклер</a> · <a href="/ru/items/FourShieldDex3Cruel">Расписной баклер</a> · <a href="/ru/items/FourShieldDex10">Перламутровый баклер</a> · <a href="/ru/items/FourShieldDex6">Баклер с шипом</a> · <a href="/ru/items/FourShieldDex5Cruel">Кручёный баклер</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/FourShieldDex2VerisiumUnique1">English</a></p></main></div>
+  </body>
+</html>

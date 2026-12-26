@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>О сайте и новости | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Что умеет poe2lab: примерочная, урон умений, дерево пассивок, база предметов, импорт билдов. Новости и источники данных." />
+    <link rel="canonical" href="https://poe2lab.net/ru/about" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/about" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/about" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/about" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"О сайте и новости","item":"https://poe2lab.net/ru/about"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ru/about" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="О сайте и новости | poe2lab" />
+    <meta property="og:description" content="Что умеет poe2lab: примерочная, урон умений, дерево пассивок, база предметов, импорт билдов. Новости и источники данных." />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>О сайте и новости</h1><p>Что умеет poe2lab: примерочная, урон умений, дерево пассивок, база предметов, импорт билдов. Новости и источники данных.</p><p>Бесплатный сайт в браузере, на русском и английском, без установки и регистрации. Собирайте персонажа так же, как в игре: вещи, дерево пассивок, умения — и сразу видите здоровье, защиту и урон.</p><p><b>Примерочная</b>: Надевайте вещи в слоты и смотрите окно «Герой», как в игре. Редкие вещи собираются из настоящих модов с тирами: сущности, руны, ядра, осквернение, катализаторы. Вещь можно вставить из игры (Ctrl+C).</p><p><b>Урон умений</b>: Урон в секунду с поддержками, конверсией, критами, аурами, проклятиями, шоком, миньонами и уроном от состояний.</p><p><b>Дерево пассивок</b>: Восхождения, очки наборов оружия, самоцветы с радиусом, помазания. «Оценка узлов» подсвечивает, что рядом даст больше урона или защиты за очко.</p><p><b>База предметов</b>: Все базы и уникальные с вариантами, пулы модов с тирами, культивация ваал, веризиевая наковальня.</p><p><b>Умения и поддержки</b>: Камни умений и поддержек с описаниями из игры, свойства по уровням, совместимость поддержек.</p><p><b>Билды игроков</b>: Билды, которыми поделились игроки: фильтр по умению, сортировка по урону и лайкам. Свой билд можно опубликовать из «Моих билдов».</p><h3>Новости</h3><ul><li>2026-12-23 — Патч 1.0.1: числа взяты прямо из файлов игры — урон и расход маны умений (Циклон, Рассекатель миров, болты арбалета и др.), «% урона» на кольцах и амулетах, требования нагрудников 54+ уровня, новые руннокованые базы (в том числе для Красного клюва, Укуса зимы, Ложки Сеске), 2 обогащённых амулета, Идол летучей мыши, поддержки «Токсичный осадок» и «Рассеянные фрагменты», кровавые метки щитов. Дерево — по 1.0.1: у Следопыта «Путь чародейки / воина» открывает второй старт и даёт 4 очка, у Оракула «Переплетённые реальности» — зону вокруг ключевых пассивок. Ещё ~95 уникальных обновлены до 1.0.</li><li>2026-12-12 — Механики 1.0: щиты — ростовые, гербовые и тарджеты (фильтр на странице «Предметы»); радиус самоцветов −30%; в «Условиях» — сломанная броня, иссушение и критическая слабость врага; в два оружия — средняя скорость атаки; Регулирование зарядов и ключевая «Объятия ночи» — по-новому; убраны удалённые пассивки восхождений; поддержки — учтено больше эффектов.</li><li>2026-12-12 — Вещи, моды, умения и поддержки обновлены до 1.0: новые базы (мечи, кинжалы, ловушки Тени), новые моды оружия заклинателя и бижутерии, ~130 новых умений и ~90 поддержек, руны и сущности 1.0. Свойства новых уникальных появятся, когда их добавит Path of Building. Билды, собранные на 0.5, открываются, но часть старых модов в 1.0 не выпадает — такие вещи импорт распознаёт частично.</li><li>2026-12-11 — Новый раздел «Атлас» — атласное дерево 1.0: основное дерево и деревья лиг (Разлом, Экспедиция, Делириум, Ритуал, Бездна, Храм Атзири) со своими очками, тексты узлов по-русски из игры, выбор узлов с путём и ссылка на свой выбор. А в примерочной — кнопка «Файл для игры»: билд для планировщика билдов в самой игре.</li><li>2026-12-11 — Русские названия и описания новых пассивок, восхождений (Мастер оружия, Рыцарь, Убийца, Лазутчик) и уникальных — из игры 1.0. В каталоге уникальных — 68 новых предметов 1.0 (свойства появятся с обновлением вещей). Убраны поддержки и сущности, которых в 1.0 больше нет.</li><li>2026-12-10 — Дерево пассивок 1.0 (по экспорту разработчиков): новые классы Дуэлянт (Рыцарь, Мастер оружия) и Тень (Убийца, Лазутчик), акты 5–6 вместо интерлюдий, новое дерево пассивок и выбор вариантов у восхождений, до 6 ячеек оберегов, новые правила восприимчивости и состояний (яд, кровотечение, поджог). Можно развернуть дерево на весь экран, при отдалении видны иконки узлов.</li><li>2026-12-06 — Ресурсы восхождений: адское пламя, тьма, нестабильность, комбо, Архонт. Число миньонов и тотемов в уроне. Новый логотип.</li><li>2026-12-05 — Библиотека билдов игроков (фильтр по умению, лайки), миньоны, урон от поджога / яда / кровотечения, ауры и проклятия, восприимчивость, похищение, эхо, оценка узлов дерева, отмена изменений (Ctrl+Z), вход через Discord и почту, зеркало для России.</li><li>2026-12-04 — Сайт открыт: примерочная с крафтом, дерево пассивок, урон умений, импорт из PoB / poe.ninja, «Мои билды».</li></ul><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/about">English</a></p></main></div>
+  </body>
+</html>

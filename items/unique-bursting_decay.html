@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
     <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
@@ -27,26 +40,30 @@
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Взрывное разложение (Bursting Decay) — уникальный, Кольцо — PoE 2</title>
+    <title>Bursting Decay — Unique Ring — PoE 2 | poe2lab</title>
     <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
     <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
-    <meta name="description" content="Взрывное разложение (Bursting Decay) — уникальный, Кольцо в Path of Exile 2. Дарует 1 дополнительную ячейку умений; (15-25)% повышение редкости найденных…" />
+    <meta name="description" content="Bursting Decay — Unique Ring in Path of Exile 2. Grants 1 additional Skill Slot; (15-25)% increased Rarity of Items found; +(17-23)% to Chaos Resistance" />
     <link rel="canonical" href="https://poe2lab.net/items/unique-bursting_decay" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"База предметов PoE 2 — Path of Exile 2 Item Database","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Взрывное разложение (Bursting Decay)","item":"https://poe2lab.net/items/unique-bursting_decay"}]}</script>
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/items/unique-bursting_decay" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/items/unique-bursting_decay" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/items/unique-bursting_decay" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Item Database","item":"https://poe2lab.net/items"},{"@type":"ListItem","position":3,"name":"Bursting Decay","item":"https://poe2lab.net/items/unique-bursting_decay"}]}</script>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="poe2lab" />
     <meta property="og:url" content="https://poe2lab.net/items/unique-bursting_decay" />
-    <meta property="og:title" content="Взрывное разложение (Bursting Decay) — уникальный, Кольцо — PoE 2" />
-    <meta property="og:description" content="Взрывное разложение (Bursting Decay) — уникальный, Кольцо в Path of Exile 2. Дарует 1 дополнительную ячейку умений; (15-25)% повышение редкости найденных…" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Bursting Decay — Unique Ring — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Bursting Decay — Unique Ring in Path of Exile 2. Grants 1 additional Skill Slot; (15-25)% increased Rarity of Items found; +(17-23)% to Chaos Resistance" />
     <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
     <meta property="og:image" content="https://poe2lab.net/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-VtlqgmBO.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CkRswu6H.css">
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Взрывное разложение</h1><p>Кольцо без камня · Кольцо</p><ul><li>Требуется: Уровень 60</li></ul><ul><li>Дарует 1 дополнительную ячейку умений</li><li>(15-25)% повышение редкости найденных предметов</li><li>+(17-23)% к сопротивлению хаосу</li><li>Теряет 5% здоровья в секунду</li><li>наносят дополнительный физический урон в размере 3% от максимума здоровья</li></ul><h3>О предмете: Взрывное разложение</h3><p>Взрывное разложение — уникальный предмет в Path of Exile 2 на базе «Кольцо без камня», тип: Кольцо. Требуется: уровень 60.</p><h3>База предмета</h3><p><a href="/items/FourRing11">Кольцо без камня</a></p><h3>Другие уникальные: Кольцо</h3><p><a href="/items/unique-ventor_s_gamble">Игра Вентора</a> · <a href="/items/unique-prized_pain">Заветная боль</a> · <a href="/items/unique-berek_s_grip">Уловка Берека</a> · <a href="/items/unique-berek_s_pass">Прыть Берека</a> · <a href="/items/unique-berek_s_respite">Передышка Берека</a> · <a href="/items/unique-the_taming">Укрощение</a> · <a href="/items/unique-andvarius">Андвариус</a> · <a href="/items/unique-eshtera_s_path">Путь Эштеры</a></p></section><section lang="en"><h2>Bursting Decay</h2><p>Unset Ring · Ring</p><ul><li>Requires: Level 60</li></ul><ul><li>Grants 1 additional Skill Slot</li><li>(15-25)% increased Rarity of Items found</li><li>+(17-23)% to Chaos Resistance</li><li>Lose 5% of maximum Life per second</li><li>Attacks have added Physical damage equal to 3% of maximum Life</li></ul><h3>About Bursting Decay</h3><p>Bursting Decay is a unique item in Path of Exile 2 based on Unset Ring, type: Ring. Requires: level 60.</p><h3>Item base</h3><p><a href="/items/FourRing11">Unset Ring</a></p><h3>Other uniques: Ring</h3><p><a href="/items/unique-ventor_s_gamble">Ventor's Gamble</a> · <a href="/items/unique-prized_pain">Prized Pain</a> · <a href="/items/unique-berek_s_grip">Berek's Grip</a> · <a href="/items/unique-berek_s_pass">Berek's Pass</a> · <a href="/items/unique-berek_s_respite">Berek's Respite</a> · <a href="/items/unique-the_taming">The Taming</a> · <a href="/items/unique-andvarius">Andvarius</a> · <a href="/items/unique-eshtera_s_path">Eshtera's Path</a></p></section><p><a href="/">Примерочная / Fitting room</a> · <a href="/tree">Дерево / Passive tree</a> · <a href="/items">Предметы / Items</a> · <a href="/runes">Руны / Runes</a> · <a href="/skills">Умения / Skills</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Атлас / Atlas</a> · <a href="/about">О сайте / About</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Bursting Decay</h1><p>Unset Ring · Ring</p><ul><li>Requires: Level 60</li></ul><ul><li>Grants 1 additional Skill Slot</li><li>(15-25)% increased Rarity of Items found</li><li>+(17-23)% to Chaos Resistance</li><li>Lose 5% of maximum Life per second</li><li>Attacks have added Physical damage equal to 3% of maximum Life</li></ul><h3>About Bursting Decay</h3><p>Bursting Decay is a unique item in Path of Exile 2 based on Unset Ring, type: Ring. Requires: level 60.</p><h3>Item base</h3><p><a href="/items/FourRing11">Unset Ring</a></p><h3>Other uniques: Ring</h3><p><a href="/items/unique-ventor_s_gamble">Ventor's Gamble</a> · <a href="/items/unique-prized_pain">Prized Pain</a> · <a href="/items/unique-berek_s_grip">Berek's Grip</a> · <a href="/items/unique-berek_s_pass">Berek's Pass</a> · <a href="/items/unique-berek_s_respite">Berek's Respite</a> · <a href="/items/unique-the_taming">The Taming</a> · <a href="/items/unique-andvarius">Andvarius</a> · <a href="/items/unique-eshtera_s_path">Eshtera's Path</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-bursting_decay">Русский</a></p></main></div>
   </body>
 </html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Крепость духа (Strong Hearted) — поддержка — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Крепость духа (Strong Hearted) — поддержка в Path of Exile 2. Усиливает умения с постоянными положительными эффектами. Пока усиленное умение активно,…" />
+    <link rel="canonical" href="https://poe2lab.net/ru/skills/strong-hearted" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/strong-hearted" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/strong-hearted" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/strong-hearted" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Крепость духа (Strong Hearted)","item":"https://poe2lab.net/ru/skills/strong-hearted"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ru/skills/strong-hearted" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Крепость духа (Strong Hearted) — поддержка — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Крепость духа (Strong Hearted) — поддержка в Path of Exile 2. Усиливает умения с постоянными положительными эффектами. Пока усиленное умение активно,…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Крепость духа</h1><p>Усиливает умения с постоянными положительными эффектами. Пока усиленное умение активно, наложенный на вас шок длится меньше.</p><ul><li>На 50% меньше длительности шока на вас пока активно усиленное умение</li></ul><h3>О камне: Крепость духа</h3><p>Крепость духа — камень поддержки в Path of Exile 2. Уровень камня поддержки: 3. Подходит к умениям: 63 из 314. Увеличивает резерв духа на 15.</p><h3>Рекомендуется для умений</h3><p><a href="/ru/skills/archmage">Архимаг</a> · <a href="/ru/skills/arctic-armour">Северная броня</a> · <a href="/ru/skills/attrition">Измор</a> · <a href="/ru/skills/barkskin">Дубовая кожа</a> · <a href="/ru/skills/blasphemy">Богохульство</a> · <a href="/ru/skills/blink">Скачок</a> · <a href="/ru/skills/briarpatch">Колючие кусты</a> · <a href="/ru/skills/charge-regulation">Управление зарядами</a> · <a href="/ru/skills/combat-frenzy">Боевое бешенство</a> · <a href="/ru/skills/elemental-conflux">Слияние стихий</a> · <a href="/ru/skills/eternal-rage">Вечная ярость</a> · <a href="/ru/skills/ghost-dance">Призрачный танец</a> · <a href="/ru/skills/herald-of-blood">Вестник крови</a> · <a href="/ru/skills/herald-of-thunder">Вестник грома</a> · <a href="/ru/skills/leylines">Силовые линии</a> · <a href="/ru/skills/lingering-illusion">Временная иллюзия</a> · <a href="/ru/skills/sacrifice">Принесение в жертву</a> · <a href="/ru/skills/savage-fury">Дикая ярость</a> · <a href="/ru/skills/trinity">Триединство</a> · <a href="/ru/skills/withering-presence">Истощающее присутствие</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/strong-hearted">English</a></p></main></div>
+  </body>
+</html>

@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
     <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
     <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
@@ -27,26 +40,30 @@
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Шквал клинков (Whirling Blades) — умение — PoE 2 | poe2lab</title>
+    <title>Whirling Blades — skill — PoE 2 | poe2lab</title>
     <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
     <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
-    <meta name="description" content="Шквал клинков (Whirling Blades) — умение в Path of Exile 2. Герой кружится вперёд и разбрасывает ножи по спирали вокруг себя, прокалывая поражённые цели.…" />
+    <meta name="description" content="Whirling Blades — skill in Path of Exile 2. Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit…" />
     <link rel="canonical" href="https://poe2lab.net/skills/whirling-blades" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2 — Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Шквал клинков (Whirling Blades)","item":"https://poe2lab.net/skills/whirling-blades"}]}</script>
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/whirling-blades" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/whirling-blades" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/whirling-blades" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Whirling Blades","item":"https://poe2lab.net/skills/whirling-blades"}]}</script>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="poe2lab" />
     <meta property="og:url" content="https://poe2lab.net/skills/whirling-blades" />
-    <meta property="og:title" content="Шквал клинков (Whirling Blades) — умение — PoE 2 | poe2lab" />
-    <meta property="og:description" content="Шквал клинков (Whirling Blades) — умение в Path of Exile 2. Герой кружится вперёд и разбрасывает ножи по спирали вокруг себя, прокалывая поражённые цели.…" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Whirling Blades — skill — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Whirling Blades — skill in Path of Exile 2. Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit…" />
     <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
     <meta property="og:image" content="https://poe2lab.net/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-VtlqgmBO.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CkRswu6H.css">
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><section lang="ru"><h1>Шквал клинков</h1><p>Герой кружится вперёд и разбрасывает ножи по спирали вокруг себя, прокалывая поражённые цели. Одну и ту же цель могут поразить несколько ножей. При ударе из засады бросает дополнительные ножи на основе количества израсходованной тьмы.</p><ul><li>Атака, Снаряд, Физический</li><li>Расход на 20 ур.: 71 маны</li></ul><h3>О камне: Шквал клинков</h3><p>Шквал клинков — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 7. Подходит поддержек: 216 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th><th>Мана</th></tr><tr><td>1</td><td>30%</td><td>10</td></tr><tr><td>5</td><td>43%</td><td>18</td></tr><tr><td>10</td><td>57%</td><td>30</td></tr><tr><td>15</td><td>71%</td><td>48</td></tr><tr><td>20</td><td>87%</td><td>71</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Выпускает снарядов: 5</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/skills/brutality-i">Жестокость I</a> · <a href="/skills/rapid-attacks-i">Быстрые атаки I</a> · <a href="/skills/brutality-ii">Жестокость II</a> · <a href="/skills/longshot-i">Дальний выстрел I</a> · <a href="/skills/longshot-ii">Дальний выстрел II</a> · <a href="/skills/retreat-ii">Отступление II</a> · <a href="/skills/impale">Прокол</a> · <a href="/skills/rapid-attacks-ii">Быстрые атаки II</a> · <a href="/skills/pure-brutality">Чистая жестокость</a> · <a href="/skills/heft">Тяжесть</a> · <a href="/skills/inner-rage">Внутренняя ярость</a> · <a href="/skills/ricochet-i">Рикошет I</a> · <a href="/skills/ricochet-ii">Рикошет II</a> · <a href="/skills/fork">Разветвление</a> · <a href="/skills/retreat-i">Отступление I</a></p><h3>Похожие умения</h3><p><a href="/skills/cluster-trap">Кассетная ловушка</a> · <a href="/skills/ethereal-knives">Бесплотные ножи</a> · <a href="/skills/blade-vortex">Вихрь клинков</a> · <a href="/skills/cobra-lash">Бросок кобры</a> · <a href="/skills/concussive-trap">Сотрясающая ловушка</a> · <a href="/skills/freezing-trap">Замораживающая ловушка</a> · <a href="/skills/pestilent-volley">Моровой залп</a> · <a href="/skills/blade-of-night">Клинок ночи</a></p></section><section lang="en"><h2>Whirling Blades</h2><p>Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.</p><ul><li>Attack, Projectile, Physical</li><li>Cost at level 20: 71 mana</li></ul><h3>About Whirling Blades</h3><p>Whirling Blades is a skill gem in Path of Exile 2. Cut from an uncut gem of level 7 or higher. Compatible supports: 216 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>30%</td><td>10</td></tr><tr><td>5</td><td>43%</td><td>18</td></tr><tr><td>10</td><td>57%</td><td>30</td></tr><tr><td>15</td><td>71%</td><td>48</td></tr><tr><td>20</td><td>87%</td><td>71</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Fires +5 Projectiles</li></ul><h3>Recommended supports</h3><p><a href="/skills/brutality-i">Brutality I</a> · <a href="/skills/rapid-attacks-i">Rapid Attacks I</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/longshot-i">Longshot I</a> · <a href="/skills/longshot-ii">Longshot II</a> · <a href="/skills/retreat-ii">Retreat II</a> · <a href="/skills/impale">Impale</a> · <a href="/skills/rapid-attacks-ii">Rapid Attacks II</a> · <a href="/skills/pure-brutality">Pure Brutality</a> · <a href="/skills/heft">Heft</a> · <a href="/skills/inner-rage">Inner Rage</a> · <a href="/skills/ricochet-i">Ricochet I</a> · <a href="/skills/ricochet-ii">Ricochet II</a> · <a href="/skills/fork">Fork</a> · <a href="/skills/retreat-i">Retreat I</a></p><h3>Similar skills</h3><p><a href="/skills/cluster-trap">Cluster Trap</a> · <a href="/skills/ethereal-knives">Ethereal Knives</a> · <a href="/skills/blade-vortex">Blade Vortex</a> · <a href="/skills/cobra-lash">Cobra Lash</a> · <a href="/skills/concussive-trap">Concussive Trap</a> · <a href="/skills/freezing-trap">Freezing Trap</a> · <a href="/skills/pestilent-volley">Pestilent Volley</a> · <a href="/skills/blade-of-night">Blade of Night</a></p></section><p><a href="/">Примерочная / Fitting room</a> · <a href="/tree">Дерево / Passive tree</a> · <a href="/items">Предметы / Items</a> · <a href="/runes">Руны / Runes</a> · <a href="/skills">Умения / Skills</a> · <a href="/library">Билды игроков / Player builds</a> · <a href="/atlas">Атлас / Atlas</a> · <a href="/about">О сайте / About</a> · <a href="/privacy">Конфиденциальность / Privacy</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Whirling Blades</h1><p>Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.</p><ul><li>Attack, Projectile, Physical</li><li>Cost at level 20: 71 mana</li></ul><h3>About Whirling Blades</h3><p>Whirling Blades is a skill gem in Path of Exile 2. Cut from an uncut gem of level 7 or higher. Compatible supports: 216 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>30%</td><td>10</td></tr><tr><td>5</td><td>43%</td><td>18</td></tr><tr><td>10</td><td>57%</td><td>30</td></tr><tr><td>15</td><td>71%</td><td>48</td></tr><tr><td>20</td><td>87%</td><td>71</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Fires +5 Projectiles</li></ul><h3>Recommended supports</h3><p><a href="/skills/brutality-i">Brutality I</a> · <a href="/skills/rapid-attacks-i">Rapid Attacks I</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/longshot-i">Longshot I</a> · <a href="/skills/longshot-ii">Longshot II</a> · <a href="/skills/retreat-ii">Retreat II</a> · <a href="/skills/impale">Impale</a> · <a href="/skills/rapid-attacks-ii">Rapid Attacks II</a> · <a href="/skills/pure-brutality">Pure Brutality</a> · <a href="/skills/heft">Heft</a> · <a href="/skills/inner-rage">Inner Rage</a> · <a href="/skills/ricochet-i">Ricochet I</a> · <a href="/skills/ricochet-ii">Ricochet II</a> · <a href="/skills/fork">Fork</a> · <a href="/skills/retreat-i">Retreat I</a></p><h3>Similar skills</h3><p><a href="/skills/cluster-trap">Cluster Trap</a> · <a href="/skills/ethereal-knives">Ethereal Knives</a> · <a href="/skills/blade-vortex">Blade Vortex</a> · <a href="/skills/cobra-lash">Cobra Lash</a> · <a href="/skills/concussive-trap">Concussive Trap</a> · <a href="/skills/freezing-trap">Freezing Trap</a> · <a href="/skills/pestilent-volley">Pestilent Volley</a> · <a href="/skills/blade-of-night">Blade of Night</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/whirling-blades">Русский</a></p></main></div>
   </body>
 </html>

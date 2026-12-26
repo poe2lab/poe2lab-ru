@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
+         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        if (/^\/ru(\/|$)/.test(p)) return;
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Руннокованый талисман из крапивы (Runeforged Nettle Talisman)</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Руннокованый талисман из крапивы (Runeforged Nettle Talisman) — Талисман в Path of Exile 2. Физический урон: 47–78; Шанс крита: 11%; Атак в секунду: 1.25" />
+    <link rel="canonical" href="https://poe2lab.net/ru/items/TalismanVerisium2a" />
+    <meta name="robots" content="noindex, follow" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"База предметов PoE 2","item":"https://poe2lab.net/ru/items"},{"@type":"ListItem","position":3,"name":"Руннокованый талисман из крапивы (Runeforged Nettle Talisman)","item":"https://poe2lab.net/ru/items/TalismanVerisium2a"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ru/items/TalismanVerisium2a" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Руннокованый талисман из крапивы (Runeforged Nettle Talisman)" />
+    <meta property="og:description" content="Руннокованый талисман из крапивы (Runeforged Nettle Talisman) — Талисман в Path of Exile 2. Физический урон: 47–78; Шанс крита: 11%; Атак в секунду: 1.25" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Руннокованый талисман из крапивы</h1><p>Талисман</p><ul><li>Физический урон: 47–78</li><li>Шанс крита: 11%</li><li>Атак в секунду: 1.25</li><li>Требуется: Уровень 38, Сила 45, Интеллект 32</li></ul><h3>О предмете: Руннокованый талисман из крапивы</h3><p>Руннокованый талисман из крапивы — база предмета в Path of Exile 2, тип: Талисман. Требуется: уровень 38, сила 45, интеллект 32. Базовый физический урон в секунду — 78,1: место 17 из 25 среди баз этого типа. Возможные обычные свойства: префиксов — 8, суффиксов — 20.</p><h3>Лучшие префиксы (T1)</h3><ul><li>Добавляет от (102-114) до (154-173) урона от холода (предмет 81 ур.)</li><li>Добавляет от (123-143) до (187-216) урона от огня (предмет 81 ур.)</li><li>+(451-550) к меткости (предмет 76 ур.)</li><li>(120-139)% увеличение урона от стихий от умений атак (предмет 81 ур.)</li><li>Добавляет от (1-18) до (283-328) урона от молнии (предмет 81 ур.)</li><li>(75-79)% увеличение физического урона / +(175-200) к меткости (предмет 81 ур.)</li><li>(170-179)% увеличение физического урона (предмет 82 ур.)</li><li>Добавляет от (34-51) до (58-86) физического урона (предмет 75 ур.)</li></ul><h3>Лучшие суффиксы (T1)</h3><ul><li>(30-50)% шанс при получении вами заряда выносливости получить дополнительный заряд выносливости (предмет 50 ур.)</li><li>(30-50)% шанс при получении вами заряда энергии получить дополнительный заряд энергии (предмет 50 ур.)</li><li>(57-66)% повышение шанса критического удара (предмет 73 ур.)</li><li>+(23-25)% к бонусу критического урона (предмет 73 ур.)</li><li>(20-30)% увеличение бонусов, получаемых от форм, в которые вы превращаетесь (предмет 75 ур.)</li><li>Накапливает 2 славы при убийстве вами врага (предмет 75 ур.)</li><li>(26-28)% повышение скорости атаки (предмет 77 ур.)</li><li>+5 к уровню всех камней умений ближнего боя (предмет 81 ур.)</li><li>+(31-33) к интеллекту (предмет 74 ур.)</li><li>Дарует (69-84) здоровья за каждого убитого врага (предмет 77 ур.)</li><li>Дарует 5 здоровья за каждый удар по врагу (предмет 40 ур.)</li><li>(9-9.9)% физического урона от атак похищается в виде здоровья (предмет 65 ур.)</li><li>15% увеличение радиуса обзора / +(41-60) к меткости (предмет 30 ур.)</li><li>35% снижение требований к характеристикам (предмет 60 ур.)</li><li>Дарует (36-45) маны за каждого убитого врага (предмет 78 ур.)</li><li>(8-8.9)% физического урона от атак похищается в виде маны (предмет 65 ур.)</li><li>+(13-18) к максимуму свирепости (предмет 75 ур.)</li><li>+(31-33) к силе (предмет 74 ур.)</li><li>Вызывает увеличенное на (71-80)% накопление оглушения (предмет 74 ур.)</li><li>Боевые кличи улучшают дополнительную атаку (предмет 45 ур.)</li></ul><h3>Похожие базы: Талисман</h3><p><a href="/ru/items/Talisman8">Злобный талисман </a> · <a href="/ru/items/Talisman7">Бешеный талисман</a> · <a href="/ru/items/Talisman9">Талисман грозового когтя</a> · <a href="/ru/items/Talisman6">Первобытный талисман</a> · <a href="/ru/items/Talisman10">Талисман увальня</a> · <a href="/ru/items/Talisman5">Буйный талисман</a> · <a href="/ru/items/Talisman11">Ревущий талисман</a> · <a href="/ru/items/Talisman6Cruel">Воющий талисман</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/TalismanVerisium2a">English</a></p></main></div>
+  </body>
+</html>
