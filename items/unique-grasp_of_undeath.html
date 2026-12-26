@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -60,10 +63,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Grasp of Undeath</h1><p>Galvanic Wand · Wand</p><ul><li>Requires: Level 25, Int 46</li></ul><ul><li>+2 to Level of all Spell Skills</li><li>15% increased Cast Speed</li><li>Minions have 50% reduced maximum Life</li><li>Spells you cast remove 100% of your maximum Life from a nearby  / Minion to deal (40-60)% more Damage</li><li>Trigger Raise Husk if a Minion is killed this way</li><li>Grants Skill: Mana Drain</li><li>Grants Skill: Raise Husk</li></ul><h3>About Grasp of Undeath</h3><p>Grasp of Undeath is a unique item in Path of Exile 2 based on Galvanic Wand, type: Wand. Requires: level 25, Intelligence 46.</p><h3>Grants skill: Mana Drain</h3><p>Leech Mana from an enemy over a prolonged period, as well as briefly Hindering them.</p><h3>Grants skill: Raise Husk</h3><p>Raise an Undead Husk Minion which leaves Poisoned Ground when it dies. Husks lose life every second and decay more rapidly as they persist.</p><h3>Item base</h3><p><a href="/items/FourWand6">Galvanic Wand</a></p><h3>Other uniques: Wand</h3><p><a href="/items/unique-cursecarver">Cursecarver</a> · <a href="/items/unique-%D0%BC%D0%B0%D1%80%D1%88_%D0%B8%D0%BD%D0%B5%D0%B4%D0%B7%D1%83%D0%BD%D0%B0">Enezun's Charge</a> · <a href="/items/unique-ashcaller">Ashcaller</a> · <a href="/items/unique-shattered_moon">Shattered Moon</a> · <a href="/items/unique-lifesprig">Lifesprig</a> · <a href="/items/unique-sanguine_diviner">Sanguine Diviner</a> · <a href="/items/unique-the_wicked_quill">The Wicked Quill</a> · <a href="/items/unique-adonia_s_ego">Adonia's Ego</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-grasp_of_undeath">Русский</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Grasp of Undeath</h1><p>Galvanic Wand · Wand</p><ul><li>Requires: level 25, Intelligence 46</li></ul><ul><li>+2 to Level of all Spell Skills</li><li>15% increased Cast Speed</li><li>Minions have 50% reduced maximum Life</li><li>Spells you cast remove 100% of your maximum Life from a nearby  / Minion to deal (40-60)% more Damage</li><li>Trigger Raise Husk if a Minion is killed this way</li><li>Grants Skill: Mana Drain</li><li>Grants Skill: Raise Husk</li></ul><h3>About Grasp of Undeath</h3><p>Grasp of Undeath is a unique item in Path of Exile 2 based on Galvanic Wand, type: Wand. Requires: level 25, Intelligence 46.</p><h3>Grants skill: Mana Drain</h3><p>Leech Mana from an enemy over a prolonged period, as well as briefly Hindering them.</p><h3>Grants skill: Raise Husk</h3><p>Raise an Undead Husk Minion which leaves Poisoned Ground when it dies. Husks lose life every second and decay more rapidly as they persist.</p><h3>Item base</h3><p><a href="/items/FourWand6">Galvanic Wand</a></p><h3>Other uniques: Wand</h3><p><a href="/items/unique-cursecarver">Cursecarver</a> · <a href="/items/unique-%D0%BC%D0%B0%D1%80%D1%88_%D0%B8%D0%BD%D0%B5%D0%B4%D0%B7%D1%83%D0%BD%D0%B0">Enezun's Charge</a> · <a href="/items/unique-ashcaller">Ashcaller</a> · <a href="/items/unique-shattered_moon">Shattered Moon</a> · <a href="/items/unique-lifesprig">Lifesprig</a> · <a href="/items/unique-sanguine_diviner">Sanguine Diviner</a> · <a href="/items/unique-the_wicked_quill">The Wicked Quill</a> · <a href="/items/unique-adonia_s_ego">Adonia's Ego</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-grasp_of_undeath">Русский</a></p></main></div>
   </body>
 </html>

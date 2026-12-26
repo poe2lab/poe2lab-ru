@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -47,6 +50,8 @@
     <link rel="canonical" href="https://poe2lab.net/skills/raging-spirits" />
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/raging-spirits" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/raging-spirits" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/raging-spirits" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/raging-spirits" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/raging-spirits" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Raging Spirits","item":"https://poe2lab.net/skills/raging-spirits"}]}</script>
     <meta property="og:type" content="website" />
@@ -60,10 +65,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Raging Spirits</h1><p>While active, Fire Spells you or your Meta Minions use will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly Attack them, ignoring commands. Enemies will not directly engage these Minions, and can pass through them.</p><ul><li>Buff, Minion, Persistent, Fire, Duration, Undead</li><li>Reservation: 30 Spirit</li></ul><h3>About Raging Spirits</h3><p>Raging Spirits is a spirit gem in Path of Exile 2: a persistent effect that reserves Spirit. Cut from an uncut gem of level 4 or higher. Compatible supports: 58 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Spirit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Limit 2 Summoned Raging Spirits</li></ul><h3>Recommended supports</h3><p><a href="/skills/fire-attunement">Fire Attunement</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/skills/feeding-frenzy-ii">Feeding Frenzy II</a> · <a href="/skills/mysticism-ii">Mysticism II</a> · <a href="/skills/minion-mastery">Minion Mastery</a> · <a href="/skills/puppet-master-i">Puppet Master I</a> · <a href="/skills/minion-splash-i">Minion Splash I</a> · <a href="/skills/minion-instability">Minion Instability</a> · <a href="/skills/sacrificial-lamb-i">Sacrificial Lamb I</a> · <a href="/skills/sacrificial-lamb-ii">Sacrificial Lamb II</a> · <a href="/skills/knockback">Knockback</a> · <a href="/skills/puppet-master-ii">Puppet Master II</a> · <a href="/skills/atmospheric-mana">Atmospheric Mana</a> · <a href="/skills/infernal-legion-ii">Infernal Legion II</a></p><h3>Similar skills</h3><p><a href="/skills/ravenous-swarm">Ravenous Swarm</a> · <a href="/skills/skeletal-arsonist">Skeletal Arsonist</a> · <a href="/skills/skeletal-sniper">Skeletal Sniper</a> · <a href="/skills/cast-on-minion-death">Cast on Minion Death</a> · <a href="/skills/grim-feast">Grim Feast</a> · <a href="/skills/sacrifice">Sacrifice</a> · <a href="/skills/skeletal-brute">Skeletal Brute</a> · <a href="/skills/skeletal-cleric">Skeletal Cleric</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/raging-spirits">Русский</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Raging Spirits</h1><p>While active, Fire Spells you or your Meta Minions use will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly Attack them, ignoring commands. Enemies will not directly engage these Minions, and can pass through them.</p><ul><li>Buff, Minion, Persistent, Fire, Duration, Undead</li><li>Reservation: 30 Spirit</li></ul><h3>About Raging Spirits</h3><p>Raging Spirits is a spirit gem in Path of Exile 2: a persistent effect that reserves Spirit. Cut from an uncut gem of level 4 or higher. Compatible supports: 58 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Spirit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Limit 2 Summoned Raging Spirits</li></ul><h3>Recommended supports</h3><p><a href="/skills/fire-attunement">Fire Attunement</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/skills/feeding-frenzy-ii">Feeding Frenzy II</a> · <a href="/skills/mysticism-ii">Mysticism II</a> · <a href="/skills/minion-mastery">Minion Mastery</a> · <a href="/skills/puppet-master-i">Puppet Master I</a> · <a href="/skills/minion-splash-i">Minion Splash I</a> · <a href="/skills/minion-instability">Minion Instability</a> · <a href="/skills/sacrificial-lamb-i">Sacrificial Lamb I</a> · <a href="/skills/sacrificial-lamb-ii">Sacrificial Lamb II</a> · <a href="/skills/knockback">Knockback</a> · <a href="/skills/puppet-master-ii">Puppet Master II</a> · <a href="/skills/atmospheric-mana">Atmospheric Mana</a> · <a href="/skills/infernal-legion-ii">Infernal Legion II</a></p><h3>Similar skills</h3><p><a href="/skills/ravenous-swarm">Ravenous Swarm</a> · <a href="/skills/skeletal-arsonist">Skeletal Arsonist</a> · <a href="/skills/skeletal-sniper">Skeletal Sniper</a> · <a href="/skills/cast-on-minion-death">Cast on Minion Death</a> · <a href="/skills/grim-feast">Grim Feast</a> · <a href="/skills/sacrifice">Sacrifice</a> · <a href="/skills/skeletal-brute">Skeletal Brute</a> · <a href="/skills/skeletal-cleric">Skeletal Cleric</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/raging-spirits">Русский</a> · <a href="/de/skills/raging-spirits">Deutsch</a> · <a href="/ko/skills/raging-spirits">한국어</a></p></main></div>
   </body>
 </html>

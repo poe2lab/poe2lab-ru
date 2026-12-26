@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -60,10 +63,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Tidebreaker</h1><p>Pointed Maul · Two Hand Mace</p><ul><li>Physical Damage: 174–260</li><li>Critical Hit Chance: 6.5%</li><li>Attacks per Second: 1.1</li><li>Requires: Level 45, Str 80</li></ul><ul><li>(140-180)% increased Physical Damage</li><li>+(2-3) to Level of all Melee Skills</li><li>+(20-30) to Intelligence</li><li>Causes (150-200)% increased Stun Buildup</li><li>All Damage from Hits with this Weapon Contributes to Chill Magnitude</li><li>Trigger Anchor Drop Skill when you Heavy Stun Rare and Unique Enemies</li><li>Grants Skill: Anchor Drop</li></ul><h3>About Tidebreaker</h3><p>Tidebreaker is a unique item in Path of Exile 2 based on Pointed Maul, type: Two Hand Mace. Requires: level 45, Strength 80. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Anchor Drop</h3><p>After Heavy Stunning a Rare or Unique enemy, receive the aid of the Brine King to send a massive Anchor that falls from the sky onto your target, Slamming into the ground after a short delay to deal immense damage and Crush your enemies.</p><h3>Item base</h3><p><a href="/items/FourTwoHandMace9">Pointed Maul</a></p><h3>Other uniques: Two Hand Mace</h3><p><a href="/items/unique-quecholli">Quecholli</a> · <a href="/items/unique-chober_chaber">Chober Chaber</a> · <a href="/items/unique-marohi_erqi">Marohi Erqi</a> · <a href="/items/unique-the_hammer_of_faith">The Hammer of Faith</a> · <a href="/items/unique-shyaba">Shyaba</a> · <a href="/items/unique-the_empty_roar">The Empty Roar</a> · <a href="/items/unique-twisted_empyrean">Twisted Empyrean</a> · <a href="/items/unique-brain_rattler">Brain Rattler</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-tidebreaker">Русский</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Tidebreaker</h1><p>Pointed Maul · Two Hand Mace</p><ul><li>Physical Damage: 174–260</li><li>Critical Hit Chance: 6.5%</li><li>Attacks per Second: 1.1</li><li>Requires: level 45, Strength 80</li></ul><ul><li>(140-180)% increased Physical Damage</li><li>+(2-3) to Level of all Melee Skills</li><li>+(20-30) to Intelligence</li><li>Causes (150-200)% increased Stun Buildup</li><li>All Damage from Hits with this Weapon Contributes to Chill Magnitude</li><li>Trigger Anchor Drop Skill when you Heavy Stun Rare and Unique Enemies</li><li>Grants Skill: Anchor Drop</li></ul><h3>About Tidebreaker</h3><p>Tidebreaker is a unique item in Path of Exile 2 based on Pointed Maul, type: Two Hand Mace. Requires: level 45, Strength 80. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Anchor Drop</h3><p>After Heavy Stunning a Rare or Unique enemy, receive the aid of the Brine King to send a massive Anchor that falls from the sky onto your target, Slamming into the ground after a short delay to deal immense damage and Crush your enemies.</p><h3>Item base</h3><p><a href="/items/FourTwoHandMace9">Pointed Maul</a></p><h3>Other uniques: Two Hand Mace</h3><p><a href="/items/unique-quecholli">Quecholli</a> · <a href="/items/unique-chober_chaber">Chober Chaber</a> · <a href="/items/unique-marohi_erqi">Marohi Erqi</a> · <a href="/items/unique-the_hammer_of_faith">The Hammer of Faith</a> · <a href="/items/unique-shyaba">Shyaba</a> · <a href="/items/unique-the_empty_roar">The Empty Roar</a> · <a href="/items/unique-twisted_empyrean">Twisted Empyrean</a> · <a href="/items/unique-brain_rattler">Brain Rattler</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-tidebreaker">Русский</a></p></main></div>
   </body>
 </html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>흩어진 파편 (Scattered Fragments) — 보조 — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="흩어진 파편 (Scattered Fragments) — 보조 | Path of Exile 2. 파편을 생성하는 스킬에 적용됩니다. 파편이 다양한 각도와 속도로 사출되며 더 넓은 지역 내에 확산됩니다." />
+    <link rel="canonical" href="https://poe2lab.net/ko/skills/scattered-fragments" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/scattered-fragments" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/scattered-fragments" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/scattered-fragments" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/scattered-fragments" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/scattered-fragments" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"흩어진 파편 (Scattered Fragments)","item":"https://poe2lab.net/ko/skills/scattered-fragments"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ko/skills/scattered-fragments" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="흩어진 파편 (Scattered Fragments) — 보조 — PoE 2 | poe2lab" />
+    <meta property="og:description" content="흩어진 파편 (Scattered Fragments) — 보조 | Path of Exile 2. 파편을 생성하는 스킬에 적용됩니다. 파편이 다양한 각도와 속도로 사출되며 더 넓은 지역 내에 확산됩니다." />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>흩어진 파편</h1><p>파편을 생성하는 스킬에 적용됩니다. 파편이 다양한 각도와 속도로 사출되며 더 넓은 지역 내에 확산됩니다.</p><ul><li>보조 대상 스킬이 발사하는 각 파편의 / 투사체 속도 및 각도가 무작위로 변동</li><li>보조 대상 스킬의 투사체 속도 30% 증폭</li></ul><h3>흩어진 파편 정보</h3><p>흩어진 파편 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 5. 스킬 314개 중 0개와 호환됩니다.</p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/scattered-fragments">English</a> · <a href="/ru/skills/scattered-fragments">Русский</a> · <a href="/de/skills/scattered-fragments">Deutsch</a></p></main></div>
+  </body>
+</html>

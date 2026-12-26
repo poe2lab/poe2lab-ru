@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>사이트 소개와 소식 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="poe2lab의 기능: 빌드 플래너, 스킬 피해, 패시브 트리, 아이템 데이터베이스, 빌드 가져오기. 소식과 데이터 출처." />
+    <link rel="canonical" href="https://poe2lab.net/ko/about" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/about" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/about" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/about" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/about" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/about" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"사이트 소개와 소식","item":"https://poe2lab.net/ko/about"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ko/about" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="사이트 소개와 소식 | poe2lab" />
+    <meta property="og:description" content="poe2lab의 기능: 빌드 플래너, 스킬 피해, 패시브 트리, 아이템 데이터베이스, 빌드 가져오기. 소식과 데이터 출처." />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>사이트 소개와 소식</h1><p>poe2lab의 기능: 빌드 플래너, 스킬 피해, 패시브 트리, 아이템 데이터베이스, 빌드 가져오기. 소식과 데이터 출처.</p><p>설치나 가입 없이 브라우저에서 쓰는 무료 사이트입니다. 게임처럼 장비, 패시브 트리, 스킬로 캐릭터를 구성하면 생명력, 방어, 피해가 바로 표시됩니다.</p><p><b>빌드 플래너</b>: 아이템을 장착하고 게임과 같은 캐릭터 정보창을 확인하세요. 실제 속성과 등급으로 희귀 아이템을 제작할 수 있습니다: 에센스, 룬, 영혼 핵, 타락, 기폭제. 게임에서 복사한 아이템(Ctrl+C)도 붙여넣을 수 있습니다.</p><p><b>스킬 피해</b>: 보조, 전환, 치명타, 오라, 저주, 감전, 소환수, 상태 이상 피해를 반영한 DPS.</p><p><b>패시브 트리</b>: 전직, 무기 세트 포인트, 반경 주얼, 주입. 노드 평가는 근처에서 포인트당 피해나 방어를 가장 많이 주는 노드를 강조합니다.</p><p><b>아이템 데이터베이스</b>: 모든 기본 유형과 고유 아이템의 종류, 등급별 속성 목록, 바알 함양, 베리시움 룬 제련.</p><p><b>스킬과 보조</b>: 게임 설명, 레벨별 수치, 보조 호환 여부가 있는 스킬 젬과 보조 젬.</p><p><b>플레이어 빌드</b>: 플레이어가 공유한 빌드: 스킬로 찾고 피해나 추천 수로 정렬하세요. '내 빌드'에서 자신의 빌드를 공개할 수 있습니다.</p><h3>소식</h3><ul><li>2026-12-25 — 이제 사이트를 한국어로도 이용할 수 있습니다. 아이템, 속성, 스킬, 패시브 트리는 게임과 같은 이름을 사용합니다. 언어는 오른쪽 위에서 고르세요.</li><li>2026-12-23 — Patch 1.0.1: numbers come straight from the game files — skill damage and mana costs (Cyclone, Worldcutter, crossbow bolts and more), % damage on rings and amulets, attribute requirements of level 54+ body armours, new Runeforged bases (including Redbeak, Winter's Bite, Seske's Spoon), 2 Enriched amulets, Bat Idol, Toxic Residue and Scattered Fragments supports, shield bloodmarks. The tree is 1.0.1 too: Pathfinder's Path of the Sorceress / Warrior opens the second start and grants 4 points, Oracle's Entwined Realities opens the area around allocated keystones. About 95 more uniques updated to 1.0.</li><li>2026-12-12 — 1.0 mechanics: shields split into Tower, Crest and Targes (filter on the Items page); jewel radius −30%; enemy Fully Broken Armour, Wither and Critical Weakness in Conditions; dual wielding uses average attack speed; Charge Regulation and the Embrace the Night keystone updated; removed ascendancy passives cleaned up; more support effects counted.</li><li>2026-12-12 — Items, mods, skills and supports updated to 1.0: new bases (swords, daggers, Shadow traps), new caster weapon and jewellery mods, ~130 new skills and ~90 supports, 1.0 runes and essences. Mods of new uniques will come once Path of Building adds them. Builds made on 0.5 still open, but some old mods no longer roll in 1.0 — import recognises such items partially.</li><li>2026-12-11 — New Atlas section — the 1.0 atlas tree: the main tree and league trees (Breach, Expedition, Delirium, Ritual, Abyss, Atziri's Temple) with their own points, node texts from the game, path allocation and a shareable link. The fitting room also gets a &quot;Game file&quot; button: export your build to the in-game build planner.</li><li>2026-12-11 — Names and texts of new passives, ascendancies and uniques updated from the 1.0 game files. The unique catalog lists 68 new 1.0 items (their mods will come with the item update). Supports and essences removed in 1.0 are gone.</li><li>2026-12-10 — Passive tree 1.0 (from the developers' export): new classes Duelist (Knight, Master at Arms) and Shadow (Assassin, Infiltrator), Acts 5–6 instead of the Interludes, the new passive tree and ascendancy choice nodes, up to 6 charm slots, new exposure and ailment rules (poison, bleed, ignite). Full screen tree, node icons when zoomed out.</li><li>2026-12-06 — Ascendancy resources: Infernal Flame, Darkness, Volatility, Combo, Archon. Minion and totem count in damage. New logo.</li><li>2026-12-05 — Player build library (skill filter, likes), minions, ignite / poison / bleed damage, auras and curses, exposure, leech, echo, passive node power, undo (Ctrl+Z), Discord and email login.</li><li>2026-12-04 — Site launched: fitting room with crafting, passive tree, skill damage, PoB / poe.ninja import, My builds.</li></ul><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/about">English</a> · <a href="/ru/about">Русский</a> · <a href="/de/about">Deutsch</a></p></main></div>
+  </body>
+</html>

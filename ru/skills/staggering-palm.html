@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -47,6 +50,8 @@
     <link rel="canonical" href="https://poe2lab.net/ru/skills/staggering-palm" />
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/staggering-palm" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/staggering-palm" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/staggering-palm" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/staggering-palm" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/staggering-palm" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Оглушающая длань (Staggering Palm)","item":"https://poe2lab.net/ru/skills/staggering-palm"}]}</script>
     <meta property="og:type" content="website" />
@@ -60,10 +65,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Оглушающая длань</h1><p>Герой совершает рывок к врагу и ударяет его, мгновенно сильно оглушая противников, подготовленных к оглушению. Выполняет дополнительные рывки с ударами к другим готовым к оглушению целям в радиусе, если первая цель была оглушена. Сильное оглушение противника этим умением дарует положительный эффект, кратковременно заставляющий атаки боевым посохом также выпускать снаряды. Сильное оглушение дополнительных противников продлевает положительный эффект. </p><ul><li>Атака, Полож. эффект, Ближний бой, Удар, Снаряд, Область, Физический, Длится, Ветер</li><li>Расход на 20 ур.: 47 маны</li></ul><h3>О камне: Оглушающая длань</h3><p>Оглушающая длань — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 246 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th><th>Мана</th></tr><tr><td>1</td><td>80%</td><td>7</td></tr><tr><td>5</td><td>114%</td><td>11</td></tr><tr><td>10</td><td>153%</td><td>20</td></tr><tr><td>15</td><td>196%</td><td>31</td></tr><tr><td>20</td><td>250%</td><td>47</td></tr></table><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/impact-shockwave">Ударная волна</a> · <a href="/ru/skills/prolonged-duration-i">Продление I</a> · <a href="/ru/skills/brutality-i">Жестокость I</a> · <a href="/ru/skills/ricochet-i">Рикошет I</a> · <a href="/ru/skills/life-leech-i">Похищение здоровья I</a> · <a href="/ru/skills/brutality-ii">Жестокость II</a> · <a href="/ru/skills/life-leech-ii">Похищение здоровья II</a> · <a href="/ru/skills/retreat-ii">Отступление II</a> · <a href="/ru/skills/longshot-ii">Дальний выстрел II</a> · <a href="/ru/skills/burst-nova">Кольцо снарядов II</a> · <a href="/ru/skills/ricochet-ii">Рикошет II</a> · <a href="/ru/skills/culling-strike-i">Добивание I</a> · <a href="/ru/skills/culling-strike-ii">Добивание II</a> · <a href="/ru/skills/blinding-potency">Сила ослепления</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/killing-palm">Смертельная длань</a> · <a href="/ru/skills/vaulting-impact">Удар в прыжке</a> · <a href="/ru/skills/charged-staff">Заряженный посох</a> · <a href="/ru/skills/falling-thunder">Раскаты грома</a> · <a href="/ru/skills/flicker-strike">Внезапный удар</a> · <a href="/ru/skills/frozen-locus">Направленная заморозка</a> · <a href="/ru/skills/gathering-storm">Грядущая буря</a> · <a href="/ru/skills/hand-of-chayula">Длань Чаюлы</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/staggering-palm">English</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Оглушающая длань</h1><p>Герой совершает рывок к врагу и ударяет его, мгновенно сильно оглушая противников, подготовленных к оглушению. Выполняет дополнительные рывки с ударами к другим готовым к оглушению целям в радиусе, если первая цель была оглушена. Сильное оглушение противника этим умением дарует положительный эффект, кратковременно заставляющий атаки боевым посохом также выпускать снаряды. Сильное оглушение дополнительных противников продлевает положительный эффект. </p><ul><li>Атака, Полож. эффект, Ближний бой, Удар, Снаряд, Область, Физический, Длится, Ветер</li><li>Расход на 20 ур.: 47 маны</li></ul><h3>О камне: Оглушающая длань</h3><p>Оглушающая длань — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 246 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th><th>Мана</th></tr><tr><td>1</td><td>80%</td><td>7</td></tr><tr><td>5</td><td>114%</td><td>11</td></tr><tr><td>10</td><td>153%</td><td>20</td></tr><tr><td>15</td><td>196%</td><td>31</td></tr><tr><td>20</td><td>250%</td><td>47</td></tr></table><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/impact-shockwave">Ударная волна</a> · <a href="/ru/skills/prolonged-duration-i">Продление I</a> · <a href="/ru/skills/brutality-i">Жестокость I</a> · <a href="/ru/skills/ricochet-i">Рикошет I</a> · <a href="/ru/skills/life-leech-i">Похищение здоровья I</a> · <a href="/ru/skills/brutality-ii">Жестокость II</a> · <a href="/ru/skills/life-leech-ii">Похищение здоровья II</a> · <a href="/ru/skills/retreat-ii">Отступление II</a> · <a href="/ru/skills/longshot-ii">Дальний выстрел II</a> · <a href="/ru/skills/burst-nova">Кольцо снарядов II</a> · <a href="/ru/skills/ricochet-ii">Рикошет II</a> · <a href="/ru/skills/culling-strike-i">Добивание I</a> · <a href="/ru/skills/culling-strike-ii">Добивание II</a> · <a href="/ru/skills/blinding-potency">Сила ослепления</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/killing-palm">Смертельная длань</a> · <a href="/ru/skills/vaulting-impact">Удар в прыжке</a> · <a href="/ru/skills/charged-staff">Заряженный посох</a> · <a href="/ru/skills/falling-thunder">Раскаты грома</a> · <a href="/ru/skills/flicker-strike">Внезапный удар</a> · <a href="/ru/skills/frozen-locus">Направленная заморозка</a> · <a href="/ru/skills/gathering-storm">Грядущая буря</a> · <a href="/ru/skills/hand-of-chayula">Длань Чаюлы</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/staggering-palm">English</a> · <a href="/de/skills/staggering-palm">Deutsch</a> · <a href="/ko/skills/staggering-palm">한국어</a></p></main></div>
   </body>
 </html>

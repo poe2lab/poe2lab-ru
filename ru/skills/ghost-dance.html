@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -47,6 +50,8 @@
     <link rel="canonical" href="https://poe2lab.net/ru/skills/ghost-dance" />
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/ghost-dance" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/ghost-dance" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/ghost-dance" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/ghost-dance" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/ghost-dance" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Призрачный танец (Ghost Dance)","item":"https://poe2lab.net/ru/skills/ghost-dance"}]}</script>
     <meta property="og:type" content="website" />
@@ -60,10 +65,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Призрачный танец</h1><p>Пока активно, умение периодически дарует Призрачные покровы. Если герой получает удар при наличии у него Призрачного покрова, покров немедленно поглощается и восстанавливает энергетический щит на основе уклонения героя.</p><ul><li>Полож. эффект, Постоянное</li><li>Резерв: 30 духа</li></ul><h3>О камне: Призрачный танец</h3><p>Призрачный танец — камень духа в Path of Exile 2: постоянный эффект, который резервирует дух. Вырезается из необработанного камня, начиная с уровня 4. Подходит поддержек: 39 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Дух</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Эффект качества 20%</h3><ul><li>20% увеличение эффективности удержания ресурсов умениями</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/precision-i">Точность I</a> · <a href="/ru/skills/direstrike-i">Отчаянный удар I</a> · <a href="/ru/skills/strong-hearted">Крепость духа</a> · <a href="/ru/skills/precision-ii">Точность II</a> · <a href="/ru/skills/clarity-i">Ясность ума I</a> · <a href="/ru/skills/warm-blooded">Теплокровность</a> · <a href="/ru/skills/mysticism-i">Мистицизм I</a> · <a href="/ru/skills/mysticism-ii">Мистицизм II</a> · <a href="/ru/skills/cooldown-recovery-i">Ускорение перезарядки I</a> · <a href="/ru/skills/cooldown-recovery-ii">Ускорение перезарядки II</a> · <a href="/ru/skills/herbalism-i">Травничество I</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/barrier-invocation">Вызов барьера</a> · <a href="/ru/skills/cast-on-dodge">Сотворение чар при кувырке</a> · <a href="/ru/skills/charge-regulation">Управление зарядами</a> · <a href="/ru/skills/cloak-of-darkness">Вуаль тьмы</a> · <a href="/ru/skills/elemental-invocation">Вызов стихии</a> · <a href="/ru/skills/grim-bargain">Мрачная сделка</a> · <a href="/ru/skills/herald-of-ice">Вестник льда</a> · <a href="/ru/skills/jagged-edge">Зазубренная кромка</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/ghost-dance">English</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Призрачный танец</h1><p>Пока активно, умение периодически дарует Призрачные покровы. Если герой получает удар при наличии у него Призрачного покрова, покров немедленно поглощается и восстанавливает энергетический щит на основе уклонения героя.</p><ul><li>Полож. эффект, Постоянное</li><li>Резерв: 30 духа</li></ul><h3>О камне: Призрачный танец</h3><p>Призрачный танец — камень духа в Path of Exile 2: постоянный эффект, который резервирует дух. Вырезается из необработанного камня, начиная с уровня 4. Подходит поддержек: 39 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Дух</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Эффект качества 20%</h3><ul><li>20% увеличение эффективности удержания ресурсов умениями</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/precision-i">Точность I</a> · <a href="/ru/skills/direstrike-i">Отчаянный удар I</a> · <a href="/ru/skills/strong-hearted">Крепость духа</a> · <a href="/ru/skills/precision-ii">Точность II</a> · <a href="/ru/skills/clarity-i">Ясность ума I</a> · <a href="/ru/skills/warm-blooded">Теплокровность</a> · <a href="/ru/skills/mysticism-i">Мистицизм I</a> · <a href="/ru/skills/mysticism-ii">Мистицизм II</a> · <a href="/ru/skills/cooldown-recovery-i">Ускорение перезарядки I</a> · <a href="/ru/skills/cooldown-recovery-ii">Ускорение перезарядки II</a> · <a href="/ru/skills/herbalism-i">Травничество I</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/barrier-invocation">Вызов барьера</a> · <a href="/ru/skills/cast-on-dodge">Сотворение чар при кувырке</a> · <a href="/ru/skills/charge-regulation">Управление зарядами</a> · <a href="/ru/skills/cloak-of-darkness">Вуаль тьмы</a> · <a href="/ru/skills/elemental-invocation">Вызов стихии</a> · <a href="/ru/skills/grim-bargain">Мрачная сделка</a> · <a href="/ru/skills/herald-of-ice">Вестник льда</a> · <a href="/ru/skills/jagged-edge">Зазубренная кромка</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/ghost-dance">English</a> · <a href="/de/skills/ghost-dance">Deutsch</a> · <a href="/ko/skills/ghost-dance">한국어</a></p></main></div>
   </body>
 </html>

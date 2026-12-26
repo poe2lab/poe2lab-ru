@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -60,10 +63,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>The Thaumic Draw</h1><p>Volant Quiver · Quiver</p><ul><li>Requires: Level 60</li></ul><ul><li>(20-30)% increased Arrow Speed</li><li>+(150-250) to maximum Mana</li><li>(10-16)% increased Attack Speed</li><li>Leech (8-10)% of Physical Attack Damage as Mana</li><li>(80-100)% increased Mana Recovery from Flasks</li><li>Benefits granted by Archmage also apply to Attacks</li><li>Mana Leech recovers based on Lightning Damage as well as Physical Damage</li><li>Benefits granted by Mana Tempest also apply to Attacks</li><li>Grants Skill: Archmage</li><li>Grants Skill: Mana Tempest</li></ul><h3>About The Thaumic Draw</h3><p>The Thaumic Draw is a unique item in Path of Exile 2 based on Volant Quiver, type: Quiver. Requires: level 60.</p><h3>Grants skill: Archmage</h3><p>While active, causes your Non-Channelling Spells to cost additional mana and deal extra Lightning damage, both based on your maximum Mana.</p><h3>Grants skill: Mana Tempest</h3><p>Create a storm of arcane energies that Empowers your Mana-costing Spells while you remain inside it. Maintaining the storm constantly drains your Mana, and spending more causes it to drain faster. The storm will dissipate when you exit it or run out of Mana.</p><h3>Item base</h3><p><a href="/items/FourQuiver10">Volant Quiver</a></p><h3>Other uniques: Quiver</h3><p><a href="/items/unique-beyond_reach">Beyond Reach</a> · <a href="/items/unique-spinehail">Spinehail</a> · <a href="/items/unique-cadiro_s_gambit">Cadiro's Gambit</a> · <a href="/items/unique-drillneck">Drillneck</a> · <a href="/items/unique-murkshaft">Murkshaft</a> · <a href="/items/unique-rearguard">Rearguard</a> · <a href="/items/unique-the_lethal_draw">The Lethal Draw</a> · <a href="/items/unique-blackgleam">Blackgleam</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-the_thaumic_draw">Русский</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>The Thaumic Draw</h1><p>Volant Quiver · Quiver</p><ul><li>Requires: level 60</li></ul><ul><li>(20-30)% increased Arrow Speed</li><li>+(150-250) to maximum Mana</li><li>(10-16)% increased Attack Speed</li><li>Leech (8-10)% of Physical Attack Damage as Mana</li><li>(80-100)% increased Mana Recovery from Flasks</li><li>Benefits granted by Archmage also apply to Attacks</li><li>Mana Leech recovers based on Lightning Damage as well as Physical Damage</li><li>Benefits granted by Mana Tempest also apply to Attacks</li><li>Grants Skill: Archmage</li><li>Grants Skill: Mana Tempest</li></ul><h3>About The Thaumic Draw</h3><p>The Thaumic Draw is a unique item in Path of Exile 2 based on Volant Quiver, type: Quiver. Requires: level 60.</p><h3>Grants skill: Archmage</h3><p>While active, causes your Non-Channelling Spells to cost additional mana and deal extra Lightning damage, both based on your maximum Mana.</p><h3>Grants skill: Mana Tempest</h3><p>Create a storm of arcane energies that Empowers your Mana-costing Spells while you remain inside it. Maintaining the storm constantly drains your Mana, and spending more causes it to drain faster. The storm will dissipate when you exit it or run out of Mana.</p><h3>Item base</h3><p><a href="/items/FourQuiver10">Volant Quiver</a></p><h3>Other uniques: Quiver</h3><p><a href="/items/unique-beyond_reach">Beyond Reach</a> · <a href="/items/unique-spinehail">Spinehail</a> · <a href="/items/unique-cadiro_s_gambit">Cadiro's Gambit</a> · <a href="/items/unique-drillneck">Drillneck</a> · <a href="/items/unique-murkshaft">Murkshaft</a> · <a href="/items/unique-rearguard">Rearguard</a> · <a href="/items/unique-the_lethal_draw">The Lethal Draw</a> · <a href="/items/unique-blackgleam">Blackgleam</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-the_thaumic_draw">Русский</a></p></main></div>
   </body>
 </html>

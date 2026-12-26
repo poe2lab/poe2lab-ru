@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>원시 타격 (Primal Strikes) — 스킬 — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="원시 타격 (Primal Strikes) — 스킬 | Path of Exile 2. 번개를 띤 찌르기 공격을 가합니다. 이 공격은 최대 3회 연쇄시킬 수 있습니다. 첫 2회의 공격은 감전된 적에게 명중하면 야생림 혼백을 불러내고 감전 지속시간을 초기화합니다. 3번째 공격은 큰 베기…" />
+    <link rel="canonical" href="https://poe2lab.net/ko/skills/primal-strikes" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/primal-strikes" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/primal-strikes" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/primal-strikes" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/primal-strikes" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/primal-strikes" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"원시 타격 (Primal Strikes)","item":"https://poe2lab.net/ko/skills/primal-strikes"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ko/skills/primal-strikes" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="원시 타격 (Primal Strikes) — 스킬 — PoE 2 | poe2lab" />
+    <meta property="og:description" content="원시 타격 (Primal Strikes) — 스킬 | Path of Exile 2. 번개를 띤 찌르기 공격을 가합니다. 이 공격은 최대 3회 연쇄시킬 수 있습니다. 첫 2회의 공격은 감전된 적에게 명중하면 야생림 혼백을 불러내고 감전 지속시간을 초기화합니다. 3번째 공격은 큰 베기…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>원시 타격</h1><p>번개를 띤 찌르기 공격을 가합니다. 이 공격은 최대 3회 연쇄시킬 수 있습니다. 첫 2회의 공격은 감전된 적에게 명중하면 야생림 혼백을 불러내고 감전 지속시간을 초기화합니다. 3번째 공격은 큰 베기 공격으로, 원소 노출을 유발하고 감전을 소모하여 혼백 떼를 불러낼 수 있습니다.</p><ul><li>공격, 근접, 타격, 효과 범위, 번개, 청산</li><li>20레벨 소모량: 마나 38</li></ul><h3>원시 타격 정보</h3><p>원시 타격 — Path of Exile 2의 스킬 젬입니다. 9레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 244개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>마나</th></tr><tr><td>1</td><td>80%</td><td>5</td></tr><tr><td>5</td><td>114%</td><td>9</td></tr><tr><td>10</td><td>153%</td><td>16</td></tr><tr><td>15</td><td>196%</td><td>26</td></tr><tr><td>20</td><td>250%</td><td>38</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>공격 속도 20% 증가</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/crescendo-i">크레센도 I</a> · <a href="/ko/skills/lightning-attunement">번개 조율</a> · <a href="/ko/skills/rapid-attacks-i">빠른 공격 I</a> · <a href="/ko/skills/cadence">운율</a> · <a href="/ko/skills/potent-exposure">효력 있는 노출</a> · <a href="/ko/skills/stoicism-i">극기 I</a> · <a href="/ko/skills/close-combat-i">근접 전투 I</a> · <a href="/ko/skills/ancestral-call-i">선대의 부름 I</a> · <a href="/ko/skills/crescendo-ii">크레센도 II</a> · <a href="/ko/skills/ancestral-call-ii">선대의 부름 II</a> · <a href="/ko/skills/ancestral-crescendo">선대의 크레센도</a> · <a href="/ko/skills/close-combat-ii">근접 전투 II</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/magnified-area-ii">범위 확대 II</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/blood-hunt">피의 사냥</a> · <a href="/ko/skills/elemental-sundering">원소 작렬</a> · <a href="/ko/skills/cull-the-weak">약자 솎아내기</a> · <a href="/ko/skills/disengage">철수</a> · <a href="/ko/skills/fangs-of-frost">서리의 송곳니</a> · <a href="/ko/skills/rake">갈퀴질</a> · <a href="/ko/skills/rapid-assault">신속한 공격</a> · <a href="/ko/skills/thunderous-leap">천둥 같은 도약</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/primal-strikes">English</a> · <a href="/ru/skills/primal-strikes">Русский</a> · <a href="/de/skills/primal-strikes">Deutsch</a></p></main></div>
+  </body>
+</html>

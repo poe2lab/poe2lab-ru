@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -47,6 +50,8 @@
     <link rel="canonical" href="https://poe2lab.net/ru/skills/rolling-magma" />
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/rolling-magma" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/rolling-magma" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/rolling-magma" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/rolling-magma" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/rolling-magma" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Ползучая магма (Rolling Magma)","item":"https://poe2lab.net/ru/skills/rolling-magma"}]}</script>
     <meta property="og:type" content="website" />
@@ -60,10 +65,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Ползучая магма</h1><p>Герой превращается в виверну и выпускает магмовый шар, который наносит урон по области при ударе о землю. Шар продолжает отскакивать вперёд и наносит урон несколько раз. Попадания по расплавленным расселинам или вулканам активируют их как при мощном ударе.</p><ul><li>Атака, Превращение, Виверна, Снаряд, Область, Огонь, Детонатор</li><li>Расход на 20 ур.: 83 маны</li></ul><h3>О камне: Ползучая магма</h3><p>Ползучая магма — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 224 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th><th>Мана</th></tr><tr><td>1</td><td>70%</td><td>8</td></tr><tr><td>5</td><td>100%</td><td>15</td></tr><tr><td>10</td><td>134%</td><td>28</td></tr><tr><td>15</td><td>171%</td><td>50</td></tr><tr><td>20</td><td>218%</td><td>83</td></tr></table><h3>Эффект качества 20%</h3><ul><li>На 10% больше урона за каждый удар по цепи</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/multishot-i">Залповый огонь I</a> · <a href="/ru/skills/heavy-projectiles-i">Тяжёлые снаряды I</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/multishot-ii">Залповый огонь II</a> · <a href="/ru/skills/chain-ii">Цепь II</a> · <a href="/ru/skills/heavy-projectiles-ii">Тяжёлые снаряды II</a> · <a href="/ru/skills/rapid-attacks-ii">Быстрые атаки II</a> · <a href="/ru/skills/fire-exposure">Восприимчивость к огню</a> · <a href="/ru/skills/chain-iii">Цепь III</a> · <a href="/ru/skills/ignite-iii">Поджог III</a> · <a href="/ru/skills/blazing-critical">Жгучие критические удары</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/flame-breath">Пламенное дыхание</a> · <a href="/ru/skills/oil-barrage">Масляная очередь</a> · <a href="/ru/skills/devour">Пожирание</a> · <a href="/ru/skills/fury-of-the-mountain">Ярость горы</a> · <a href="/ru/skills/walking-calamity">Ходячее бедствие</a> · <a href="/ru/skills/wing-blast">Взмах крыльев</a> · <a href="/ru/skills/cross-slash">Крестовой удар</a> · <a href="/ru/skills/furious-slam">Яростный удар</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/rolling-magma">English</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Ползучая магма</h1><p>Герой превращается в виверну и выпускает магмовый шар, который наносит урон по области при ударе о землю. Шар продолжает отскакивать вперёд и наносит урон несколько раз. Попадания по расплавленным расселинам или вулканам активируют их как при мощном ударе.</p><ul><li>Атака, Превращение, Виверна, Снаряд, Область, Огонь, Детонатор</li><li>Расход на 20 ур.: 83 маны</li></ul><h3>О камне: Ползучая магма</h3><p>Ползучая магма — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 224 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th><th>Мана</th></tr><tr><td>1</td><td>70%</td><td>8</td></tr><tr><td>5</td><td>100%</td><td>15</td></tr><tr><td>10</td><td>134%</td><td>28</td></tr><tr><td>15</td><td>171%</td><td>50</td></tr><tr><td>20</td><td>218%</td><td>83</td></tr></table><h3>Эффект качества 20%</h3><ul><li>На 10% больше урона за каждый удар по цепи</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/multishot-i">Залповый огонь I</a> · <a href="/ru/skills/heavy-projectiles-i">Тяжёлые снаряды I</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/multishot-ii">Залповый огонь II</a> · <a href="/ru/skills/chain-ii">Цепь II</a> · <a href="/ru/skills/heavy-projectiles-ii">Тяжёлые снаряды II</a> · <a href="/ru/skills/rapid-attacks-ii">Быстрые атаки II</a> · <a href="/ru/skills/fire-exposure">Восприимчивость к огню</a> · <a href="/ru/skills/chain-iii">Цепь III</a> · <a href="/ru/skills/ignite-iii">Поджог III</a> · <a href="/ru/skills/blazing-critical">Жгучие критические удары</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/flame-breath">Пламенное дыхание</a> · <a href="/ru/skills/oil-barrage">Масляная очередь</a> · <a href="/ru/skills/devour">Пожирание</a> · <a href="/ru/skills/fury-of-the-mountain">Ярость горы</a> · <a href="/ru/skills/walking-calamity">Ходячее бедствие</a> · <a href="/ru/skills/wing-blast">Взмах крыльев</a> · <a href="/ru/skills/cross-slash">Крестовой удар</a> · <a href="/ru/skills/furious-slam">Яростный удар</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/rolling-magma">English</a> · <a href="/de/skills/rolling-magma">Deutsch</a> · <a href="/ko/skills/rolling-magma">한국어</a></p></main></div>
   </body>
 </html>

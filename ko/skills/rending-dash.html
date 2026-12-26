@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>찢는 질주 (Rending Dash) — 스킬 — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="찢는 질주 (Rending Dash) — 스킬 | Path of Exile 2. 적 또는 목표 지점을 통과하여 질주하며, 이동하는 동안 피해를 주고 적의 생명력이 낮을 경우 마무리 타격을 가합니다. 명중당한 적들에게 걸린 바람 칼날이 즉시 활성화되어 추가 피해를 주고, 혈액상실에…" />
+    <link rel="canonical" href="https://poe2lab.net/ko/skills/rending-dash" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/rending-dash" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/rending-dash" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/rending-dash" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/rending-dash" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/rending-dash" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"찢는 질주 (Rending Dash)","item":"https://poe2lab.net/ko/skills/rending-dash"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ko/skills/rending-dash" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="찢는 질주 (Rending Dash) — 스킬 — PoE 2 | poe2lab" />
+    <meta property="og:description" content="찢는 질주 (Rending Dash) — 스킬 | Path of Exile 2. 적 또는 목표 지점을 통과하여 질주하며, 이동하는 동안 피해를 주고 적의 생명력이 낮을 경우 마무리 타격을 가합니다. 명중당한 적들에게 걸린 바람 칼날이 즉시 활성화되어 추가 피해를 주고, 혈액상실에…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>찢는 질주</h1><p>적 또는 목표 지점을 통과하여 질주하며, 이동하는 동안 피해를 주고 적의 생명력이 낮을 경우 마무리 타격을 가합니다. 명중당한 적들에게 걸린 바람 칼날이 즉시 활성화되어 추가 피해를 주고, 혈액상실에 걸린 적들은 추가 생명력을 잃습니다. 준비 태세에서 사용해도 태세가 해제되지 않습니다. 이 질주로 죽은 적 하나당 격분 충전을 하나 얻고, 희귀도가 높은 몬스터일 경우 추가 충전을 얻습니다. 주변에서 마무리 타격을 가할 수 있는 적들은 강조 표시됩니다.</p><ul><li>공격, 검, 근접, 효과 범위, 물리, 이동 전용, 청산</li><li>20레벨 소모량: 마나 92</li></ul><h3>찢는 질주 정보</h3><p>찢는 질주 — Path of Exile 2의 스킬 젬입니다. 5레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 234개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>마나</th></tr><tr><td>1</td><td>60%</td><td>13</td></tr><tr><td>5</td><td>86%</td><td>23</td></tr><tr><td>10</td><td>119%</td><td>39</td></tr><tr><td>15</td><td>159%</td><td>61</td></tr><tr><td>20</td><td>217%</td><td>92</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>질주 폭 0.4미터</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/dismember-i">해체 I</a> · <a href="/ko/skills/opening-move">첫 수</a> · <a href="/ko/skills/magnified-area-i">범위 확대 I</a> · <a href="/ko/skills/momentum">기세</a> · <a href="/ko/skills/sharpened-blades">연마된 칼날</a> · <a href="/ko/skills/second-wind-i">새로운 활력 I</a> · <a href="/ko/skills/close-combat-i">근접 전투 I</a> · <a href="/ko/skills/cooldown-recovery-i">재사용 대기시간 회복 I</a> · <a href="/ko/skills/cooldown-recovery-ii">재사용 대기시간 회복 II</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a> · <a href="/ko/skills/second-wind-iii">새로운 활력 III</a> · <a href="/ko/skills/life-leech-iii">생명력 흡수 III</a> · <a href="/ko/skills/dismember-ii">해체 II</a> · <a href="/ko/skills/second-wind-ii">새로운 활력 II</a> · <a href="/ko/skills/charge-profusion-ii">넘치는 충전 II</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/haemorrhage">실혈</a> · <a href="/ko/skills/blade-plunge">칼날 내리꽂기</a> · <a href="/ko/skills/bloodied-blade">피 묻은 칼날</a> · <a href="/ko/skills/engage">교전</a> · <a href="/ko/skills/eviscerate">내장 적출</a> · <a href="/ko/skills/gladiators-prowess">검투사의 기량</a> · <a href="/ko/skills/perforate">천공</a> · <a href="/ko/skills/sandblast">모래돌풍</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/rending-dash">English</a> · <a href="/ru/skills/rending-dash">Русский</a> · <a href="/de/skills/rending-dash">Deutsch</a></p></main></div>
+  </body>
+</html>

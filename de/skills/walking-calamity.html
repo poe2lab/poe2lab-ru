@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Wandelnde Katastrophe (Walking Calamity) — Fertigkeit — PoE 2</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Wandelnde Katastrophe (Walking Calamity) — Fertigkeit in Path of Exile 2. Erzeugt Ruhm durch den Erhalt von Rausch, während Ihr bereits über maximalen Rausch…" />
+    <link rel="canonical" href="https://poe2lab.net/de/skills/walking-calamity" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/walking-calamity" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/walking-calamity" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/walking-calamity" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/walking-calamity" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/walking-calamity" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Wandelnde Katastrophe (Walking Calamity)","item":"https://poe2lab.net/de/skills/walking-calamity"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/de/skills/walking-calamity" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:title" content="Wandelnde Katastrophe (Walking Calamity) — Fertigkeit — PoE 2" />
+    <meta property="og:description" content="Wandelnde Katastrophe (Walking Calamity) — Fertigkeit in Path of Exile 2. Erzeugt Ruhm durch den Erhalt von Rausch, während Ihr bereits über maximalen Rausch…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Wandelnde Katastrophe</h1><p>Erzeugt Ruhm durch den Erhalt von Rausch, während Ihr bereits über maximalen Rausch verfügt. Wenn Ihr maximalen Ruhm erreicht habt, brüllt zu den Himmeln, um sie auf Eure Gegner herunterzuschmettern. Für die Dauer dieser Fertigkeit regnen Meteore um Euch herum herab und ihr verursacht Feuerschaden und Rauschregeneration. Die Effekte dieser Fertigkeit werden unterdrückt, wenn Ihr die Bärengestalt verlasst, aber werden wiederhergestellt, wenn Ihr in die Bärengestalt zurückkehrt, bevor die Dauer endet.</p><ul><li>Angriff, Gestaltwandeln, Stärkung, Bär, Auslöser, Wirkungsbereich, Feuer, Dauer, Bedingung</li><li>Kosten auf Stufe 20: 166 Mana</li></ul><h3>Über Wandelnde Katastrophe</h3><p>Wandelnde Katastrophe ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 13 geschliffen. Passende Unterstützungen: 201 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Mana</th></tr><tr><td>1</td><td>24</td></tr><tr><td>5</td><td>41</td></tr><tr><td>10</td><td>70</td></tr><tr><td>15</td><td>111</td></tr><tr><td>20</td><td>166</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>Stärkung verursacht 10% des Schadens als Feuerschaden</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/prolonged-duration-i">Verlängerte Dauer I</a> · <a href="/de/skills/hourglass">Sanduhr</a> · <a href="/de/skills/elemental-armament-ii">Elementare Bewaffnung II</a> · <a href="/de/skills/fiery-death">Feuriger Tod</a> · <a href="/de/skills/ignite-ii">Entzünden II</a> · <a href="/de/skills/prolonged-duration-ii">Verlängerte Dauer II</a> · <a href="/de/skills/fire-exposure">Feuer-Anfälligkeit</a> · <a href="/de/skills/searing-flame-ii">Sengende Flamme II</a> · <a href="/de/skills/ignite-iii">Entzünden III</a> · <a href="/de/skills/culling-strike-ii">Todesstoß II</a> · <a href="/de/skills/culling-strike-i">Todesstoß I</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/fury-of-the-mountain">Wut des Berges</a> · <a href="/de/skills/lunar-blessing">Mondsegen</a> · <a href="/de/skills/flame-breath">Flammenatem</a> · <a href="/de/skills/furious-slam">Wütender Hieb</a> · <a href="/de/skills/pounce">Sprung</a> · <a href="/de/skills/arctic-howl">Arktisches Geheul</a> · <a href="/de/skills/oil-barrage">Öl-Sperrfeuer</a> · <a href="/de/skills/rampage">Wüten</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/walking-calamity">English</a> · <a href="/ru/skills/walking-calamity">Русский</a> · <a href="/ko/skills/walking-calamity">한국어</a></p></main></div>
+  </body>
+</html>

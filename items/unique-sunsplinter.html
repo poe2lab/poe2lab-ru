@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -60,10 +63,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Sunsplinter</h1><p>Array Buckler · Buckler</p><ul><li>Evasion Rating: 540</li><li>Block chance: 20%</li><li>Requires: Level 59, Dex 83</li></ul><ul><li>(100-300)% increased Evasion Rating</li><li>+1% to Maximum Fire Resistance</li><li>+2% to Maximum Cold Resistance</li><li>+3% to Maximum Lightning Resistance</li><li>Grants Skill: Parry</li></ul><h3>About Sunsplinter</h3><p>Sunsplinter is a unique item in Path of Exile 2 based on Array Buckler, type: Buckler. Requires: level 59, Dexterity 83. Property variants to choose from: 9. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Parry</h3><p>Ready your Buckler or Targe to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup. Using this Skill in Ready Stance causes you to dash to the target before Parrying them.</p><h3>Item base</h3><p><a href="/items/FourShieldDex12">Array Buckler</a></p><h3>Other uniques: Buckler</h3><p><a href="/items/unique-calgyra_s_arc">Calgyra's Arc</a> · <a href="/items/unique-stalwart_ode">Stalwart Ode</a> · <a href="/items/unique-silverthorne">Silverthorne</a> · <a href="/items/unique-kaltenhalt">Kaltenhalt</a> · <a href="/items/unique-bloodbarrier">Bloodbarrier</a> · <a href="/items/unique-rondel_de_ezo">Rondel de Ezo</a> · <a href="/items/unique-nocturne">Nocturne</a> · <a href="/items/unique-dunkelhalt">Dunkelhalt</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-sunsplinter">Русский</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Sunsplinter</h1><p>Array Buckler · Buckler</p><ul><li>Evasion Rating: 540</li><li>Block chance: 20%</li><li>Requires: level 59, Dexterity 83</li></ul><ul><li>(100-300)% increased Evasion Rating</li><li>+1% to Maximum Fire Resistance</li><li>+2% to Maximum Cold Resistance</li><li>+3% to Maximum Lightning Resistance</li><li>Grants Skill: Parry</li></ul><h3>About Sunsplinter</h3><p>Sunsplinter is a unique item in Path of Exile 2 based on Array Buckler, type: Buckler. Requires: level 59, Dexterity 83. Property variants to choose from: 9. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Parry</h3><p>Ready your Buckler or Targe to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup. Using this Skill in Ready Stance causes you to dash to the target before Parrying them.</p><h3>Item base</h3><p><a href="/items/FourShieldDex12">Array Buckler</a></p><h3>Other uniques: Buckler</h3><p><a href="/items/unique-calgyra_s_arc">Calgyra's Arc</a> · <a href="/items/unique-stalwart_ode">Stalwart Ode</a> · <a href="/items/unique-silverthorne">Silverthorne</a> · <a href="/items/unique-kaltenhalt">Kaltenhalt</a> · <a href="/items/unique-bloodbarrier">Bloodbarrier</a> · <a href="/items/unique-rondel_de_ezo">Rondel de Ezo</a> · <a href="/items/unique-nocturne">Nocturne</a> · <a href="/items/unique-dunkelhalt">Dunkelhalt</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-sunsplinter">Русский</a></p></main></div>
   </body>
 </html>

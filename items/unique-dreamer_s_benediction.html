@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -60,10 +63,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Dreamer's Benediction</h1><p>Spiral Wraps · Gloves</p><ul><li>Evasion Rating: 106</li><li>Energy Shield: 48</li><li>Requires: Level 55, Dex 48, Int 48</li></ul><ul><li>+(40-70) to Evasion Rating</li><li>+(30-50) to maximum Energy Shield</li><li>100% increased Attribute Requirements</li><li>(10-15)% increased Cast Speed</li><li>(40-60)% increased Mana Cost Efficiency of Curses</li><li>Curse Skills have (30-50)% increased Skill Effect Duration</li><li>Grants Skill: Chayula's Grasp</li></ul><h3>About Dreamer's Benediction</h3><p>Dreamer's Benediction is a unique item in Path of Exile 2 based on Spiral Wraps, type: Gloves. Requires: level 55, Dexterity 48, Intelligence 48. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Chayula's Grasp</h3><p>Call forth Hazardous Breach hands which create crushing vacuums when enemies stray too close. Crushing vacuums deal extra Chaos damage for every Curse inflicted on targets.</p><h3>Item base</h3><p><a href="/items/FourGlovesDexInt3">Spiral Wraps</a></p><h3>Other uniques: Gloves</h3><p><a href="/items/unique-blessed_bonds">Blessed Bonds</a> · <a href="/items/unique-caged_mammoth">Caged Mammoth</a> · <a href="/items/unique-empire_s_grasp">Empire's Grasp</a> · <a href="/items/unique-essentia_sanguis">Essentia Sanguis</a> · <a href="/items/unique-leopold_s_applause">Leopold's Applause</a> · <a href="/items/unique-pledge_of_absolution">Pledge of Absolution</a> · <a href="/items/unique-hateforge">Hateforge</a> · <a href="/items/unique-death_articulated">Death Articulated</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-dreamer_s_benediction">Русский</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Dreamer's Benediction</h1><p>Spiral Wraps · Gloves</p><ul><li>Evasion Rating: 106</li><li>Energy Shield: 48</li><li>Requires: level 55, Dexterity 48, Intelligence 48</li></ul><ul><li>+(40-70) to Evasion Rating</li><li>+(30-50) to maximum Energy Shield</li><li>100% increased Attribute Requirements</li><li>(10-15)% increased Cast Speed</li><li>(40-60)% increased Mana Cost Efficiency of Curses</li><li>Curse Skills have (30-50)% increased Skill Effect Duration</li><li>Grants Skill: Chayula's Grasp</li></ul><h3>About Dreamer's Benediction</h3><p>Dreamer's Benediction is a unique item in Path of Exile 2 based on Spiral Wraps, type: Gloves. Requires: level 55, Dexterity 48, Intelligence 48. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Chayula's Grasp</h3><p>Call forth Hazardous Breach hands which create crushing vacuums when enemies stray too close. Crushing vacuums deal extra Chaos damage for every Curse inflicted on targets.</p><h3>Item base</h3><p><a href="/items/FourGlovesDexInt3">Spiral Wraps</a></p><h3>Other uniques: Gloves</h3><p><a href="/items/unique-blessed_bonds">Blessed Bonds</a> · <a href="/items/unique-caged_mammoth">Caged Mammoth</a> · <a href="/items/unique-empire_s_grasp">Empire's Grasp</a> · <a href="/items/unique-essentia_sanguis">Essentia Sanguis</a> · <a href="/items/unique-leopold_s_applause">Leopold's Applause</a> · <a href="/items/unique-pledge_of_absolution">Pledge of Absolution</a> · <a href="/items/unique-hateforge">Hateforge</a> · <a href="/items/unique-death_articulated">Death Articulated</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-dreamer_s_benediction">Русский</a></p></main></div>
   </body>
 </html>

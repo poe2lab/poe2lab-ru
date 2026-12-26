@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Path of Exile 2 패시브 트리 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="전직, 무기 세트 포인트, 주얼, 주입을 지원하는 패시브 트리. 할당하는 즉시 피해와 방어가 바뀌고 가장 좋은 노드가 강조됩니다." />
+    <link rel="canonical" href="https://poe2lab.net/ko/tree" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/tree" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/tree" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/tree" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/tree" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/tree" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 패시브 트리","item":"https://poe2lab.net/ko/tree"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/ko/tree" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="Path of Exile 2 패시브 트리 | poe2lab" />
+    <meta property="og:description" content="전직, 무기 세트 포인트, 주얼, 주입을 지원하는 패시브 트리. 할당하는 즉시 피해와 방어가 바뀌고 가장 좋은 노드가 강조됩니다." />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Path of Exile 2 패시브 트리</h1><p>전직, 무기 세트 포인트, 주얼, 주입을 지원하는 패시브 트리. 할당하는 즉시 피해와 방어가 바뀌고 가장 좋은 노드가 강조됩니다.</p><h3>트리 사용 방법</h3><p>노드를 클릭하면 가장 짧은 경로로 할당되고 다시 클릭하면 해제됩니다. 오른쪽 패널에는 커서 아래 노드를 할당했을 때 주 스킬의 피해와 방어가 어떻게 바뀌는지 표시됩니다. 트리와 빌드 플래너는 같은 빌드를 공유하므로 아이템과 패시브가 함께 계산됩니다.</p><h3>어떤 노드가 가장 좋을까</h3><p>노드 평가를 켜면 근처 노드를 경로까지 포함해 계산하고 포인트당 피해, 생명력 또는 선택한 다른 수치를 가장 많이 주는 노드를 강조합니다.</p><h3>전직, 주얼, 주입</h3><p>전직과 전직 노드를 고르고, 무기 세트 I과 II의 포인트를 쓰고, 반경이 있는 주얼을 포함해 주얼을 장착하고, 액체 감정으로 패시브를 고를 수도 있습니다.</p><h3>직업과 전직</h3><ul><li>위치 (Witch): 인퍼널리스트 (Infernalist), 블러드 메이지 (Blood Mage), 리치 (Lich), 심연의 리치 (Abyssal Lich)</li><li>레인저 (Ranger): 데드아이 (Deadeye), 패스파인더 (Pathfinder)</li><li>듀얼리스트 (Duelist): 마스터 앳 암즈 (Master at Arms), 나이트 (Knight)</li><li>쉐도우 (Shadow): 어쌔신 (Assassin), 인필트레이터 (Infiltrator)</li><li>워리어 (Warrior): 타이탄 (Titan), 워브링어 (Warbringer), 스미스 오브 키타바 (Smith of Kitava)</li><li>소서리스 (Sorceress): 스톰위버 (Stormweaver), 크로노맨서 (Chronomancer), 디사이플 오브 바라시타 (Disciple of Varashta)</li><li>헌트리스 (Huntress): 아마존 (Amazon), 스피릿 워커 (Spirit Walker), 리추얼리스트 (Ritualist)</li><li>머서너리 (Mercenary): 택티션 (Tactician), 위치헌터 (Witchhunter), 젬링 리저네어 (Gemling Legionnaire)</li><li>몽크 (Monk): 마셜 아티스트 (Martial Artist), 인보커 (Invoker), 애컬라이트 오브 차율라 (Acolyte of Chayula)</li><li>드루이드 (Druid): 오라클 (Oracle), 샤먼 (Shaman)</li></ul><h3>핵심 패시브</h3><ul><li><b>선대의 유대 (Ancestral Bond)</b>: 토템 제한 2배; 토템 배치의 충전 요구사항 없음; 토템이 각각 정신력 75 점유</li><li><b>비전 궁술 (Arcane Archery)</b>: 활 장착 시 마법봉 장착 가능; 장착 중인 마법봉으로 받는 보너스 50% 감폭</li><li><b>불의 화신 (Avatar of Fire)</b>: 피해의 75%를 화염 피해로 전환; 화염 피해만 줄 수 있음</li><li><b>검은화염 계약 (Blackflame Covenant)</b>: 화염 주문이 화염 피해의 100%를 카오스 피해로 전환; 화염 주문의 카오스 피해가 인화성 및 점화 강도에 반영; 화염 주문으로 유발된 점화가 화염 피해 대신 카오스 피해를 줌</li><li><b>혈마법 (Blood Magic)</b>: 마나 없음; 스킬의 마나 소모가 생명력 소모로 전환</li><li><b>방벽 (Bulwark)</b>: 회피 구르기가 피해 긴급회피 불가; 회피 구르기 중 명중으로 받는 피해 30% 감폭</li><li><b>카오스 면역 (Chaos Inoculation)</b>: 최대 생명력을 1로 변경; 카오스 피해 및 출혈에 면역</li><li><b>도관 (Conduit)</b>: 플레이어가 충전을 획득할 상황에서, 플레이어에게 접근해 있는 동료들이 그 충전을 대신 획득</li><li><b>진홍색 공격 (Crimson Assault)</b>: 플레이어가 유발하는 출혈이 가중됨; 기본 출혈 지속시간 1초; 플레이어가 유발하는 출혈의 강도 50% 증폭</li><li><b>섬뜩한 충전기 (Eldritch Battery)</b>: 에너지 보호막 최대치의 100%를 마나 최대치로 전환; 마나 소모량 2배</li><li><b>원소 균형 (Elemental Equilibrium)</b>: 화염 대신 번개 주입 잔류물 생성; 번개 대신 냉기 주입 잔류물 생성; 냉기 대신 화염 주입 잔류물 생성</li><li><b>밤의 체화 (Embrace the Night)</b>: 정신력 없음; 기본 밤의 수호 최대치 100; 레벨당 밤의 수호 최대치 +10; 피해를 받아서 에너지 보호막 또는 생명력을 상실하게 될 경우 가능하면 에너지 보호막 또는 생명력을 상실하지 않고 대신 해당 수치만큼 밤의 수호 점유; 밤의 수호 점유가 5초 동안 지속</li><li><b>긴급 구호 (Emergency Aid)</b>: 반려수가 낮은 생명력 상태가 되면 플레이어의 생명력 플라스크를 사용함</li><li><b>영원한 젊음 (Eternal Youth)</b>: 에너지 보호막 대신 생명력 재충전; 플라스크로 회복하는 생명력 50% 감폭</li><li><b>거인의 피 (Giant's Blood)</b>: 양손 도끼, 철퇴, 검을 한손에 장착할 수 있음; 무도 무기의 능력치 요구사항이 세 배로 적용; 힘이 부여하는 기본 생명력 절반으로 감소</li><li><b>비껴내기 (Glancing Blows)</b>: 회피할 확률에 불운 적용; 튕겨낼 확률에 행운 적용</li><li><b>심정지 (Heartstopper)</b>: 지난 1초 내에 지속 피해를 받기 시작한 경우 받는 지속 피해 50% 감폭; 지난 1초 내에 지속 피해를 받기 시작하지 않은 경우 받는 지속 피해 50% 증폭</li><li><b>공허의 손아귀 기술 (Hollow Palm Technique)</b>: 양쪽 무기 슬롯이 모두 비어 있는 동안 육척봉을 사용하는 것처럼 공격 가능; 장착한 육척봉의 피해를 사용하는 비무장 공격에 적용:; • 기본 비무장 물리 피해가 스킬 레벨에 따른 피해로 교체; • 장착한 방어구 아이템들의 아이템 회피 75당 공격 속도 1% 증폭; • 장착 중인 방어구 아이템들의 아이템 에너지 보호막 10당 치명타 명중 확률 +0.1%</li><li><b>불굴의 의지 (Indomitable Will)</b>: 기절 또는 상태 이상 한계치에 에너지 보호막 최대치의 일정 비율을 추가하는 속성이 그 대신 기절 또는 상태 이상 한계치에 마나 최대치의 일정 비율을 추가</li><li><b>철의 반사신경 (Iron Reflexes)</b>: 모든 회피를 방어도로 전환</li><li><b>야생의 군주 (Lord of the Wilds)</b>: 부적 장착 시 비-고유 셉터 장착 가능; 정신력 50% 감폭; 비-소환수 스킬의 점유 효율 50% 감폭</li><li><b>물질보다 정신 (Mind Over Matter)</b>: 모든 피해를 생명력 대신 마나로 소모; 마나 회복 속도 50% 감폭</li><li><b>강령술 부적 (Necromantic Talisman)</b>: 장착한 목걸이가 주는 모든 보너스가 플레이어 대신 소환수에게 적용</li><li><b>오아시스 (Oasis)</b>: 호신부 사용 불가; 플라스크로 얻는 회복 30% 증폭</li><li><b>고통의 조율 (Pain Attunement)</b>: 낮은 생명력 상태의 적에게 명중당하면 8초 동안 주는 피해 20% 증폭; 플레이어에 대한 명중의 치명타 피해 보너스 50% 증폭</li><li><b>원시 굶주림 (Primal Hunger)</b>: 격노 최대치 100% 증폭; 최근 4초 이내 소모한 격노 4당 1초마다 격노 1 재생; 격노 효과 없음</li><li><b>확고한 기술 (Resolute Technique)</b>: 정확도 2배; 치명타 명중 불가</li><li><b>공명 (Resonance)</b>: 격분 충전 대신 권능 충전 획득; 인내 충전 대신 격분 충전 획득; 권능 충전 대신 인내 충전 획득</li><li><b>의식 운율 (Ritual Cadence)</b>: 기원형 스킬이 대신 2초에 한 번씩 주문 발동; 기원형 스킬이 주문을 발동하는 동안 에너지를 획득하지 않음; 기원한 주문의 에너지 소모량 50% 감소</li><li><b>상처 입은 믿음 (Scarred Faith)</b>: 적의 위세 1당 방지한 물리 피해의 5%를 에너지 보호막으로 회생; 에너지 보호막이 재충전되지 않음; 재생으로 에너지 보호막 회복 불가; 에너지 보호막을 방어도 위로 회복 불가</li><li><b>트라투스의 기발함 (Trarthan Ingenuity)</b>: 주 무기로 장착 중인 아무 무도 무기로나 유탄 스킬 사용 가능; 유탄 스킬에 마나 플라스크 충전 10 소모 필요</li><li><b>신뢰의 연대감 (Trusted Kinship)</b>: 서로 다른 유형의 반려수 둘 보유 가능; 반려수 스킬의 점유 효율 30% 증폭; 비-반려수 스킬의 점유 효율 20% 감폭</li><li><b>변함없는 자세 (Unwavering Stance)</b>: 약한 기절 불가; 달리는 동안 받는 명중이 강력 기절 축적을 35%만 유발; 달리기로 얻는 이동 속도 보너스 절반</li><li><b>바알의 계약 (Vaal Pact)</b>: 생명력 흡수량 50% 증폭; 생명력 흡수 속도 67% 감폭; 생명력 흡수로만 생명력 회복 가능; 점유되지 않은 생명력이 찼을 때 생명력 흡수 효과가 제거되지 않음</li><li><b>멸망의 속삭임 (Whispers of Doom)</b>: 추가 저주 1개 적용 가능; 저주 활성화 지연시간 2배</li><li><b>야생쇄도 진언 (Wildsurge Incantation)</b>: 폭풍 및 식물 주문:; • 주는 피해 50% 증폭; • 비용 50% 감폭; • 지속시간 75% 감폭</li><li><b>위축되는 분해 (Withering Disintegration)</b>: 플레이어가 유발하는 위축이 받는 카오스 명중 피해도 증가시킴; 플레이어가 지속 피해를 주지 않음</li><li><b>맹신자의 서약 (Zealot's Oath)</b>: 재생으로 인한 과잉 생명력 회복이 에너지 보호막에 적용됨; 에너지 보호막이 재충전되지 않음</li></ul><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/tree">English</a> · <a href="/ru/tree">Русский</a> · <a href="/de/tree">Deutsch</a></p></main></div>
+  </body>
+</html>

@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -47,6 +50,8 @@
     <link rel="canonical" href="https://poe2lab.net/skills/hyrris-draw" />
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/hyrris-draw" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/hyrris-draw" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/hyrris-draw" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/hyrris-draw" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/hyrris-draw" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Hyrri's Draw","item":"https://poe2lab.net/skills/hyrris-draw"}]}</script>
     <meta property="og:type" content="website" />
@@ -60,10 +65,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Hyrri's Draw</h1><p>Supports Bow Attacks, making them fire extra Projectiles but lowering their Attack speed and Projectile speed.</p><ul><li>Supported Skills fire 2 additional Projectiles</li><li>Supported Skills have 20% less Projectile speed</li><li>Supported Skills have 20% less Skill Speed</li></ul><h3>About Hyrri's Draw</h3><p>Hyrri's Draw is a lineage support in Path of Exile 2: a build can have only one of each. Fits 39 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/charged-slash">Charged Slash</a> · <a href="/skills/cluster-grenade">Cluster Grenade</a> · <a href="/skills/cobra-lash">Cobra Lash</a> · <a href="/skills/detonating-arrow">Detonating Arrow</a> · <a href="/skills/electrocuting-arrow">Electrocuting Arrow</a> · <a href="/skills/ethereal-knives">Ethereal Knives</a> · <a href="/skills/explosive-grenade">Explosive Grenade</a> · <a href="/skills/falling-thunder">Falling Thunder</a> · <a href="/skills/flash-grenade">Flash Grenade</a> · <a href="/skills/fragments-of-the-past">Fragments Of The Past</a> · <a href="/skills/freezing-salvo">Freezing Salvo</a> · <a href="/skills/gas-arrow">Gas Arrow</a> · <a href="/skills/gas-grenade">Gas Grenade</a> · <a href="/skills/ice-shot">Ice Shot</a> · <a href="/skills/lightning-arrow">Lightning Arrow</a> · <a href="/skills/lightning-rod">Lightning Rod</a> · <a href="/skills/lightning-spear">Lightning Spear</a> · <a href="/skills/magnetic-salvo">Magnetic Salvo</a> · <a href="/skills/molten-blast">Molten Blast</a> · <a href="/skills/oil-barrage">Oil Barrage</a> · <a href="/skills/oil-grenade">Oil Grenade</a> · <a href="/skills/pestilent-volley">Pestilent Volley</a> · <a href="/skills/poisonburst-arrow">Poisonburst Arrow</a> · <a href="/skills/rain-of-arrows">Rain of Arrows</a> · <a href="/skills/rain-of-steel">Rain of Steel</a> · <a href="/skills/rolling-magma">Rolling Magma</a> · <a href="/skills/seething-metal">Seething Metal</a> · <a href="/skills/shockchain-arrow">Shockchain Arrow</a> · <a href="/skills/snipe">Snipe</a> · <a href="/skills/spiral-volley">Spiral Volley</a> · <a href="/skills/storm-lance">Storm Lance</a> · <a href="/skills/stormcaller-arrow">Stormcaller Arrow</a> · <a href="/skills/tornado-shot">Tornado Shot</a> · <a href="/skills/toxic-growth">Toxic Growth</a> · <a href="/skills/twister">Twister</a> · <a href="/skills/vine-arrow">Vine Arrow</a> · <a href="/skills/voltaic-grenade">Voltaic Grenade</a> · <a href="/skills/whirling-blades">Whirling Blades</a> · <a href="/skills/whirlwind-lance">Whirlwind Lance</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/hyrris-draw">Русский</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Hyrri's Draw</h1><p>Supports Bow Attacks, making them fire extra Projectiles but lowering their Attack speed and Projectile speed.</p><ul><li>Supported Skills fire 2 additional Projectiles</li><li>Supported Skills have 20% less Projectile speed</li><li>Supported Skills have 20% less Skill Speed</li></ul><h3>About Hyrri's Draw</h3><p>Hyrri's Draw is a lineage support in Path of Exile 2: a build can have only one of each. Fits 39 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/charged-slash">Charged Slash</a> · <a href="/skills/cluster-grenade">Cluster Grenade</a> · <a href="/skills/cobra-lash">Cobra Lash</a> · <a href="/skills/detonating-arrow">Detonating Arrow</a> · <a href="/skills/electrocuting-arrow">Electrocuting Arrow</a> · <a href="/skills/ethereal-knives">Ethereal Knives</a> · <a href="/skills/explosive-grenade">Explosive Grenade</a> · <a href="/skills/falling-thunder">Falling Thunder</a> · <a href="/skills/flash-grenade">Flash Grenade</a> · <a href="/skills/fragments-of-the-past">Fragments Of The Past</a> · <a href="/skills/freezing-salvo">Freezing Salvo</a> · <a href="/skills/gas-arrow">Gas Arrow</a> · <a href="/skills/gas-grenade">Gas Grenade</a> · <a href="/skills/ice-shot">Ice Shot</a> · <a href="/skills/lightning-arrow">Lightning Arrow</a> · <a href="/skills/lightning-rod">Lightning Rod</a> · <a href="/skills/lightning-spear">Lightning Spear</a> · <a href="/skills/magnetic-salvo">Magnetic Salvo</a> · <a href="/skills/molten-blast">Molten Blast</a> · <a href="/skills/oil-barrage">Oil Barrage</a> · <a href="/skills/oil-grenade">Oil Grenade</a> · <a href="/skills/pestilent-volley">Pestilent Volley</a> · <a href="/skills/poisonburst-arrow">Poisonburst Arrow</a> · <a href="/skills/rain-of-arrows">Rain of Arrows</a> · <a href="/skills/rain-of-steel">Rain of Steel</a> · <a href="/skills/rolling-magma">Rolling Magma</a> · <a href="/skills/seething-metal">Seething Metal</a> · <a href="/skills/shockchain-arrow">Shockchain Arrow</a> · <a href="/skills/snipe">Snipe</a> · <a href="/skills/spiral-volley">Spiral Volley</a> · <a href="/skills/storm-lance">Storm Lance</a> · <a href="/skills/stormcaller-arrow">Stormcaller Arrow</a> · <a href="/skills/tornado-shot">Tornado Shot</a> · <a href="/skills/toxic-growth">Toxic Growth</a> · <a href="/skills/twister">Twister</a> · <a href="/skills/vine-arrow">Vine Arrow</a> · <a href="/skills/voltaic-grenade">Voltaic Grenade</a> · <a href="/skills/whirling-blades">Whirling Blades</a> · <a href="/skills/whirlwind-lance">Whirlwind Lance</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/hyrris-draw">Русский</a> · <a href="/de/skills/hyrris-draw">Deutsch</a> · <a href="/ko/skills/hyrris-draw">한국어</a></p></main></div>
   </body>
 </html>

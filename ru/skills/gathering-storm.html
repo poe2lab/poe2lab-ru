@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -47,6 +50,8 @@
     <link rel="canonical" href="https://poe2lab.net/ru/skills/gathering-storm" />
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/gathering-storm" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/gathering-storm" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/gathering-storm" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/gathering-storm" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/gathering-storm" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Грядущая буря (Gathering Storm)","item":"https://poe2lab.net/ru/skills/gathering-storm"}]}</script>
     <meta property="og:type" content="website" />
@@ -60,10 +65,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Грядущая буря</h1><p>Герой отпрыгивает назад и начинает поддержание, заряжая свой боевой посох молнией. При прекращении поддержания происходит рывок к указанной точке, наносящий урон врагам на пути. Прекращение поддержания в идеальный момент выполняет заряженный молнией рывок, который выпускает ударные волны из врагов, сквозь которых пройдёт герой. Рывок в идеальный момент также взрывает Колокола бури при ударе, создавая ударную волну, которая наносит больше урона по большей области и оставляет за собой след из заряженной земли. Это умение нельзя подпитать предками.</p><ul><li>Атака, Ближний бой, Область, Молния, Длится, Поддерживаемое, Смещение</li></ul><h3>О камне: Грядущая буря</h3><p>Грядущая буря — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 13. Подходит поддержек: 241 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th></tr><tr><td>1</td><td>120%</td></tr><tr><td>5</td><td>172%</td></tr><tr><td>10</td><td>237%</td></tr><tr><td>15</td><td>318%</td></tr><tr><td>20</td><td>435%</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Умения имеют на 20% большее окно идеального момента</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/innervate">Возбуждение</a> · <a href="/ru/skills/window-of-opportunity-i">Окно возможностей I</a> · <a href="/ru/skills/momentum">Разбег</a> · <a href="/ru/skills/encroaching-ground">Охватывающая земля</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/steadfast-ii">Устойчивость II</a> · <a href="/ru/skills/close-combat-i">Бой вплотную I</a> · <a href="/ru/skills/burgeon-ii">Разрастание II</a> · <a href="/ru/skills/overamplification">Переусиление</a> · <a href="/ru/skills/perfection">Совершенство</a> · <a href="/ru/skills/persistent-ground-ii">Постоянная земля II</a> · <a href="/ru/skills/close-combat-ii">Бой вплотную II</a> · <a href="/ru/skills/window-of-opportunity-ii">Окно возможностей II</a> · <a href="/ru/skills/persistent-ground-i">Постоянная земля I</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/vaulting-impact">Удар в прыжке</a> · <a href="/ru/skills/charged-staff">Заряженный посох</a> · <a href="/ru/skills/falling-thunder">Раскаты грома</a> · <a href="/ru/skills/frozen-locus">Направленная заморозка</a> · <a href="/ru/skills/siphoning-strike">Вытягивающий удар</a> · <a href="/ru/skills/staggering-palm">Оглушающая длань</a> · <a href="/ru/skills/storm-wave">Штормовая волна</a> · <a href="/ru/skills/tempest-bell">Колокол бури</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/gathering-storm">English</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Грядущая буря</h1><p>Герой отпрыгивает назад и начинает поддержание, заряжая свой боевой посох молнией. При прекращении поддержания происходит рывок к указанной точке, наносящий урон врагам на пути. Прекращение поддержания в идеальный момент выполняет заряженный молнией рывок, который выпускает ударные волны из врагов, сквозь которых пройдёт герой. Рывок в идеальный момент также взрывает Колокола бури при ударе, создавая ударную волну, которая наносит больше урона по большей области и оставляет за собой след из заряженной земли. Это умение нельзя подпитать предками.</p><ul><li>Атака, Ближний бой, Область, Молния, Длится, Поддерживаемое, Смещение</li></ul><h3>О камне: Грядущая буря</h3><p>Грядущая буря — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 13. Подходит поддержек: 241 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th></tr><tr><td>1</td><td>120%</td></tr><tr><td>5</td><td>172%</td></tr><tr><td>10</td><td>237%</td></tr><tr><td>15</td><td>318%</td></tr><tr><td>20</td><td>435%</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Умения имеют на 20% большее окно идеального момента</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/innervate">Возбуждение</a> · <a href="/ru/skills/window-of-opportunity-i">Окно возможностей I</a> · <a href="/ru/skills/momentum">Разбег</a> · <a href="/ru/skills/encroaching-ground">Охватывающая земля</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/steadfast-ii">Устойчивость II</a> · <a href="/ru/skills/close-combat-i">Бой вплотную I</a> · <a href="/ru/skills/burgeon-ii">Разрастание II</a> · <a href="/ru/skills/overamplification">Переусиление</a> · <a href="/ru/skills/perfection">Совершенство</a> · <a href="/ru/skills/persistent-ground-ii">Постоянная земля II</a> · <a href="/ru/skills/close-combat-ii">Бой вплотную II</a> · <a href="/ru/skills/window-of-opportunity-ii">Окно возможностей II</a> · <a href="/ru/skills/persistent-ground-i">Постоянная земля I</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/vaulting-impact">Удар в прыжке</a> · <a href="/ru/skills/charged-staff">Заряженный посох</a> · <a href="/ru/skills/falling-thunder">Раскаты грома</a> · <a href="/ru/skills/frozen-locus">Направленная заморозка</a> · <a href="/ru/skills/siphoning-strike">Вытягивающий удар</a> · <a href="/ru/skills/staggering-palm">Оглушающая длань</a> · <a href="/ru/skills/storm-wave">Штормовая волна</a> · <a href="/ru/skills/tempest-bell">Колокол бури</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/gathering-storm">English</a> · <a href="/de/skills/gathering-storm">Deutsch</a> · <a href="/ko/skills/gathering-storm">한국어</a></p></main></div>
   </body>
 </html>

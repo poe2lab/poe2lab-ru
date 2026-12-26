@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
     <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
-    <!-- Язык: английские страницы — /tree, русские — /ru/tree. Посетителя, выбравшего RU (или с русским браузером), с адреса без папки
-         переводим на /ru без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
     <style>.relang .prerender { visibility: hidden; }</style>
     <script>
       (function () {
         var p = location.pathname, s = null;
-        if (/^\/ru(\/|$)/.test(p)) return;
+        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (s !== "ru" && (s === "en" || !/^ru/i.test(navigator.language || ""))) return;
+        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
+        if (!/^(ru|de|ko)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
-        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/ru" + (p === "/" ? "" : p) + location.search + location.hash);
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
       })();
     </script>
     <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
@@ -36,7 +39,7 @@
          src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
     <script>
       window.__poe2labData = {};
-      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"]
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
         .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -60,10 +63,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-AVmZSEiT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-gp3ih2Sd.css">
+    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Рукоположенные</h1><p>Величественное копьё · Копьё</p><ul><li>Физический урон: 140–210</li><li>Шанс крита: 12%</li><li>Атак в секунду: 1.4</li><li>Требуется: Уровень 79, Сила 68, Ловкость 109</li></ul><ul><li>25% увеличение дальности ударов этим оружием в ближнем бою</li><li>(100-150)% увеличение физического урона</li><li>Добавляет от 1 до (200-300) урона от молнии</li><li>+(3-7)% к шансу критического удара</li><li>Восстановление от похищения здоровья зависит от вашего урона от молнии помимо физического урона</li><li>Создает фрагмент божественности в вашем присутствии каждые 4 секунды</li><li>Даёт умение: Бросок копья</li><li>Даёт умение: Праведное нисхождение</li></ul><h3>О предмете: Рукоположенные</h3><p>Рукоположенные — уникальный предмет в Path of Exile 2 на базе «Величественное копьё», тип: Копьё. Требуется: уровень 79, сила 68, ловкость 109.</p><h3>Даёт умение: Бросок копья</h3><p>Герой с силой метает копьё. Поглощает заряд ярости при его наличии, чтобы копьё взорвалось в конце полёта.</p><h3>Даёт умение: Праведное нисхождение</h3><p>Герой взмывает в небо на божественных крыльях, нанося урон копьём противникам в месте приземления. Если в выбранном месте или вблизи героя окажется осколок божественности, эта атака поглотит его во время прыжка и улучшится, нанося больше урона и даруя восстановление здоровья и маны. Это умение не тратит заготовленные использования, будучи улучшенным.</p><h3>База предмета</h3><p><a href="/ru/items/FourSpear8Endgame">Величественное копьё</a></p><h3>Другие уникальные: Копьё</h3><p><a href="/ru/items/unique-atziri_s_contempt">Пренебрежение Атзири</a> · <a href="/ru/items/unique-spire_of_ire">Виток гнева</a> · <a href="/ru/items/unique-riptide">Быстрина</a> · <a href="/ru/items/unique-saitha_s_spear">Копьё Саитхи</a> · <a href="/ru/items/unique-tangletongue">Плетёный язык</a> · <a href="/ru/items/unique-daevata_s_wind">Ветер Дэваты</a> · <a href="/ru/items/unique-skysliver">Небесный осколок</a> · <a href="/ru/items/unique-chainsting">Цепное жало</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-the_ordained">English</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Рукоположенные</h1><p>Величественное копьё · Копьё</p><ul><li>Физический урон: 140–210</li><li>Шанс критического удара: 12%</li><li>Атак в секунду: 1.4</li><li>Требования: уровень 79, сила 68, ловкость 109</li></ul><ul><li>25% увеличение дальности ударов этим оружием в ближнем бою</li><li>(100-150)% увеличение физического урона</li><li>Добавляет от 1 до (200-300) урона от молнии</li><li>+(3-7)% к шансу критического удара</li><li>Восстановление от похищения здоровья зависит от вашего урона от молнии помимо физического урона</li><li>Создает фрагмент божественности в вашем присутствии каждые 4 секунды</li><li>Даёт умение: Бросок копья</li><li>Даёт умение: Праведное нисхождение</li></ul><h3>О предмете: Рукоположенные</h3><p>Рукоположенные — уникальный предмет в Path of Exile 2 на базе «Величественное копьё», тип: Копьё. Требуется: уровень 79, сила 68, ловкость 109.</p><h3>Даёт умение: Бросок копья</h3><p>Герой с силой метает копьё. Поглощает заряд ярости при его наличии, чтобы копьё взорвалось в конце полёта.</p><h3>Даёт умение: Праведное нисхождение</h3><p>Герой взмывает в небо на божественных крыльях, нанося урон копьём противникам в месте приземления. Если в выбранном месте или вблизи героя окажется осколок божественности, эта атака поглотит его во время прыжка и улучшится, нанося больше урона и даруя восстановление здоровья и маны. Это умение не тратит заготовленные использования, будучи улучшенным.</p><h3>База предмета</h3><p><a href="/ru/items/FourSpear8Endgame">Величественное копьё</a></p><h3>Другие уникальные: Копьё</h3><p><a href="/ru/items/unique-atziri_s_contempt">Пренебрежение Атзири</a> · <a href="/ru/items/unique-spire_of_ire">Виток гнева</a> · <a href="/ru/items/unique-riptide">Быстрина</a> · <a href="/ru/items/unique-saitha_s_spear">Копьё Саитхи</a> · <a href="/ru/items/unique-tangletongue">Плетёный язык</a> · <a href="/ru/items/unique-daevata_s_wind">Ветер Дэваты</a> · <a href="/ru/items/unique-skysliver">Небесный осколок</a> · <a href="/ru/items/unique-chainsting">Цепное жало</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-the_ordained">English</a></p></main></div>
   </body>
 </html>
