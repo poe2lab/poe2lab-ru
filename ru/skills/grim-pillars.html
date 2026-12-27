@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/grim-pillars" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/grim-pillars" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/grim-pillars" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/grim-pillars" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/grim-pillars" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/grim-pillars" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/grim-pillars" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/grim-pillars" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/grim-pillars" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/grim-pillars" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Мрачные столпы (Grim Pillars)","item":"https://poe2lab.net/ru/skills/grim-pillars"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Мрачные столпы</h1><p>Герой тратит рунический барьер, чтобы из земли вокруг вырвались копья из ледяных кристаллов. Эти копья можно уничтожить, вызвав взрыв с уроном от холода.</p><ul><li>Чары, Область, Холод, Длится, Кольцо</li><li>Время применения: 1.00 с</li><li>Шанс критического удара: 12.00%</li></ul><h3>О камне: Мрачные столпы</h3><p>Мрачные столпы — камень умения в Path of Exile 2. Подходит поддержек: 179 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон: Урон от холода</th></tr><tr><td>1</td><td>2–4</td></tr><tr><td>5</td><td>7–11</td></tr><tr><td>10</td><td>19–28</td></tr><tr><td>15</td><td>38–58</td></tr><tr><td>20</td><td>74–111</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Создает 2 Мрачных столпа</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/creeping-chill">Ползучий хлад</a> · <a href="/ru/skills/crystalline-shards">Кристальные осколки</a> · <a href="/ru/skills/freeze">Заморозка</a> · <a href="/ru/skills/glacier">Ледник</a> · <a href="/ru/skills/astral-projection">Астральная проекция</a> · <a href="/ru/skills/verglas">Иней</a> · <a href="/ru/skills/cold-exposure">Восприимчивость к холоду</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/bitter-dead">Стылые трупы</a> · <a href="/ru/skills/frostflame-nova">Кольцо морозного пламени</a> · <a href="/ru/skills/hollow-shell">Пустая оболочка</a> · <a href="/ru/skills/skyfall">Падение небес</a> · <a href="/ru/skills/fragments-of-the-past">Фрагменты прошлого</a> · <a href="/ru/skills/repulsion">Отталкивание</a> · <a href="/ru/skills/wardbound-minions">Барьерные приспешники</a> · <a href="/ru/skills/conductive-runes">Проводящие руны</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/grim-pillars">English</a> · <a href="/de/skills/grim-pillars">Deutsch</a> · <a href="/ko/skills/grim-pillars">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Мрачные столпы</h1><p>Герой тратит рунический барьер, чтобы из земли вокруг вырвались копья из ледяных кристаллов. Эти копья можно уничтожить, вызвав взрыв с уроном от холода.</p><ul><li>Чары, Область, Холод, Длится, Кольцо</li><li>Время применения: 1.00 с</li><li>Шанс критического удара: 12.00%</li></ul><h3>О камне: Мрачные столпы</h3><p>Мрачные столпы — камень умения в Path of Exile 2. Подходит поддержек: 179 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон: Урон от холода</th></tr><tr><td>1</td><td>2–4</td></tr><tr><td>5</td><td>7–11</td></tr><tr><td>10</td><td>19–28</td></tr><tr><td>15</td><td>38–58</td></tr><tr><td>20</td><td>74–111</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Создает 2 Мрачных столпа</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/creeping-chill">Ползучий хлад</a> · <a href="/ru/skills/crystalline-shards">Кристальные осколки</a> · <a href="/ru/skills/freeze">Заморозка</a> · <a href="/ru/skills/glacier">Ледник</a> · <a href="/ru/skills/astral-projection">Астральная проекция</a> · <a href="/ru/skills/verglas">Иней</a> · <a href="/ru/skills/cold-exposure">Восприимчивость к холоду</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/bitter-dead">Стылые трупы</a> · <a href="/ru/skills/frostflame-nova">Кольцо морозного пламени</a> · <a href="/ru/skills/hollow-shell">Пустая оболочка</a> · <a href="/ru/skills/skyfall">Падение небес</a> · <a href="/ru/skills/fragments-of-the-past">Фрагменты прошлого</a> · <a href="/ru/skills/repulsion">Отталкивание</a> · <a href="/ru/skills/wardbound-minions">Барьерные приспешники</a> · <a href="/ru/skills/conductive-runes">Проводящие руны</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/grim-pillars">English</a> · <a href="/de/skills/grim-pillars">Deutsch</a> · <a href="/fr/skills/grim-pillars">Français</a> · <a href="/es/skills/grim-pillars">Español</a> · <a href="/pt/skills/grim-pillars">Português</a> · <a href="/ko/skills/grim-pillars">한국어</a> · <a href="/ja/skills/grim-pillars">日本語</a> · <a href="/tw/skills/grim-pillars">繁體中文</a></p></main></div>
   </body>
 </html>

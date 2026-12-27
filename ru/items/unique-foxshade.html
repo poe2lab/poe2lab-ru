@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Лисья тень</h1><p>Стёганый жилет · Нательный доспех</p><ul><li>Уклонение: 169</li><li>Требования: уровень 4, ловкость 10</li></ul><ul><li>+(80-120) к уклонению</li><li>+(20-30) к ловкости</li><li>20% повышение скорости передвижения при полном здоровье</li><li>100% увеличение глобального уклонения при полном здоровье</li></ul><h3>О предмете: Лисья тень</h3><p>Лисья тень — уникальный предмет в Path of Exile 2 на базе «Стёганый жилет», тип: Нательный доспех. Требуется: уровень 4, ловкость 10. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourBodyDex2">Стёганый жилет</a></p><h3>Другие уникальные: Нательный доспех</h3><p><a href="/ru/items/unique-blackbraid">Чёрное плетение</a> · <a href="/ru/items/unique-bitterbloom">Жестокое цветение</a> · <a href="/ru/items/unique-apron_of_emiran">Передник Эмирана</a> · <a href="/ru/items/unique-bramblejack">Колючий панцирь</a> · <a href="/ru/items/unique-bristleboar">Ощетинившийся вепрь</a> · <a href="/ru/items/unique-coat_of_red">Алый покров</a> · <a href="/ru/items/unique-enfolding_dawn">Окутывающий рассвет</a> · <a href="/ru/items/unique-ghostwrithe">Призрачные изгибы</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-foxshade">English</a></p></main></div>

@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Birth of Fury</h1><p>Stone Greaves · Boots</p><ul><li>Armour: 193</li><li>Requires: level 33, Strength 45</li></ul><ul><li>20% increased Movement Speed</li><li>+(40-60) to Armour</li><li>+(40-60) to maximum Life</li><li>+(20-30)% to Fire Resistance</li><li>+25% of Armour also applies to Fire Damage</li><li>Flammability cannot be inflicted on you</li><li>Grants Skill: Flamewalker</li></ul><h3>About Birth of Fury</h3><p>Birth of Fury is a unique item in Path of Exile 2 based on Stone Greaves, type: Boots. Requires: level 33, Strength 45. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Flamewalker</h3><p>While active, stride forth with the glorious aid of Ngamahu leaving a trail of Ignited Ground with every step. Ignites inflicted by this skill are able to Spread. </p><h3>Item base</h3><p><a href="/items/FourBootsStr5">Stone Greaves</a></p><h3>Other uniques: Boots</h3><p><a href="/items/unique-bushwhack">Bushwhack</a> · <a href="/items/unique-obern_s_bastion">Obern's Bastion</a> · <a href="/items/unique-powertread">Powertread</a> · <a href="/items/unique-windscream">Windscream</a> · <a href="/items/unique-trampletoe">Trampletoe</a> · <a href="/items/unique-wondertrap">Wondertrap</a> · <a href="/items/unique-shankgonne">Shankgonne</a> · <a href="/items/unique-torchoak_step">Torchoak Step</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-birth_of_fury">Русский</a></p></main></div>

@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/runic-extraction" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/runic-extraction" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/runic-extraction" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/runic-extraction" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/runic-extraction" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/runic-extraction" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/runic-extraction" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/runic-extraction" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/runic-extraction" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/runic-extraction" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Runic Extraction","item":"https://poe2lab.net/skills/runic-extraction"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Runic Extraction</h1><p>Supports any Skill that deals damage. Targets you kill with Supported Skills have a chance to drop a Verisium Infusion Remnant.</p><ul><li>Remnants created by Supported Skills last for 8 seconds</li><li>Supported Skills Gain 20% of Life and Mana Cost as Extra Runic Ward Cost</li><li>Supported Skills have 35% chance create a Verisium Infusion Remnant on kill</li></ul><h3>About Runic Extraction</h3><p>Runic Extraction is a support gem in Path of Exile 2. Fits 190 of 314 skills.</p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/runic-extraction">Русский</a> · <a href="/de/skills/runic-extraction">Deutsch</a> · <a href="/ko/skills/runic-extraction">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Runic Extraction</h1><p>Supports any Skill that deals damage. Targets you kill with Supported Skills have a chance to drop a Verisium Infusion Remnant.</p><ul><li>Remnants created by Supported Skills last for 8 seconds</li><li>Supported Skills Gain 20% of Life and Mana Cost as Extra Runic Ward Cost</li><li>Supported Skills have 35% chance create a Verisium Infusion Remnant on kill</li></ul><h3>About Runic Extraction</h3><p>Runic Extraction is a support gem in Path of Exile 2. Fits 190 of 314 skills.</p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/runic-extraction">Русский</a> · <a href="/de/skills/runic-extraction">Deutsch</a> · <a href="/fr/skills/runic-extraction">Français</a> · <a href="/es/skills/runic-extraction">Español</a> · <a href="/pt/skills/runic-extraction">Português</a> · <a href="/ko/skills/runic-extraction">한국어</a> · <a href="/ja/skills/runic-extraction">日本語</a> · <a href="/tw/skills/runic-extraction">繁體中文</a></p></main></div>
   </body>
 </html>

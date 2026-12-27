@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/shield-wall" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/shield-wall" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/shield-wall" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/shield-wall" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/shield-wall" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/shield-wall" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/shield-wall" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/shield-wall" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/shield-wall" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/shield-wall" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Shield Wall","item":"https://poe2lab.net/skills/shield-wall"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Shield Wall</h1><p>Ram your Shield into the ground, throwing up an Earthen wall. Enemies can attack your wall segments, and your Slams, Warcries, and Shield Charge will instantly shatter them all. The segments explode when shattered, damaging enemies in front of and around them.</p><ul><li>Attack, Melee, AoE, Physical, Duration</li><li>Cost at level 20: 92 mana</li></ul><h3>About Shield Wall</h3><p>Shield Wall is a skill gem in Path of Exile 2. Cut from an uncut gem of level 7 or higher. Compatible supports: 238 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>65%</td><td>13</td></tr><tr><td>5</td><td>93%</td><td>23</td></tr><tr><td>10</td><td>128%</td><td>39</td></tr><tr><td>15</td><td>172%</td><td>61</td></tr><tr><td>20</td><td>235%</td><td>92</td></tr></table><h3>Effect of 20% quality</h3><ul><li>40% more Damage if destroyed by your Skills</li></ul><h3>Recommended supports</h3><p><a href="/skills/fortress-i">Fortress I</a> · <a href="/skills/brutality-i">Brutality I</a> · <a href="/skills/skittering-stone-i">Skittering Stone I</a> · <a href="/skills/vanguard-ii">Vanguard II</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/fortress-ii">Fortress II</a> · <a href="/skills/rage-ii">Rage II</a> · <a href="/skills/skittering-stone-ii">Skittering Stone II</a> · <a href="/skills/close-combat-ii">Close Combat II</a> · <a href="/skills/heft">Heft</a> · <a href="/skills/pure-brutality">Pure Brutality</a></p><h3>Similar skills</h3><p><a href="/skills/fortifying-cry">Fortifying Cry</a> · <a href="/skills/ancestral-cry">Ancestral Cry</a> · <a href="/skills/ancestral-warrior-totem">Ancestral Warrior Totem</a> · <a href="/skills/armour-breaker">Armour Breaker</a> · <a href="/skills/earthshatter">Earthshatter</a> · <a href="/skills/forge-hammer">Forge Hammer</a> · <a href="/skills/hammer-of-the-gods">Hammer of the Gods</a> · <a href="/skills/molten-forge">Molten Forge</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/shield-wall">Русский</a> · <a href="/de/skills/shield-wall">Deutsch</a> · <a href="/ko/skills/shield-wall">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Shield Wall</h1><p>Ram your Shield into the ground, throwing up an Earthen wall. Enemies can attack your wall segments, and your Slams, Warcries, and Shield Charge will instantly shatter them all. The segments explode when shattered, damaging enemies in front of and around them.</p><ul><li>Attack, Melee, AoE, Physical, Duration</li><li>Cost at level 20: 92 mana</li></ul><h3>About Shield Wall</h3><p>Shield Wall is a skill gem in Path of Exile 2. Cut from an uncut gem of level 7 or higher. Compatible supports: 238 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>65%</td><td>13</td></tr><tr><td>5</td><td>93%</td><td>23</td></tr><tr><td>10</td><td>128%</td><td>39</td></tr><tr><td>15</td><td>172%</td><td>61</td></tr><tr><td>20</td><td>235%</td><td>92</td></tr></table><h3>Effect of 20% quality</h3><ul><li>40% more Damage if destroyed by your Skills</li></ul><h3>Recommended supports</h3><p><a href="/skills/fortress-i">Fortress I</a> · <a href="/skills/brutality-i">Brutality I</a> · <a href="/skills/skittering-stone-i">Skittering Stone I</a> · <a href="/skills/vanguard-ii">Vanguard II</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/fortress-ii">Fortress II</a> · <a href="/skills/rage-ii">Rage II</a> · <a href="/skills/skittering-stone-ii">Skittering Stone II</a> · <a href="/skills/close-combat-ii">Close Combat II</a> · <a href="/skills/heft">Heft</a> · <a href="/skills/pure-brutality">Pure Brutality</a></p><h3>Similar skills</h3><p><a href="/skills/fortifying-cry">Fortifying Cry</a> · <a href="/skills/ancestral-cry">Ancestral Cry</a> · <a href="/skills/ancestral-warrior-totem">Ancestral Warrior Totem</a> · <a href="/skills/armour-breaker">Armour Breaker</a> · <a href="/skills/earthshatter">Earthshatter</a> · <a href="/skills/forge-hammer">Forge Hammer</a> · <a href="/skills/hammer-of-the-gods">Hammer of the Gods</a> · <a href="/skills/molten-forge">Molten Forge</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/shield-wall">Русский</a> · <a href="/de/skills/shield-wall">Deutsch</a> · <a href="/fr/skills/shield-wall">Français</a> · <a href="/es/skills/shield-wall">Español</a> · <a href="/pt/skills/shield-wall">Português</a> · <a href="/ko/skills/shield-wall">한국어</a> · <a href="/ja/skills/shield-wall">日本語</a> · <a href="/tw/skills/shield-wall">繁體中文</a></p></main></div>
   </body>
 </html>

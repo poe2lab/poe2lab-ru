@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Три дракона</h1><p>Цельная маска · Шлем</p><ul><li>Уклонение: 184</li><li>Энергетический щит: 59</li><li>Требования: уровень 45, ловкость 36, интеллект 36</li></ul><ul><li>(40-60)% увеличение уклонения и энергетического щита</li><li>+(10-20)% к сопротивлению всем стихиям</li><li>Урон от огня от ударов влияет на шанс шока вместо силы Горючести и поджога</li><li>Урон от холода от ударов влияет на силу Горючести и поджога вместо силы охлаждения или шкалы накопления заморозки</li><li>Урон от молнии от ударов влияет на накопление шкалы заморозки вместо шанса шока</li></ul><h3>О предмете: Три дракона</h3><p>Три дракона — уникальный предмет в Path of Exile 2 на базе «Цельная маска», тип: Шлем. Требуется: уровень 45, ловкость 36, интеллект 36. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourHelmetDexInt6">Цельная маска</a></p><h3>Другие уникальные: Шлем</h3><p><a href="/ru/items/unique-assailum">Приют агрессора</a> · <a href="/ru/items/unique-crown_of_eyes">Корона глаз</a> · <a href="/ru/items/unique-the_black_insignia">Чёрный герб</a> · <a href="/ru/items/unique-the_deepest_tower">Глубочайшая башня</a> · <a href="/ru/items/unique-the_honoured_dead">Почтенные умершие</a> · <a href="/ru/items/unique-atziri_s_disdain">Презрение Атзири</a> · <a href="/ru/items/unique-scold_s_bridle">Уздечка ворчуньи</a> · <a href="/ru/items/unique-starkonja_s_head">Голова Старконжи</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-the_three_dragons">English</a></p></main></div>

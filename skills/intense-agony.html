@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/intense-agony" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/intense-agony" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/intense-agony" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/intense-agony" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/intense-agony" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/intense-agony" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/intense-agony" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/intense-agony" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/intense-agony" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/intense-agony" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Intense Agony","item":"https://poe2lab.net/skills/intense-agony"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Intense Agony</h1><p>Supports Spells that deal non-Ailment damage over time, causing them to have a shorter duration but deal substantially more damage over time with Debuffs inflicted against targets on full Life.</p><ul><li>Damage over time with non-Ailment Debuffs inflicted on full-life enemies by Supported Skills deal 50% more damage</li><li>Supported Skills have 25% less Skill Effect Duration</li></ul><h3>About Intense Agony</h3><p>Intense Agony is a support gem in Path of Exile 2. Support gem level: 2. Fits 7 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/contagion">Contagion</a> · <a href="/skills/essence-drain">Essence Drain</a> · <a href="/skills/profane-ritual">Profane Ritual</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/intense-agony">Русский</a> · <a href="/de/skills/intense-agony">Deutsch</a> · <a href="/ko/skills/intense-agony">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Intense Agony</h1><p>Supports Spells that deal non-Ailment damage over time, causing them to have a shorter duration but deal substantially more damage over time with Debuffs inflicted against targets on full Life.</p><ul><li>Damage over time with non-Ailment Debuffs inflicted on full-life enemies by Supported Skills deal 50% more damage</li><li>Supported Skills have 25% less Skill Effect Duration</li></ul><h3>About Intense Agony</h3><p>Intense Agony is a support gem in Path of Exile 2. Support gem level: 2. Fits 7 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/contagion">Contagion</a> · <a href="/skills/essence-drain">Essence Drain</a> · <a href="/skills/profane-ritual">Profane Ritual</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/intense-agony">Русский</a> · <a href="/de/skills/intense-agony">Deutsch</a> · <a href="/fr/skills/intense-agony">Français</a> · <a href="/es/skills/intense-agony">Español</a> · <a href="/pt/skills/intense-agony">Português</a> · <a href="/ko/skills/intense-agony">한국어</a> · <a href="/ja/skills/intense-agony">日本語</a> · <a href="/tw/skills/intense-agony">繁體中文</a></p></main></div>
   </body>
 </html>

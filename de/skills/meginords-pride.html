@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/meginords-pride" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/meginords-pride" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/meginords-pride" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/meginords-pride" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/meginords-pride" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/meginords-pride" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/meginords-pride" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/meginords-pride" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/meginords-pride" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/meginords-pride" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Meginords Stolz (Meginord's Pride)","item":"https://poe2lab.net/de/skills/meginords-pride"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Meginords Stolz</h1><p>Unterstützt Nahkampf-Angriffsfertigkeiten, die Ihr selbst benutzt, wodurch diese eine Ruhm-Anforderung erhalten und Ruhm generieren, wenn Ihr Gegner trefft. Unterstützte Fertigkeiten verursachen mehr Schaden und verursachen bei Zielen mit vollständig zerbrochener Rüstung verwüstete Rüstung. Kann keine Fertigkeiten unterstützen, die bereits Ruhm erfordern.</p><ul><li>Unterstützte Fertigkeiten erfordern zur Nutzung 30 Ruhm</li><li>Unterstützte Fertigkeiten generieren 50% des Stärkegrads als Ruhm, wenn Ihr mit einem Angriff trefft</li><li>Unterstützte Fertigkeiten verursachen 20% mehr Schaden</li><li>Unterstützte Fertigkeiten verursachen verwüstete Rüstung bei Zielen mit vollständig zerbrochener Rüstung, die sie treffen</li></ul><h3>Über Meginords Stolz</h3><p>Meginords Stolz ist eine Abstammungs-Unterstützung in Path of Exile 2: Ein Build kann jede nur einmal haben. Passt zu 75 von 314 Fertigkeiten.</p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/meginords-pride">English</a> · <a href="/ru/skills/meginords-pride">Русский</a> · <a href="/ko/skills/meginords-pride">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Meginords Stolz</h1><p>Unterstützt Nahkampf-Angriffsfertigkeiten, die Ihr selbst benutzt, wodurch diese eine Ruhm-Anforderung erhalten und Ruhm generieren, wenn Ihr Gegner trefft. Unterstützte Fertigkeiten verursachen mehr Schaden und verursachen bei Zielen mit vollständig zerbrochener Rüstung verwüstete Rüstung. Kann keine Fertigkeiten unterstützen, die bereits Ruhm erfordern.</p><ul><li>Unterstützte Fertigkeiten erfordern zur Nutzung 30 Ruhm</li><li>Unterstützte Fertigkeiten generieren 50% des Stärkegrads als Ruhm, wenn Ihr mit einem Angriff trefft</li><li>Unterstützte Fertigkeiten verursachen 20% mehr Schaden</li><li>Unterstützte Fertigkeiten verursachen verwüstete Rüstung bei Zielen mit vollständig zerbrochener Rüstung, die sie treffen</li></ul><h3>Über Meginords Stolz</h3><p>Meginords Stolz ist eine Abstammungs-Unterstützung in Path of Exile 2: Ein Build kann jede nur einmal haben. Passt zu 75 von 314 Fertigkeiten.</p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/meginords-pride">English</a> · <a href="/ru/skills/meginords-pride">Русский</a> · <a href="/fr/skills/meginords-pride">Français</a> · <a href="/es/skills/meginords-pride">Español</a> · <a href="/pt/skills/meginords-pride">Português</a> · <a href="/ko/skills/meginords-pride">한국어</a> · <a href="/ja/skills/meginords-pride">日本語</a> · <a href="/tw/skills/meginords-pride">繁體中文</a></p></main></div>
   </body>
 </html>

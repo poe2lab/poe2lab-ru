@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/vaulting-impact" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/vaulting-impact" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/vaulting-impact" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/vaulting-impact" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/vaulting-impact" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/vaulting-impact" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/vaulting-impact" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/vaulting-impact" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/vaulting-impact" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/vaulting-impact" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Удар в прыжке (Vaulting Impact)","item":"https://poe2lab.net/ru/skills/vaulting-impact"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Удар в прыжке</h1><p>Герой совершает прыжок вперёд и наносит мощный удар по земле, порождая ударную волну, которая разбивает стойку оцепеневших врагов, заставляя любые удары по этим врагам наносить дополнительный урон. </p><ul><li>Атака, Ближний бой, Мощный удар, Область, Физический, Длится, Смещение, Расплата</li><li>Расход на 20 ур.: 83 маны</li></ul><h3>О камне: Удар в прыжке</h3><p>Удар в прыжке — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 5. Подходит поддержек: 245 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th><th>Мана</th></tr><tr><td>1</td><td>160%</td><td>12</td></tr><tr><td>5</td><td>225%</td><td>20</td></tr><tr><td>10</td><td>293%</td><td>35</td></tr><tr><td>15</td><td>355%</td><td>55</td></tr><tr><td>20</td><td>422%</td><td>83</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Разбитая стойка удаляется после получения врагом с ней 2 ударов</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/fist-of-war-i">Кулак войны I</a> · <a href="/ru/skills/combo-finisher-i">Финальный удар I</a> · <a href="/ru/skills/aftershock-i">Остаточная волна I</a> · <a href="/ru/skills/crater">Кратер</a> · <a href="/ru/skills/stun-i">Оглушение I</a> · <a href="/ru/skills/fist-of-war-ii">Кулак войны II</a> · <a href="/ru/skills/combo-finisher-ii">Финальный удар II</a> · <a href="/ru/skills/close-combat-i">Бой вплотную I</a> · <a href="/ru/skills/aftershock-ii">Остаточная волна II</a> · <a href="/ru/skills/impale">Прокол</a> · <a href="/ru/skills/heavy-swing">Тяжёлый замах</a> · <a href="/ru/skills/pure-brutality">Чистая жестокость</a> · <a href="/ru/skills/holy-descent">Священное сошествие</a> · <a href="/ru/skills/heft">Тяжесть</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/gathering-storm">Грядущая буря</a> · <a href="/ru/skills/staggering-palm">Оглушающая длань</a> · <a href="/ru/skills/falling-thunder">Раскаты грома</a> · <a href="/ru/skills/frozen-locus">Направленная заморозка</a> · <a href="/ru/skills/glacial-cascade">Ледяной каскад</a> · <a href="/ru/skills/killing-palm">Смертельная длань</a> · <a href="/ru/skills/siphoning-strike">Вытягивающий удар</a> · <a href="/ru/skills/tempest-bell">Колокол бури</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/vaulting-impact">English</a> · <a href="/de/skills/vaulting-impact">Deutsch</a> · <a href="/ko/skills/vaulting-impact">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Удар в прыжке</h1><p>Герой совершает прыжок вперёд и наносит мощный удар по земле, порождая ударную волну, которая разбивает стойку оцепеневших врагов, заставляя любые удары по этим врагам наносить дополнительный урон. </p><ul><li>Атака, Ближний бой, Мощный удар, Область, Физический, Длится, Смещение, Расплата</li><li>Расход на 20 ур.: 83 маны</li></ul><h3>О камне: Удар в прыжке</h3><p>Удар в прыжке — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 5. Подходит поддержек: 245 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th><th>Мана</th></tr><tr><td>1</td><td>160%</td><td>12</td></tr><tr><td>5</td><td>225%</td><td>20</td></tr><tr><td>10</td><td>293%</td><td>35</td></tr><tr><td>15</td><td>355%</td><td>55</td></tr><tr><td>20</td><td>422%</td><td>83</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Разбитая стойка удаляется после получения врагом с ней 2 ударов</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/fist-of-war-i">Кулак войны I</a> · <a href="/ru/skills/combo-finisher-i">Финальный удар I</a> · <a href="/ru/skills/aftershock-i">Остаточная волна I</a> · <a href="/ru/skills/crater">Кратер</a> · <a href="/ru/skills/stun-i">Оглушение I</a> · <a href="/ru/skills/fist-of-war-ii">Кулак войны II</a> · <a href="/ru/skills/combo-finisher-ii">Финальный удар II</a> · <a href="/ru/skills/close-combat-i">Бой вплотную I</a> · <a href="/ru/skills/aftershock-ii">Остаточная волна II</a> · <a href="/ru/skills/impale">Прокол</a> · <a href="/ru/skills/heavy-swing">Тяжёлый замах</a> · <a href="/ru/skills/pure-brutality">Чистая жестокость</a> · <a href="/ru/skills/holy-descent">Священное сошествие</a> · <a href="/ru/skills/heft">Тяжесть</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/gathering-storm">Грядущая буря</a> · <a href="/ru/skills/staggering-palm">Оглушающая длань</a> · <a href="/ru/skills/falling-thunder">Раскаты грома</a> · <a href="/ru/skills/frozen-locus">Направленная заморозка</a> · <a href="/ru/skills/glacial-cascade">Ледяной каскад</a> · <a href="/ru/skills/killing-palm">Смертельная длань</a> · <a href="/ru/skills/siphoning-strike">Вытягивающий удар</a> · <a href="/ru/skills/tempest-bell">Колокол бури</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/vaulting-impact">English</a> · <a href="/de/skills/vaulting-impact">Deutsch</a> · <a href="/fr/skills/vaulting-impact">Français</a> · <a href="/es/skills/vaulting-impact">Español</a> · <a href="/pt/skills/vaulting-impact">Português</a> · <a href="/ko/skills/vaulting-impact">한국어</a> · <a href="/ja/skills/vaulting-impact">日本語</a> · <a href="/tw/skills/vaulting-impact">繁體中文</a></p></main></div>
   </body>
 </html>

@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Сарапе Зерфи</h1><p>Плащ сводящего счёты · Нательный доспех</p><ul><li>Уклонение: 866</li><li>Энергетический щит: 266</li><li>Требования: уровень 65, ловкость 58, интеллект 58</li></ul><ul><li>Дарует 1 заряд Попутного ветра когда вы переходите в состояние скрытности</li><li>(210-270)% увеличение уклонения и энергетического щита</li><li>Вы теряете 1% от максимума здоровья в секунду, пока у вас есть душа</li><li>Регенерация здоровья может переполнить максимум здоровья</li><li>На (0-50)% меньше скорости регенерации здоровья</li><li>(2-4)% повышение скорости регенерации здоровья за каждую душу</li><li>Пожиратель душ</li></ul><h3>О предмете: Сарапе Зерфи</h3><p>Сарапе Зерфи — уникальный предмет в Path of Exile 2 на базе «Плащ сводящего счёты», тип: Нательный доспех. Требуется: уровень 65, ловкость 58, интеллект 58. Культивирующая сфера ваал может дать одно из дополнительных свойств, всего их 4. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourBodyDexInt11">Плащ сводящего счёты</a></p><h3>Другие уникальные: Нательный доспех</h3><p><a href="/ru/items/unique-atziri_s_splendour">Величие Атзири</a> · <a href="/ru/items/unique-morior_invictus">Мориор Инвиктус</a> · <a href="/ru/items/unique-pragmatism">Прагматизм</a> · <a href="/ru/items/unique-temporalis">Темпоралис</a> · <a href="/ru/items/unique-kaom_s_heart">Сердце Каома</a> · <a href="/ru/items/unique-sacrosanctum">Святейший Собор</a> · <a href="/ru/items/unique-silks_of_veneration">Шелка преклонения</a> · <a href="/ru/items/unique-cloak_of_defiance">Накидка непокорности</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-zerphi_s_serape">English</a></p></main></div>

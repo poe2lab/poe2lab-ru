@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Shiversting</h1><p>Bastard Sword · Two Hand Sword</p><ul><li>Physical Damage: 21–39</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.25</li><li>Requires: level 5, Strength 9, Dexterity 8</li></ul><ul><li>(60-90)% increased Physical Damage</li><li>Adds (15-20) to (30-40) Cold Damage</li><li>Leeches (8-10)% of Physical Damage as Mana</li><li>50% increased Freeze Buildup</li><li>Cannot be Frozen</li><li>Grants Skill: Arctic Cyclone</li></ul><h3>About Shiversting</h3><p>Shiversting is a unique item in Path of Exile 2 based on Bastard Sword, type: Two Hand Sword. Requires: level 5, Strength 9, Dexterity 8. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Arctic Cyclone</h3><p>Channel to spin rapidly, damaging targets around you and moving forward. Overlapping an Elemental Ground Surface takes on that Element, applying the Elemental Ground Surface's Debuff to enemies Hit. Using this Skill from Blood or Sand Stances causes blood waves or sand disks to fly out for the first few seconds of Channelling.</p><h3>Item base</h3><p><a href="/items/FourTwoHandSword2">Bastard Sword</a></p><h3>Other uniques: Two Hand Sword</h3><p><a href="/items/unique-agnar">Agnar</a> · <a href="/items/unique-edge_of_confluence">Edge of Confluence</a> · <a href="/items/unique-hiltless">Hiltless</a> · <a href="/items/unique-oro_s_sacrifice">Oro's Sacrifice</a> · <a href="/items/unique-makoto">Makoto</a> · <a href="/items/unique-sable_edge">Sable Edge</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-shiversting">Русский</a></p></main></div>

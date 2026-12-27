@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Flèche mande-orage (Stormcaller Arrow) — aptitude — PoE 2</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Flèche mande-orage (Stormcaller Arrow) — aptitude de Path of Exile 2. Tire une flèche qui reste plantée à l'endroit de son atterrissage pendant une courte…" />
+    <link rel="canonical" href="https://poe2lab.net/fr/skills/stormcaller-arrow" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/stormcaller-arrow" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/stormcaller-arrow" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/stormcaller-arrow" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/stormcaller-arrow" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/stormcaller-arrow" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/stormcaller-arrow" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/stormcaller-arrow" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/stormcaller-arrow" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/stormcaller-arrow" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/stormcaller-arrow" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Flèche mande-orage (Stormcaller Arrow)","item":"https://poe2lab.net/fr/skills/stormcaller-arrow"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/fr/skills/stormcaller-arrow" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Flèche mande-orage (Stormcaller Arrow) — aptitude — PoE 2" />
+    <meta property="og:description" content="Flèche mande-orage (Stormcaller Arrow) — aptitude de Path of Exile 2. Tire une flèche qui reste plantée à l'endroit de son atterrissage pendant une courte…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Flèche mande-orage</h1><p>Tire une flèche qui reste plantée à l'endroit de son atterrissage pendant une courte durée. À la fin de cette durée, un éclair de Foudre frappe la flèche, ce qui la désintègre et endommage les ennemis avec de fortes chances d'Électrocuter. Si vous Éléctrocutez un ennemi avec un Éclair, applique également une Électrocution à tous les ennemis proches de l'impact.</p><ul><li>Attaque, Projectile, Zone d'effet, Foudre, Durée, Répétable </li><li>Coût au niveau 20 : 50 Mana</li></ul><h3>À propos : Flèche mande-orage</h3><p>Flèche mande-orage est une gemme d'aptitude de Path of Exile 2. Se taille dans une gemme brute de niveau 3 ou plus. Soutiens compatibles : 236 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Dégâts de l'arme</th><th>Mana</th></tr><tr><td>1</td><td>20%</td><td>7</td></tr><tr><td>5</td><td>28%</td><td>12</td></tr><tr><td>10</td><td>38%</td><td>21</td></tr><tr><td>15</td><td>49%</td><td>33</td></tr><tr><td>20</td><td>62%</td><td>50</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>30% d'Augmentation de la Durée de l'Électrocution</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/elemental-armament-i">Armement élémentaire I</a> · <a href="/fr/skills/lightning-attunement">Harmonie avec la foudre</a> · <a href="/fr/skills/shock">Électrocution</a> · <a href="/fr/skills/shock-conduction-i">Électrocution propagée I</a> · <a href="/fr/skills/hit-and-run">Escarmouche</a> · <a href="/fr/skills/elemental-armament-ii">Armement élémentaire II</a> · <a href="/fr/skills/volt">Survoltage</a> · <a href="/fr/skills/alignment-i">Alignement I</a> · <a href="/fr/skills/charged-shots-i">Tirs chargés I</a> · <a href="/fr/skills/deliberation">Délibération</a> · <a href="/fr/skills/alignment-ii">Alignement II</a> · <a href="/fr/skills/overamplification">Suramplification</a> · <a href="/fr/skills/charged-shots-ii">Tirs chargés II</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/electrocuting-arrow">Flèche foudroyante</a> · <a href="/fr/skills/lightning-rod">Flèche paratonnerre</a> · <a href="/fr/skills/shockchain-arrow">Flèche électro-ricochante</a> · <a href="/fr/skills/gas-arrow">Flèche suffocante</a> · <a href="/fr/skills/lightning-arrow">Flèche de foudre</a> · <a href="/fr/skills/poisonburst-arrow">Flèche éclate-poison</a> · <a href="/fr/skills/tornado-shot">Tornade de flèches</a> · <a href="/fr/skills/vine-arrow">Flèche agrippante</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/stormcaller-arrow">English</a> · <a href="/ru/skills/stormcaller-arrow">Русский</a> · <a href="/de/skills/stormcaller-arrow">Deutsch</a> · <a href="/es/skills/stormcaller-arrow">Español</a> · <a href="/pt/skills/stormcaller-arrow">Português</a> · <a href="/ko/skills/stormcaller-arrow">한국어</a> · <a href="/ja/skills/stormcaller-arrow">日本語</a> · <a href="/tw/skills/stormcaller-arrow">繁體中文</a></p></main></div>
+  </body>
+</html>

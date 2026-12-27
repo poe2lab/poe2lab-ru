@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/acute-affliction" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/acute-affliction" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/acute-affliction" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/acute-affliction" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/acute-affliction" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/acute-affliction" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/acute-affliction" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/acute-affliction" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/acute-affliction" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/acute-affliction" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Acute Affliction","item":"https://poe2lab.net/skills/acute-affliction"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Acute Affliction</h1><p>Supports any Skill that deals damage, causing effects with a duration of one second or less to deal more non-Ailment damage over time.</p><ul><li>Supported Skills deal 50% more non-Ailment damage over time if their duration is less than one second</li><li>30% less Duration of Supported Skills and Damaging Ailments they inflict</li></ul><h3>About Acute Affliction</h3><p>Acute Affliction is a support gem in Path of Exile 2. Support gem level: 5. Fits 190 of 314 skills.</p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/acute-affliction">Русский</a> · <a href="/de/skills/acute-affliction">Deutsch</a> · <a href="/ko/skills/acute-affliction">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Acute Affliction</h1><p>Supports any Skill that deals damage, causing effects with a duration of one second or less to deal more non-Ailment damage over time.</p><ul><li>Supported Skills deal 50% more non-Ailment damage over time if their duration is less than one second</li><li>30% less Duration of Supported Skills and Damaging Ailments they inflict</li></ul><h3>About Acute Affliction</h3><p>Acute Affliction is a support gem in Path of Exile 2. Support gem level: 5. Fits 190 of 314 skills.</p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/acute-affliction">Русский</a> · <a href="/de/skills/acute-affliction">Deutsch</a> · <a href="/fr/skills/acute-affliction">Français</a> · <a href="/es/skills/acute-affliction">Español</a> · <a href="/pt/skills/acute-affliction">Português</a> · <a href="/ko/skills/acute-affliction">한국어</a> · <a href="/ja/skills/acute-affliction">日本語</a> · <a href="/tw/skills/acute-affliction">繁體中文</a></p></main></div>
   </body>
 </html>

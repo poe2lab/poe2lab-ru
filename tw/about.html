@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>關於本站與最新消息 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="poe2lab 的功能：流派規劃器、技能傷害、天賦樹、物品資料庫、流派匯入。最新消息與資料來源。" />
+    <link rel="canonical" href="https://poe2lab.net/tw/about" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/about" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/about" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/about" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/about" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/about" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/about" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/about" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/about" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/about" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/about" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"關於本站與最新消息","item":"https://poe2lab.net/tw/about"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/tw/about" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content="關於本站與最新消息 | poe2lab" />
+    <meta property="og:description" content="poe2lab 的功能：流派規劃器、技能傷害、天賦樹、物品資料庫、流派匯入。最新消息與資料來源。" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>關於本站與最新消息</h1><p>poe2lab 的功能：流派規劃器、技能傷害、天賦樹、物品資料庫、流派匯入。最新消息與資料來源。</p><p>免費的瀏覽器網站，無需安裝或註冊。像在遊戲中一樣組合角色的裝備、天賦樹與技能，立即查看生命、防禦與傷害。</p><p><b>流派規劃器</b>: 裝備物品並查看如遊戲中的角色面板。以真實詞綴與階級製作稀有物品：精髓、符文、靈魂核心、汙染、催化劑。可直接貼上遊戲中的物品（Ctrl+C）。</p><p><b>技能傷害</b>: 計入輔助、轉換、暴擊、光環、詛咒、感電、召喚物與異常狀態傷害的 DPS。</p><p><b>天賦樹</b>: 昇華、武器套裝點數、範圍珠寶、滴注。節點評分會標示附近每點帶來最多傷害或防禦的節點。</p><p><b>物品資料庫</b>: 所有基底與傳奇物品，包含變體、各階級詞綴、瓦爾栽培與符文鍛造。</p><p><b>技能與輔助</b>: 技能寶石與輔助寶石，附遊戲說明、各等級數值與輔助相容性。</p><p><b>玩家流派</b>: 玩家分享的流派：依技能篩選，依傷害或人氣排序。可從「我的流派」發布自己的流派。</p><h3>最新消息</h3><ul><li>2026-12-26 — 網站現已支援繁體中文：物品、詞綴、技能與天賦樹皆使用遊戲中的名稱。可在右上角選擇語言。從遊戲複製的物品（Ctrl+C）支援本站所有語言。</li><li>2026-12-25 — The site is now also in German and Korean: items, modifiers, skills and the tree use the game's own names in those languages. Pick your language at the top right.</li><li>2026-12-23 — Patch 1.0.1: numbers come straight from the game files — skill damage and mana costs (Cyclone, Worldcutter, crossbow bolts and more), % damage on rings and amulets, attribute requirements of level 54+ body armours, new Runeforged bases (including Redbeak, Winter's Bite, Seske's Spoon), 2 Enriched amulets, Bat Idol, Toxic Residue and Scattered Fragments supports, shield bloodmarks. The tree is 1.0.1 too: Pathfinder's Path of the Sorceress / Warrior opens the second start and grants 4 points, Oracle's Entwined Realities opens the area around allocated keystones. About 95 more uniques updated to 1.0.</li><li>2026-12-12 — 1.0 mechanics: shields split into Tower, Crest and Targes (filter on the Items page); jewel radius −30%; enemy Fully Broken Armour, Wither and Critical Weakness in Conditions; dual wielding uses average attack speed; Charge Regulation and the Embrace the Night keystone updated; removed ascendancy passives cleaned up; more support effects counted.</li><li>2026-12-12 — Items, mods, skills and supports updated to 1.0: new bases (swords, daggers, Shadow traps), new caster weapon and jewellery mods, ~130 new skills and ~90 supports, 1.0 runes and essences. Mods of new uniques will come once Path of Building adds them. Builds made on 0.5 still open, but some old mods no longer roll in 1.0 — import recognises such items partially.</li><li>2026-12-11 — New Atlas section — the 1.0 atlas tree: the main tree and league trees (Breach, Expedition, Delirium, Ritual, Abyss, Atziri's Temple) with their own points, node texts from the game, path allocation and a shareable link. The fitting room also gets a &quot;Game file&quot; button: export your build to the in-game build planner.</li><li>2026-12-11 — Names and texts of new passives, ascendancies and uniques updated from the 1.0 game files. The unique catalog lists 68 new 1.0 items (their mods will come with the item update). Supports and essences removed in 1.0 are gone.</li><li>2026-12-10 — Passive tree 1.0 (from the developers' export): new classes Duelist (Knight, Master at Arms) and Shadow (Assassin, Infiltrator), Acts 5–6 instead of the Interludes, the new passive tree and ascendancy choice nodes, up to 6 charm slots, new exposure and ailment rules (poison, bleed, ignite). Full screen tree, node icons when zoomed out.</li><li>2026-12-06 — Ascendancy resources: Infernal Flame, Darkness, Volatility, Combo, Archon. Minion and totem count in damage. New logo.</li><li>2026-12-05 — Player build library (skill filter, likes), minions, ignite / poison / bleed damage, auras and curses, exposure, leech, echo, passive node power, undo (Ctrl+Z), Discord and email login.</li><li>2026-12-04 — Site launched: fitting room with crafting, passive tree, skill damage, PoB / poe.ninja import, My builds.</li></ul><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/about">English</a> · <a href="/ru/about">Русский</a> · <a href="/de/about">Deutsch</a> · <a href="/fr/about">Français</a> · <a href="/es/about">Español</a> · <a href="/pt/about">Português</a> · <a href="/ko/about">한국어</a> · <a href="/ja/about">日本語</a></p></main></div>
+  </body>
+</html>

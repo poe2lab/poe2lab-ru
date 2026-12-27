@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/shockburst-shards" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/shockburst-shards" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/shockburst-shards" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/shockburst-shards" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/shockburst-shards" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/shockburst-shards" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/shockburst-shards" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/shockburst-shards" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/shockburst-shards" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/shockburst-shards" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"감전 파열 파편 (Shockburst Shards)","item":"https://poe2lab.net/ko/skills/shockburst-shards"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>감전 파열 파편</h1><p>날아가면서 파편이 되고 번개 상태 이상의 영향을 받는 적에게 명중하면 파동이 방출되어 피해를 주는 충전된 볼트를 석궁에 장전합니다. 이 파편들은 합쳐질 수 있습니다.</p><ul><li>공격, 탄약, 투사체, 번개, 연쇄, 청산, 합쳐짐</li></ul><h3>감전 파열 파편 정보</h3><p>감전 파열 파편 — Path of Exile 2의 스킬 젬입니다. 9레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 202개.</p><h3>추천 보조</h3><p><a href="/ko/skills/double-barrel-i">더블배럴 I</a> · <a href="/ko/skills/rapid-attacks-i">빠른 공격 I</a> · <a href="/ko/skills/lightning-attunement">번개 조율</a> · <a href="/ko/skills/double-barrel-ii">더블배럴 II</a> · <a href="/ko/skills/electrocute">전기 처형</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/streamlined-rounds">유선형 탄환</a> · <a href="/ko/skills/pierce-ii">관통 II</a> · <a href="/ko/skills/nimble-reload">가뿐한 재장전</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a> · <a href="/ko/skills/living-lightning-ii">살아 있는 번개 II</a> · <a href="/ko/skills/elemental-confluence">원소 합일</a> · <a href="/ko/skills/chain-iii">연쇄 III</a> · <a href="/ko/skills/close-combat-ii">근접 전투 II</a> · <a href="/ko/skills/close-combat-i">근접 전투 I</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/fragmentation-rounds">파편 탄환</a> · <a href="/ko/skills/galvanic-rounds">충격 탄환</a> · <a href="/ko/skills/high-velocity-rounds">고속 탄환</a> · <a href="/ko/skills/incendiary-shot">소이 사격</a> · <a href="/ko/skills/permafrost-bolts">영구 결빙 볼트</a> · <a href="/ko/skills/plasma-blast">플라스마 폭발</a> · <a href="/ko/skills/stormblast-bolts">태풍 파열 볼트</a> · <a href="/ko/skills/armour-piercing-rounds">방어구 관통 탄환</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/shockburst-shards">English</a> · <a href="/ru/skills/shockburst-shards">Русский</a> · <a href="/de/skills/shockburst-shards">Deutsch</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>감전 파열 파편</h1><p>날아가면서 파편이 되고 번개 상태 이상의 영향을 받는 적에게 명중하면 파동이 방출되어 피해를 주는 충전된 볼트를 석궁에 장전합니다. 이 파편들은 합쳐질 수 있습니다.</p><ul><li>공격, 탄약, 투사체, 번개, 연쇄, 청산, 합쳐짐</li></ul><h3>감전 파열 파편 정보</h3><p>감전 파열 파편 — Path of Exile 2의 스킬 젬입니다. 9레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 202개.</p><h3>추천 보조</h3><p><a href="/ko/skills/double-barrel-i">더블배럴 I</a> · <a href="/ko/skills/rapid-attacks-i">빠른 공격 I</a> · <a href="/ko/skills/lightning-attunement">번개 조율</a> · <a href="/ko/skills/double-barrel-ii">더블배럴 II</a> · <a href="/ko/skills/electrocute">전기 처형</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/streamlined-rounds">유선형 탄환</a> · <a href="/ko/skills/pierce-ii">관통 II</a> · <a href="/ko/skills/nimble-reload">가뿐한 재장전</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a> · <a href="/ko/skills/living-lightning-ii">살아 있는 번개 II</a> · <a href="/ko/skills/elemental-confluence">원소 합일</a> · <a href="/ko/skills/chain-iii">연쇄 III</a> · <a href="/ko/skills/close-combat-ii">근접 전투 II</a> · <a href="/ko/skills/close-combat-i">근접 전투 I</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/fragmentation-rounds">파편 탄환</a> · <a href="/ko/skills/galvanic-rounds">충격 탄환</a> · <a href="/ko/skills/high-velocity-rounds">고속 탄환</a> · <a href="/ko/skills/incendiary-shot">소이 사격</a> · <a href="/ko/skills/permafrost-bolts">영구 결빙 볼트</a> · <a href="/ko/skills/plasma-blast">플라스마 폭발</a> · <a href="/ko/skills/stormblast-bolts">태풍 파열 볼트</a> · <a href="/ko/skills/armour-piercing-rounds">방어구 관통 탄환</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/shockburst-shards">English</a> · <a href="/ru/skills/shockburst-shards">Русский</a> · <a href="/de/skills/shockburst-shards">Deutsch</a> · <a href="/fr/skills/shockburst-shards">Français</a> · <a href="/es/skills/shockburst-shards">Español</a> · <a href="/pt/skills/shockburst-shards">Português</a> · <a href="/ja/skills/shockburst-shards">日本語</a> · <a href="/tw/skills/shockburst-shards">繁體中文</a></p></main></div>
   </body>
 </html>

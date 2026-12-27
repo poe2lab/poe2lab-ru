@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Cassis Helm</h1><p>Helmet</p><ul><li>Armour: 163</li><li>Evasion Rating: 149</li><li>Requires: level 59, Strength 46, Dexterity 46</li></ul><h3>About Cassis Helm</h3><p>Cassis Helm is an item base in Path of Exile 2, type: Helmet. Requires: level 59, Strength 46, Dexterity 46. By total defences it is number 7 of 18 among bases of this type with the same defence. Possible regular modifiers: 8 prefixes and 15 suffixes.</p><h3>Best prefixes (T1)</h3><ul><li>+(86-102) to Armour / +(79-94) to Evasion Rating (item level 54)</li><li>(39-42)% increased Armour and Evasion / +(42-49) to maximum Life (item level 78)</li><li>(39-42)% increased Armour and Evasion / +(33-39) to maximum Mana (item level 78)</li><li>(92-100)% increased Armour and Evasion (item level 65)</li><li>+(451-550) to Accuracy Rating (item level 76)</li><li>+(160-179) to maximum Life (item level 65)</li><li>+(125-149) to maximum Mana (item level 65)</li><li>(16-19)% increased Rarity of Items found (item level 47)</li></ul><h3>Best suffixes (T1)</h3><ul><li>+(38-43)% of Armour also applies to Elemental Damage (item level 66)</li><li>+(24-27)% to Chaos Resistance (item level 81)</li><li>+(41-45)% to Cold Resistance (item level 82)</li><li>(30-34)% increased Critical Hit Chance (item level 58)</li><li>+(31-33) to Dexterity (item level 74)</li><li>Gain Deflection Rating equal to (21-23)% of Evasion Rating (item level 66)</li><li>+(41-45)% to Fire Resistance (item level 82)</li><li>+2 to Level of all Minion Skills (item level 41)</li><li>+(34-36) to Intelligence (item level 81)</li><li>(15-18)% increased Rarity of Items found (item level 40)</li><li>(18.1-23) Life Regeneration per second (item level 58)</li><li>+(41-45)% to Lightning Resistance (item level 82)</li><li>15% increased Light Radius / +(41-60) to Accuracy Rating (item level 30)</li><li>35% reduced Attribute Requirements (item level 60)</li><li>+(31-33) to Strength (item level 74)</li></ul><h3>Similar bases: Helmet</h3><p><a href="/items/FourHelmetDexInt5Cruel">Avian Mask</a> · <a href="/items/FourHelmetDex5Cruel">Deerstalker Hood</a> · <a href="/items/FourHelmetStrInt5Cruel">Inquisitor Crown</a> · <a href="/items/FourHelmetInt5Cruel">Jungle Tiara</a> · <a href="/items/FourHelmetStr5Cruel">Noble Greathelm</a> · <a href="/items/FourHelmetInt10">Twilight Tiara</a> · <a href="/items/FourHelmetStr10">Goliath Greathelm</a> · <a href="/items/FourHelmetStrInt8">Archon Crown</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/FourHelmetStrDex5Cruel">Русский</a></p></main></div>

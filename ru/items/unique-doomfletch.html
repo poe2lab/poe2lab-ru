@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Стрелы рока</h1><p>Составной лук · Лук</p><ul><li>Физический урон: 26–43</li><li>Шанс критического удара: 5%</li><li>Атак в секунду: 1.2</li><li>Требования: уровень 22, ловкость 41</li></ul><ul><li>Добавляет от (5-7) до (10-12) физического урона</li><li>+10 к ловкости</li><li>(30-50)% повышение скорости регенерации маны</li><li>Атаки этим оружием наносят 100% от физического урона в виде дополнительного урона от каждой стихии</li></ul><h3>О предмете: Стрелы рока</h3><p>Стрелы рока — уникальный предмет в Path of Exile 2 на базе «Составной лук», тип: Лук. Требуется: уровень 22, ловкость 41. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourBow5">Составной лук</a></p><h3>Другие уникальные: Лук</h3><p><a href="/ru/items/unique-death_s_harp">Арфа смерти</a> · <a href="/ru/items/unique-splinterheart">Заноза в сердце</a> · <a href="/ru/items/unique-ironbound">Железное плечо</a> · <a href="/ru/items/unique-quill_rain">Ливень перьев</a> · <a href="/ru/items/unique-slivertongue">Змеиный язык</a> · <a href="/ru/items/unique-widowhail">Вдовья доля</a> · <a href="/ru/items/unique-fairgraves_curse">Проклятие Фейргрейвса</a> · <a href="/ru/items/unique-the_flame_of_hope">Пламя надежды</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-doomfletch">English</a></p></main></div>

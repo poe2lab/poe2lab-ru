@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/paquates-pact" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/paquates-pact" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/paquates-pact" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/paquates-pact" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/paquates-pact" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/paquates-pact" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/paquates-pact" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/paquates-pact" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/paquates-pact" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/paquates-pact" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Paquate's Pact","item":"https://poe2lab.net/skills/paquates-pact"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Paquate's Pact</h1><p>Supports Warcries, Triggering Twisted Pact to inflict Corrupted Blood on targets in their area of effect, at the cost of your Life.</p><ul><li>Supported Skills Cost 10% of maximum Life for each time they have been used or Triggered Recently, up to a maximum of 30%</li><li>Supported Skills Trigger Twisted Pact for each enemy in range</li></ul><h3>About Paquate's Pact</h3><p>Paquate's Pact is a lineage support in Path of Exile 2: a build can have only one of each. Fits 9 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/ancestral-cry">Ancestral Cry</a> · <a href="/skills/arctic-howl">Arctic Howl</a> · <a href="/skills/ferocious-roar">Ferocious Roar</a> · <a href="/skills/fortifying-cry">Fortifying Cry</a> · <a href="/skills/infernal-cry">Infernal Cry</a> · <a href="/skills/intimidate">Intimidate</a> · <a href="/skills/lunar-blessing">Lunar Blessing</a> · <a href="/skills/seismic-cry">Seismic Cry</a> · <a href="/skills/whispers-of-the-damned">Whispers of the Damned</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/paquates-pact">Русский</a> · <a href="/de/skills/paquates-pact">Deutsch</a> · <a href="/ko/skills/paquates-pact">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Paquate's Pact</h1><p>Supports Warcries, Triggering Twisted Pact to inflict Corrupted Blood on targets in their area of effect, at the cost of your Life.</p><ul><li>Supported Skills Cost 10% of maximum Life for each time they have been used or Triggered Recently, up to a maximum of 30%</li><li>Supported Skills Trigger Twisted Pact for each enemy in range</li></ul><h3>About Paquate's Pact</h3><p>Paquate's Pact is a lineage support in Path of Exile 2: a build can have only one of each. Fits 9 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/ancestral-cry">Ancestral Cry</a> · <a href="/skills/arctic-howl">Arctic Howl</a> · <a href="/skills/ferocious-roar">Ferocious Roar</a> · <a href="/skills/fortifying-cry">Fortifying Cry</a> · <a href="/skills/infernal-cry">Infernal Cry</a> · <a href="/skills/intimidate">Intimidate</a> · <a href="/skills/lunar-blessing">Lunar Blessing</a> · <a href="/skills/seismic-cry">Seismic Cry</a> · <a href="/skills/whispers-of-the-damned">Whispers of the Damned</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/paquates-pact">Русский</a> · <a href="/de/skills/paquates-pact">Deutsch</a> · <a href="/fr/skills/paquates-pact">Français</a> · <a href="/es/skills/paquates-pact">Español</a> · <a href="/pt/skills/paquates-pact">Português</a> · <a href="/ko/skills/paquates-pact">한국어</a> · <a href="/ja/skills/paquates-pact">日本語</a> · <a href="/tw/skills/paquates-pact">繁體中文</a></p></main></div>
   </body>
 </html>

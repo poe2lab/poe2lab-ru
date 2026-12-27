@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/blood-rage" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/blood-rage" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/blood-rage" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/blood-rage" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/blood-rage" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/blood-rage" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/blood-rage" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/blood-rage" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/blood-rage" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/blood-rage" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Blood Rage","item":"https://poe2lab.net/skills/blood-rage"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Blood Rage</h1><p>Overcome the fury of battle to consume all your current Rage to gain Frenzy Charges.</p><ul><li>Buff, Conditional</li></ul><h3>About Blood Rage</h3><p>Blood Rage is a skill gem in Path of Exile 2. Cut from an uncut gem of level 7 or higher. Compatible supports: 30 of 585.</p><h3>Effect of 20% quality</h3><ul><li>20% increased Damage if you've consumed a Frenzy Charge Recently</li></ul><h3>Recommended supports</h3><p><a href="/skills/cooldown-recovery-i">Cooldown Recovery I</a> · <a href="/skills/cooldown-recovery-ii">Cooldown Recovery II</a> · <a href="/skills/charge-profusion-i">Charge Profusion I</a> · <a href="/skills/charge-profusion-ii">Charge Profusion II</a> · <a href="/skills/second-wind-i">Second Wind I</a> · <a href="/skills/second-wind-iii">Second Wind III</a> · <a href="/skills/second-wind-ii">Second Wind II</a> · <a href="/skills/lunar-bombardment">Lunar Bombardment</a></p><h3>Similar skills</h3><p><a href="/skills/barrage">Barrage</a> · <a href="/skills/spear-of-solaris">Spear of Solaris</a> · <a href="/skills/wind-serpents-fury">Wind Serpent's Fury</a> · <a href="/skills/blood-hunt">Blood Hunt</a> · <a href="/skills/bloodhounds-mark">Bloodhound's Mark</a> · <a href="/skills/cull-the-weak">Cull The Weak</a> · <a href="/skills/disengage">Disengage</a> · <a href="/skills/elemental-sundering">Elemental Sundering</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/blood-rage">Русский</a> · <a href="/de/skills/blood-rage">Deutsch</a> · <a href="/ko/skills/blood-rage">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Blood Rage</h1><p>Overcome the fury of battle to consume all your current Rage to gain Frenzy Charges.</p><ul><li>Buff, Conditional</li></ul><h3>About Blood Rage</h3><p>Blood Rage is a skill gem in Path of Exile 2. Cut from an uncut gem of level 7 or higher. Compatible supports: 30 of 585.</p><h3>Effect of 20% quality</h3><ul><li>20% increased Damage if you've consumed a Frenzy Charge Recently</li></ul><h3>Recommended supports</h3><p><a href="/skills/cooldown-recovery-i">Cooldown Recovery I</a> · <a href="/skills/cooldown-recovery-ii">Cooldown Recovery II</a> · <a href="/skills/charge-profusion-i">Charge Profusion I</a> · <a href="/skills/charge-profusion-ii">Charge Profusion II</a> · <a href="/skills/second-wind-i">Second Wind I</a> · <a href="/skills/second-wind-iii">Second Wind III</a> · <a href="/skills/second-wind-ii">Second Wind II</a> · <a href="/skills/lunar-bombardment">Lunar Bombardment</a></p><h3>Similar skills</h3><p><a href="/skills/barrage">Barrage</a> · <a href="/skills/spear-of-solaris">Spear of Solaris</a> · <a href="/skills/wind-serpents-fury">Wind Serpent's Fury</a> · <a href="/skills/blood-hunt">Blood Hunt</a> · <a href="/skills/bloodhounds-mark">Bloodhound's Mark</a> · <a href="/skills/cull-the-weak">Cull The Weak</a> · <a href="/skills/disengage">Disengage</a> · <a href="/skills/elemental-sundering">Elemental Sundering</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/blood-rage">Русский</a> · <a href="/de/skills/blood-rage">Deutsch</a> · <a href="/fr/skills/blood-rage">Français</a> · <a href="/es/skills/blood-rage">Español</a> · <a href="/pt/skills/blood-rage">Português</a> · <a href="/ko/skills/blood-rage">한국어</a> · <a href="/ja/skills/blood-rage">日本語</a> · <a href="/tw/skills/blood-rage">繁體中文</a></p></main></div>
   </body>
 </html>

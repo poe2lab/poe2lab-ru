@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Ужасный рёв</h1><p>Амулет с кровавым камнем · Амулет</p><ul><li>Требования: уровень 42</li></ul><ul><li>+(30-40) к максимуму здоровья</li><li>Добавляет от (8-13) до (17-22) физического урона к атакам</li><li>(30-40)% повышение брони</li><li>+(60-80) к максимуму здоровья</li><li>(30-40)% повышение скорости накопления шкалы оглушения</li><li>Теряет всю свирепость, когда вы используете боевой клич и улучшает 1 дополнительную атаку за каждые 15 утраченной свирепости</li><li>Восстанавливает 1% от максимума здоровья за каждую единицу максимума свирепости в течение 4 секунд, когда вы используете боевой клич при максимуме свирепости</li><li>Зверь</li><li>Даёт умение: Трёпка</li></ul><h3>О предмете: Ужасный рёв</h3><p>Ужасный рёв — уникальный предмет в Path of Exile 2 на базе «Амулет с кровавым камнем», тип: Амулет. Требуется: уровень 42.</p><h3>Даёт умение: Трёпка</h3><p>Герой превращается в медведя и рвёт врагов когтями, накапливая свирепость при нанесении удара.</p><h3>База предмета</h3><p><a href="/ru/items/FourAmulet7">Амулет с кровавым камнем</a></p><h3>Другие уникальные: Амулет</h3><p><a href="/ru/items/unique-fellflight">Павший полёт</a> · <a href="/ru/items/unique-nighthowl">Вой в ночи</a> · <a href="/ru/items/unique-hinekora_s_sight">Взгляд Хинекоры</a> · <a href="/ru/items/unique-hinekora_s_will">Воля Хинекоры</a> · <a href="/ru/items/unique-bonemeld">Слияние костей</a> · <a href="/ru/items/unique-eye_of_chayula">Глаз Чаюлы</a> · <a href="/ru/items/unique-ligurium_talisman">Лигурский талисман</a> · <a href="/ru/items/unique-serpent_s_egg">Змеиное яйцо</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-dreadroar">English</a></p></main></div>

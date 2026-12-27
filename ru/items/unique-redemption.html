@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Искупление</h1><p>Тератновская пушка · Арбалет</p><ul><li>Физический урон: 265–615</li><li>Шанс критического удара: 5%</li><li>Атак в секунду: 1.4</li><li>Требования: уровень 65, сила 104, ловкость 52</li></ul><ul><li>Не может загружать или использовать боеприпасы</li><li>(25-35)% повышение скорости перезарядки умений гранат</li><li>(300-400)% увеличение физического урона</li><li>Удары этим оружием не обладают бонусом критического урона</li><li>(20-40)% снижение скорости перезарядки умений</li><li>Дарует 1 заряд взрывного ритма каждое (1-2) использование вами умений гранат / Удаляет все заряды взрывного ритма при достижении 10 зарядов и дарует Взрывную горячность на 10 секунд</li></ul><h3>О предмете: Искупление</h3><p>Искупление — уникальный предмет в Path of Exile 2 на базе «Тератновская пушка», тип: Арбалет. Требуется: уровень 65, сила 104, ловкость 52.</p><h3>База предмета</h3><p><a href="/ru/items/FourCrossbow14Endgame">Тератновская пушка</a></p><h3>Другие уникальные: Арбалет</h3><p><a href="/ru/items/unique-penance">Наказание</a> · <a href="/ru/items/unique-the_last_lament">Последняя песнь</a> · <a href="/ru/items/unique-ancestral_arbalest">Арбалет предков</a> · <a href="/ru/items/unique-double_vision">Двойное видение</a> · <a href="/ru/items/unique-rampart_raptor">Хищник бастиона</a> · <a href="/ru/items/unique-mist_whisper">Шёпот в тумане</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-redemption">English</a></p></main></div>

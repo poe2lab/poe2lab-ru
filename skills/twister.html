@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/twister" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/twister" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/twister" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/twister" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/twister" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/twister" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/twister" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/twister" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/twister" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/twister" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Twister","item":"https://poe2lab.net/skills/twister"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Twister</h1><p>Whip up a twister with a flick of your Spear. The twister moves forward erratically, Blinding and repeatedly Hitting enemies within. If a twister touches a Whirlwind from your other skills, it Consumes the Whirlwind to create additional twisters that deal more damage. Passing over Elemental Ground Surfaces or Consuming an elemental Whirlwind will grant twisters extra damage of that element.</p><ul><li>Attack, Projectile, AoE, Duration, Repeatable, Wind</li><li>Cost at level 20: 32 mana</li></ul><h3>About Twister</h3><p>Twister is a skill gem in Path of Exile 2. Cut from an uncut gem of level 1 or higher. Compatible supports: 232 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>65%</td><td>4</td></tr><tr><td>5</td><td>92%</td><td>8</td></tr><tr><td>10</td><td>119%</td><td>13</td></tr><tr><td>15</td><td>144%</td><td>21</td></tr><tr><td>20</td><td>171%</td><td>32</td></tr></table><h3>Effect of 20% quality</h3><ul><li>20% chance for an additional twister</li></ul><h3>Recommended supports</h3><p><a href="/skills/projectile-acceleration">Projectile Acceleration</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/retreat-i">Retreat I</a> · <a href="/skills/retreat-ii">Retreat II</a> · <a href="/skills/spectral-volley">Spectral Volley</a> · <a href="/skills/retreat-iii">Retreat III</a> · <a href="/skills/volt">Volt</a> · <a href="/skills/multishot-ii">Multishot II</a> · <a href="/skills/elemental-armament-ii">Elemental Armament II</a> · <a href="/skills/deliberation">Deliberation</a> · <a href="/skills/execute-ii">Execute II</a> · <a href="/skills/rageforged-i">Rageforged I</a> · <a href="/skills/spectral-staggershot">Spectral Staggershot</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/skills/close-combat-ii">Close Combat II</a></p><h3>Similar skills</h3><p><a href="/skills/whirlwind-lance">Whirlwind Lance</a> · <a href="/skills/explosive-spear">Explosive Spear</a> · <a href="/skills/glacial-lance">Glacial Lance</a> · <a href="/skills/storm-lance">Storm Lance</a> · <a href="/skills/lightning-spear">Lightning Spear</a> · <a href="/skills/bloodhounds-mark">Bloodhound's Mark</a> · <a href="/skills/fangs-of-frost">Fangs of Frost</a> · <a href="/skills/rapid-assault">Rapid Assault</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/twister">Русский</a> · <a href="/de/skills/twister">Deutsch</a> · <a href="/ko/skills/twister">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Twister</h1><p>Whip up a twister with a flick of your Spear. The twister moves forward erratically, Blinding and repeatedly Hitting enemies within. If a twister touches a Whirlwind from your other skills, it Consumes the Whirlwind to create additional twisters that deal more damage. Passing over Elemental Ground Surfaces or Consuming an elemental Whirlwind will grant twisters extra damage of that element.</p><ul><li>Attack, Projectile, AoE, Duration, Repeatable, Wind</li><li>Cost at level 20: 32 mana</li></ul><h3>About Twister</h3><p>Twister is a skill gem in Path of Exile 2. Cut from an uncut gem of level 1 or higher. Compatible supports: 232 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>65%</td><td>4</td></tr><tr><td>5</td><td>92%</td><td>8</td></tr><tr><td>10</td><td>119%</td><td>13</td></tr><tr><td>15</td><td>144%</td><td>21</td></tr><tr><td>20</td><td>171%</td><td>32</td></tr></table><h3>Effect of 20% quality</h3><ul><li>20% chance for an additional twister</li></ul><h3>Recommended supports</h3><p><a href="/skills/projectile-acceleration">Projectile Acceleration</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/retreat-i">Retreat I</a> · <a href="/skills/retreat-ii">Retreat II</a> · <a href="/skills/spectral-volley">Spectral Volley</a> · <a href="/skills/retreat-iii">Retreat III</a> · <a href="/skills/volt">Volt</a> · <a href="/skills/multishot-ii">Multishot II</a> · <a href="/skills/elemental-armament-ii">Elemental Armament II</a> · <a href="/skills/deliberation">Deliberation</a> · <a href="/skills/execute-ii">Execute II</a> · <a href="/skills/rageforged-i">Rageforged I</a> · <a href="/skills/spectral-staggershot">Spectral Staggershot</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/skills/close-combat-ii">Close Combat II</a></p><h3>Similar skills</h3><p><a href="/skills/whirlwind-lance">Whirlwind Lance</a> · <a href="/skills/explosive-spear">Explosive Spear</a> · <a href="/skills/glacial-lance">Glacial Lance</a> · <a href="/skills/storm-lance">Storm Lance</a> · <a href="/skills/lightning-spear">Lightning Spear</a> · <a href="/skills/bloodhounds-mark">Bloodhound's Mark</a> · <a href="/skills/fangs-of-frost">Fangs of Frost</a> · <a href="/skills/rapid-assault">Rapid Assault</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/twister">Русский</a> · <a href="/de/skills/twister">Deutsch</a> · <a href="/fr/skills/twister">Français</a> · <a href="/es/skills/twister">Español</a> · <a href="/pt/skills/twister">Português</a> · <a href="/ko/skills/twister">한국어</a> · <a href="/ja/skills/twister">日本語</a> · <a href="/tw/skills/twister">繁體中文</a></p></main></div>
   </body>
 </html>

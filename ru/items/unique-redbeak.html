@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Красный клюв</h1><p>Короткий меч · Одноручный меч</p><ul><li>Физический урон: 21–30</li><li>Шанс критического удара: 10%</li><li>Атак в секунду: 1.71</li><li>Требования: уровень 50</li></ul><ul><li>Добавляет от (13-16) до (21-24) физического урона</li><li>+5% к шансу критического удара</li><li>10% повышение скорости атаки</li><li>Ва уровень здоровья считается низким, если вы достигали низкого уровня здоровья в последние 20 секунд(-ы)</li><li>100% увеличение урона при малом количестве здоровья</li><li>Даёт умение: Парирование</li></ul><h3>О предмете: Красный клюв</h3><p>Красный клюв — уникальный предмет в Path of Exile 2 на базе «Короткий меч», тип: Одноручный меч. Требуется: уровень 50. Можно перековать на Веризиевой наковальне.</p><h3>Даёт умение: Парирование</h3><p>Герой готовится парировать мечом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения.</p><h3>База предмета</h3><p><a href="/ru/items/FourOneHandSword1">Короткий меч</a></p><h3>Другие уникальные: Одноручный меч</h3><p><a href="/ru/items/unique-benevolence">Благослонность</a> · <a href="/ru/items/unique-elysium">Элизиум</a> · <a href="/ru/items/unique-greentusk">Зелёный бивень</a> · <a href="/ru/items/unique-bluetongue">Синее жало</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-redbeak">English</a></p></main></div>

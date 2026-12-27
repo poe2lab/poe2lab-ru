@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/planned-fuse" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/planned-fuse" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/planned-fuse" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/planned-fuse" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/planned-fuse" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/planned-fuse" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/planned-fuse" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/planned-fuse" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/planned-fuse" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/planned-fuse" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Vorbereitete Zündschnur (Planned Fuse)","item":"https://poe2lab.net/de/skills/planned-fuse"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Vorbereitete Zündschnur</h1><p>Unterstützt Granaten-Fertigkeiten, wodurch die Granaten detonierbar werden und beim Explodieren mehr Schaden verursachen, aber verhindert, dass diese auf andere Weise detonieren und begrenzt die maximale Anzahl von aktiven Granaten.</p><ul><li>Unterstützte Fertigkeiten haben ein Granaten-Maximum von 4</li><li>Granaten von unterstützten Fertigkeiten können nicht explodieren, es sei denn, sie werden durch Detonations-Fertigkeiten detoniert</li><li>Detonationen von unterstützten Fertigkeiten verursachen 40% mehr Schaden</li></ul><h3>Über Vorbereitete Zündschnur</h3><p>Vorbereitete Zündschnur ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 5. Passt zu 6 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/cluster-grenade">Cluster-Granate</a> · <a href="/de/skills/explosive-grenade">Sprengstoffgranate</a> · <a href="/de/skills/flash-grenade">Blendgranate</a> · <a href="/de/skills/gas-grenade">Gasgranate</a> · <a href="/de/skills/oil-grenade">Ölgranate</a> · <a href="/de/skills/voltaic-grenade">Voltaische Granate</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/planned-fuse">English</a> · <a href="/ru/skills/planned-fuse">Русский</a> · <a href="/ko/skills/planned-fuse">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Vorbereitete Zündschnur</h1><p>Unterstützt Granaten-Fertigkeiten, wodurch die Granaten detonierbar werden und beim Explodieren mehr Schaden verursachen, aber verhindert, dass diese auf andere Weise detonieren und begrenzt die maximale Anzahl von aktiven Granaten.</p><ul><li>Unterstützte Fertigkeiten haben ein Granaten-Maximum von 4</li><li>Granaten von unterstützten Fertigkeiten können nicht explodieren, es sei denn, sie werden durch Detonations-Fertigkeiten detoniert</li><li>Detonationen von unterstützten Fertigkeiten verursachen 40% mehr Schaden</li></ul><h3>Über Vorbereitete Zündschnur</h3><p>Vorbereitete Zündschnur ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 5. Passt zu 6 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/cluster-grenade">Cluster-Granate</a> · <a href="/de/skills/explosive-grenade">Sprengstoffgranate</a> · <a href="/de/skills/flash-grenade">Blendgranate</a> · <a href="/de/skills/gas-grenade">Gasgranate</a> · <a href="/de/skills/oil-grenade">Ölgranate</a> · <a href="/de/skills/voltaic-grenade">Voltaische Granate</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/planned-fuse">English</a> · <a href="/ru/skills/planned-fuse">Русский</a> · <a href="/fr/skills/planned-fuse">Français</a> · <a href="/es/skills/planned-fuse">Español</a> · <a href="/pt/skills/planned-fuse">Português</a> · <a href="/ko/skills/planned-fuse">한국어</a> · <a href="/ja/skills/planned-fuse">日本語</a> · <a href="/tw/skills/planned-fuse">繁體中文</a></p></main></div>
   </body>
 </html>

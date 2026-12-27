@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/profane-ritual" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/profane-ritual" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/profane-ritual" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/profane-ritual" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/profane-ritual" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/profane-ritual" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/profane-ritual" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/profane-ritual" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/profane-ritual" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/profane-ritual" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"부정한 의식 (Profane Ritual)","item":"https://poe2lab.net/ko/skills/profane-ritual"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>부정한 의식</h1><p>시신에 부정한 룬으로 징표를 남겨 주변의 적들에게 지속 카오스 피해를 줍니다. 의식이 완료되면 시신이 소모되고 권능 충전을 얻습니다.</p><ul><li>주문, 효과 범위, 카오스, 지속시간, 반복 가능</li><li>20레벨 소모량: 마나 65</li></ul><h3>부정한 의식 정보</h3><p>부정한 의식 — Path of Exile 2의 스킬 젬입니다. 7레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 72개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>마나</th></tr><tr><td>1</td><td>6</td></tr><tr><td>5</td><td>11</td></tr><tr><td>10</td><td>22</td></tr><tr><td>15</td><td>39</td></tr><tr><td>20</td><td>65</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>10% 확률로 소모한 시신을 파괴하지 않음</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/spell-cascade">연속 주문</a> · <a href="/ko/skills/charge-profusion-i">넘치는 충전 I</a> · <a href="/ko/skills/rapid-casting-i">빠른 시전 I</a> · <a href="/ko/skills/acrimony">신랄</a> · <a href="/ko/skills/intense-agony">격렬한 고통</a> · <a href="/ko/skills/corpse-conservation">시체 보존</a> · <a href="/ko/skills/derange">분란</a> · <a href="/ko/skills/rapid-casting-ii">빠른 시전 II</a> · <a href="/ko/skills/charge-profusion-ii">넘치는 충전 II</a> · <a href="/ko/skills/chaos-mastery">카오스 숙련</a> · <a href="/ko/skills/charged-sparks">충전된 전기불꽃</a> · <a href="/ko/skills/decay">부패</a> · <a href="/ko/skills/magnified-area-ii">범위 확대 II</a> · <a href="/ko/skills/polar-sparks">극지 전기불꽃</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/contagion">전염</a> · <a href="/ko/skills/despair">절망</a> · <a href="/ko/skills/bone-cage">뼈 창살</a> · <a href="/ko/skills/dark-effigy">어둠의 제웅</a> · <a href="/ko/skills/enfeeble">쇠약화</a> · <a href="/ko/skills/essence-drain">정수 흡수</a> · <a href="/ko/skills/hexblast">사술 폭발</a> · <a href="/ko/skills/soul-extraction">영혼 추출</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/profane-ritual">English</a> · <a href="/ru/skills/profane-ritual">Русский</a> · <a href="/de/skills/profane-ritual">Deutsch</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>부정한 의식</h1><p>시신에 부정한 룬으로 징표를 남겨 주변의 적들에게 지속 카오스 피해를 줍니다. 의식이 완료되면 시신이 소모되고 권능 충전을 얻습니다.</p><ul><li>주문, 효과 범위, 카오스, 지속시간, 반복 가능</li><li>20레벨 소모량: 마나 65</li></ul><h3>부정한 의식 정보</h3><p>부정한 의식 — Path of Exile 2의 스킬 젬입니다. 7레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 72개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>마나</th></tr><tr><td>1</td><td>6</td></tr><tr><td>5</td><td>11</td></tr><tr><td>10</td><td>22</td></tr><tr><td>15</td><td>39</td></tr><tr><td>20</td><td>65</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>10% 확률로 소모한 시신을 파괴하지 않음</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/spell-cascade">연속 주문</a> · <a href="/ko/skills/charge-profusion-i">넘치는 충전 I</a> · <a href="/ko/skills/rapid-casting-i">빠른 시전 I</a> · <a href="/ko/skills/acrimony">신랄</a> · <a href="/ko/skills/intense-agony">격렬한 고통</a> · <a href="/ko/skills/corpse-conservation">시체 보존</a> · <a href="/ko/skills/derange">분란</a> · <a href="/ko/skills/rapid-casting-ii">빠른 시전 II</a> · <a href="/ko/skills/charge-profusion-ii">넘치는 충전 II</a> · <a href="/ko/skills/chaos-mastery">카오스 숙련</a> · <a href="/ko/skills/charged-sparks">충전된 전기불꽃</a> · <a href="/ko/skills/decay">부패</a> · <a href="/ko/skills/magnified-area-ii">범위 확대 II</a> · <a href="/ko/skills/polar-sparks">극지 전기불꽃</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/contagion">전염</a> · <a href="/ko/skills/despair">절망</a> · <a href="/ko/skills/bone-cage">뼈 창살</a> · <a href="/ko/skills/dark-effigy">어둠의 제웅</a> · <a href="/ko/skills/enfeeble">쇠약화</a> · <a href="/ko/skills/essence-drain">정수 흡수</a> · <a href="/ko/skills/hexblast">사술 폭발</a> · <a href="/ko/skills/soul-extraction">영혼 추출</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/profane-ritual">English</a> · <a href="/ru/skills/profane-ritual">Русский</a> · <a href="/de/skills/profane-ritual">Deutsch</a> · <a href="/fr/skills/profane-ritual">Français</a> · <a href="/es/skills/profane-ritual">Español</a> · <a href="/pt/skills/profane-ritual">Português</a> · <a href="/ja/skills/profane-ritual">日本語</a> · <a href="/tw/skills/profane-ritual">繁體中文</a></p></main></div>
   </body>
 </html>

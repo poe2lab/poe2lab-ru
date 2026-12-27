@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Ауспик</h1><p>Изысканный нагрудник · Нательный доспех</p><ul><li>Уклонение: 1445</li><li>Требования: уровень 61, ловкость 105</li></ul><ul><li>Игнорирует все штрафы скорости передвижения от ношения доспехов</li><li>(210-240)% увеличение уклонения</li><li>+(70-120) к максимуму здоровья</li><li>100% увеличение требований к характеристикам</li><li>Шанс отклонить урон удачлив при малом уровне здоровья</li><li>Враги в вашем присутствии получают 1 заряд Изнурительного безумия каждую секунду</li><li>Касание Ворона</li><li>Даёт умение: Ворон тумана</li></ul><h3>О предмете: Ауспик</h3><p>Ауспик — уникальный предмет в Path of Exile 2 на базе «Изысканный нагрудник», тип: Нательный доспех. Требуется: уровень 61, ловкость 105. Можно перековать на Веризиевой наковальне.</p><h3>Даёт умение: Ворон тумана</h3><p>Призывает загадочного неуязвимого ворона тумана, которому можно приказать спикировать в указанное место, пробив насквозь потустороннее зеркало и нанеся урон врагам в области. Ворон дарует герою заряд ярости за каждого врага, которого добивает.</p><h3>База предмета</h3><p><a href="/ru/items/FourBodyDex13">Изысканный нагрудник</a></p><h3>Другие уникальные: Нательный доспех</h3><p><a href="/ru/items/unique-cloak_of_defiance">Накидка непокорности</a> · <a href="/ru/items/unique-geofri_s_sanctuary">Прибежище Джофри</a> · <a href="/ru/items/unique-the_coming_calamity">Грядущее бедствие</a> · <a href="/ru/items/unique-voll_s_protector">Защитник Волла</a> · <a href="/ru/items/unique-daresso_s_defiance">Непокорность Дарессо</a> · <a href="/ru/items/unique-temporalis">Темпоралис</a> · <a href="/ru/items/unique-the_brass_dome">Латунный свод</a> · <a href="/ru/items/unique-vis_mortis">Сила смерти</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-the_auspex">English</a></p></main></div>

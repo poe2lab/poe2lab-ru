@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/spectral-staggershot" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/spectral-staggershot" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/spectral-staggershot" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/spectral-staggershot" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/spectral-staggershot" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/spectral-staggershot" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/spectral-staggershot" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/spectral-staggershot" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/spectral-staggershot" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/spectral-staggershot" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Spektraler Verzugsschuss (Spectral Staggershot)","item":"https://poe2lab.net/de/skills/spectral-staggershot"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Spektraler Verzugsschuss</h1><p>Unterstützt Projektilangriffe mit Bögen oder Speeren, die Ihr selbst benutzt. Unterstützte Fertigkeiten erzeugen Spektralprojektile, die für eine kurze Dauer verbleiben und feuern, nachdem keine neuen Spektralprojektile erzeugt wurden. Spektralprojektile haben eine Verzögerung zwischen jedem abgefeuerten Schuss. Kann keine Kanalisierungsfertigkeiten, Sprungfertigkeiten oder Fertigkeiten unterstützen, die Projektile von oben herabregnen lassen.</p><ul><li>Angriffe mit unterstützten Fertigkeiten erzeugen ein Spektralprojektil</li><li>Spektralprojektile werden abgefeuert, wenn in der letzten 2 Sekunden keine Spektralprojektile erzeugt wurden</li><li>Feuert alle 0.75 Sekunden ein Spektralprojektil</li><li>Unterstützte Fertigkeiten verursachen 30% weniger Schaden, wenn sie von Spektralprojektilen gefeuert werden</li><li>Maximal 10 Spektralprojektile</li></ul><h3>Über Spektraler Verzugsschuss</h3><p>Spektraler Verzugsschuss ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 5. Passt zu 16 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/lightning-spear">Blitzspeer</a> · <a href="/de/skills/twister">Windhose</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/spectral-staggershot">English</a> · <a href="/ru/skills/spectral-staggershot">Русский</a> · <a href="/ko/skills/spectral-staggershot">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Spektraler Verzugsschuss</h1><p>Unterstützt Projektilangriffe mit Bögen oder Speeren, die Ihr selbst benutzt. Unterstützte Fertigkeiten erzeugen Spektralprojektile, die für eine kurze Dauer verbleiben und feuern, nachdem keine neuen Spektralprojektile erzeugt wurden. Spektralprojektile haben eine Verzögerung zwischen jedem abgefeuerten Schuss. Kann keine Kanalisierungsfertigkeiten, Sprungfertigkeiten oder Fertigkeiten unterstützen, die Projektile von oben herabregnen lassen.</p><ul><li>Angriffe mit unterstützten Fertigkeiten erzeugen ein Spektralprojektil</li><li>Spektralprojektile werden abgefeuert, wenn in der letzten 2 Sekunden keine Spektralprojektile erzeugt wurden</li><li>Feuert alle 0.75 Sekunden ein Spektralprojektil</li><li>Unterstützte Fertigkeiten verursachen 30% weniger Schaden, wenn sie von Spektralprojektilen gefeuert werden</li><li>Maximal 10 Spektralprojektile</li></ul><h3>Über Spektraler Verzugsschuss</h3><p>Spektraler Verzugsschuss ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 5. Passt zu 16 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/lightning-spear">Blitzspeer</a> · <a href="/de/skills/twister">Windhose</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/spectral-staggershot">English</a> · <a href="/ru/skills/spectral-staggershot">Русский</a> · <a href="/fr/skills/spectral-staggershot">Français</a> · <a href="/es/skills/spectral-staggershot">Español</a> · <a href="/pt/skills/spectral-staggershot">Português</a> · <a href="/ko/skills/spectral-staggershot">한국어</a> · <a href="/ja/skills/spectral-staggershot">日本語</a> · <a href="/tw/skills/spectral-staggershot">繁體中文</a></p></main></div>
   </body>
 </html>

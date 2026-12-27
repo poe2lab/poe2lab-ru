@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/eshs-prowess" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/eshs-prowess" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/eshs-prowess" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/eshs-prowess" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/eshs-prowess" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/eshs-prowess" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/eshs-prowess" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/eshs-prowess" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/eshs-prowess" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/eshs-prowess" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Esh's Prowess","item":"https://poe2lab.net/skills/eshs-prowess"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Esh's Prowess</h1><p>Supports Lightning Skills that Hit, granting them an additional level and causing them to only roll the minimum or maximum value for Lightning damage. Does not Support Skills which do not have levels.</p><ul><li>+1 to Level of Supported Lightning Skills</li><li>Supported Skills only roll the minimum or maximum Damage value for Lightning Damage</li></ul><h3>About Esh's Prowess</h3><p>Esh's Prowess is a lineage support in Path of Exile 2: a build can have only one of each. Fits 30 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/arc">Arc</a> · <a href="/skills/ball-lightning">Ball Lightning</a> · <a href="/skills/blade-conduit">Blade Conduit</a> · <a href="/skills/charged-slash">Charged Slash</a> · <a href="/skills/conductive-runes">Conductive Runes</a> · <a href="/skills/electrocuting-arrow">Electrocuting Arrow</a> · <a href="/skills/elemental-sundering">Elemental Sundering</a> · <a href="/skills/falling-thunder">Falling Thunder</a> · <a href="/skills/gathering-storm">Gathering Storm</a> · <a href="/skills/herald-of-thunder">Herald of Thunder</a> · <a href="/skills/lightning-arrow">Lightning Arrow</a> · <a href="/skills/lightning-conduit">Lightning Conduit</a> · <a href="/skills/lightning-rod">Lightning Rod</a> · <a href="/skills/lightning-spear">Lightning Spear</a> · <a href="/skills/lightning-warp">Lightning Warp</a> · <a href="/skills/magnetic-salvo">Magnetic Salvo</a> · <a href="/skills/orb-of-storms">Orb of Storms</a> · <a href="/skills/primal-strikes">Primal Strikes</a> · <a href="/skills/shockchain-arrow">Shockchain Arrow</a> · <a href="/skills/siphoning-strike">Siphoning Strike</a> · <a href="/skills/snap">Snap</a> · <a href="/skills/spark">Spark</a> · <a href="/skills/storm-lance">Storm Lance</a> · <a href="/skills/storm-wave">Storm Wave</a> · <a href="/skills/stormcaller-arrow">Stormcaller Arrow</a> · <a href="/skills/tempest-flurry">Tempest Flurry</a> · <a href="/skills/thunderous-leap">Thunderous Leap</a> · <a href="/skills/thunderstorm">Thunderstorm</a> · <a href="/skills/voltaic-barrier">Voltaic Barrier</a> · <a href="/skills/voltaic-grenade">Voltaic Grenade</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/eshs-prowess">Русский</a> · <a href="/de/skills/eshs-prowess">Deutsch</a> · <a href="/ko/skills/eshs-prowess">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Esh's Prowess</h1><p>Supports Lightning Skills that Hit, granting them an additional level and causing them to only roll the minimum or maximum value for Lightning damage. Does not Support Skills which do not have levels.</p><ul><li>+1 to Level of Supported Lightning Skills</li><li>Supported Skills only roll the minimum or maximum Damage value for Lightning Damage</li></ul><h3>About Esh's Prowess</h3><p>Esh's Prowess is a lineage support in Path of Exile 2: a build can have only one of each. Fits 30 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/arc">Arc</a> · <a href="/skills/ball-lightning">Ball Lightning</a> · <a href="/skills/blade-conduit">Blade Conduit</a> · <a href="/skills/charged-slash">Charged Slash</a> · <a href="/skills/conductive-runes">Conductive Runes</a> · <a href="/skills/electrocuting-arrow">Electrocuting Arrow</a> · <a href="/skills/elemental-sundering">Elemental Sundering</a> · <a href="/skills/falling-thunder">Falling Thunder</a> · <a href="/skills/gathering-storm">Gathering Storm</a> · <a href="/skills/herald-of-thunder">Herald of Thunder</a> · <a href="/skills/lightning-arrow">Lightning Arrow</a> · <a href="/skills/lightning-conduit">Lightning Conduit</a> · <a href="/skills/lightning-rod">Lightning Rod</a> · <a href="/skills/lightning-spear">Lightning Spear</a> · <a href="/skills/lightning-warp">Lightning Warp</a> · <a href="/skills/magnetic-salvo">Magnetic Salvo</a> · <a href="/skills/orb-of-storms">Orb of Storms</a> · <a href="/skills/primal-strikes">Primal Strikes</a> · <a href="/skills/shockchain-arrow">Shockchain Arrow</a> · <a href="/skills/siphoning-strike">Siphoning Strike</a> · <a href="/skills/snap">Snap</a> · <a href="/skills/spark">Spark</a> · <a href="/skills/storm-lance">Storm Lance</a> · <a href="/skills/storm-wave">Storm Wave</a> · <a href="/skills/stormcaller-arrow">Stormcaller Arrow</a> · <a href="/skills/tempest-flurry">Tempest Flurry</a> · <a href="/skills/thunderous-leap">Thunderous Leap</a> · <a href="/skills/thunderstorm">Thunderstorm</a> · <a href="/skills/voltaic-barrier">Voltaic Barrier</a> · <a href="/skills/voltaic-grenade">Voltaic Grenade</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/eshs-prowess">Русский</a> · <a href="/de/skills/eshs-prowess">Deutsch</a> · <a href="/fr/skills/eshs-prowess">Français</a> · <a href="/es/skills/eshs-prowess">Español</a> · <a href="/pt/skills/eshs-prowess">Português</a> · <a href="/ko/skills/eshs-prowess">한국어</a> · <a href="/ja/skills/eshs-prowess">日本語</a> · <a href="/tw/skills/eshs-prowess">繁體中文</a></p></main></div>
   </body>
 </html>

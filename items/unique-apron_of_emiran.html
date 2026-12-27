@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Apron of Emiran</h1><p>Hermit Garb · Body Armour</p><ul><li>Evasion Rating: 40</li><li>Energy Shield: 40</li><li>Requires: level 1</li></ul><ul><li>(100-150)% increased Evasion and Energy Shield</li><li>+(50-60) to maximum Life</li><li>+(10-20) to Dexterity</li><li>Bleeding you inflict is Aggravated</li><li>Grants Skill: Guillotine</li></ul><h3>About Apron of Emiran</h3><p>Apron of Emiran is a unique item in Path of Exile 2 based on Hermit Garb, type: Body Armour. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Guillotine</h3><p>Manifest the Executioner's guillotine to Slam your target after a short delay, dealing immense Bleeding damage and Culling enemies if their life is low enough. Enemies around you that can be Culled will be highlighted.</p><h3>Item base</h3><p><a href="/items/FourBodyDexInt1">Hermit Garb</a></p><h3>Other uniques: Body Armour</h3><p><a href="/items/unique-bramblejack">Bramblejack</a> · <a href="/items/unique-bristleboar">Bristleboar</a> · <a href="/items/unique-coat_of_red">Coat of Red</a> · <a href="/items/unique-enfolding_dawn">Enfolding Dawn</a> · <a href="/items/unique-ghostwrithe">Ghostwrithe</a> · <a href="/items/unique-skin_of_the_loyal">Skin of the Loyal</a> · <a href="/items/unique-tabula_rasa">Tabula Rasa</a> · <a href="/items/unique-the_wanderer">The Wanderer</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-apron_of_emiran">Русский</a></p></main></div>

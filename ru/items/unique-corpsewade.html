@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Ядоброды</h1><p>Железные поножи · Сапоги</p><ul><li>Броня: 86</li><li>Требования: уровень 11, сила 17</li></ul><ul><li>10% повышение скорости передвижения</li><li>(30-50)% повышение брони</li><li>+(5-10) к силе</li><li>Активирует Разложение каждые 1.2 м пройденного расстояния</li><li>Даёт умение: Разложение</li></ul><h3>О предмете: Ядоброды</h3><p>Ядоброды — уникальный предмет в Path of Exile 2 на базе «Железные поножи», тип: Сапоги. Требуется: уровень 11, сила 17. Можно перековать на Веризиевой наковальне.</p><h3>Даёт умение: Разложение</h3><p>Поглощает труп и создаёт облако горючего газа, которое накладывает некротическое отравление на врагов в нём. Умения детонации взорвут облако огнём.</p><h3>База предмета</h3><p><a href="/ru/items/FourBootsStr2">Железные поножи</a></p><h3>Другие уникальные: Сапоги</h3><p><a href="/ru/items/unique-briarpatch">Терновники</a> · <a href="/ru/items/unique-wanderlust">Странники</a> · <a href="/ru/items/unique-beetlebite">Жучиный укус</a> · <a href="/ru/items/unique-bones_of_ullr">Кости Уллра</a> · <a href="/ru/items/unique-darkray_vectors">Несущие тьму</a> · <a href="/ru/items/unique-gamblesprint">Дух азарта</a> · <a href="/ru/items/unique-ghostmarch">Марш призраков</a> · <a href="/ru/items/unique-the_infinite_pursuit">Бесконечная погоня</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-corpsewade">English</a></p></main></div>

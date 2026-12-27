@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Redemption</h1><p>Trarthan Cannon · Crossbow</p><ul><li>Physical Damage: 265–615</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.4</li><li>Requires: level 65, Strength 104, Dexterity 52</li></ul><ul><li>Cannot load or fire Ammunition</li><li>(25-35)% increased Cooldown Recovery Rate for Grenade Skills</li><li>(300-400)% increased Physical Damage</li><li>Hits with this Weapon have no Critical Damage Bonus</li><li>(20-40)% reduced Cooldown Recovery Rate</li><li>Gain 1 Explosive Rhythm every (1-2) time you use a Grenade Skill / Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds</li></ul><h3>About Redemption</h3><p>Redemption is a unique item in Path of Exile 2 based on Trarthan Cannon, type: Crossbow. Requires: level 65, Strength 104, Dexterity 52.</p><h3>Item base</h3><p><a href="/items/FourCrossbow14Endgame">Trarthan Cannon</a></p><h3>Other uniques: Crossbow</h3><p><a href="/items/unique-penance">Penance</a> · <a href="/items/unique-the_last_lament">The Last Lament</a> · <a href="/items/unique-ancestral_arbalest">Ancestral Arbalest</a> · <a href="/items/unique-double_vision">Double Vision</a> · <a href="/items/unique-rampart_raptor">Rampart Raptor</a> · <a href="/items/unique-mist_whisper">Mist Whisper</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-redemption">Русский</a></p></main></div>

@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/minion-mastery" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/minion-mastery" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/minion-mastery" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/minion-mastery" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/minion-mastery" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/minion-mastery" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/minion-mastery" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/minion-mastery" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/minion-mastery" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/minion-mastery" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Minion Mastery","item":"https://poe2lab.net/skills/minion-mastery"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Minion Mastery</h1><p>Supports Minion Skills, granting them an additional level. Cannot Support Skills which do not have levels.</p><ul><li>+1 to Level of Supported Minion Skills</li></ul><h3>About Minion Mastery</h3><p>Minion Mastery is a support gem in Path of Exile 2. Support gem level: 5. Fits 25 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/bone-offering">Bone Offering</a> · <a href="/skills/cast-on-minion-death">Cast on Minion Death</a> · <a href="/skills/eternal-march">Eternal March</a> · <a href="/skills/pain-offering">Pain Offering</a> · <a href="/skills/raging-spirits">Raging Spirits</a> · <a href="/skills/rhoa-mount">Rhoa Mount</a> · <a href="/skills/sacrifice">Sacrifice</a> · <a href="/skills/skeletal-arsonist">Skeletal Arsonist</a> · <a href="/skills/skeletal-cleric">Skeletal Cleric</a> · <a href="/skills/skeletal-frost-mage">Skeletal Frost Mage</a> · <a href="/skills/skeletal-reaver">Skeletal Reaver</a> · <a href="/skills/skeletal-sniper">Skeletal Sniper</a> · <a href="/skills/soul-offering">Soul Offering</a> · <a href="/skills/verisium-manifestations">Verisium Manifestations</a> · <a href="/skills/wolf-pack">Wolf Pack</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/minion-mastery">Русский</a> · <a href="/de/skills/minion-mastery">Deutsch</a> · <a href="/ko/skills/minion-mastery">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Minion Mastery</h1><p>Supports Minion Skills, granting them an additional level. Cannot Support Skills which do not have levels.</p><ul><li>+1 to Level of Supported Minion Skills</li></ul><h3>About Minion Mastery</h3><p>Minion Mastery is a support gem in Path of Exile 2. Support gem level: 5. Fits 25 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/bone-offering">Bone Offering</a> · <a href="/skills/cast-on-minion-death">Cast on Minion Death</a> · <a href="/skills/eternal-march">Eternal March</a> · <a href="/skills/pain-offering">Pain Offering</a> · <a href="/skills/raging-spirits">Raging Spirits</a> · <a href="/skills/rhoa-mount">Rhoa Mount</a> · <a href="/skills/sacrifice">Sacrifice</a> · <a href="/skills/skeletal-arsonist">Skeletal Arsonist</a> · <a href="/skills/skeletal-cleric">Skeletal Cleric</a> · <a href="/skills/skeletal-frost-mage">Skeletal Frost Mage</a> · <a href="/skills/skeletal-reaver">Skeletal Reaver</a> · <a href="/skills/skeletal-sniper">Skeletal Sniper</a> · <a href="/skills/soul-offering">Soul Offering</a> · <a href="/skills/verisium-manifestations">Verisium Manifestations</a> · <a href="/skills/wolf-pack">Wolf Pack</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/minion-mastery">Русский</a> · <a href="/de/skills/minion-mastery">Deutsch</a> · <a href="/fr/skills/minion-mastery">Français</a> · <a href="/es/skills/minion-mastery">Español</a> · <a href="/pt/skills/minion-mastery">Português</a> · <a href="/ko/skills/minion-mastery">한국어</a> · <a href="/ja/skills/minion-mastery">日本語</a> · <a href="/tw/skills/minion-mastery">繁體中文</a></p></main></div>
   </body>
 </html>

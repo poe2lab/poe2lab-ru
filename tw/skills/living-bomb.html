@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>活體炸彈 (Living Bomb) — 技能 — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="活體炸彈 (Living Bomb) — 技能 | Path of Exile 2. 在敵人體內植入火焰種子。對敵人造成足夠傷害，或是直接擊殺時，會使得種子爆炸，對一定範圍造成傷害，並留下一道火焰灌注痕跡。" />
+    <link rel="canonical" href="https://poe2lab.net/tw/skills/living-bomb" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/living-bomb" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/living-bomb" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/living-bomb" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/living-bomb" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/living-bomb" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/living-bomb" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/living-bomb" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/living-bomb" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/living-bomb" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/living-bomb" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"活體炸彈 (Living Bomb)","item":"https://poe2lab.net/tw/skills/living-bomb"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/tw/skills/living-bomb" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content="活體炸彈 (Living Bomb) — 技能 — PoE 2 | poe2lab" />
+    <meta property="og:description" content="活體炸彈 (Living Bomb) — 技能 | Path of Exile 2. 在敵人體內植入火焰種子。對敵人造成足夠傷害，或是直接擊殺時，會使得種子爆炸，對一定範圍造成傷害，並留下一道火焰灌注痕跡。" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>活體炸彈</h1><p>在敵人體內植入火焰種子。對敵人造成足夠傷害，或是直接擊殺時，會使得種子爆炸，對一定範圍造成傷害，並留下一道火焰灌注痕跡。</p><ul><li>法術, 範圍效果, 火焰, 持續時間, 痕跡</li><li>20 級消耗：85 魔力</li><li>施放時間： 0.60 秒</li><li>暴擊率: 7.00%</li></ul><h3>關於活體炸彈</h3><p>活體炸彈是 Path of Exile 2 的技能寶石。 可由 3 級以上的未切割寶石切割而成。 相容輔助：182 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>火焰傷害傷害</th><th>魔力</th></tr><tr><td>1</td><td>10–15</td><td>8</td></tr><tr><td>5</td><td>37–55</td><td>15</td></tr><tr><td>10</td><td>101–152</td><td>29</td></tr><tr><td>15</td><td>227–341</td><td>51</td></tr><tr><td>20</td><td>481–721</td><td>85</td></tr></table><h3>20% 品質的效果</h3><ul><li>更多點燃幅度: 30%</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/concentrated-area">集中範圍</a> · <a href="/tw/skills/overabundance-i">過剩 I</a> · <a href="/tw/skills/abundant-remnants-i">豐沛痕跡 I</a> · <a href="/tw/skills/considered-casting">細思施法</a> · <a href="/tw/skills/elemental-focus">元素專注</a> · <a href="/tw/skills/abundant-remnants-ii">豐沛痕跡 II</a> · <a href="/tw/skills/ancestral-inferno">先祖煉獄</a> · <a href="/tw/skills/overabundance-ii">過剩 II</a> · <a href="/tw/skills/fire-mastery">火焰專精</a> · <a href="/tw/skills/expand">擴展</a> · <a href="/tw/skills/spell-cascade">秘能爆發</a> · <a href="/tw/skills/wildfire">燐火</a> · <a href="/tw/skills/deliberation">審慎</a> · <a href="/tw/skills/magnified-area-ii">增幅光環 II</a></p><h3>相似技能</h3><p><a href="/tw/skills/elemental-weakness">元素要害</a> · <a href="/tw/skills/ember-fusillade">餘燼齊射</a> · <a href="/tw/skills/firestorm">烈炎風暴</a> · <a href="/tw/skills/flame-wall">烈焰之牆</a> · <a href="/tw/skills/frost-bomb">寒霜爆</a> · <a href="/tw/skills/incinerate">燒毀</a> · <a href="/tw/skills/lightning-warp">閃電傳送</a> · <a href="/tw/skills/orb-of-storms">風暴漩渦</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/living-bomb">English</a> · <a href="/ru/skills/living-bomb">Русский</a> · <a href="/de/skills/living-bomb">Deutsch</a> · <a href="/fr/skills/living-bomb">Français</a> · <a href="/es/skills/living-bomb">Español</a> · <a href="/pt/skills/living-bomb">Português</a> · <a href="/ko/skills/living-bomb">한국어</a> · <a href="/ja/skills/living-bomb">日本語</a></p></main></div>
+  </body>
+</html>

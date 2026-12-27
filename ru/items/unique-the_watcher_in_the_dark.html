@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Смотрящий в темноте</h1><p>Весло из трухлявого дерева · Посох</p><ul><li>Требования: уровень 65, интеллект 114</li></ul><ul><li>+(100-150) к духу</li><li>+1 к уровню всех камней умений приспешников</li><li>(10-20)% снижение скорости сотворения чар</li><li>Приспешники имеют (80-120)% увеличение урона</li><li>Приспешники взрываются при смерти, нанося (8-12)% от максимума / их здоровья в виде физического урона по врагам в радиусе 2 м</li><li>Даёт умение: Договор Бездны</li><li>Даёт умение: Бессветный охотник</li></ul><h3>О предмете: Смотрящий в темноте</h3><p>Смотрящий в темноте — уникальный предмет в Path of Exile 2 на базе «Весло из трухлявого дерева», тип: Посох. Требуется: уровень 65, интеллект 114. Вариантов свойств на выбор: 7.</p><h3>Даёт умение: Договор Бездны</h3><p>Герой жертвует частью здоровья приспешника, которому можно нанести урон, чтобы нанести физический урон по области вокруг него.</p><h3>Даёт умение: Бессветный охотник</h3><p>Призывает приспешика – бессмертного бессветного охотника, который, нанося удары по врагам, привлекает к ним Взор наблюдателя. Убийство этих врагов, либо нанесение удара по ним, если они редкие или уникальные, вызывает срабатывание Дурного глаза, призывающего временных приспешников.</p><h3>База предмета</h3><p><a href="/ru/items/FourStaffUnique5">Весло из трухлявого дерева</a></p><h3>Другие уникальные: Посох</h3><p><a href="/ru/items/unique-the_raven_s_flock">Стая Ворона</a> · <a href="/ru/items/unique-the_unborn_lich">Нерождённый лич</a> · <a href="/ru/items/unique-atziri_s_rule">Закон Атзири</a> · <a href="/ru/items/unique-the_burden_of_shadows">Гнёт теней</a> · <a href="/ru/items/unique-the_whispering_ice">Шепчущий лёд</a> · <a href="/ru/items/unique-screamcatcher">Ловец воплей</a> · <a href="/ru/items/unique-sire_of_shards">Повелитель осколков</a> · <a href="/ru/items/unique-the_searing_touch">Опаляющее касание</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-the_watcher_in_the_dark">English</a></p></main></div>

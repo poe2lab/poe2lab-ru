@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/pervasive-profanity" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/pervasive-profanity" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/pervasive-profanity" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/pervasive-profanity" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/pervasive-profanity" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/pervasive-profanity" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/pervasive-profanity" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/pervasive-profanity" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/pervasive-profanity" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/pervasive-profanity" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"만연한 불경 (Pervasive Profanity)","item":"https://poe2lab.net/ko/skills/pervasive-profanity"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>만연한 불경</h1><p>직접 사용하는 스킬에 적용됩니다. 보조 대상 스킬 사용 시 시신을 소모하고, 소모한 경우 주는 카오스 피해가 증폭됩니다.</p><ul><li>이렇게 소모한 시신 하나당 / 보조 대상 스킬로 주는 카오스 피해 5% 증폭</li><li>보조 대상 스킬 사용 시 가능하면 5미터 내의 / 시신 최대 10구 소모</li></ul><h3>만연한 불경 정보</h3><p>만연한 불경 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 5. 스킬 314개 중 243개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/contagion">전염</a> · <a href="/ko/skills/dark-effigy">어둠의 제웅</a> · <a href="/ko/skills/essence-drain">정수 흡수</a> · <a href="/ko/skills/hexblast">사술 폭발</a> · <a href="/ko/skills/soul-extraction">영혼 추출</a> · <a href="/ko/skills/vine-arrow">덩굴 화살</a> · <a href="/ko/skills/vipers-bite">독사의 이빨</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/pervasive-profanity">English</a> · <a href="/ru/skills/pervasive-profanity">Русский</a> · <a href="/de/skills/pervasive-profanity">Deutsch</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>만연한 불경</h1><p>직접 사용하는 스킬에 적용됩니다. 보조 대상 스킬 사용 시 시신을 소모하고, 소모한 경우 주는 카오스 피해가 증폭됩니다.</p><ul><li>이렇게 소모한 시신 하나당 / 보조 대상 스킬로 주는 카오스 피해 5% 증폭</li><li>보조 대상 스킬 사용 시 가능하면 5미터 내의 / 시신 최대 10구 소모</li></ul><h3>만연한 불경 정보</h3><p>만연한 불경 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 5. 스킬 314개 중 243개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/contagion">전염</a> · <a href="/ko/skills/dark-effigy">어둠의 제웅</a> · <a href="/ko/skills/essence-drain">정수 흡수</a> · <a href="/ko/skills/hexblast">사술 폭발</a> · <a href="/ko/skills/soul-extraction">영혼 추출</a> · <a href="/ko/skills/vine-arrow">덩굴 화살</a> · <a href="/ko/skills/vipers-bite">독사의 이빨</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/pervasive-profanity">English</a> · <a href="/ru/skills/pervasive-profanity">Русский</a> · <a href="/de/skills/pervasive-profanity">Deutsch</a> · <a href="/fr/skills/pervasive-profanity">Français</a> · <a href="/es/skills/pervasive-profanity">Español</a> · <a href="/pt/skills/pervasive-profanity">Português</a> · <a href="/ja/skills/pervasive-profanity">日本語</a> · <a href="/tw/skills/pervasive-profanity">繁體中文</a></p></main></div>
   </body>
 </html>

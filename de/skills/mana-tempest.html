@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/mana-tempest" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/mana-tempest" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/mana-tempest" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/mana-tempest" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/mana-tempest" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/mana-tempest" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/mana-tempest" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/mana-tempest" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/mana-tempest" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/mana-tempest" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Manasturm (Mana Tempest)","item":"https://poe2lab.net/de/skills/mana-tempest"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Manasturm</h1><p>Erzeugt einen Sturm aus arkanen Energien, der Eure Zauber, die Mana kosten, ermächtigt, während Ihr Euch im Sturm befindet. Das Aufrechterhalten des Sturms entzieht Euch konstant Mana, und je mehr Ihr aufbraucht, desto schneller wird es Euch entzogen. Der Sturm löst sich auf, wenn Ihr ihn verlasst oder kein Mana mehr übrig habt.</p><ul><li>Zauber, Stärkung, Blitz, Sturm</li></ul><h3>Über Manasturm</h3><p>Manasturm ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 7 geschliffen. Passende Unterstützungen: 38 von 585.</p><h3>Effekt von 20% Qualität</h3><ul><li>Effekte von 'Manasturm' halten nach dem Verlassen des Sturms 2 Sekunden an</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/arcane-surge">Arkane Woge</a> · <a href="/de/skills/efficiency-i">Effizienz I</a> · <a href="/de/skills/reprieve">Gnadenfrist</a> · <a href="/de/skills/cooldown-recovery-i">Abklingzeit I</a> · <a href="/de/skills/cooldown-recovery-ii">Abklingzeit II</a> · <a href="/de/skills/efficiency-ii">Effizienz II</a> · <a href="/de/skills/lightning-mastery">Blitzbeherrschung</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/arc">Lichtbogen</a> · <a href="/de/skills/ball-lightning">Kugelblitz</a> · <a href="/de/skills/elemental-weakness">Elementarempfindlichkeit</a> · <a href="/de/skills/firestorm">Feuerregen</a> · <a href="/de/skills/lightning-conduit">Blitzleitung</a> · <a href="/de/skills/lightning-warp">Blitzteleportation</a> · <a href="/de/skills/orb-of-storms">Gewittersphäre</a> · <a href="/de/skills/snap">Zerschlagen</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/mana-tempest">English</a> · <a href="/ru/skills/mana-tempest">Русский</a> · <a href="/ko/skills/mana-tempest">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Manasturm</h1><p>Erzeugt einen Sturm aus arkanen Energien, der Eure Zauber, die Mana kosten, ermächtigt, während Ihr Euch im Sturm befindet. Das Aufrechterhalten des Sturms entzieht Euch konstant Mana, und je mehr Ihr aufbraucht, desto schneller wird es Euch entzogen. Der Sturm löst sich auf, wenn Ihr ihn verlasst oder kein Mana mehr übrig habt.</p><ul><li>Zauber, Stärkung, Blitz, Sturm</li></ul><h3>Über Manasturm</h3><p>Manasturm ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 7 geschliffen. Passende Unterstützungen: 38 von 585.</p><h3>Effekt von 20% Qualität</h3><ul><li>Effekte von 'Manasturm' halten nach dem Verlassen des Sturms 2 Sekunden an</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/arcane-surge">Arkane Woge</a> · <a href="/de/skills/efficiency-i">Effizienz I</a> · <a href="/de/skills/reprieve">Gnadenfrist</a> · <a href="/de/skills/cooldown-recovery-i">Abklingzeit I</a> · <a href="/de/skills/cooldown-recovery-ii">Abklingzeit II</a> · <a href="/de/skills/efficiency-ii">Effizienz II</a> · <a href="/de/skills/lightning-mastery">Blitzbeherrschung</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/arc">Lichtbogen</a> · <a href="/de/skills/ball-lightning">Kugelblitz</a> · <a href="/de/skills/elemental-weakness">Elementarempfindlichkeit</a> · <a href="/de/skills/firestorm">Feuerregen</a> · <a href="/de/skills/lightning-conduit">Blitzleitung</a> · <a href="/de/skills/lightning-warp">Blitzteleportation</a> · <a href="/de/skills/orb-of-storms">Gewittersphäre</a> · <a href="/de/skills/snap">Zerschlagen</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/mana-tempest">English</a> · <a href="/ru/skills/mana-tempest">Русский</a> · <a href="/fr/skills/mana-tempest">Français</a> · <a href="/es/skills/mana-tempest">Español</a> · <a href="/pt/skills/mana-tempest">Português</a> · <a href="/ko/skills/mana-tempest">한국어</a> · <a href="/ja/skills/mana-tempest">日本語</a> · <a href="/tw/skills/mana-tempest">繁體中文</a></p></main></div>
   </body>
 </html>

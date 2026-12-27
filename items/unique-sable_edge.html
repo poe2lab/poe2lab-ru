@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Sable Edge</h1><p>Covetous Blade · Two Hand Sword</p><ul><li>Physical Damage: 234–393</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.25</li><li>Requires: level 65, Strength 84, Dexterity 59</li></ul><ul><li>Leeches (15-20)% of Physical Damage as Life</li><li>(250-350)% increased Physical Damage</li><li>+(2-3) to Level of all Melee Skills</li><li>+(20-30) to Strength and Dexterity</li><li>Bleeding you inflict deals damage 100% faster</li><li>25% increased Attack Speed while Leeching</li><li>Life Leech effects are not removed when Unreserved Life is Filled</li><li>Grants Skill: Feasting Blade</li></ul><h3>About Sable Edge</h3><p>Sable Edge is a unique item in Path of Exile 2 based on Covetous Blade, type: Two Hand Sword. Requires: level 65, Strength 84, Dexterity 59.</p><h3>Grants skill: Feasting Blade</h3><p>While active, Leech cannot restore your life but instead accumulates Blood Tithe. Once you have Tithed enough, you lose all Blood Tithe to gain Blood Harvest for a duration.</p><h3>Item base</h3><p><a href="/items/FourTwoHandSwordUnique1">Covetous Blade</a></p><h3>Other uniques: Two Hand Sword</h3><p><a href="/items/unique-makoto">Makoto</a> · <a href="/items/unique-oro_s_sacrifice">Oro's Sacrifice</a> · <a href="/items/unique-edge_of_confluence">Edge of Confluence</a> · <a href="/items/unique-hiltless">Hiltless</a> · <a href="/items/unique-agnar">Agnar</a> · <a href="/items/unique-shiversting">Shiversting</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-sable_edge">Русский</a></p></main></div>

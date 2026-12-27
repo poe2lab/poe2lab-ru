@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/potent-exposure" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/potent-exposure" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/potent-exposure" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/potent-exposure" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/potent-exposure" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/potent-exposure" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/potent-exposure" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/potent-exposure" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/potent-exposure" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/potent-exposure" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Сильная восприимчивость (Potent Exposure)","item":"https://poe2lab.net/ru/skills/potent-exposure"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Сильная восприимчивость</h1><p>Усиливает умения, накладывающие восприимчивость на цель, усиливая эффект наложенной восприимчивости.</p><ul><li>30% усиление эффекта накладываемой усиленными умениями восприимчивости</li></ul><h3>О камне: Сильная восприимчивость</h3><p>Сильная восприимчивость — камень поддержки в Path of Exile 2. Уровень камня поддержки: 2. Подходит к умениям: 222 из 314.</p><h3>Рекомендуется для умений</h3><p><a href="/ru/skills/frost-bomb">Морозная бомба</a> · <a href="/ru/skills/oil-barrage">Масляная очередь</a> · <a href="/ru/skills/oil-grenade">Масляная граната</a> · <a href="/ru/skills/primal-strikes">Первобытные удары</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/potent-exposure">English</a> · <a href="/de/skills/potent-exposure">Deutsch</a> · <a href="/ko/skills/potent-exposure">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Сильная восприимчивость</h1><p>Усиливает умения, накладывающие восприимчивость на цель, усиливая эффект наложенной восприимчивости.</p><ul><li>30% усиление эффекта накладываемой усиленными умениями восприимчивости</li></ul><h3>О камне: Сильная восприимчивость</h3><p>Сильная восприимчивость — камень поддержки в Path of Exile 2. Уровень камня поддержки: 2. Подходит к умениям: 222 из 314.</p><h3>Рекомендуется для умений</h3><p><a href="/ru/skills/frost-bomb">Морозная бомба</a> · <a href="/ru/skills/oil-barrage">Масляная очередь</a> · <a href="/ru/skills/oil-grenade">Масляная граната</a> · <a href="/ru/skills/primal-strikes">Первобытные удары</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/potent-exposure">English</a> · <a href="/de/skills/potent-exposure">Deutsch</a> · <a href="/fr/skills/potent-exposure">Français</a> · <a href="/es/skills/potent-exposure">Español</a> · <a href="/pt/skills/potent-exposure">Português</a> · <a href="/ko/skills/potent-exposure">한국어</a> · <a href="/ja/skills/potent-exposure">日本語</a> · <a href="/tw/skills/potent-exposure">繁體中文</a></p></main></div>
   </body>
 </html>

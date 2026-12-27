@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/jagged-ground" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/jagged-ground" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/jagged-ground" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/jagged-ground" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/jagged-ground" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/jagged-ground" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/jagged-ground" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/jagged-ground" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/jagged-ground" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/jagged-ground" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Zerklüfteter Boden (Jagged Ground)","item":"https://poe2lab.net/de/skills/jagged-ground"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Zerklüfteter Boden</h1><p>Unterstützt Hieb-Fertigkeiten und lässt diese bei Benutzung Widerstands-Ladungen verbrauchen, um zerklüfteten Boden zu erzeugen. Kann keine Fertigkeiten unterstützen, die bereits Widerstands-Ladungen verbrauchen.</p><ul><li>Unterstützte Fertigkeiten verbrauchen bei Nutzung eine Widerstands-Ladung</li><li>Unterstützte Fertigkeiten erzeugen zerklüfteten Boden, der 8 Sekunden anhält, wenn sie eine Widerstands-Ladung verbrauchen</li></ul><h3>Über Zerklüfteter Boden</h3><p>Zerklüfteter Boden ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 2. Passt zu 19 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/furious-slam">Wütender Hieb</a> · <a href="/de/skills/molten-forge">Glühender Amboss</a> · <a href="/de/skills/sunder">Verwüsten</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/jagged-ground">English</a> · <a href="/ru/skills/jagged-ground">Русский</a> · <a href="/ko/skills/jagged-ground">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Zerklüfteter Boden</h1><p>Unterstützt Hieb-Fertigkeiten und lässt diese bei Benutzung Widerstands-Ladungen verbrauchen, um zerklüfteten Boden zu erzeugen. Kann keine Fertigkeiten unterstützen, die bereits Widerstands-Ladungen verbrauchen.</p><ul><li>Unterstützte Fertigkeiten verbrauchen bei Nutzung eine Widerstands-Ladung</li><li>Unterstützte Fertigkeiten erzeugen zerklüfteten Boden, der 8 Sekunden anhält, wenn sie eine Widerstands-Ladung verbrauchen</li></ul><h3>Über Zerklüfteter Boden</h3><p>Zerklüfteter Boden ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 2. Passt zu 19 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/furious-slam">Wütender Hieb</a> · <a href="/de/skills/molten-forge">Glühender Amboss</a> · <a href="/de/skills/sunder">Verwüsten</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/jagged-ground">English</a> · <a href="/ru/skills/jagged-ground">Русский</a> · <a href="/fr/skills/jagged-ground">Français</a> · <a href="/es/skills/jagged-ground">Español</a> · <a href="/pt/skills/jagged-ground">Português</a> · <a href="/ko/skills/jagged-ground">한국어</a> · <a href="/ja/skills/jagged-ground">日本語</a> · <a href="/tw/skills/jagged-ground">繁體中文</a></p></main></div>
   </body>
 </html>

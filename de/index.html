@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"poe2lab","url":"https://poe2lab.net/de","description":"Kostenloser inoffizieller Build-Planer für Path of Exile 2 im Browser: alle Charakterwerte, Ausrüstung herstellen, Passivbaum, Schaden mit Gegenständen und Import.","applicationCategory":"GameApplication","operatingSystem":"Any","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Path of Exile 2 Build-Planer</h1><p>Kostenloser inoffizieller Build-Planer für Path of Exile 2 im Browser: alle Charakterwerte, Ausrüstung herstellen, Passivbaum, Schaden mit Gegenständen und Import.</p><h3>So erstellst du einen Build</h3><p>Wähle Klasse, Aszendenz und Stufe, lege Gegenstände an und füge Fertigkeiten mit Unterstützungen hinzu. Das Charakterfenster zeigt sofort Leben, Energieschild, Rüstung, Ausweichen, Block und Widerstände, die Fertigkeitenliste den Schaden pro Sekunde. Zeige auf eine Zahl, um zu sehen, von welchen Gegenständen und Passiven sie kommt.</p><h3>Gegenstände herstellen und anprobieren</h3><p>Stelle einen seltenen Gegenstand aus echten Präfixen und Suffixen mit Rängen zusammen und füge Runen, Essenzen, Verderbtheit und Qualität hinzu. Einzigartige Gegenstände stellst du mit Reglern innerhalb ihrer Wertebereiche ein. Um einen Gegenstand aus dem Spiel zu übernehmen, drücke im Spiel Strg+C und im Gegenstandsfenster Strg+V.</p><h3>Import aus Path of Building und von poe.ninja</h3><p>Einen fertigen Build übernimmst du mit seinem Code: Füge ihn in das Importfenster ein, und die Seite zeigt, was vollständig erkannt wurde und was nicht. Teile deinen Build per Link, speichere ihn in deinem Konto oder lade ihn als Datei für den Planer im Spiel herunter.</p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/">English</a> · <a href="/ru">Русский</a> · <a href="/ko">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Path of Exile 2 Build-Planer</h1><p>Kostenloser inoffizieller Build-Planer für Path of Exile 2 im Browser: alle Charakterwerte, Ausrüstung herstellen, Passivbaum, Schaden mit Gegenständen und Import.</p><h3>So erstellst du einen Build</h3><p>Wähle Klasse, Aszendenz und Stufe, lege Gegenstände an und füge Fertigkeiten mit Unterstützungen hinzu. Das Charakterfenster zeigt sofort Leben, Energieschild, Rüstung, Ausweichen, Block und Widerstände, die Fertigkeitenliste den Schaden pro Sekunde. Zeige auf eine Zahl, um zu sehen, von welchen Gegenständen und Passiven sie kommt.</p><h3>Gegenstände herstellen und anprobieren</h3><p>Stelle einen seltenen Gegenstand aus echten Präfixen und Suffixen mit Rängen zusammen und füge Runen, Essenzen, Verderbtheit und Qualität hinzu. Einzigartige Gegenstände stellst du mit Reglern innerhalb ihrer Wertebereiche ein. Um einen Gegenstand aus dem Spiel zu übernehmen, drücke im Spiel Strg+C und im Gegenstandsfenster Strg+V.</p><h3>Import aus Path of Building und von poe.ninja</h3><p>Einen fertigen Build übernimmst du mit seinem Code: Füge ihn in das Importfenster ein, und die Seite zeigt, was vollständig erkannt wurde und was nicht. Teile deinen Build per Link, speichere ihn in deinem Konto oder lade ihn als Datei für den Planer im Spiel herunter.</p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/">English</a> · <a href="/ru">Русский</a> · <a href="/fr">Français</a> · <a href="/es">Español</a> · <a href="/pt">Português</a> · <a href="/ko">한국어</a> · <a href="/ja">日本語</a> · <a href="/tw">繁體中文</a></p></main></div>
   </body>
 </html>

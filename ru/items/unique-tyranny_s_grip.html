@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Хватка тирании</h1><p>Копьё с железным наконечником · Копьё</p><ul><li>Физический урон: 27–36</li><li>Шанс критического удара: 5%</li><li>Атак в секунду: 1.36</li><li>Требования: уровень 5, ловкость 10</li></ul><ul><li>(150-200)% увеличение физического урона</li><li>(10-15)% снижение скорости атаки</li><li>+(15-30) к силе</li><li>Удары наносят урон по площади</li><li>Отбрасывает врагов при нанесении удара</li><li>Не может использовать атаки снарядами</li><li>Даёт умение: Бросок копья</li></ul><h3>О предмете: Хватка тирании</h3><p>Хватка тирании — уникальный предмет в Path of Exile 2 на базе «Копьё с железным наконечником», тип: Копьё. Требуется: уровень 5, ловкость 10. Можно перековать на Веризиевой наковальне.</p><h3>Даёт умение: Бросок копья</h3><p>Герой с силой метает копьё. Поглощает заряд ярости при его наличии, чтобы копьё взорвалось в конце полёта.</p><h3>База предмета</h3><p><a href="/ru/items/FourSpear2">Копьё с железным наконечником</a></p><h3>Другие уникальные: Копьё</h3><p><a href="/ru/items/unique-splinter_of_lorrata">Осколок Лоратты</a> · <a href="/ru/items/unique-chainsting">Цепное жало</a> · <a href="/ru/items/unique-skysliver">Небесный осколок</a> · <a href="/ru/items/unique-daevata_s_wind">Ветер Дэваты</a> · <a href="/ru/items/unique-tangletongue">Плетёный язык</a> · <a href="/ru/items/unique-saitha_s_spear">Копьё Саитхи</a> · <a href="/ru/items/unique-riptide">Быстрина</a> · <a href="/ru/items/unique-spire_of_ire">Виток гнева</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-tyranny_s_grip">English</a></p></main></div>

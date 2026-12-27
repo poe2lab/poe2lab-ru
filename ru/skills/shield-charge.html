@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/shield-charge" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/shield-charge" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/shield-charge" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/shield-charge" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/shield-charge" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/shield-charge" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/shield-charge" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/shield-charge" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/shield-charge" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/shield-charge" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Удар щитом (Shield Charge)","item":"https://poe2lab.net/ru/skills/shield-charge"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Удар щитом</h1><p>Поддерживая умение, герой устремляется в указанном направлении. При столкновении с врагами на пути движение прекращается и наносится урон врагам в области, и дополнительный урон врагам, с которыми герой столкнулся. Во время бега щит поднят, и герой будет блокировать все направленные в него блокируемые удары.</p><ul><li>Блокирование, Атака, Ближний бой, Область, Физический, Поддерживаемое, Смещение</li></ul><h3>О камне: Удар щитом</h3><p>Удар щитом — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 232 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th></tr><tr><td>1</td><td>30%</td></tr><tr><td>5</td><td>43%</td></tr><tr><td>10</td><td>57%</td></tr><tr><td>15</td><td>73%</td></tr><tr><td>20</td><td>94%</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Deals up to an additional +40% more Damage, based on the distance travelled</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/stomping-ground">Топотун</a> · <a href="/ru/skills/vanguard-i">Авангард I</a> · <a href="/ru/skills/stun-i">Оглушение I</a> · <a href="/ru/skills/vanguard-ii">Авангард II</a> · <a href="/ru/skills/momentum">Разбег</a> · <a href="/ru/skills/brink-ii">Порог II</a> · <a href="/ru/skills/close-combat-i">Бой вплотную I</a> · <a href="/ru/skills/stun-ii">Оглушение II</a> · <a href="/ru/skills/enduring-impact-ii">Выносливый удар II</a> · <a href="/ru/skills/heavy-swing">Тяжёлый замах</a> · <a href="/ru/skills/steadfast-ii">Устойчивость II</a> · <a href="/ru/skills/heft">Тяжесть</a> · <a href="/ru/skills/relentless-stun">Беспрестанное оглушение</a> · <a href="/ru/skills/opening-move">Первый ход</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/resonating-shield">Резонирующий щит</a> · <a href="/ru/skills/armour-breaker">Разрушитель брони</a> · <a href="/ru/skills/fortifying-cry">Укрепляющий клич</a> · <a href="/ru/skills/leap-slam">Наскок</a> · <a href="/ru/skills/perfect-strike">Совершенный удар</a> · <a href="/ru/skills/shield-wall">Стена щитов</a> · <a href="/ru/skills/stampede">Натиск</a> · <a href="/ru/skills/supercharged-slam">Сверхмощный удар</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/shield-charge">English</a> · <a href="/de/skills/shield-charge">Deutsch</a> · <a href="/ko/skills/shield-charge">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Удар щитом</h1><p>Поддерживая умение, герой устремляется в указанном направлении. При столкновении с врагами на пути движение прекращается и наносится урон врагам в области, и дополнительный урон врагам, с которыми герой столкнулся. Во время бега щит поднят, и герой будет блокировать все направленные в него блокируемые удары.</p><ul><li>Блокирование, Атака, Ближний бой, Область, Физический, Поддерживаемое, Смещение</li></ul><h3>О камне: Удар щитом</h3><p>Удар щитом — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 232 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Урон от оружия</th></tr><tr><td>1</td><td>30%</td></tr><tr><td>5</td><td>43%</td></tr><tr><td>10</td><td>57%</td></tr><tr><td>15</td><td>73%</td></tr><tr><td>20</td><td>94%</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Deals up to an additional +40% more Damage, based on the distance travelled</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/stomping-ground">Топотун</a> · <a href="/ru/skills/vanguard-i">Авангард I</a> · <a href="/ru/skills/stun-i">Оглушение I</a> · <a href="/ru/skills/vanguard-ii">Авангард II</a> · <a href="/ru/skills/momentum">Разбег</a> · <a href="/ru/skills/brink-ii">Порог II</a> · <a href="/ru/skills/close-combat-i">Бой вплотную I</a> · <a href="/ru/skills/stun-ii">Оглушение II</a> · <a href="/ru/skills/enduring-impact-ii">Выносливый удар II</a> · <a href="/ru/skills/heavy-swing">Тяжёлый замах</a> · <a href="/ru/skills/steadfast-ii">Устойчивость II</a> · <a href="/ru/skills/heft">Тяжесть</a> · <a href="/ru/skills/relentless-stun">Беспрестанное оглушение</a> · <a href="/ru/skills/opening-move">Первый ход</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/resonating-shield">Резонирующий щит</a> · <a href="/ru/skills/armour-breaker">Разрушитель брони</a> · <a href="/ru/skills/fortifying-cry">Укрепляющий клич</a> · <a href="/ru/skills/leap-slam">Наскок</a> · <a href="/ru/skills/perfect-strike">Совершенный удар</a> · <a href="/ru/skills/shield-wall">Стена щитов</a> · <a href="/ru/skills/stampede">Натиск</a> · <a href="/ru/skills/supercharged-slam">Сверхмощный удар</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/shield-charge">English</a> · <a href="/de/skills/shield-charge">Deutsch</a> · <a href="/fr/skills/shield-charge">Français</a> · <a href="/es/skills/shield-charge">Español</a> · <a href="/pt/skills/shield-charge">Português</a> · <a href="/ko/skills/shield-charge">한국어</a> · <a href="/ja/skills/shield-charge">日本語</a> · <a href="/tw/skills/shield-charge">繁體中文</a></p></main></div>
   </body>
 </html>

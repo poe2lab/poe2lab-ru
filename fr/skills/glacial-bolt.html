@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Carreau glacial (Glacial Bolt) — aptitude — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Carreau glacial (Glacial Bolt) — aptitude de Path of Exile 2. Charge votre arbalète avec des carreaux glacés qui créent deux murs de Cristaux de glace à la…" />
+    <link rel="canonical" href="https://poe2lab.net/fr/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/glacial-bolt" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Carreau glacial (Glacial Bolt)","item":"https://poe2lab.net/fr/skills/glacial-bolt"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/fr/skills/glacial-bolt" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Carreau glacial (Glacial Bolt) — aptitude — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Carreau glacial (Glacial Bolt) — aptitude de Path of Exile 2. Charge votre arbalète avec des carreaux glacés qui créent deux murs de Cristaux de glace à la…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Carreau glacial</h1><p>Charge votre arbalète avec des carreaux glacés qui créent deux murs de Cristaux de glace à la fin de leur vol.</p><ul><li>Attaque, Munitions, Projectile, Zone d'effet, Froid, Durée</li></ul><h3>À propos : Carreau glacial</h3><p>Carreau glacial est une gemme d'aptitude de Path of Exile 2. Se taille dans une gemme brute de niveau 7 ou plus. Soutiens compatibles : 202 sur 585.</p><h3>Effet de 20% de qualité</h3><ul><li>+2 Bolts loaded per clip</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/fortress-i">Forteresse I</a> · <a href="/fr/skills/crystalline-shards">Éclats cristallins</a> · <a href="/fr/skills/fortress-ii">Forteresse II</a> · <a href="/fr/skills/hit-and-run">Escarmouche</a> · <a href="/fr/skills/ammo-conservation-ii">Conservation de munitions II</a> · <a href="/fr/skills/icicle">Stalagmite</a> · <a href="/fr/skills/nimble-reload">Rechargement rapide</a> · <a href="/fr/skills/measured-ammo-conservation">Conservation de munitions mesurée</a> · <a href="/fr/skills/cold-mastery">Maîtrise du froid</a> · <a href="/fr/skills/splintering-ice">Glace à fragmentation</a> · <a href="/fr/skills/elemental-armament-ii">Armement élémentaire II</a> · <a href="/fr/skills/elemental-penetration">Pénétration élémentaire</a> · <a href="/fr/skills/magnified-area-ii">Zone agrandie II</a> · <a href="/fr/skills/deliberation">Délibération</a> · <a href="/fr/skills/double-barrel-iii">Double canon III</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/ice-shards">Éclats de glace</a> · <a href="/fr/skills/hailstorm-rounds">Carreaux de grêle</a> · <a href="/fr/skills/permafrost-bolts">Carreaux de permagivre</a> · <a href="/fr/skills/stormblast-bolts">Carreaux à déflagration orageuse</a> · <a href="/fr/skills/artillery-ballista">Baliste d'artillerie</a> · <a href="/fr/skills/explosive-shot">Tir explosif</a> · <a href="/fr/skills/fragmentation-rounds">Carreaux à fragmentation</a> · <a href="/fr/skills/galvanic-rounds">Carreaux galvaniques</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/glacial-bolt">English</a> · <a href="/ru/skills/glacial-bolt">Русский</a> · <a href="/de/skills/glacial-bolt">Deutsch</a> · <a href="/es/skills/glacial-bolt">Español</a> · <a href="/pt/skills/glacial-bolt">Português</a> · <a href="/ko/skills/glacial-bolt">한국어</a> · <a href="/ja/skills/glacial-bolt">日本語</a> · <a href="/tw/skills/glacial-bolt">繁體中文</a></p></main></div>
+  </body>
+</html>

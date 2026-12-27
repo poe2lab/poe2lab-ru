@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/bhatairs-vengeance" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/bhatairs-vengeance" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/bhatairs-vengeance" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/bhatairs-vengeance" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/bhatairs-vengeance" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/bhatairs-vengeance" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/bhatairs-vengeance" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/bhatairs-vengeance" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/bhatairs-vengeance" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/bhatairs-vengeance" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Возмездие Батира (Bhatair's Vengeance)","item":"https://poe2lab.net/ru/skills/bhatairs-vengeance"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Возмездие Батира</h1><p>Усиливает наносящие удары атаки и боевые кличи, которые вы используете самостоятельно или сами вызываете их срабатывание. Замораживание цели усиленными умениями на короткое время наделяет вас и ваших союзников уроном от холода.</p><ul><li>Когда вы замораживаете цель усиленными умениями, вы и союзники in your присутствии в течение 15 секунд(-ы) наносите 1% урона в виде урона от холода за каждые 2 единицы свирепости у вас</li></ul><h3>О камне: Возмездие Батира</h3><p>Возмездие Батира — родословная поддержка в Path of Exile 2: в билде может быть только одна такая. Подходит к умениям: 143 из 314.</p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/bhatairs-vengeance">English</a> · <a href="/de/skills/bhatairs-vengeance">Deutsch</a> · <a href="/ko/skills/bhatairs-vengeance">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Возмездие Батира</h1><p>Усиливает наносящие удары атаки и боевые кличи, которые вы используете самостоятельно или сами вызываете их срабатывание. Замораживание цели усиленными умениями на короткое время наделяет вас и ваших союзников уроном от холода.</p><ul><li>Когда вы замораживаете цель усиленными умениями, вы и союзники in your присутствии в течение 15 секунд(-ы) наносите 1% урона в виде урона от холода за каждые 2 единицы свирепости у вас</li></ul><h3>О камне: Возмездие Батира</h3><p>Возмездие Батира — родословная поддержка в Path of Exile 2: в билде может быть только одна такая. Подходит к умениям: 143 из 314.</p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/bhatairs-vengeance">English</a> · <a href="/de/skills/bhatairs-vengeance">Deutsch</a> · <a href="/fr/skills/bhatairs-vengeance">Français</a> · <a href="/es/skills/bhatairs-vengeance">Español</a> · <a href="/pt/skills/bhatairs-vengeance">Português</a> · <a href="/ko/skills/bhatairs-vengeance">한국어</a> · <a href="/ja/skills/bhatairs-vengeance">日本語</a> · <a href="/tw/skills/bhatairs-vengeance">繁體中文</a></p></main></div>
   </body>
 </html>

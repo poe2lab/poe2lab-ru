@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/elemental-confluence" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/elemental-confluence" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/elemental-confluence" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/elemental-confluence" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/elemental-confluence" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/elemental-confluence" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/elemental-confluence" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/elemental-confluence" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/elemental-confluence" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/elemental-confluence" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"원소 합일 (Elemental Confluence)","item":"https://poe2lab.net/ko/skills/elemental-confluence"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>원소 합일</h1><p>명중하는 공격에 적용되어, 공격이 주는 원소 피해를 증폭시키고 명중하는 대상에게 걸린 원소 상태 이상의 수에 따라 주는 피해를 증폭시킵니다. 보조 대상 스킬이 직접 원소 상태 이상을 유발하지는 않습니다.</p><ul><li>보조 대상 스킬로 주는 원소 공격 피해 20% 증폭</li><li>보조 대상 스킬로 원소 상태 이상 유발 불가</li><li>보조 대상 스킬로 명중하는 적에게 적용된 원소 상태 이상의 수에 따라 보조 대상 스킬로 주는 공격 피해 5% 증폭</li></ul><h3>원소 합일 정보</h3><p>원소 합일 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 5. 스킬 314개 중 145개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/blade-conduit">칼날 도관</a> · <a href="/ko/skills/elemental-sundering">원소 작렬</a> · <a href="/ko/skills/herald-of-ice">얼음의 전령</a> · <a href="/ko/skills/herald-of-thunder">천둥의 전령</a> · <a href="/ko/skills/lightning-rod">피뢰침</a> · <a href="/ko/skills/plasma-blast">플라스마 폭발</a> · <a href="/ko/skills/shockburst-shards">감전 파열 파편</a> · <a href="/ko/skills/siphoning-strike">착취 타격</a> · <a href="/ko/skills/stormblast-bolts">태풍 파열 볼트</a> · <a href="/ko/skills/tornado-shot">회오리 사격</a> · <a href="/ko/skills/voltaic-barrier">전도성 방어막</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/elemental-confluence">English</a> · <a href="/ru/skills/elemental-confluence">Русский</a> · <a href="/de/skills/elemental-confluence">Deutsch</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>원소 합일</h1><p>명중하는 공격에 적용되어, 공격이 주는 원소 피해를 증폭시키고 명중하는 대상에게 걸린 원소 상태 이상의 수에 따라 주는 피해를 증폭시킵니다. 보조 대상 스킬이 직접 원소 상태 이상을 유발하지는 않습니다.</p><ul><li>보조 대상 스킬로 주는 원소 공격 피해 20% 증폭</li><li>보조 대상 스킬로 원소 상태 이상 유발 불가</li><li>보조 대상 스킬로 명중하는 적에게 적용된 원소 상태 이상의 수에 따라 보조 대상 스킬로 주는 공격 피해 5% 증폭</li></ul><h3>원소 합일 정보</h3><p>원소 합일 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 5. 스킬 314개 중 145개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/blade-conduit">칼날 도관</a> · <a href="/ko/skills/elemental-sundering">원소 작렬</a> · <a href="/ko/skills/herald-of-ice">얼음의 전령</a> · <a href="/ko/skills/herald-of-thunder">천둥의 전령</a> · <a href="/ko/skills/lightning-rod">피뢰침</a> · <a href="/ko/skills/plasma-blast">플라스마 폭발</a> · <a href="/ko/skills/shockburst-shards">감전 파열 파편</a> · <a href="/ko/skills/siphoning-strike">착취 타격</a> · <a href="/ko/skills/stormblast-bolts">태풍 파열 볼트</a> · <a href="/ko/skills/tornado-shot">회오리 사격</a> · <a href="/ko/skills/voltaic-barrier">전도성 방어막</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/elemental-confluence">English</a> · <a href="/ru/skills/elemental-confluence">Русский</a> · <a href="/de/skills/elemental-confluence">Deutsch</a> · <a href="/fr/skills/elemental-confluence">Français</a> · <a href="/es/skills/elemental-confluence">Español</a> · <a href="/pt/skills/elemental-confluence">Português</a> · <a href="/ja/skills/elemental-confluence">日本語</a> · <a href="/tw/skills/elemental-confluence">繁體中文</a></p></main></div>
   </body>
 </html>

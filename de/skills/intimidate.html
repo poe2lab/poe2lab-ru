@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/intimidate" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/intimidate" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/intimidate" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/intimidate" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/intimidate" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/intimidate" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/intimidate" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/intimidate" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/intimidate" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/intimidate" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Einschüchtern (Intimidate)","item":"https://poe2lab.net/de/skills/intimidate"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Einschüchtern</h1><p>Entfesselt einen Kriegsschrei, der Gegner im Umkreis einschüchtert und nachfolgende Nahkampfangriffe ermächtigt, um bei Treffer eine schädigende Schockwelle auszulösen. Die Abklingzeit dieser Fertigkeit kann durch das Aufwenden einer Widerstands-Ladung umgangen werden.</p><ul><li>Kriegsschrei, Angriff, Auslöser, Nahkampf, Wirkungsbereich, Nova</li><li>Kosten auf Stufe 20: 85 Mana</li></ul><h3>Über Einschüchtern</h3><p>Einschüchtern ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 3 geschliffen. Passende Unterstützungen: 46 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Mana</th></tr><tr><td>1</td><td>19</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>46</td></tr><tr><td>15</td><td>64</td></tr><tr><td>20</td><td>85</td></tr></table><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/infernal-empowerment">Höllische Ermächtigung</a> · <a href="/de/skills/brutality-i">Brutalität I</a> · <a href="/de/skills/tireless">Unermüdlich</a> · <a href="/de/skills/brutality-ii">Brutalität II</a> · <a href="/de/skills/raging-cry">Rauschender Schrei</a> · <a href="/de/skills/lifetap">Aderlass</a> · <a href="/de/skills/cooldown-recovery-i">Abklingzeit I</a> · <a href="/de/skills/corrupting-cry-i">Verderbender Schrei I</a> · <a href="/de/skills/brink-ii">Am Rande II</a> · <a href="/de/skills/cooldown-recovery-ii">Abklingzeit II</a> · <a href="/de/skills/echoing-cry">Widerhallender Schrei</a> · <a href="/de/skills/stun-ii">Betäuben II</a> · <a href="/de/skills/heft">Muskelkraft</a> · <a href="/de/skills/close-combat-ii">Gefecht II</a> · <a href="/de/skills/corrupting-cry-ii">Verderbender Schrei II</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/blade-plunge">Klingenstich</a> · <a href="/de/skills/earthrend">Erdklingen</a> · <a href="/de/skills/rain-of-steel">Regen aus Stahl</a> · <a href="/de/skills/blade-conduit">Klingenleitung</a> · <a href="/de/skills/bloodied-blade">Blutige Klinge</a> · <a href="/de/skills/charged-slash">Geladener Schlag</a> · <a href="/de/skills/cyclone">Wirbelsturm</a> · <a href="/de/skills/engage">Eingreifen</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/intimidate">English</a> · <a href="/ru/skills/intimidate">Русский</a> · <a href="/ko/skills/intimidate">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Einschüchtern</h1><p>Entfesselt einen Kriegsschrei, der Gegner im Umkreis einschüchtert und nachfolgende Nahkampfangriffe ermächtigt, um bei Treffer eine schädigende Schockwelle auszulösen. Die Abklingzeit dieser Fertigkeit kann durch das Aufwenden einer Widerstands-Ladung umgangen werden.</p><ul><li>Kriegsschrei, Angriff, Auslöser, Nahkampf, Wirkungsbereich, Nova</li><li>Kosten auf Stufe 20: 85 Mana</li></ul><h3>Über Einschüchtern</h3><p>Einschüchtern ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 3 geschliffen. Passende Unterstützungen: 46 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Mana</th></tr><tr><td>1</td><td>19</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>46</td></tr><tr><td>15</td><td>64</td></tr><tr><td>20</td><td>85</td></tr></table><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/infernal-empowerment">Höllische Ermächtigung</a> · <a href="/de/skills/brutality-i">Brutalität I</a> · <a href="/de/skills/tireless">Unermüdlich</a> · <a href="/de/skills/brutality-ii">Brutalität II</a> · <a href="/de/skills/raging-cry">Rauschender Schrei</a> · <a href="/de/skills/lifetap">Aderlass</a> · <a href="/de/skills/cooldown-recovery-i">Abklingzeit I</a> · <a href="/de/skills/corrupting-cry-i">Verderbender Schrei I</a> · <a href="/de/skills/brink-ii">Am Rande II</a> · <a href="/de/skills/cooldown-recovery-ii">Abklingzeit II</a> · <a href="/de/skills/echoing-cry">Widerhallender Schrei</a> · <a href="/de/skills/stun-ii">Betäuben II</a> · <a href="/de/skills/heft">Muskelkraft</a> · <a href="/de/skills/close-combat-ii">Gefecht II</a> · <a href="/de/skills/corrupting-cry-ii">Verderbender Schrei II</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/blade-plunge">Klingenstich</a> · <a href="/de/skills/earthrend">Erdklingen</a> · <a href="/de/skills/rain-of-steel">Regen aus Stahl</a> · <a href="/de/skills/blade-conduit">Klingenleitung</a> · <a href="/de/skills/bloodied-blade">Blutige Klinge</a> · <a href="/de/skills/charged-slash">Geladener Schlag</a> · <a href="/de/skills/cyclone">Wirbelsturm</a> · <a href="/de/skills/engage">Eingreifen</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/intimidate">English</a> · <a href="/ru/skills/intimidate">Русский</a> · <a href="/fr/skills/intimidate">Français</a> · <a href="/es/skills/intimidate">Español</a> · <a href="/pt/skills/intimidate">Português</a> · <a href="/ko/skills/intimidate">한국어</a> · <a href="/ja/skills/intimidate">日本語</a> · <a href="/tw/skills/intimidate">繁體中文</a></p></main></div>
   </body>
 </html>

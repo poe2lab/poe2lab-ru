@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/glorious-carnage" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/glorious-carnage" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/glorious-carnage" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/glorious-carnage" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/glorious-carnage" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/glorious-carnage" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/glorious-carnage" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/glorious-carnage" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/glorious-carnage" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/glorious-carnage" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Ruhmreiches Gemetzel (Glorious Carnage)","item":"https://poe2lab.net/de/skills/glorious-carnage"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Ruhmreiches Gemetzel</h1><p>Unterstützt Fertigkeiten, die Ruhm erfordern und bewirkt, dass diese Ruhm generieren, wenn Ihr ein Ziel tötet.</p><ul><li>Unterstützte Fertigkeiten generieren 1 Ruhm, wenn Ihr einen Gegner tötet</li></ul><h3>Über Ruhmreiches Gemetzel</h3><p>Ruhmreiches Gemetzel ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 1. Passt zu 10 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/eclipse">Eklipse</a> · <a href="/de/skills/nightmare">Albtraum</a> · <a href="/de/skills/rain-of-steel">Regen aus Stahl</a> · <a href="/de/skills/shock-and-awe">Schock und Furcht</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/glorious-carnage">English</a> · <a href="/ru/skills/glorious-carnage">Русский</a> · <a href="/ko/skills/glorious-carnage">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Ruhmreiches Gemetzel</h1><p>Unterstützt Fertigkeiten, die Ruhm erfordern und bewirkt, dass diese Ruhm generieren, wenn Ihr ein Ziel tötet.</p><ul><li>Unterstützte Fertigkeiten generieren 1 Ruhm, wenn Ihr einen Gegner tötet</li></ul><h3>Über Ruhmreiches Gemetzel</h3><p>Ruhmreiches Gemetzel ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 1. Passt zu 10 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/eclipse">Eklipse</a> · <a href="/de/skills/nightmare">Albtraum</a> · <a href="/de/skills/rain-of-steel">Regen aus Stahl</a> · <a href="/de/skills/shock-and-awe">Schock und Furcht</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/glorious-carnage">English</a> · <a href="/ru/skills/glorious-carnage">Русский</a> · <a href="/fr/skills/glorious-carnage">Français</a> · <a href="/es/skills/glorious-carnage">Español</a> · <a href="/pt/skills/glorious-carnage">Português</a> · <a href="/ko/skills/glorious-carnage">한국어</a> · <a href="/ja/skills/glorious-carnage">日本語</a> · <a href="/tw/skills/glorious-carnage">繁體中文</a></p></main></div>
   </body>
 </html>

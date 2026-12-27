@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/arcane-surge" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/arcane-surge" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/arcane-surge" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/arcane-surge" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/arcane-surge" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/arcane-surge" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/arcane-surge" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/arcane-surge" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/arcane-surge" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/arcane-surge" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Arcane Surge","item":"https://poe2lab.net/skills/arcane-surge"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Arcane Surge</h1><p>Supports Spells you cast yourself, tracking the mana you spend to cast them. Spending enough mana grants a burst of Mana Regeneration and Cast Speed.</p><ul><li>Gain Arcane Surge after Spending a total of 40% of your Maximum Mana on Supported Skills</li></ul><h3>About Arcane Surge</h3><p>Arcane Surge is a support gem in Path of Exile 2. Support gem level: 1. Fits 63 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/arc">Arc</a> · <a href="/skills/fireball">Fireball</a> · <a href="/skills/ice-nova">Ice Nova</a> · <a href="/skills/lightning-warp">Lightning Warp</a> · <a href="/skills/mana-tempest">Mana Tempest</a> · <a href="/skills/spark">Spark</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/arcane-surge">Русский</a> · <a href="/de/skills/arcane-surge">Deutsch</a> · <a href="/ko/skills/arcane-surge">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Arcane Surge</h1><p>Supports Spells you cast yourself, tracking the mana you spend to cast them. Spending enough mana grants a burst of Mana Regeneration and Cast Speed.</p><ul><li>Gain Arcane Surge after Spending a total of 40% of your Maximum Mana on Supported Skills</li></ul><h3>About Arcane Surge</h3><p>Arcane Surge is a support gem in Path of Exile 2. Support gem level: 1. Fits 63 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/arc">Arc</a> · <a href="/skills/fireball">Fireball</a> · <a href="/skills/ice-nova">Ice Nova</a> · <a href="/skills/lightning-warp">Lightning Warp</a> · <a href="/skills/mana-tempest">Mana Tempest</a> · <a href="/skills/spark">Spark</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/arcane-surge">Русский</a> · <a href="/de/skills/arcane-surge">Deutsch</a> · <a href="/fr/skills/arcane-surge">Français</a> · <a href="/es/skills/arcane-surge">Español</a> · <a href="/pt/skills/arcane-surge">Português</a> · <a href="/ko/skills/arcane-surge">한국어</a> · <a href="/ja/skills/arcane-surge">日本語</a> · <a href="/tw/skills/arcane-surge">繁體中文</a></p></main></div>
   </body>
 </html>

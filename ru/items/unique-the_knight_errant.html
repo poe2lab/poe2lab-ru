@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Странствующий рыцарь</h1><p>Кольчужные сабатоны · Сапоги</p><ul><li>Броня: 44</li><li>Уклонение: 34</li><li>Требования: уровень 6, сила 7, ловкость 7</li></ul><ul><li>10% повышение скорости передвижения</li><li>(60-100)% повышение брони и уклонения</li><li>Дарует 1 доблести за каждый метр перемещения</li><li>Меняется каждые 5 секунд: / 100% увеличение брони / 100% увеличение уклонения</li><li>+(30-50) к порогу оглушения и состояний</li></ul><h3>О предмете: Странствующий рыцарь</h3><p>Странствующий рыцарь — уникальный предмет в Path of Exile 2 на базе «Кольчужные сабатоны», тип: Сапоги. Требуется: уровень 6, сила 7, ловкость 7. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourBootsStrDex1">Кольчужные сабатоны</a></p><h3>Другие уникальные: Сапоги</h3><p><a href="/ru/items/unique-nightwalker">Тенеступы</a> · <a href="/ru/items/unique-briarpatch">Терновники</a> · <a href="/ru/items/unique-corpsewade">Ядоброды</a> · <a href="/ru/items/unique-legionstride">Поступь легиона</a> · <a href="/ru/items/unique-luminous_pace">Поступь света</a> · <a href="/ru/items/unique-seven_league_step">Скороходы</a> · <a href="/ru/items/unique-wanderlust">Странники</a> · <a href="/ru/items/unique-beetlebite">Жучиный укус</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-the_knight_errant">English</a></p></main></div>

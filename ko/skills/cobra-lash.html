@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/cobra-lash" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/cobra-lash" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/cobra-lash" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/cobra-lash" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/cobra-lash" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/cobra-lash" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/cobra-lash" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/cobra-lash" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/cobra-lash" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/cobra-lash" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"코브라 채찍 (Cobra Lash)","item":"https://poe2lab.net/ko/skills/cobra-lash"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>코브라 채찍</h1><p>중독을 먹는 뱀 같은 투사체를 투척합니다. 투사체가 중독된 대상에게 명중하면 대상들 사이에서 연쇄되면서, 그 대상의 비-괴사성 중독을 뒤이어 명중하는 대상에게 확산시킵니다.</p><ul><li>공격, 투사체, 카오스</li><li>20레벨 소모량: 마나 42</li></ul><h3>코브라 채찍 정보</h3><p>코브라 채찍 — Path of Exile 2의 스킬 젬입니다. 5레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 218개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>마나</th></tr><tr><td>1</td><td>65%</td><td>6</td></tr><tr><td>5</td><td>93%</td><td>10</td></tr><tr><td>10</td><td>124%</td><td>18</td></tr><tr><td>15</td><td>159%</td><td>28</td></tr><tr><td>20</td><td>203%</td><td>42</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>피해의 20%를 추가 카오스 피해로 획득</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/brutality-i">포악함 I</a> · <a href="/ko/skills/corrosion">부식</a> · <a href="/ko/skills/retreat-i">퇴각 I</a> · <a href="/ko/skills/bursting-plague">터져 나오는 역병</a> · <a href="/ko/skills/deadly-poison-i">치명적인 중독 I</a> · <a href="/ko/skills/multishot-ii">다중 사격 II</a> · <a href="/ko/skills/chaos-attunement">카오스 조율</a> · <a href="/ko/skills/deliberation">신중</a> · <a href="/ko/skills/fork">갈래</a> · <a href="/ko/skills/deadly-poison-ii">치명적인 중독 II</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a> · <a href="/ko/skills/heft">중량</a> · <a href="/ko/skills/retreat-iii">퇴각 III</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/ethereal-knives">천상의 단도</a> · <a href="/ko/skills/pestilent-volley">전염성 사격 공세</a> · <a href="/ko/skills/cluster-trap">집속 덫</a> · <a href="/ko/skills/concussive-trap">뇌진탕 덫</a> · <a href="/ko/skills/freezing-trap">동결의 덫</a> · <a href="/ko/skills/null-trap">무의 덫</a> · <a href="/ko/skills/poison-trap">독 덫</a> · <a href="/ko/skills/viper-strike">맹독 타격</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/cobra-lash">English</a> · <a href="/ru/skills/cobra-lash">Русский</a> · <a href="/de/skills/cobra-lash">Deutsch</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>코브라 채찍</h1><p>중독을 먹는 뱀 같은 투사체를 투척합니다. 투사체가 중독된 대상에게 명중하면 대상들 사이에서 연쇄되면서, 그 대상의 비-괴사성 중독을 뒤이어 명중하는 대상에게 확산시킵니다.</p><ul><li>공격, 투사체, 카오스</li><li>20레벨 소모량: 마나 42</li></ul><h3>코브라 채찍 정보</h3><p>코브라 채찍 — Path of Exile 2의 스킬 젬입니다. 5레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 218개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>마나</th></tr><tr><td>1</td><td>65%</td><td>6</td></tr><tr><td>5</td><td>93%</td><td>10</td></tr><tr><td>10</td><td>124%</td><td>18</td></tr><tr><td>15</td><td>159%</td><td>28</td></tr><tr><td>20</td><td>203%</td><td>42</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>피해의 20%를 추가 카오스 피해로 획득</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/brutality-i">포악함 I</a> · <a href="/ko/skills/corrosion">부식</a> · <a href="/ko/skills/retreat-i">퇴각 I</a> · <a href="/ko/skills/bursting-plague">터져 나오는 역병</a> · <a href="/ko/skills/deadly-poison-i">치명적인 중독 I</a> · <a href="/ko/skills/multishot-ii">다중 사격 II</a> · <a href="/ko/skills/chaos-attunement">카오스 조율</a> · <a href="/ko/skills/deliberation">신중</a> · <a href="/ko/skills/fork">갈래</a> · <a href="/ko/skills/deadly-poison-ii">치명적인 중독 II</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a> · <a href="/ko/skills/heft">중량</a> · <a href="/ko/skills/retreat-iii">퇴각 III</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/ethereal-knives">천상의 단도</a> · <a href="/ko/skills/pestilent-volley">전염성 사격 공세</a> · <a href="/ko/skills/cluster-trap">집속 덫</a> · <a href="/ko/skills/concussive-trap">뇌진탕 덫</a> · <a href="/ko/skills/freezing-trap">동결의 덫</a> · <a href="/ko/skills/null-trap">무의 덫</a> · <a href="/ko/skills/poison-trap">독 덫</a> · <a href="/ko/skills/viper-strike">맹독 타격</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/cobra-lash">English</a> · <a href="/ru/skills/cobra-lash">Русский</a> · <a href="/de/skills/cobra-lash">Deutsch</a> · <a href="/fr/skills/cobra-lash">Français</a> · <a href="/es/skills/cobra-lash">Español</a> · <a href="/pt/skills/cobra-lash">Português</a> · <a href="/ja/skills/cobra-lash">日本語</a> · <a href="/tw/skills/cobra-lash">繁體中文</a></p></main></div>
   </body>
 </html>

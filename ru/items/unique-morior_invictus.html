@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Мориор Инвиктус</h1><p>Великолепное облачение · Нательный доспех</p><ul><li>Броня: 910</li><li>Уклонение: 825</li><li>Энергетический щит: 250</li><li>Требования: уровень 65, сила 41, ловкость 41, интеллект 41</li></ul><ul><li>(300-400)% повышение брони, уклонения и энергетического щита</li><li>+(10-14) к духу за каждое заполненное гнездо</li></ul><h3>О предмете: Мориор Инвиктус</h3><p>Мориор Инвиктус — уникальный предмет в Path of Exile 2 на базе «Великолепное облачение», тип: Нательный доспех. Требуется: уровень 65, сила 41, ловкость 41, интеллект 41. Вариантов свойств на выбор: 10. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourBodyStrDexInt1">Великолепное облачение</a></p><h3>Другие уникальные: Нательный доспех</h3><p><a href="/ru/items/unique-atziri_s_splendour">Величие Атзири</a> · <a href="/ru/items/unique-pragmatism">Прагматизм</a> · <a href="/ru/items/unique-zerphi_s_serape">Сарапе Зерфи</a> · <a href="/ru/items/unique-temporalis">Темпоралис</a> · <a href="/ru/items/unique-kaom_s_heart">Сердце Каома</a> · <a href="/ru/items/unique-sacrosanctum">Святейший Собор</a> · <a href="/ru/items/unique-silks_of_veneration">Шелка преклонения</a> · <a href="/ru/items/unique-cloak_of_defiance">Накидка непокорности</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-morior_invictus">English</a></p></main></div>

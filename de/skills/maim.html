@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/maim" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/maim" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/maim" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/maim" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/maim" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/maim" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/maim" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/maim" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/maim" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/maim" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Verstümmeln (Maim)","item":"https://poe2lab.net/de/skills/maim"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Verstümmeln</h1><p>Unterstützt Angriffe, die treffen, wodurch sie Gegner verstümmeln.</p><ul><li>Unterstützte Angriffe verstümmeln immer bei Treffer</li></ul><h3>Über Verstümmeln</h3><p>Verstümmeln ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 2. Passt zu 145 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/armour-breaker">Rüstungsbrecher</a> · <a href="/de/skills/blood-hunt">Blutjagd</a> · <a href="/de/skills/cross-slash">Kreuzschlitzer</a> · <a href="/de/skills/disengage">Rückzug</a> · <a href="/de/skills/earthrend">Erdklingen</a> · <a href="/de/skills/electrocuting-arrow">Stromschlagpfeil</a> · <a href="/de/skills/engage">Eingreifen</a> · <a href="/de/skills/herald-of-blood">Herold des Blutes</a> · <a href="/de/skills/pestilent-volley">Giftsalve</a> · <a href="/de/skills/shroud">Schleier</a> · <a href="/de/skills/skewer">Zerfleischen</a> · <a href="/de/skills/tornado-shot">Tornadoschuss</a> · <a href="/de/skills/whirling-slash">Wirbelnder Schlag</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/maim">English</a> · <a href="/ru/skills/maim">Русский</a> · <a href="/ko/skills/maim">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Verstümmeln</h1><p>Unterstützt Angriffe, die treffen, wodurch sie Gegner verstümmeln.</p><ul><li>Unterstützte Angriffe verstümmeln immer bei Treffer</li></ul><h3>Über Verstümmeln</h3><p>Verstümmeln ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 2. Passt zu 145 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/armour-breaker">Rüstungsbrecher</a> · <a href="/de/skills/blood-hunt">Blutjagd</a> · <a href="/de/skills/cross-slash">Kreuzschlitzer</a> · <a href="/de/skills/disengage">Rückzug</a> · <a href="/de/skills/earthrend">Erdklingen</a> · <a href="/de/skills/electrocuting-arrow">Stromschlagpfeil</a> · <a href="/de/skills/engage">Eingreifen</a> · <a href="/de/skills/herald-of-blood">Herold des Blutes</a> · <a href="/de/skills/pestilent-volley">Giftsalve</a> · <a href="/de/skills/shroud">Schleier</a> · <a href="/de/skills/skewer">Zerfleischen</a> · <a href="/de/skills/tornado-shot">Tornadoschuss</a> · <a href="/de/skills/whirling-slash">Wirbelnder Schlag</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/maim">English</a> · <a href="/ru/skills/maim">Русский</a> · <a href="/fr/skills/maim">Français</a> · <a href="/es/skills/maim">Español</a> · <a href="/pt/skills/maim">Português</a> · <a href="/ko/skills/maim">한국어</a> · <a href="/ja/skills/maim">日本語</a> · <a href="/tw/skills/maim">繁體中文</a></p></main></div>
   </body>
 </html>

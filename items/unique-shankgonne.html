@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Shankgonne</h1><p>Covered Sabatons · Boots</p><ul><li>Armour: 192</li><li>Evasion Rating: 172</li><li>Requires: level 45, Strength 34, Dexterity 34</li></ul><ul><li>(80-100)% increased Armour and Evasion</li><li>(10-20)% increased Rarity of Items found</li><li>+(15-25)% to Fire Resistance</li><li>Gain Deflection Rating equal to 20% of Armour</li><li>+(200-300) to Stun Threshold</li><li>You cannot Sprint</li><li>Grants Skill: Black Powder Blitz</li></ul><h3>About Shankgonne</h3><p>Shankgonne is a unique item in Path of Exile 2 based on Covered Sabatons, type: Boots. Requires: level 45, Strength 34, Dexterity 34. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourBootsStrDex4">Covered Sabatons</a></p><h3>Other uniques: Boots</h3><p><a href="/items/unique-torchoak_step">Torchoak Step</a> · <a href="/items/unique-kaom_s_roots">Kaom's Roots</a> · <a href="/items/unique-thunderstep">Thunderstep</a> · <a href="/items/unique-birth_of_fury">Birth of Fury</a> · <a href="/items/unique-bushwhack">Bushwhack</a> · <a href="/items/unique-obern_s_bastion">Obern's Bastion</a> · <a href="/items/unique-powertread">Powertread</a> · <a href="/items/unique-windscream">Windscream</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-shankgonne">Русский</a></p></main></div>

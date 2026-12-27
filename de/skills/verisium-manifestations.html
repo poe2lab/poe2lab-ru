@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/verisium-manifestations" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/verisium-manifestations" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/verisium-manifestations" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/verisium-manifestations" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/verisium-manifestations" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/verisium-manifestations" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/verisium-manifestations" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/verisium-manifestations" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/verisium-manifestations" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/verisium-manifestations" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Verisium-Manifestationen (Verisium Manifestations)","item":"https://poe2lab.net/de/skills/verisium-manifestations"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Verisium-Manifestationen</h1><p>Während die Fertigkeit aktiv ist, verbraucht das Treffen mit einem Angriff Runenschutz, um eine Verisium-Manifestation zu beschwören, eine kurzlebige temporäre Kreatur, die Gegner im Umkreis schnell angreift und Befehle ignoriert. Gegner greifen diese Kreaturen nicht direkt an und können durch sie hindurch gehen.</p><ul><li>Stärkung, Kreatur, Dauerhaft, Dauer</li><li>Reservierung: 30 Wille</li></ul><h3>Über Verisium-Manifestationen</h3><p>Verisium-Manifestationen ist eine Willegemme in Path of Exile 2: ein dauerhafter Effekt, der Wille reserviert. Passende Unterstützungen: 56 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Wille</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/prolonged-duration-i">Verlängerte Dauer I</a> · <a href="/de/skills/rapid-attacks-i">Schnelle Angriffe I</a> · <a href="/de/skills/pierce-i">Durchbohren I</a> · <a href="/de/skills/infernal-legion-i">Legion des Höllenfeuers I</a> · <a href="/de/skills/chain-ii">Verkettung II</a> · <a href="/de/skills/feeding-frenzy-i">Fressrausch I</a> · <a href="/de/skills/prolonged-duration-ii">Verlängerte Dauer II</a> · <a href="/de/skills/feeding-frenzy-ii">Fressrausch II</a> · <a href="/de/skills/rapid-attacks-ii">Schnelle Angriffe II</a> · <a href="/de/skills/ricochet-ii">Querschläger II</a> · <a href="/de/skills/pierce-iii">Durchbohren III</a> · <a href="/de/skills/heft">Muskelkraft</a> · <a href="/de/skills/minion-mastery">Kreaturenbeherrschung</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/explosive-transmutation">Explosive Umwandlung</a> · <a href="/de/skills/leylines">Ley-Linien</a> · <a href="/de/skills/remnants-of-kalguur">Relikte der Kalguur</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/verisium-manifestations">English</a> · <a href="/ru/skills/verisium-manifestations">Русский</a> · <a href="/ko/skills/verisium-manifestations">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Verisium-Manifestationen</h1><p>Während die Fertigkeit aktiv ist, verbraucht das Treffen mit einem Angriff Runenschutz, um eine Verisium-Manifestation zu beschwören, eine kurzlebige temporäre Kreatur, die Gegner im Umkreis schnell angreift und Befehle ignoriert. Gegner greifen diese Kreaturen nicht direkt an und können durch sie hindurch gehen.</p><ul><li>Stärkung, Kreatur, Dauerhaft, Dauer</li><li>Reservierung: 30 Wille</li></ul><h3>Über Verisium-Manifestationen</h3><p>Verisium-Manifestationen ist eine Willegemme in Path of Exile 2: ein dauerhafter Effekt, der Wille reserviert. Passende Unterstützungen: 56 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Wille</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/prolonged-duration-i">Verlängerte Dauer I</a> · <a href="/de/skills/rapid-attacks-i">Schnelle Angriffe I</a> · <a href="/de/skills/pierce-i">Durchbohren I</a> · <a href="/de/skills/infernal-legion-i">Legion des Höllenfeuers I</a> · <a href="/de/skills/chain-ii">Verkettung II</a> · <a href="/de/skills/feeding-frenzy-i">Fressrausch I</a> · <a href="/de/skills/prolonged-duration-ii">Verlängerte Dauer II</a> · <a href="/de/skills/feeding-frenzy-ii">Fressrausch II</a> · <a href="/de/skills/rapid-attacks-ii">Schnelle Angriffe II</a> · <a href="/de/skills/ricochet-ii">Querschläger II</a> · <a href="/de/skills/pierce-iii">Durchbohren III</a> · <a href="/de/skills/heft">Muskelkraft</a> · <a href="/de/skills/minion-mastery">Kreaturenbeherrschung</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/explosive-transmutation">Explosive Umwandlung</a> · <a href="/de/skills/leylines">Ley-Linien</a> · <a href="/de/skills/remnants-of-kalguur">Relikte der Kalguur</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/verisium-manifestations">English</a> · <a href="/ru/skills/verisium-manifestations">Русский</a> · <a href="/fr/skills/verisium-manifestations">Français</a> · <a href="/es/skills/verisium-manifestations">Español</a> · <a href="/pt/skills/verisium-manifestations">Português</a> · <a href="/ko/skills/verisium-manifestations">한국어</a> · <a href="/ja/skills/verisium-manifestations">日本語</a> · <a href="/tw/skills/verisium-manifestations">繁體中文</a></p></main></div>
   </body>
 </html>

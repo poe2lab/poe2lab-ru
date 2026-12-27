@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/thrill-of-the-kill-i" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/thrill-of-the-kill-i" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/thrill-of-the-kill-i" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/thrill-of-the-kill-i" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/thrill-of-the-kill-i" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/thrill-of-the-kill-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/thrill-of-the-kill-i" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/thrill-of-the-kill-i" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/thrill-of-the-kill-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/thrill-of-the-kill-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Tötungsrausch I (Thrill of the Kill I)","item":"https://poe2lab.net/de/skills/thrill-of-the-kill-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Tötungsrausch I</h1><p>Unterstützt Fertigkeiten, die Ihr selbst benutzt und die treffen. Wird einem geschockten oder elektrisierten Ziel mit unterstützten Fertigkeiten der Todesstoß versetzt, wird Euch für eine kurze Zeit Blitzschaden gewährt.</p><ul><li>Erhaltet für 8 Sekunden die Stärkung Tötungsrausch, wenn Ihr mit unterstützten Fertigkeiten einem geschockten oder elektrisierten Gegner den Todesstoß versetzt</li><li>Die Stärkung Tötungsrausch verursacht 25% des Schadens als extra Blitzschaden</li></ul><h3>Über Tötungsrausch I</h3><p>Tötungsrausch I ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 1. Passt zu 179 von 314 Fertigkeiten.</p><h3>Andere Ränge dieser Unterstützung</h3><p><a href="/de/skills/thrill-of-the-kill-ii">Tötungsrausch II</a></p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/cull-the-weak">Die Schwachen ausmerzen</a> · <a href="/de/skills/devour">Verschlingen</a> · <a href="/de/skills/killing-palm">Tödliche Hand</a> · <a href="/de/skills/lightning-warp">Blitzteleportation</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/thrill-of-the-kill-i">English</a> · <a href="/ru/skills/thrill-of-the-kill-i">Русский</a> · <a href="/ko/skills/thrill-of-the-kill-i">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Tötungsrausch I</h1><p>Unterstützt Fertigkeiten, die Ihr selbst benutzt und die treffen. Wird einem geschockten oder elektrisierten Ziel mit unterstützten Fertigkeiten der Todesstoß versetzt, wird Euch für eine kurze Zeit Blitzschaden gewährt.</p><ul><li>Erhaltet für 8 Sekunden die Stärkung Tötungsrausch, wenn Ihr mit unterstützten Fertigkeiten einem geschockten oder elektrisierten Gegner den Todesstoß versetzt</li><li>Die Stärkung Tötungsrausch verursacht 25% des Schadens als extra Blitzschaden</li></ul><h3>Über Tötungsrausch I</h3><p>Tötungsrausch I ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 1. Passt zu 179 von 314 Fertigkeiten.</p><h3>Andere Ränge dieser Unterstützung</h3><p><a href="/de/skills/thrill-of-the-kill-ii">Tötungsrausch II</a></p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/cull-the-weak">Die Schwachen ausmerzen</a> · <a href="/de/skills/devour">Verschlingen</a> · <a href="/de/skills/killing-palm">Tödliche Hand</a> · <a href="/de/skills/lightning-warp">Blitzteleportation</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/thrill-of-the-kill-i">English</a> · <a href="/ru/skills/thrill-of-the-kill-i">Русский</a> · <a href="/fr/skills/thrill-of-the-kill-i">Français</a> · <a href="/es/skills/thrill-of-the-kill-i">Español</a> · <a href="/pt/skills/thrill-of-the-kill-i">Português</a> · <a href="/ko/skills/thrill-of-the-kill-i">한국어</a> · <a href="/ja/skills/thrill-of-the-kill-i">日本語</a> · <a href="/tw/skills/thrill-of-the-kill-i">繁體中文</a></p></main></div>
   </body>
 </html>

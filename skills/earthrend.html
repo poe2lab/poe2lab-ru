@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/earthrend" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/earthrend" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/earthrend" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/earthrend" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/earthrend" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/earthrend" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/earthrend" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/earthrend" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/earthrend" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/earthrend" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Earthrend","item":"https://poe2lab.net/skills/earthrend"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Earthrend</h1><p>Gouge the ground with your sword, creating a damaging fissure that causes a blade to erupt at its terminus. If used from Ready Stance, instead create a series of blades along the length of the fissure.</p><ul><li>Attack, Sword, Trigger, Melee, AoE, Sustained, Duration</li><li>Cost at level 20: 34 mana</li></ul><h3>About Earthrend</h3><p>Earthrend is a skill gem in Path of Exile 2. Cut from an uncut gem of level 3 or higher. Compatible supports: 236 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>30%</td><td>5</td></tr><tr><td>5</td><td>43%</td><td>8</td></tr><tr><td>10</td><td>57%</td><td>14</td></tr><tr><td>15</td><td>73%</td><td>23</td></tr><tr><td>20</td><td>94%</td><td>34</td></tr></table><h3>Effect of 20% quality</h3><ul><li>20% increased Area of Effect</li></ul><h3>Recommended supports</h3><p><a href="/skills/rapid-attacks-i">Rapid Attacks I</a> · <a href="/skills/upheaval">Upheaval</a> · <a href="/skills/galvanising-blades-i">Galvanising Blades I</a> · <a href="/skills/longshot-i">Longshot I</a> · <a href="/skills/maim">Maim</a> · <a href="/skills/longshot-ii">Longshot II</a> · <a href="/skills/mobility">Mobility</a> · <a href="/skills/heavy-swing">Heavy Swing</a> · <a href="/skills/rapid-attacks-ii">Rapid Attacks II</a> · <a href="/skills/rage-ii">Rage II</a> · <a href="/skills/pure-brutality">Pure Brutality</a> · <a href="/skills/seismic-upheaval">Seismic Upheaval</a> · <a href="/skills/rage-iii">Rage III</a> · <a href="/skills/galvanising-blades-ii">Galvanising Blades II</a> · <a href="/skills/living-lightning-i">Living Lightning I</a></p><h3>Similar skills</h3><p><a href="/skills/blade-plunge">Blade Plunge</a> · <a href="/skills/rain-of-steel">Rain of Steel</a> · <a href="/skills/cyclone">Cyclone</a> · <a href="/skills/gladiators-prowess">Gladiator's Prowess</a> · <a href="/skills/perforate">Perforate</a> · <a href="/skills/sand-scour">Sand Scour</a> · <a href="/skills/sandblast">Sandblast</a> · <a href="/skills/worldcutter">Worldcutter</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/earthrend">Русский</a> · <a href="/de/skills/earthrend">Deutsch</a> · <a href="/ko/skills/earthrend">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Earthrend</h1><p>Gouge the ground with your sword, creating a damaging fissure that causes a blade to erupt at its terminus. If used from Ready Stance, instead create a series of blades along the length of the fissure.</p><ul><li>Attack, Sword, Trigger, Melee, AoE, Sustained, Duration</li><li>Cost at level 20: 34 mana</li></ul><h3>About Earthrend</h3><p>Earthrend is a skill gem in Path of Exile 2. Cut from an uncut gem of level 3 or higher. Compatible supports: 236 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>30%</td><td>5</td></tr><tr><td>5</td><td>43%</td><td>8</td></tr><tr><td>10</td><td>57%</td><td>14</td></tr><tr><td>15</td><td>73%</td><td>23</td></tr><tr><td>20</td><td>94%</td><td>34</td></tr></table><h3>Effect of 20% quality</h3><ul><li>20% increased Area of Effect</li></ul><h3>Recommended supports</h3><p><a href="/skills/rapid-attacks-i">Rapid Attacks I</a> · <a href="/skills/upheaval">Upheaval</a> · <a href="/skills/galvanising-blades-i">Galvanising Blades I</a> · <a href="/skills/longshot-i">Longshot I</a> · <a href="/skills/maim">Maim</a> · <a href="/skills/longshot-ii">Longshot II</a> · <a href="/skills/mobility">Mobility</a> · <a href="/skills/heavy-swing">Heavy Swing</a> · <a href="/skills/rapid-attacks-ii">Rapid Attacks II</a> · <a href="/skills/rage-ii">Rage II</a> · <a href="/skills/pure-brutality">Pure Brutality</a> · <a href="/skills/seismic-upheaval">Seismic Upheaval</a> · <a href="/skills/rage-iii">Rage III</a> · <a href="/skills/galvanising-blades-ii">Galvanising Blades II</a> · <a href="/skills/living-lightning-i">Living Lightning I</a></p><h3>Similar skills</h3><p><a href="/skills/blade-plunge">Blade Plunge</a> · <a href="/skills/rain-of-steel">Rain of Steel</a> · <a href="/skills/cyclone">Cyclone</a> · <a href="/skills/gladiators-prowess">Gladiator's Prowess</a> · <a href="/skills/perforate">Perforate</a> · <a href="/skills/sand-scour">Sand Scour</a> · <a href="/skills/sandblast">Sandblast</a> · <a href="/skills/worldcutter">Worldcutter</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/earthrend">Русский</a> · <a href="/de/skills/earthrend">Deutsch</a> · <a href="/fr/skills/earthrend">Français</a> · <a href="/es/skills/earthrend">Español</a> · <a href="/pt/skills/earthrend">Português</a> · <a href="/ko/skills/earthrend">한국어</a> · <a href="/ja/skills/earthrend">日本語</a> · <a href="/tw/skills/earthrend">繁體中文</a></p></main></div>
   </body>
 </html>

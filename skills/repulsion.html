@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/repulsion" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/repulsion" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/repulsion" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/repulsion" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/repulsion" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/repulsion" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/repulsion" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/repulsion" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/repulsion" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/repulsion" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Repulsion","item":"https://poe2lab.net/skills/repulsion"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Repulsion</h1><p>Spend Runic Ward to Curse enemies with a Verisium Rune, inflicting them with Fragility. Hitting these enemies removes the Curse to Trigger an explosion, Knocking Back nearby enemies and causing more Stun buildup based on the Fragility on the target Hit.</p><ul><li>Spell, Attack, Trigger, AoE, Physical, Duration, Curse, Repeatable</li></ul><h3>About Repulsion</h3><p>Repulsion is a skill gem in Path of Exile 2. Compatible supports: 55 of 585.</p><h3>Recommended supports</h3><p><a href="/skills/heightened-curse">Heightened Curse</a> · <a href="/skills/impending-doom">Impending Doom</a> · <a href="/skills/focused-curse">Focused Curse</a> · <a href="/skills/stun-i">Stun I</a> · <a href="/skills/maim">Maim</a> · <a href="/skills/cursed-ground">Cursed Ground</a> · <a href="/skills/practical-magic">Practical Magic</a> · <a href="/skills/stun-ii">Stun II</a> · <a href="/skills/efficiency-ii">Efficiency II</a> · <a href="/skills/cooldown-recovery-ii">Cooldown Recovery II</a> · <a href="/skills/expand">Expand</a> · <a href="/skills/relentless-stun">Relentless Stun</a></p><h3>Similar skills</h3><p><a href="/skills/skyfall">Skyfall</a> · <a href="/skills/bitter-dead">Bitter Dead</a> · <a href="/skills/detonate-living">Detonate Living</a> · <a href="/skills/fragments-of-the-past">Fragments Of The Past</a> · <a href="/skills/rain-of-blades">Rain of Blades</a> · <a href="/skills/voltaic-barrier">Voltaic Barrier</a> · <a href="/skills/conductive-runes">Conductive Runes</a> · <a href="/skills/frostflame-nova">Frostflame Nova</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/repulsion">Русский</a> · <a href="/de/skills/repulsion">Deutsch</a> · <a href="/ko/skills/repulsion">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Repulsion</h1><p>Spend Runic Ward to Curse enemies with a Verisium Rune, inflicting them with Fragility. Hitting these enemies removes the Curse to Trigger an explosion, Knocking Back nearby enemies and causing more Stun buildup based on the Fragility on the target Hit.</p><ul><li>Spell, Attack, Trigger, AoE, Physical, Duration, Curse, Repeatable</li></ul><h3>About Repulsion</h3><p>Repulsion is a skill gem in Path of Exile 2. Compatible supports: 55 of 585.</p><h3>Recommended supports</h3><p><a href="/skills/heightened-curse">Heightened Curse</a> · <a href="/skills/impending-doom">Impending Doom</a> · <a href="/skills/focused-curse">Focused Curse</a> · <a href="/skills/stun-i">Stun I</a> · <a href="/skills/maim">Maim</a> · <a href="/skills/cursed-ground">Cursed Ground</a> · <a href="/skills/practical-magic">Practical Magic</a> · <a href="/skills/stun-ii">Stun II</a> · <a href="/skills/efficiency-ii">Efficiency II</a> · <a href="/skills/cooldown-recovery-ii">Cooldown Recovery II</a> · <a href="/skills/expand">Expand</a> · <a href="/skills/relentless-stun">Relentless Stun</a></p><h3>Similar skills</h3><p><a href="/skills/skyfall">Skyfall</a> · <a href="/skills/bitter-dead">Bitter Dead</a> · <a href="/skills/detonate-living">Detonate Living</a> · <a href="/skills/fragments-of-the-past">Fragments Of The Past</a> · <a href="/skills/rain-of-blades">Rain of Blades</a> · <a href="/skills/voltaic-barrier">Voltaic Barrier</a> · <a href="/skills/conductive-runes">Conductive Runes</a> · <a href="/skills/frostflame-nova">Frostflame Nova</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/repulsion">Русский</a> · <a href="/de/skills/repulsion">Deutsch</a> · <a href="/fr/skills/repulsion">Français</a> · <a href="/es/skills/repulsion">Español</a> · <a href="/pt/skills/repulsion">Português</a> · <a href="/ko/skills/repulsion">한국어</a> · <a href="/ja/skills/repulsion">日本語</a> · <a href="/tw/skills/repulsion">繁體中文</a></p></main></div>
   </body>
 </html>

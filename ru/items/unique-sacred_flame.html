@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Священное пламя</h1><p>Скипетр святыни · Скипетр</p><ul><li>Дух: 50</li><li>Требования: уровень 55, сила 17, интеллект 38</li></ul><ul><li>50% уменьшение духа</li><li>Наносит (40-60)% урона в виде дополнительного урона от огня</li><li>Союзники в вашем присутствии регенерируют (2-3)% от их максимума здоровья в секунду</li><li>Союзники в вашем присутствии наносят (20-30)% от урона в виде дополнительного урона от огня</li><li>Враги в вашем присутствии сопротивляются урону от стихий, основываясь на их наименьшем сопротивлении</li><li>Даёт умение: Спасение от огня</li></ul><h3>О предмете: Священное пламя</h3><p>Священное пламя — уникальный предмет в Path of Exile 2 на базе «Скипетр святыни», тип: Скипетр. Требуется: уровень 55, сила 17, интеллект 38.</p><h3>Даёт умение: Спасение от огня</h3><p>Герой излучает ауру, которая повышает сопротивление огню у героя и союзников в его присутствии.</p><h3>База предмета</h3><p><a href="/ru/items/FourSceptre6a">Храмовый скипетр</a></p><h3>Другие уникальные: Скипетр</h3><p><a href="/ru/items/unique-the_sands_of_time">Пески времени</a> · <a href="/ru/items/unique-sylvan_s_effigy">Чучело сильвана</a> · <a href="/ru/items/unique-guiding_palm">Направляющая длань</a> · <a href="/ru/items/unique-guiding_palm_of_the_eye">Направляющая длань ока</a> · <a href="/ru/items/unique-guiding_palm_of_the_heart">Направляющая длань сердца</a> · <a href="/ru/items/unique-guiding_palm_of_the_mind">Направляющая длань разума</a> · <a href="/ru/items/unique-palm_of_the_dreamer">Длань Спящего</a> · <a href="/ru/items/unique-death_s_hand">Рука смерти</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-sacred_flame">English</a></p></main></div>

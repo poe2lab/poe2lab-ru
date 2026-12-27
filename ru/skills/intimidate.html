@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/intimidate" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/intimidate" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/intimidate" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/intimidate" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/intimidate" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/intimidate" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/intimidate" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/intimidate" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/intimidate" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/intimidate" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Устрашение (Intimidate)","item":"https://poe2lab.net/ru/skills/intimidate"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Устрашение</h1><p>Герой издаёт боевой клич, устрашая ближайших врагов и улучшая последующие атаки ближнего боя так, что они вызывают срабатывание наносящей урон ударной волны при попадании. Умение можно использовать во время перезарядки, потратив заряд выносливости.</p><ul><li>Боевой клич, Атака, Активатор, Ближний бой, Область, Кольцо</li><li>Расход на 20 ур.: 85 маны</li></ul><h3>О камне: Устрашение</h3><p>Устрашение — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 46 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Мана</th></tr><tr><td>1</td><td>19</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>46</td></tr><tr><td>15</td><td>64</td></tr><tr><td>20</td><td>85</td></tr></table><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/infernal-empowerment">Адское улучшение</a> · <a href="/ru/skills/brutality-i">Жестокость I</a> · <a href="/ru/skills/tireless">Неутомимость</a> · <a href="/ru/skills/brutality-ii">Жестокость II</a> · <a href="/ru/skills/raging-cry">Свирепый клич</a> · <a href="/ru/skills/lifetap">Жизнеотвод</a> · <a href="/ru/skills/cooldown-recovery-i">Ускорение перезарядки I</a> · <a href="/ru/skills/corrupting-cry-i">Оскверняющий клич I</a> · <a href="/ru/skills/brink-ii">Порог II</a> · <a href="/ru/skills/cooldown-recovery-ii">Ускорение перезарядки II</a> · <a href="/ru/skills/echoing-cry">Отдающийся крик</a> · <a href="/ru/skills/stun-ii">Оглушение II</a> · <a href="/ru/skills/heft">Тяжесть</a> · <a href="/ru/skills/close-combat-ii">Бой вплотную II</a> · <a href="/ru/skills/corrupting-cry-ii">Оскверняющий клич II</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/blade-plunge">Прокол земли</a> · <a href="/ru/skills/earthrend">Разрез земли</a> · <a href="/ru/skills/rain-of-steel">Дождь из стали</a> · <a href="/ru/skills/blade-conduit">Проводящий клинок</a> · <a href="/ru/skills/bloodied-blade">Окровавленный клинок</a> · <a href="/ru/skills/charged-slash">Заряженный разрез</a> · <a href="/ru/skills/cyclone">Вихрь</a> · <a href="/ru/skills/engage">Наступление</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/intimidate">English</a> · <a href="/de/skills/intimidate">Deutsch</a> · <a href="/ko/skills/intimidate">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Устрашение</h1><p>Герой издаёт боевой клич, устрашая ближайших врагов и улучшая последующие атаки ближнего боя так, что они вызывают срабатывание наносящей урон ударной волны при попадании. Умение можно использовать во время перезарядки, потратив заряд выносливости.</p><ul><li>Боевой клич, Атака, Активатор, Ближний бой, Область, Кольцо</li><li>Расход на 20 ур.: 85 маны</li></ul><h3>О камне: Устрашение</h3><p>Устрашение — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 46 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Мана</th></tr><tr><td>1</td><td>19</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>46</td></tr><tr><td>15</td><td>64</td></tr><tr><td>20</td><td>85</td></tr></table><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/infernal-empowerment">Адское улучшение</a> · <a href="/ru/skills/brutality-i">Жестокость I</a> · <a href="/ru/skills/tireless">Неутомимость</a> · <a href="/ru/skills/brutality-ii">Жестокость II</a> · <a href="/ru/skills/raging-cry">Свирепый клич</a> · <a href="/ru/skills/lifetap">Жизнеотвод</a> · <a href="/ru/skills/cooldown-recovery-i">Ускорение перезарядки I</a> · <a href="/ru/skills/corrupting-cry-i">Оскверняющий клич I</a> · <a href="/ru/skills/brink-ii">Порог II</a> · <a href="/ru/skills/cooldown-recovery-ii">Ускорение перезарядки II</a> · <a href="/ru/skills/echoing-cry">Отдающийся крик</a> · <a href="/ru/skills/stun-ii">Оглушение II</a> · <a href="/ru/skills/heft">Тяжесть</a> · <a href="/ru/skills/close-combat-ii">Бой вплотную II</a> · <a href="/ru/skills/corrupting-cry-ii">Оскверняющий клич II</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/blade-plunge">Прокол земли</a> · <a href="/ru/skills/earthrend">Разрез земли</a> · <a href="/ru/skills/rain-of-steel">Дождь из стали</a> · <a href="/ru/skills/blade-conduit">Проводящий клинок</a> · <a href="/ru/skills/bloodied-blade">Окровавленный клинок</a> · <a href="/ru/skills/charged-slash">Заряженный разрез</a> · <a href="/ru/skills/cyclone">Вихрь</a> · <a href="/ru/skills/engage">Наступление</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/intimidate">English</a> · <a href="/de/skills/intimidate">Deutsch</a> · <a href="/fr/skills/intimidate">Français</a> · <a href="/es/skills/intimidate">Español</a> · <a href="/pt/skills/intimidate">Português</a> · <a href="/ko/skills/intimidate">한국어</a> · <a href="/ja/skills/intimidate">日本語</a> · <a href="/tw/skills/intimidate">繁體中文</a></p></main></div>
   </body>
 </html>

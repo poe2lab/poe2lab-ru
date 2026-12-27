@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>The Mutable Star</h1><p>Cleric Vestments · Body Armour</p><ul><li>Armour: 488</li><li>Energy Shield: 143</li><li>Requires: level 45, Strength 41, Intelligence 41</li></ul><ul><li>(100-150)% increased Armour and Energy Shield</li><li>(50-100)% increased Energy Shield Recharge Rate</li><li>(25-35) Life Regeneration per second</li><li>(30-50)% reduced Duration of Bleeding on You</li><li>(30-50)% reduced Ignite Duration on you</li><li>Defend against Hits as though you had 1% more Armour per 1% current Energy Shield</li></ul><h3>About The Mutable Star</h3><p>The Mutable Star is a unique item in Path of Exile 2 based on Cleric Vestments, type: Body Armour. Requires: level 45, Strength 41, Intelligence 41. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourBodyStrInt7">Cleric Vestments</a></p><h3>Other uniques: Body Armour</h3><p><a href="/items/unique-gloamgown">Gloamgown</a> · <a href="/items/unique-irongrasp">Irongrasp</a> · <a href="/items/unique-perfidy">Perfidy</a> · <a href="/items/unique-the_sunken_vessel">The Sunken Vessel</a> · <a href="/items/unique-widow_s_reign">Widow's Reign</a> · <a href="/items/unique-loreweave">Loreweave</a> · <a href="/items/unique-lightning_coil">Lightning Coil</a> · <a href="/items/unique-the_covenant">The Covenant</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-the_mutable_star">Русский</a></p></main></div>

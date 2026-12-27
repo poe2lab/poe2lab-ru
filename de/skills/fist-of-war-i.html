@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/fist-of-war-i" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/fist-of-war-i" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/fist-of-war-i" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/fist-of-war-i" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/fist-of-war-i" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/fist-of-war-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/fist-of-war-i" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/fist-of-war-i" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/fist-of-war-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/fist-of-war-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Faust des Krieges I (Fist of War I)","item":"https://poe2lab.net/de/skills/fist-of-war-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Faust des Krieges I</h1><p>Unterstützt Hiebe, die Ihr selbst benutzt und gewährt alle paar Sekunden eine mächtige Ahnenstärkung.</p><ul><li>Angriffe mit unterstützten Fertigkeiten werden durch Ahnen verstärkt, nicht mehr als einmal alle 6 Sekunden</li></ul><h3>Über Faust des Krieges I</h3><p>Faust des Krieges I ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 1. Passt zu 19 von 314 Fertigkeiten.</p><h3>Andere Ränge dieser Unterstützung</h3><p><a href="/de/skills/fist-of-war-ii">Faust des Krieges II</a> · <a href="/de/skills/fist-of-war-iii">Faust des Krieges III</a></p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/earthquake">Erdbeben</a> · <a href="/de/skills/forge-hammer">Schmiedehammer</a> · <a href="/de/skills/furious-slam">Wütender Hieb</a> · <a href="/de/skills/hammer-of-the-gods">Hammer der Götter</a> · <a href="/de/skills/pounce">Sprung</a> · <a href="/de/skills/rolling-slam">Rollender Hieb</a> · <a href="/de/skills/sunder">Verwüsten</a> · <a href="/de/skills/supercharged-slam">Supergeladener Hieb</a> · <a href="/de/skills/thunderous-leap">Tosender Sprung</a> · <a href="/de/skills/vaulting-impact">Sprungeinschlag</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/fist-of-war-i">English</a> · <a href="/ru/skills/fist-of-war-i">Русский</a> · <a href="/ko/skills/fist-of-war-i">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Faust des Krieges I</h1><p>Unterstützt Hiebe, die Ihr selbst benutzt und gewährt alle paar Sekunden eine mächtige Ahnenstärkung.</p><ul><li>Angriffe mit unterstützten Fertigkeiten werden durch Ahnen verstärkt, nicht mehr als einmal alle 6 Sekunden</li></ul><h3>Über Faust des Krieges I</h3><p>Faust des Krieges I ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 1. Passt zu 19 von 314 Fertigkeiten.</p><h3>Andere Ränge dieser Unterstützung</h3><p><a href="/de/skills/fist-of-war-ii">Faust des Krieges II</a> · <a href="/de/skills/fist-of-war-iii">Faust des Krieges III</a></p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/earthquake">Erdbeben</a> · <a href="/de/skills/forge-hammer">Schmiedehammer</a> · <a href="/de/skills/furious-slam">Wütender Hieb</a> · <a href="/de/skills/hammer-of-the-gods">Hammer der Götter</a> · <a href="/de/skills/pounce">Sprung</a> · <a href="/de/skills/rolling-slam">Rollender Hieb</a> · <a href="/de/skills/sunder">Verwüsten</a> · <a href="/de/skills/supercharged-slam">Supergeladener Hieb</a> · <a href="/de/skills/thunderous-leap">Tosender Sprung</a> · <a href="/de/skills/vaulting-impact">Sprungeinschlag</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/fist-of-war-i">English</a> · <a href="/ru/skills/fist-of-war-i">Русский</a> · <a href="/fr/skills/fist-of-war-i">Français</a> · <a href="/es/skills/fist-of-war-i">Español</a> · <a href="/pt/skills/fist-of-war-i">Português</a> · <a href="/ko/skills/fist-of-war-i">한국어</a> · <a href="/ja/skills/fist-of-war-i">日本語</a> · <a href="/tw/skills/fist-of-war-i">繁體中文</a></p></main></div>
   </body>
 </html>

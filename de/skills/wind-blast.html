@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/wind-blast" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/wind-blast" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/wind-blast" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/wind-blast" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/wind-blast" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/wind-blast" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/wind-blast" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/wind-blast" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/wind-blast" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/wind-blast" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Windstoß (Wind Blast)","item":"https://poe2lab.net/de/skills/wind-blast"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Windstoß</h1><p>Schlagt Gegner in Reichweite, indem Ihr beim Schwingen einen Windstoß generiert. Gegner werden benommen gemacht und je nach Entfernung zu Euch zurückgestoßen.</p><ul><li>Angriff, Nahkampf, Wirkungsbereich, Wind</li><li>Kosten auf Stufe 20: 63 Mana</li></ul><h3>Über Windstoß</h3><p>Windstoß ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 3 geschliffen. Passende Unterstützungen: 226 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Waffenschaden</th><th>Mana</th></tr><tr><td>1</td><td>95%</td><td>9</td></tr><tr><td>5</td><td>135%</td><td>15</td></tr><tr><td>10</td><td>182%</td><td>26</td></tr><tr><td>15</td><td>232%</td><td>42</td></tr><tr><td>20</td><td>296%</td><td>63</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>20% mehr Schaden bei Gegnern innerhalb von 1.5 Metern von Euch, bis runter zu keinem Bonus bei 4 Metern oder weiter</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/rapid-attacks-i">Schnelle Angriffe I</a> · <a href="/de/skills/stun-i">Betäuben I</a> · <a href="/de/skills/brutality-i">Brutalität I</a> · <a href="/de/skills/punch-through">Durchschlag</a> · <a href="/de/skills/stun-ii">Betäuben II</a> · <a href="/de/skills/relentless-stun">Erbarmungsloses Betäuben</a> · <a href="/de/skills/pure-brutality">Reine Brutalität</a> · <a href="/de/skills/heft">Muskelkraft</a> · <a href="/de/skills/fan-the-flames-i">Funkenflug I</a> · <a href="/de/skills/fan-the-flames-ii">Funkenflug II</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/staggering-palm">Wuchtige Hand</a> · <a href="/de/skills/falling-thunder">Donnergrollen</a> · <a href="/de/skills/flicker-strike">Flimmerschlag</a> · <a href="/de/skills/frozen-locus">Gefrorener Locus</a> · <a href="/de/skills/gathering-storm">Heranziehender Sturm</a> · <a href="/de/skills/glacial-cascade">Frostwelle</a> · <a href="/de/skills/hand-of-chayula">Hand von Chayula</a> · <a href="/de/skills/ice-strike">Eisschlag</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/wind-blast">English</a> · <a href="/ru/skills/wind-blast">Русский</a> · <a href="/ko/skills/wind-blast">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Windstoß</h1><p>Schlagt Gegner in Reichweite, indem Ihr beim Schwingen einen Windstoß generiert. Gegner werden benommen gemacht und je nach Entfernung zu Euch zurückgestoßen.</p><ul><li>Angriff, Nahkampf, Wirkungsbereich, Wind</li><li>Kosten auf Stufe 20: 63 Mana</li></ul><h3>Über Windstoß</h3><p>Windstoß ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 3 geschliffen. Passende Unterstützungen: 226 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Waffenschaden</th><th>Mana</th></tr><tr><td>1</td><td>95%</td><td>9</td></tr><tr><td>5</td><td>135%</td><td>15</td></tr><tr><td>10</td><td>182%</td><td>26</td></tr><tr><td>15</td><td>232%</td><td>42</td></tr><tr><td>20</td><td>296%</td><td>63</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>20% mehr Schaden bei Gegnern innerhalb von 1.5 Metern von Euch, bis runter zu keinem Bonus bei 4 Metern oder weiter</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/rapid-attacks-i">Schnelle Angriffe I</a> · <a href="/de/skills/stun-i">Betäuben I</a> · <a href="/de/skills/brutality-i">Brutalität I</a> · <a href="/de/skills/punch-through">Durchschlag</a> · <a href="/de/skills/stun-ii">Betäuben II</a> · <a href="/de/skills/relentless-stun">Erbarmungsloses Betäuben</a> · <a href="/de/skills/pure-brutality">Reine Brutalität</a> · <a href="/de/skills/heft">Muskelkraft</a> · <a href="/de/skills/fan-the-flames-i">Funkenflug I</a> · <a href="/de/skills/fan-the-flames-ii">Funkenflug II</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/staggering-palm">Wuchtige Hand</a> · <a href="/de/skills/falling-thunder">Donnergrollen</a> · <a href="/de/skills/flicker-strike">Flimmerschlag</a> · <a href="/de/skills/frozen-locus">Gefrorener Locus</a> · <a href="/de/skills/gathering-storm">Heranziehender Sturm</a> · <a href="/de/skills/glacial-cascade">Frostwelle</a> · <a href="/de/skills/hand-of-chayula">Hand von Chayula</a> · <a href="/de/skills/ice-strike">Eisschlag</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/wind-blast">English</a> · <a href="/ru/skills/wind-blast">Русский</a> · <a href="/fr/skills/wind-blast">Français</a> · <a href="/es/skills/wind-blast">Español</a> · <a href="/pt/skills/wind-blast">Português</a> · <a href="/ko/skills/wind-blast">한국어</a> · <a href="/ja/skills/wind-blast">日本語</a> · <a href="/tw/skills/wind-blast">繁體中文</a></p></main></div>
   </body>
 </html>

@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/molten-blast" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/molten-blast" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/molten-blast" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/molten-blast" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/molten-blast" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/molten-blast" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/molten-blast" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/molten-blast" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/molten-blast" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/molten-blast" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Geschmolzene Explosion (Molten Blast)","item":"https://poe2lab.net/de/skills/molten-blast"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Geschmolzene Explosion</h1><p>Ritzt geschmolzenes Gestein aus dem Boden und schleudert es auf das Ziel. Das Projektil explodiert beim Aufprall, fügt Gegnern Schaden zu und verstreut Schrapnell in einem kegelförmigen Bereich hinter sich.</p><ul><li>Angriff, Projektil, Wirkungsbereich, Feuer</li><li>Kosten auf Stufe 20: 40 Mana</li></ul><h3>Über Geschmolzene Explosion</h3><p>Geschmolzene Explosion ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 5 geschliffen. Passende Unterstützungen: 221 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Waffenschaden</th><th>Mana</th></tr><tr><td>1</td><td>65%</td><td>6</td></tr><tr><td>5</td><td>94%</td><td>10</td></tr><tr><td>10</td><td>133%</td><td>17</td></tr><tr><td>15</td><td>185%</td><td>27</td></tr><tr><td>20</td><td>265%</td><td>40</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>30% Chance, bei Treffer Anfälligkeit zu verursachen</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/multishot-i">Mehrfachschuss I</a> · <a href="/de/skills/ignite-i">Entzünden I</a> · <a href="/de/skills/fire-attunement">Feuereinstimmung</a> · <a href="/de/skills/ricochet-i">Querschläger I</a> · <a href="/de/skills/fiery-death">Feuriger Tod</a> · <a href="/de/skills/elemental-armament-ii">Elementare Bewaffnung II</a> · <a href="/de/skills/salvo">Salve</a> · <a href="/de/skills/fire-exposure">Feuer-Anfälligkeit</a> · <a href="/de/skills/retreat-ii">Rückzug II</a> · <a href="/de/skills/searing-flame-i">Sengende Flamme I</a> · <a href="/de/skills/burst-nova">Berstende Nova</a> · <a href="/de/skills/hit-and-run">Zuschlagen und Zurückziehen</a> · <a href="/de/skills/pierce-iii">Durchbohren III</a> · <a href="/de/skills/retreat-iii">Rückzug III</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/ancestral-cry">Schrei der Ahnen</a> · <a href="/de/skills/forge-hammer">Schmiedehammer</a> · <a href="/de/skills/infernal-cry">Höllischer Schrei</a> · <a href="/de/skills/molten-forge">Glühender Amboss</a> · <a href="/de/skills/perfect-strike">Perfekter Schlag</a> · <a href="/de/skills/volcanic-fissure">Vulkanische Spalte</a> · <a href="/de/skills/ancestral-warrior-totem">Ahnenkrieger-Totem</a> · <a href="/de/skills/armour-breaker">Rüstungsbrecher</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/molten-blast">English</a> · <a href="/ru/skills/molten-blast">Русский</a> · <a href="/ko/skills/molten-blast">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Geschmolzene Explosion</h1><p>Ritzt geschmolzenes Gestein aus dem Boden und schleudert es auf das Ziel. Das Projektil explodiert beim Aufprall, fügt Gegnern Schaden zu und verstreut Schrapnell in einem kegelförmigen Bereich hinter sich.</p><ul><li>Angriff, Projektil, Wirkungsbereich, Feuer</li><li>Kosten auf Stufe 20: 40 Mana</li></ul><h3>Über Geschmolzene Explosion</h3><p>Geschmolzene Explosion ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 5 geschliffen. Passende Unterstützungen: 221 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Waffenschaden</th><th>Mana</th></tr><tr><td>1</td><td>65%</td><td>6</td></tr><tr><td>5</td><td>94%</td><td>10</td></tr><tr><td>10</td><td>133%</td><td>17</td></tr><tr><td>15</td><td>185%</td><td>27</td></tr><tr><td>20</td><td>265%</td><td>40</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>30% Chance, bei Treffer Anfälligkeit zu verursachen</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/multishot-i">Mehrfachschuss I</a> · <a href="/de/skills/ignite-i">Entzünden I</a> · <a href="/de/skills/fire-attunement">Feuereinstimmung</a> · <a href="/de/skills/ricochet-i">Querschläger I</a> · <a href="/de/skills/fiery-death">Feuriger Tod</a> · <a href="/de/skills/elemental-armament-ii">Elementare Bewaffnung II</a> · <a href="/de/skills/salvo">Salve</a> · <a href="/de/skills/fire-exposure">Feuer-Anfälligkeit</a> · <a href="/de/skills/retreat-ii">Rückzug II</a> · <a href="/de/skills/searing-flame-i">Sengende Flamme I</a> · <a href="/de/skills/burst-nova">Berstende Nova</a> · <a href="/de/skills/hit-and-run">Zuschlagen und Zurückziehen</a> · <a href="/de/skills/pierce-iii">Durchbohren III</a> · <a href="/de/skills/retreat-iii">Rückzug III</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/ancestral-cry">Schrei der Ahnen</a> · <a href="/de/skills/forge-hammer">Schmiedehammer</a> · <a href="/de/skills/infernal-cry">Höllischer Schrei</a> · <a href="/de/skills/molten-forge">Glühender Amboss</a> · <a href="/de/skills/perfect-strike">Perfekter Schlag</a> · <a href="/de/skills/volcanic-fissure">Vulkanische Spalte</a> · <a href="/de/skills/ancestral-warrior-totem">Ahnenkrieger-Totem</a> · <a href="/de/skills/armour-breaker">Rüstungsbrecher</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/molten-blast">English</a> · <a href="/ru/skills/molten-blast">Русский</a> · <a href="/fr/skills/molten-blast">Français</a> · <a href="/es/skills/molten-blast">Español</a> · <a href="/pt/skills/molten-blast">Português</a> · <a href="/ko/skills/molten-blast">한국어</a> · <a href="/ja/skills/molten-blast">日本語</a> · <a href="/tw/skills/molten-blast">繁體中文</a></p></main></div>
   </body>
 </html>

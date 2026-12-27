@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Agnar</h1><p>Vampiric Longsword · Two Hand Sword</p><ul><li>Physical Damage: 15–25</li><li>Critical Hit Chance: 11.83%</li><li>Attacks per Second: 1.25</li><li>Requires: level 9, Strength 14, Dexterity 11</li></ul><ul><li>Leeches (8-12)% of Physical Damage as Life</li><li>Hits with this Weapon have (2-4) to (5-7) Added Cold Damage per Player Level</li><li>+(5-8)% to Critical Hit Chance</li><li>+(10-20)% to Critical Damage Bonus</li><li>Hits with this Weapon Penetrate 50% Cold Resistance against Frozen Enemies</li><li>(50-100)% increased Immobilisation Buildup</li><li>Life Leech recovers based on your Cold damage as well as Physical damage</li><li>Grants Skill: Fangs of Agnar</li></ul><h3>About Agnar</h3><p>Agnar is a unique item in Path of Exile 2 based on Vampiric Longsword, type: Two Hand Sword. Requires: level 9, Strength 14, Dexterity 11. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Fangs of Agnar</h3><p>Swing your Sword once to each side, creating two walls of fang-like Ice Crystals before you. Then coat your blade in ice before Slamming it down, dealing damage and destroying Crystals in the area.</p><h3>Item base</h3><p><a href="/items/FourTwoHandSword3">Vampiric Longsword</a></p><h3>Other uniques: Two Hand Sword</h3><p><a href="/items/unique-shiversting">Shiversting</a> · <a href="/items/unique-edge_of_confluence">Edge of Confluence</a> · <a href="/items/unique-hiltless">Hiltless</a> · <a href="/items/unique-oro_s_sacrifice">Oro's Sacrifice</a> · <a href="/items/unique-makoto">Makoto</a> · <a href="/items/unique-sable_edge">Sable Edge</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-agnar">Русский</a></p></main></div>

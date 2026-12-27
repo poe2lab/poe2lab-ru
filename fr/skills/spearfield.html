@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Champ de lances (Spearfield) — aptitude — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Champ de lances (Spearfield) — aptitude de Path of Exile 2. Poignarde le sol, faisant jaillir une multitude de lances dans une vaste zone au sol devant vous.…" />
+    <link rel="canonical" href="https://poe2lab.net/fr/skills/spearfield" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/spearfield" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/spearfield" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/spearfield" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/spearfield" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/spearfield" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/spearfield" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/spearfield" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/spearfield" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/spearfield" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/spearfield" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Champ de lances (Spearfield)","item":"https://poe2lab.net/fr/skills/spearfield"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/fr/skills/spearfield" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Champ de lances (Spearfield) — aptitude — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Champ de lances (Spearfield) — aptitude de Path of Exile 2. Poignarde le sol, faisant jaillir une multitude de lances dans une vaste zone au sol devant vous.…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Champ de lances</h1><p>Poignarde le sol, faisant jaillir une multitude de lances dans une vaste zone au sol devant vous. Les lances persistent pendant une certaine durée ou explosent lorsque les ennemis les touchent, leur infligeant des dégâts et les Mutilant.</p><ul><li>Attaque, Mêlée, Zone d'effet, Prolongée, Durée, Péril</li><li>Coût au niveau 20 : 39 Mana</li></ul><h3>À propos : Champ de lances</h3><p>Champ de lances est une gemme d'aptitude de Path of Exile 2. Se taille dans une gemme brute de niveau 5 ou plus. Soutiens compatibles : 228 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Dégâts de l'arme</th><th>Mana</th></tr><tr><td>1</td><td>50%</td><td>5</td></tr><tr><td>5</td><td>73%</td><td>9</td></tr><tr><td>10</td><td>103%</td><td>16</td></tr><tr><td>15</td><td>142%</td><td>26</td></tr><tr><td>20</td><td>204%</td><td>39</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>Les Périls créés par cette Aptitude ont 10% de Chances cumulatives de se Réarmer</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/slow-potency">Ralentissement intense</a> · <a href="/fr/skills/rage-i">Rage I</a> · <a href="/fr/skills/surprise-attack">Attaque surprise</a> · <a href="/fr/skills/brutality-ii">Brutalité II</a> · <a href="/fr/skills/prolonged-duration-ii">Durée prolongée II</a> · <a href="/fr/skills/delayed-reaction">Réaction retardée</a> · <a href="/fr/skills/rage-ii">Rage II</a> · <a href="/fr/skills/controlled-hazard">Péril contrôlé</a> · <a href="/fr/skills/rearm-ii">Réarmement II</a> · <a href="/fr/skills/rage-iii">Rage III</a> · <a href="/fr/skills/rearm-i">Réarmement I</a> · <a href="/fr/skills/mana-leech">Drain de mana</a> · <a href="/fr/skills/close-combat-i">Combat rapproché I</a> · <a href="/fr/skills/magnified-area-ii">Zone agrandie II</a> · <a href="/fr/skills/pursuit-iii">Poursuite III</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/fangs-of-frost">Crocs de givre</a> · <a href="/fr/skills/rapid-assault">Assaut rapide</a> · <a href="/fr/skills/storm-lance">Lance de tempête</a> · <a href="/fr/skills/wind-serpents-fury">Furie du serpent des vents</a> · <a href="/fr/skills/blood-hunt">Traque sanguinaire</a> · <a href="/fr/skills/bloodhounds-mark">Marque du limier</a> · <a href="/fr/skills/cull-the-weak">Exécution des faibles</a> · <a href="/fr/skills/disengage">Désengagement</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/spearfield">English</a> · <a href="/ru/skills/spearfield">Русский</a> · <a href="/de/skills/spearfield">Deutsch</a> · <a href="/es/skills/spearfield">Español</a> · <a href="/pt/skills/spearfield">Português</a> · <a href="/ko/skills/spearfield">한국어</a> · <a href="/ja/skills/spearfield">日本語</a> · <a href="/tw/skills/spearfield">繁體中文</a></p></main></div>
+  </body>
+</html>

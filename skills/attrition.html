@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/attrition" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/attrition" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/attrition" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/attrition" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/attrition" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/attrition" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/attrition" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/attrition" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/attrition" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/attrition" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Attrition","item":"https://poe2lab.net/skills/attrition"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Attrition</h1><p>While active, causes you to deal more Hit damage to Rare and Unique enemies the longer you've been fighting them, and gain Culling Strike against them once you've been fighting them for long enough.</p><ul><li>Buff, Persistent</li><li>Reservation: 30 Spirit</li></ul><h3>About Attrition</h3><p>Attrition is a spirit gem in Path of Exile 2: a persistent effect that reserves Spirit. Cut from an uncut gem of level 4 or higher. Compatible supports: 33 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Spirit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effect of 20% quality</h3><ul><li>You have Culling Strike against Rare and Unique enemies that have been in your Presence for a total of at least -5 seconds</li></ul><h3>Recommended supports</h3><p><a href="/skills/precision-i">Precision I</a> · <a href="/skills/vitality-i">Vitality I</a> · <a href="/skills/direstrike-i">Direstrike I</a> · <a href="/skills/herbalism-i">Herbalism I</a> · <a href="/skills/cool-headed">Cool Headed</a> · <a href="/skills/strong-hearted">Strong Hearted</a> · <a href="/skills/vitality-ii">Vitality II</a> · <a href="/skills/precision-ii">Precision II</a></p><h3>Similar skills</h3><p><a href="/skills/defiance-banner">Defiance Banner</a> · <a href="/skills/dread-banner">Dread Banner</a> · <a href="/skills/shard-scavenger">Shard Scavenger</a> · <a href="/skills/war-banner">War Banner</a> · <a href="/skills/charge-regulation">Charge Regulation</a> · <a href="/skills/herald-of-thunder">Herald of Thunder</a> · <a href="/skills/overwhelming-presence">Overwhelming Presence</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/attrition">Русский</a> · <a href="/de/skills/attrition">Deutsch</a> · <a href="/ko/skills/attrition">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Attrition</h1><p>While active, causes you to deal more Hit damage to Rare and Unique enemies the longer you've been fighting them, and gain Culling Strike against them once you've been fighting them for long enough.</p><ul><li>Buff, Persistent</li><li>Reservation: 30 Spirit</li></ul><h3>About Attrition</h3><p>Attrition is a spirit gem in Path of Exile 2: a persistent effect that reserves Spirit. Cut from an uncut gem of level 4 or higher. Compatible supports: 33 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Spirit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effect of 20% quality</h3><ul><li>You have Culling Strike against Rare and Unique enemies that have been in your Presence for a total of at least -5 seconds</li></ul><h3>Recommended supports</h3><p><a href="/skills/precision-i">Precision I</a> · <a href="/skills/vitality-i">Vitality I</a> · <a href="/skills/direstrike-i">Direstrike I</a> · <a href="/skills/herbalism-i">Herbalism I</a> · <a href="/skills/cool-headed">Cool Headed</a> · <a href="/skills/strong-hearted">Strong Hearted</a> · <a href="/skills/vitality-ii">Vitality II</a> · <a href="/skills/precision-ii">Precision II</a></p><h3>Similar skills</h3><p><a href="/skills/defiance-banner">Defiance Banner</a> · <a href="/skills/dread-banner">Dread Banner</a> · <a href="/skills/shard-scavenger">Shard Scavenger</a> · <a href="/skills/war-banner">War Banner</a> · <a href="/skills/charge-regulation">Charge Regulation</a> · <a href="/skills/herald-of-thunder">Herald of Thunder</a> · <a href="/skills/overwhelming-presence">Overwhelming Presence</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/attrition">Русский</a> · <a href="/de/skills/attrition">Deutsch</a> · <a href="/fr/skills/attrition">Français</a> · <a href="/es/skills/attrition">Español</a> · <a href="/pt/skills/attrition">Português</a> · <a href="/ko/skills/attrition">한국어</a> · <a href="/ja/skills/attrition">日本語</a> · <a href="/tw/skills/attrition">繁體中文</a></p></main></div>
   </body>
 </html>

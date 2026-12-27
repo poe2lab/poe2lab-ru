@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/splinter-totem-i" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/splinter-totem-i" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/splinter-totem-i" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/splinter-totem-i" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/splinter-totem-i" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/splinter-totem-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/splinter-totem-i" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/splinter-totem-i" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/splinter-totem-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/splinter-totem-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Splinter Totem I","item":"https://poe2lab.net/skills/splinter-totem-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Splinter Totem I</h1><p>Supports Skills which create Totems, preventing having more than one active Totem but causing that Totem to splinter into smaller versions of itself after it uses an Attack or Spell, with each Totem becoming less effective. Each splintered Totem can further splinter, up to a maximum. Does not Support Skills used by Minions. Only one Totem can be splintering at a time.</p><ul><li>Supported Skills can only have one active Totem</li><li>Totems created by Supported Skills can splinter up to 2 times</li><li>Totems created by Supported Skills have 20% less / area of effect for each time they have splintered</li><li>Totems created by Supported Skills deal 20% less damage for each time they have splintered</li><li>Totems created by Supported Skills splinter after / performing 1 action</li></ul><h3>About Splinter Totem I</h3><p>Splinter Totem I is a support gem in Path of Exile 2. Support gem level: 3. Fits 7 of 314 skills.</p><h3>Other tiers of this support</h3><p><a href="/skills/splinter-totem-ii">Splinter Totem II</a></p><h3>Recommended for skills</h3><p><a href="/skills/shockwave-totem">Shockwave Totem</a> · <a href="/skills/spell-totem">Spell Totem</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/splinter-totem-i">Русский</a> · <a href="/de/skills/splinter-totem-i">Deutsch</a> · <a href="/ko/skills/splinter-totem-i">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Splinter Totem I</h1><p>Supports Skills which create Totems, preventing having more than one active Totem but causing that Totem to splinter into smaller versions of itself after it uses an Attack or Spell, with each Totem becoming less effective. Each splintered Totem can further splinter, up to a maximum. Does not Support Skills used by Minions. Only one Totem can be splintering at a time.</p><ul><li>Supported Skills can only have one active Totem</li><li>Totems created by Supported Skills can splinter up to 2 times</li><li>Totems created by Supported Skills have 20% less / area of effect for each time they have splintered</li><li>Totems created by Supported Skills deal 20% less damage for each time they have splintered</li><li>Totems created by Supported Skills splinter after / performing 1 action</li></ul><h3>About Splinter Totem I</h3><p>Splinter Totem I is a support gem in Path of Exile 2. Support gem level: 3. Fits 7 of 314 skills.</p><h3>Other tiers of this support</h3><p><a href="/skills/splinter-totem-ii">Splinter Totem II</a></p><h3>Recommended for skills</h3><p><a href="/skills/shockwave-totem">Shockwave Totem</a> · <a href="/skills/spell-totem">Spell Totem</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/splinter-totem-i">Русский</a> · <a href="/de/skills/splinter-totem-i">Deutsch</a> · <a href="/fr/skills/splinter-totem-i">Français</a> · <a href="/es/skills/splinter-totem-i">Español</a> · <a href="/pt/skills/splinter-totem-i">Português</a> · <a href="/ko/skills/splinter-totem-i">한국어</a> · <a href="/ja/skills/splinter-totem-i">日本語</a> · <a href="/tw/skills/splinter-totem-i">繁體中文</a></p></main></div>
   </body>
 </html>

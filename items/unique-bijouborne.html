@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Bijouborne</h1><p>Double Belt · Belt</p><ul><li>Requires: level 44</li></ul><ul><li>Has (1-2) Charm Slot</li><li>(20-30)% increased Charm Charges gained</li><li>+(50-100) to maximum Mana</li><li>(10-50)% reduced Charm Effect Duration</li><li>+(15-25) to Dexterity</li><li>Has 2 Charm Slots</li><li>(20-30)% increased Charm Charges gained</li><li>Grants Skill: Cast on Charm Use</li></ul><h3>About Bijouborne</h3><p>Bijouborne is a unique item in Path of Exile 2 based on Double Belt, type: Belt. Requires: level 44.</p><h3>Grants skill: Cast on Charm Use</h3><p>While active, gains Energy when one of your Charms is used and triggers socketed Spells on reaching maximum Energy.</p><h3>Item base</h3><p><a href="/items/FourBelt8">Double Belt</a></p><h3>Other uniques: Belt</h3><p><a href="/items/unique-solerai_s_radiance">Solerai's Radiance</a> · <a href="/items/unique-coward_s_legacy">Coward's Legacy</a> · <a href="/items/unique-meginord_s_girdle">Meginord's Girdle</a> · <a href="/items/unique-headhunter">Headhunter</a> · <a href="/items/unique-siegebreaker">Siegebreaker</a> · <a href="/items/unique-waistgate">Waistgate</a> · <a href="/items/unique-cat_o_nine_tails">Cat O' Nine Tails</a> · <a href="/items/unique-ingenuity">Ingenuity</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-bijouborne">Русский</a></p></main></div>

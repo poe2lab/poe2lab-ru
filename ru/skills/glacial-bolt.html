@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/glacial-bolt" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/glacial-bolt" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/glacial-bolt" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/glacial-bolt" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/glacial-bolt" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Леденящий болт (Glacial Bolt)","item":"https://poe2lab.net/ru/skills/glacial-bolt"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Леденящий болт</h1><p>Заряжает самострел леденящими болтами, которые создают две стены из ледяных кристаллов в конце полёта.</p><ul><li>Атака, Боеприпас, Снаряд, Область, Холод, Длится</li></ul><h3>О камне: Леденящий болт</h3><p>Леденящий болт — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 7. Подходит поддержек: 202 из 585.</p><h3>Эффект качества 20%</h3><ul><li>+2 Bolts loaded per clip</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/fortress-i">Крепость I</a> · <a href="/ru/skills/crystalline-shards">Кристальные осколки</a> · <a href="/ru/skills/fortress-ii">Крепость II</a> · <a href="/ru/skills/hit-and-run">Удар с разбега</a> · <a href="/ru/skills/ammo-conservation-ii">Сохранение боеприпаса II</a> · <a href="/ru/skills/icicle">Сосулька</a> · <a href="/ru/skills/nimble-reload">Ловкая перезарядка</a> · <a href="/ru/skills/measured-ammo-conservation">Отмеренное сохранение боеприпаса</a> · <a href="/ru/skills/cold-mastery">Мастерство холода</a> · <a href="/ru/skills/splintering-ice">Крошащийся лёд</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/elemental-penetration">Пронизывающие стихии</a> · <a href="/ru/skills/magnified-area-ii">Увеличенная область II</a> · <a href="/ru/skills/deliberation">Целеустремлённость</a> · <a href="/ru/skills/double-barrel-iii">Два ствола III</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/ice-shards">Ледяные осколки</a> · <a href="/ru/skills/hailstorm-rounds">Град снарядов</a> · <a href="/ru/skills/permafrost-bolts">Болты вечной мерзлоты</a> · <a href="/ru/skills/stormblast-bolts">Штормовой болт</a> · <a href="/ru/skills/artillery-ballista">Артиллерийская баллиста</a> · <a href="/ru/skills/explosive-shot">Взрывной выстрел</a> · <a href="/ru/skills/fragmentation-rounds">Осколочные снаряды</a> · <a href="/ru/skills/galvanic-rounds">Электризующие снаряды</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/glacial-bolt">English</a> · <a href="/de/skills/glacial-bolt">Deutsch</a> · <a href="/ko/skills/glacial-bolt">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Леденящий болт</h1><p>Заряжает самострел леденящими болтами, которые создают две стены из ледяных кристаллов в конце полёта.</p><ul><li>Атака, Боеприпас, Снаряд, Область, Холод, Длится</li></ul><h3>О камне: Леденящий болт</h3><p>Леденящий болт — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 7. Подходит поддержек: 202 из 585.</p><h3>Эффект качества 20%</h3><ul><li>+2 Bolts loaded per clip</li></ul><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/fortress-i">Крепость I</a> · <a href="/ru/skills/crystalline-shards">Кристальные осколки</a> · <a href="/ru/skills/fortress-ii">Крепость II</a> · <a href="/ru/skills/hit-and-run">Удар с разбега</a> · <a href="/ru/skills/ammo-conservation-ii">Сохранение боеприпаса II</a> · <a href="/ru/skills/icicle">Сосулька</a> · <a href="/ru/skills/nimble-reload">Ловкая перезарядка</a> · <a href="/ru/skills/measured-ammo-conservation">Отмеренное сохранение боеприпаса</a> · <a href="/ru/skills/cold-mastery">Мастерство холода</a> · <a href="/ru/skills/splintering-ice">Крошащийся лёд</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/elemental-penetration">Пронизывающие стихии</a> · <a href="/ru/skills/magnified-area-ii">Увеличенная область II</a> · <a href="/ru/skills/deliberation">Целеустремлённость</a> · <a href="/ru/skills/double-barrel-iii">Два ствола III</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/ice-shards">Ледяные осколки</a> · <a href="/ru/skills/hailstorm-rounds">Град снарядов</a> · <a href="/ru/skills/permafrost-bolts">Болты вечной мерзлоты</a> · <a href="/ru/skills/stormblast-bolts">Штормовой болт</a> · <a href="/ru/skills/artillery-ballista">Артиллерийская баллиста</a> · <a href="/ru/skills/explosive-shot">Взрывной выстрел</a> · <a href="/ru/skills/fragmentation-rounds">Осколочные снаряды</a> · <a href="/ru/skills/galvanic-rounds">Электризующие снаряды</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/glacial-bolt">English</a> · <a href="/de/skills/glacial-bolt">Deutsch</a> · <a href="/fr/skills/glacial-bolt">Français</a> · <a href="/es/skills/glacial-bolt">Español</a> · <a href="/pt/skills/glacial-bolt">Português</a> · <a href="/ko/skills/glacial-bolt">한국어</a> · <a href="/ja/skills/glacial-bolt">日本語</a> · <a href="/tw/skills/glacial-bolt">繁體中文</a></p></main></div>
   </body>
 </html>

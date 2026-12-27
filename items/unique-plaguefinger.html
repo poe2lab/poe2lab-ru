@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Plaguefinger</h1><p>Gauze Wraps · Gloves</p><ul><li>Evasion Rating: 14</li><li>Energy Shield: 9</li><li>Requires: level 4, Dexterity 6, Intelligence 6</li></ul><ul><li>(30-50)% increased Evasion and Energy Shield</li><li>(4-6)% increased Attack Speed</li><li>Cannot inflict Elemental Ailments</li><li>All Damage from Hits Contributes to Poison Magnitude</li><li>(20-30)% chance to Poison on Hit</li></ul><h3>About Plaguefinger</h3><p>Plaguefinger is a unique item in Path of Exile 2 based on Gauze Wraps, type: Gloves. Requires: level 4, Dexterity 6, Intelligence 6. A Vaal Cultivation Orb can add one of 4 extra modifiers. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourGlovesDexInt1">Gauze Wraps</a></p><h3>Other uniques: Gloves</h3><p><a href="/items/unique-gravebind">Gravebind</a> · <a href="/items/unique-jarngreipr">Jarngreipr</a> · <a href="/items/unique-facebreaker">Facebreaker</a> · <a href="/items/unique-northpaw">Northpaw</a> · <a href="/items/unique-painter_s_servant">Painter's Servant</a> · <a href="/items/unique-grip_of_winter">Grip of Winter</a> · <a href="/items/unique-treefingers">Treefingers</a> · <a href="/items/unique-candlemaker">Candlemaker</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-plaguefinger">Русский</a></p></main></div>

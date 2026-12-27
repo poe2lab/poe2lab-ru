@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/intense-agony" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/intense-agony" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/intense-agony" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/intense-agony" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/intense-agony" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/intense-agony" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/intense-agony" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/intense-agony" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/intense-agony" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/intense-agony" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"격렬한 고통 (Intense Agony)","item":"https://poe2lab.net/ko/skills/intense-agony"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>격렬한 고통</h1><p>비-상태 이상 지속 피해를 주는 주문에 적용됩니다. 스킬의 지속시간이 짧아지지만 최대 생명력 상태인 대상에게 유발하는 디버프로 주는 지속 피해는 대폭 커집니다.</p><ul><li>보조 대상 스킬이 생명력이 최대인 적에게 유발하는 비-상태 이상 디버프가 주는 지속 피해 50% 증폭</li><li>보조 대상 스킬의 스킬 효과 지속시간 25% 감폭</li></ul><h3>격렬한 고통 정보</h3><p>격렬한 고통 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 2. 스킬 314개 중 7개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/contagion">전염</a> · <a href="/ko/skills/essence-drain">정수 흡수</a> · <a href="/ko/skills/profane-ritual">부정한 의식</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/intense-agony">English</a> · <a href="/ru/skills/intense-agony">Русский</a> · <a href="/de/skills/intense-agony">Deutsch</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>격렬한 고통</h1><p>비-상태 이상 지속 피해를 주는 주문에 적용됩니다. 스킬의 지속시간이 짧아지지만 최대 생명력 상태인 대상에게 유발하는 디버프로 주는 지속 피해는 대폭 커집니다.</p><ul><li>보조 대상 스킬이 생명력이 최대인 적에게 유발하는 비-상태 이상 디버프가 주는 지속 피해 50% 증폭</li><li>보조 대상 스킬의 스킬 효과 지속시간 25% 감폭</li></ul><h3>격렬한 고통 정보</h3><p>격렬한 고통 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 2. 스킬 314개 중 7개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/contagion">전염</a> · <a href="/ko/skills/essence-drain">정수 흡수</a> · <a href="/ko/skills/profane-ritual">부정한 의식</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/intense-agony">English</a> · <a href="/ru/skills/intense-agony">Русский</a> · <a href="/de/skills/intense-agony">Deutsch</a> · <a href="/fr/skills/intense-agony">Français</a> · <a href="/es/skills/intense-agony">Español</a> · <a href="/pt/skills/intense-agony">Português</a> · <a href="/ja/skills/intense-agony">日本語</a> · <a href="/tw/skills/intense-agony">繁體中文</a></p></main></div>
   </body>
 </html>

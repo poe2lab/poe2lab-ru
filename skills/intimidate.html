@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/intimidate" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/intimidate" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/intimidate" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/intimidate" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/intimidate" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/intimidate" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/intimidate" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/intimidate" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/intimidate" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/intimidate" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Intimidate","item":"https://poe2lab.net/skills/intimidate"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Intimidate</h1><p>Perform a Warcry, Intimidating nearby enemies and Empowering subsequent Melee Attacks to Trigger a damaging shockwave on Hit. This Skill's cooldown can be bypassed by expending an Endurance Charge.</p><ul><li>Warcry, Attack, Trigger, Melee, AoE, Nova</li><li>Cost at level 20: 85 mana</li></ul><h3>About Intimidate</h3><p>Intimidate is a skill gem in Path of Exile 2. Cut from an uncut gem of level 3 or higher. Compatible supports: 46 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Mana</th></tr><tr><td>1</td><td>19</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>46</td></tr><tr><td>15</td><td>64</td></tr><tr><td>20</td><td>85</td></tr></table><h3>Recommended supports</h3><p><a href="/skills/infernal-empowerment">Infernal Empowerment</a> · <a href="/skills/brutality-i">Brutality I</a> · <a href="/skills/tireless">Tireless</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/raging-cry">Raging Cry</a> · <a href="/skills/lifetap">Lifetap</a> · <a href="/skills/cooldown-recovery-i">Cooldown Recovery I</a> · <a href="/skills/corrupting-cry-i">Corrupting Cry I</a> · <a href="/skills/brink-ii">Brink II</a> · <a href="/skills/cooldown-recovery-ii">Cooldown Recovery II</a> · <a href="/skills/echoing-cry">Echoing Cry</a> · <a href="/skills/stun-ii">Stun II</a> · <a href="/skills/heft">Heft</a> · <a href="/skills/close-combat-ii">Close Combat II</a> · <a href="/skills/corrupting-cry-ii">Corrupting Cry II</a></p><h3>Similar skills</h3><p><a href="/skills/blade-plunge">Blade Plunge</a> · <a href="/skills/earthrend">Earthrend</a> · <a href="/skills/rain-of-steel">Rain of Steel</a> · <a href="/skills/blade-conduit">Blade Conduit</a> · <a href="/skills/bloodied-blade">Bloodied Blade</a> · <a href="/skills/charged-slash">Charged Slash</a> · <a href="/skills/cyclone">Cyclone</a> · <a href="/skills/engage">Engage</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/intimidate">Русский</a> · <a href="/de/skills/intimidate">Deutsch</a> · <a href="/ko/skills/intimidate">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Intimidate</h1><p>Perform a Warcry, Intimidating nearby enemies and Empowering subsequent Melee Attacks to Trigger a damaging shockwave on Hit. This Skill's cooldown can be bypassed by expending an Endurance Charge.</p><ul><li>Warcry, Attack, Trigger, Melee, AoE, Nova</li><li>Cost at level 20: 85 mana</li></ul><h3>About Intimidate</h3><p>Intimidate is a skill gem in Path of Exile 2. Cut from an uncut gem of level 3 or higher. Compatible supports: 46 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Mana</th></tr><tr><td>1</td><td>19</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>46</td></tr><tr><td>15</td><td>64</td></tr><tr><td>20</td><td>85</td></tr></table><h3>Recommended supports</h3><p><a href="/skills/infernal-empowerment">Infernal Empowerment</a> · <a href="/skills/brutality-i">Brutality I</a> · <a href="/skills/tireless">Tireless</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/raging-cry">Raging Cry</a> · <a href="/skills/lifetap">Lifetap</a> · <a href="/skills/cooldown-recovery-i">Cooldown Recovery I</a> · <a href="/skills/corrupting-cry-i">Corrupting Cry I</a> · <a href="/skills/brink-ii">Brink II</a> · <a href="/skills/cooldown-recovery-ii">Cooldown Recovery II</a> · <a href="/skills/echoing-cry">Echoing Cry</a> · <a href="/skills/stun-ii">Stun II</a> · <a href="/skills/heft">Heft</a> · <a href="/skills/close-combat-ii">Close Combat II</a> · <a href="/skills/corrupting-cry-ii">Corrupting Cry II</a></p><h3>Similar skills</h3><p><a href="/skills/blade-plunge">Blade Plunge</a> · <a href="/skills/earthrend">Earthrend</a> · <a href="/skills/rain-of-steel">Rain of Steel</a> · <a href="/skills/blade-conduit">Blade Conduit</a> · <a href="/skills/bloodied-blade">Bloodied Blade</a> · <a href="/skills/charged-slash">Charged Slash</a> · <a href="/skills/cyclone">Cyclone</a> · <a href="/skills/engage">Engage</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/intimidate">Русский</a> · <a href="/de/skills/intimidate">Deutsch</a> · <a href="/fr/skills/intimidate">Français</a> · <a href="/es/skills/intimidate">Español</a> · <a href="/pt/skills/intimidate">Português</a> · <a href="/ko/skills/intimidate">한국어</a> · <a href="/ja/skills/intimidate">日本語</a> · <a href="/tw/skills/intimidate">繁體中文</a></p></main></div>
   </body>
 </html>

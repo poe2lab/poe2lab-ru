@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/phasing" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/phasing" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/phasing" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/phasing" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/phasing" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/phasing" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/phasing" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/phasing" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/phasing" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/phasing" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"차원 능력 (Phasing)","item":"https://poe2lab.net/ko/skills/phasing"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>차원 능력</h1><p>투사체 스킬에 적용됩니다. 투사체의 이동 속도가 빨라지고, 주변의 대상과 충돌하지 않습니다.</p><ul><li>보조 대상 스킬의 투사체 속도 40% 증가</li><li>보조 대상 스킬로 발사하는 투사체가 6미터 이상 이동할 때까지 대상과 충돌하지 않음</li></ul><h3>차원 능력 정보</h3><p>차원 능력 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 4. 스킬 314개 중 54개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/ice-shot">얼음 화살</a> · <a href="/ko/skills/lightning-arrow">번개 화살</a> · <a href="/ko/skills/oil-barrage">기름 포화</a> · <a href="/ko/skills/oil-grenade">기름 유탄</a> · <a href="/ko/skills/whirlwind-lance">와류 기병창</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/phasing">English</a> · <a href="/ru/skills/phasing">Русский</a> · <a href="/de/skills/phasing">Deutsch</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>차원 능력</h1><p>투사체 스킬에 적용됩니다. 투사체의 이동 속도가 빨라지고, 주변의 대상과 충돌하지 않습니다.</p><ul><li>보조 대상 스킬의 투사체 속도 40% 증가</li><li>보조 대상 스킬로 발사하는 투사체가 6미터 이상 이동할 때까지 대상과 충돌하지 않음</li></ul><h3>차원 능력 정보</h3><p>차원 능력 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 4. 스킬 314개 중 54개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/ice-shot">얼음 화살</a> · <a href="/ko/skills/lightning-arrow">번개 화살</a> · <a href="/ko/skills/oil-barrage">기름 포화</a> · <a href="/ko/skills/oil-grenade">기름 유탄</a> · <a href="/ko/skills/whirlwind-lance">와류 기병창</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/phasing">English</a> · <a href="/ru/skills/phasing">Русский</a> · <a href="/de/skills/phasing">Deutsch</a> · <a href="/fr/skills/phasing">Français</a> · <a href="/es/skills/phasing">Español</a> · <a href="/pt/skills/phasing">Português</a> · <a href="/ja/skills/phasing">日本語</a> · <a href="/tw/skills/phasing">繁體中文</a></p></main></div>
   </body>
 </html>

@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Кандалы узника</h1><p>Калгууранские манжеты · Перчатки</p><ul><li>Броня: 256</li><li>Энергетический щит: 76</li><li>Требования: уровень 45, сила 32, интеллект 32</li></ul><ul><li>(200-300)% повышение брони и энергетического щита</li><li>+100 к максимуму здоровья</li><li>100% увеличение требований к характеристикам</li><li>+(20-40)% к сопротивлению молнии</li><li>Регенерация (15-30) здоровья в секунду</li><li>(20-30)% увеличение силы замедления накладываемых вами отрицательных эффектов</li><li>Не может обездвиживать врагов</li></ul><h3>О предмете: Кандалы узника</h3><p>Кандалы узника — уникальный предмет в Path of Exile 2 на базе «Калгууранские манжеты», тип: Перчатки. Требуется: уровень 45, сила 32, интеллект 32. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourGlovesStrInt4">Калгууранские манжеты</a></p><h3>Другие уникальные: Перчатки</h3><p><a href="/ru/items/unique-killjoy">Брюзга</a> · <a href="/ru/items/unique-maligaro_s_virtuosity">Виртуозность Малигаро</a> · <a href="/ru/items/unique-nightscale">Ночная чешуя</a> · <a href="/ru/items/unique-valako_s_vice">Порок Валако</a> · <a href="/ru/items/unique-caged_mammoth">Caged Mammoth</a> · <a href="/ru/items/unique-empire_s_grasp">Имперская хватка</a> · <a href="/ru/items/unique-essentia_sanguis">Эссентия Сангиус</a> · <a href="/ru/items/unique-leopold_s_applause">Рукоплескание Леопольда</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-the_prisoner_s_manacles">English</a></p></main></div>

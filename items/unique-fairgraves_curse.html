@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Fairgraves' Curse</h1><p>Artillery Bow · Bow</p><ul><li>Physical Damage: 31–57</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.15</li><li>Requires: level 45, Dexterity 80</li></ul><ul><li>Bow Rain Skills fire 50% increased number of Projectiles</li><li>Adds (76-98) to (126-193) Fire Damage</li><li>(200-300)% increased Flammability Magnitude</li><li>(75-100)% increased Ignite Magnitude</li><li>30% reduced Life Recovery rate</li><li>-30 Physical Damage taken from Hits</li><li>Attack Hits inflict Spectral Fire for 8 seconds</li><li>Grants Skill: Phantasmal Arrow</li></ul><h3>About Fairgraves' Curse</h3><p>Fairgraves' Curse is a unique item in Path of Exile 2 based on Artillery Bow, type: Bow. Requires: level 45, Dexterity 80.</p><h3>Grants skill: Phantasmal Arrow</h3><p>Fires an arrow that embeds where it lands for a short duration. At the end of the duration, the arrow explodes in spectral flame, turning it to ashes and damaging enemies, with a high chance to Ignite. Igniting any enemy with the Explosion also applies Ignite to enemies within range.</p><h3>Item base</h3><p><a href="/items/FourBow9">Artillery Bow</a></p><h3>Other uniques: Bow</h3><p><a href="/items/unique-the_flame_of_hope">The Flame of Hope</a> · <a href="/items/unique-slivertongue">Slivertongue</a> · <a href="/items/unique-windripper">Windripper</a> · <a href="/items/unique-lioneye_s_glare">Lioneye's Glare</a> · <a href="/items/unique-death_s_harp">Death's Harp</a> · <a href="/items/unique-periphery">Periphery</a> · <a href="/items/unique-doomfletch">Doomfletch</a> · <a href="/items/unique-splinterheart">Splinterheart</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-fairgraves_curse">Русский</a></p></main></div>

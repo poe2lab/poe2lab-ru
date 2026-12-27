@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/overchannel" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/overchannel" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/overchannel" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/overchannel" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/overchannel" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/overchannel" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/overchannel" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/overchannel" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/overchannel" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/overchannel" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"과집중 (Overchannel)","item":"https://poe2lab.net/ko/skills/overchannel"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>과집중</h1><p>집중 유지 스킬에 적용됩니다. 보조 대상 스킬에 일정 시간 이상 집중을 유지하면 스킬이 더 많은 피해를 줍니다. 집중 유지를 마친 후 즉시 비-집중 유지 스킬을 사용하면 해당 스킬이 같은 보너스로 강화됩니다.</p><ul><li>1.5초 동안 보조 대상 스킬을 / 집중 유지한 후 과집중 획득</li><li>과집중이 스킬에 피해 15% 증폭 효과 부여</li></ul><h3>과집중 정보</h3><p>과집중 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 2. 스킬 314개 중 22개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/blade-plunge">칼날 내리꽂기</a> · <a href="/ko/skills/blade-vortex">칼날 소용돌이</a> · <a href="/ko/skills/flameblast">화염파</a> · <a href="/ko/skills/soul-extraction">영혼 추출</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/overchannel">English</a> · <a href="/ru/skills/overchannel">Русский</a> · <a href="/de/skills/overchannel">Deutsch</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>과집중</h1><p>집중 유지 스킬에 적용됩니다. 보조 대상 스킬에 일정 시간 이상 집중을 유지하면 스킬이 더 많은 피해를 줍니다. 집중 유지를 마친 후 즉시 비-집중 유지 스킬을 사용하면 해당 스킬이 같은 보너스로 강화됩니다.</p><ul><li>1.5초 동안 보조 대상 스킬을 / 집중 유지한 후 과집중 획득</li><li>과집중이 스킬에 피해 15% 증폭 효과 부여</li></ul><h3>과집중 정보</h3><p>과집중 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 2. 스킬 314개 중 22개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/blade-plunge">칼날 내리꽂기</a> · <a href="/ko/skills/blade-vortex">칼날 소용돌이</a> · <a href="/ko/skills/flameblast">화염파</a> · <a href="/ko/skills/soul-extraction">영혼 추출</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/overchannel">English</a> · <a href="/ru/skills/overchannel">Русский</a> · <a href="/de/skills/overchannel">Deutsch</a> · <a href="/fr/skills/overchannel">Français</a> · <a href="/es/skills/overchannel">Español</a> · <a href="/pt/skills/overchannel">Português</a> · <a href="/ja/skills/overchannel">日本語</a> · <a href="/tw/skills/overchannel">繁體中文</a></p></main></div>
   </body>
 </html>

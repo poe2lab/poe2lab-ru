@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/lunar-blessing" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/lunar-blessing" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/lunar-blessing" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/lunar-blessing" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/lunar-blessing" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/lunar-blessing" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/lunar-blessing" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/lunar-blessing" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/lunar-blessing" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/lunar-blessing" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Lunar Blessing","item":"https://poe2lab.net/skills/lunar-blessing"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Lunar Blessing</h1><p>Shapeshift into a Werewolf and offer your Rage to the moon to receive a blessing, gaining bonus Cold damage for yourself and any Wolf Minions you have from Wolf Pack or Predator's Mark. Spends all Rage to extend the Buff's duration. While the Buff is active, your Werewolf Melee Attacks call down Moonbeams on Hit.</p><ul><li>Warcry, Attack, Shapeshift, Buff, Werewolf, Trigger, AoE, Cold, Duration</li><li>Cost at level 20: 166 mana</li></ul><h3>About Lunar Blessing</h3><p>Lunar Blessing is a skill gem in Path of Exile 2. Cut from an uncut gem of level 13 or higher. Compatible supports: 41 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Mana</th></tr><tr><td>1</td><td>24</td></tr><tr><td>5</td><td>41</td></tr><tr><td>10</td><td>70</td></tr><tr><td>15</td><td>111</td></tr><tr><td>20</td><td>166</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Buff grants +10% of damage Gained as Cold damage</li></ul><h3>Recommended supports</h3><p><a href="/skills/concentrated-area">Concentrated Area</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/elemental-armament-i">Elemental Armament I</a> · <a href="/skills/elemental-armament-ii">Elemental Armament II</a> · <a href="/skills/elemental-focus">Elemental Focus</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/skills/cold-mastery">Cold Mastery</a> · <a href="/skills/culling-strike-ii">Culling Strike II</a> · <a href="/skills/cooldown-recovery-ii">Cooldown Recovery II</a> · <a href="/skills/efficiency-ii">Efficiency II</a> · <a href="/skills/cooldown-recovery-i">Cooldown Recovery I</a> · <a href="/skills/exposing-cry">Exposing Cry</a> · <a href="/skills/corrupting-cry-ii">Corrupting Cry II</a> · <a href="/skills/embitter">Embitter</a></p><h3>Similar skills</h3><p><a href="/skills/arctic-howl">Arctic Howl</a> · <a href="/skills/pounce">Pounce</a> · <a href="/skills/walking-calamity">Walking Calamity</a> · <a href="/skills/lunar-assault">Lunar Assault</a> · <a href="/skills/cross-slash">Cross Slash</a> · <a href="/skills/flame-breath">Flame Breath</a> · <a href="/skills/furious-slam">Furious Slam</a> · <a href="/skills/fury-of-the-mountain">Fury of the Mountain</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/lunar-blessing">Русский</a> · <a href="/de/skills/lunar-blessing">Deutsch</a> · <a href="/ko/skills/lunar-blessing">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Lunar Blessing</h1><p>Shapeshift into a Werewolf and offer your Rage to the moon to receive a blessing, gaining bonus Cold damage for yourself and any Wolf Minions you have from Wolf Pack or Predator's Mark. Spends all Rage to extend the Buff's duration. While the Buff is active, your Werewolf Melee Attacks call down Moonbeams on Hit.</p><ul><li>Warcry, Attack, Shapeshift, Buff, Werewolf, Trigger, AoE, Cold, Duration</li><li>Cost at level 20: 166 mana</li></ul><h3>About Lunar Blessing</h3><p>Lunar Blessing is a skill gem in Path of Exile 2. Cut from an uncut gem of level 13 or higher. Compatible supports: 41 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Mana</th></tr><tr><td>1</td><td>24</td></tr><tr><td>5</td><td>41</td></tr><tr><td>10</td><td>70</td></tr><tr><td>15</td><td>111</td></tr><tr><td>20</td><td>166</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Buff grants +10% of damage Gained as Cold damage</li></ul><h3>Recommended supports</h3><p><a href="/skills/concentrated-area">Concentrated Area</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/elemental-armament-i">Elemental Armament I</a> · <a href="/skills/elemental-armament-ii">Elemental Armament II</a> · <a href="/skills/elemental-focus">Elemental Focus</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/skills/cold-mastery">Cold Mastery</a> · <a href="/skills/culling-strike-ii">Culling Strike II</a> · <a href="/skills/cooldown-recovery-ii">Cooldown Recovery II</a> · <a href="/skills/efficiency-ii">Efficiency II</a> · <a href="/skills/cooldown-recovery-i">Cooldown Recovery I</a> · <a href="/skills/exposing-cry">Exposing Cry</a> · <a href="/skills/corrupting-cry-ii">Corrupting Cry II</a> · <a href="/skills/embitter">Embitter</a></p><h3>Similar skills</h3><p><a href="/skills/arctic-howl">Arctic Howl</a> · <a href="/skills/pounce">Pounce</a> · <a href="/skills/walking-calamity">Walking Calamity</a> · <a href="/skills/lunar-assault">Lunar Assault</a> · <a href="/skills/cross-slash">Cross Slash</a> · <a href="/skills/flame-breath">Flame Breath</a> · <a href="/skills/furious-slam">Furious Slam</a> · <a href="/skills/fury-of-the-mountain">Fury of the Mountain</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/lunar-blessing">Русский</a> · <a href="/de/skills/lunar-blessing">Deutsch</a> · <a href="/fr/skills/lunar-blessing">Français</a> · <a href="/es/skills/lunar-blessing">Español</a> · <a href="/pt/skills/lunar-blessing">Português</a> · <a href="/ko/skills/lunar-blessing">한국어</a> · <a href="/ja/skills/lunar-blessing">日本語</a> · <a href="/tw/skills/lunar-blessing">繁體中文</a></p></main></div>
   </body>
 </html>

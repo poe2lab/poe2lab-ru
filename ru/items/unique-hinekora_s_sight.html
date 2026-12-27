@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Взгляд Хинекоры</h1><p>Звёздный амулет · Амулет</p><ul><li>Требования: уровень 44</li></ul><ul><li>+(5-7) ко всем характеристикам</li><li>+(500-1000) к меткости</li><li>+(500-1000) к уклонению</li><li>Не может быть ослеплён</li><li>Неизбежные критические удары атаками</li></ul><h3>О предмете: Взгляд Хинекоры</h3><p>Взгляд Хинекоры — уникальный предмет в Path of Exile 2 на базе «Звёздный амулет», тип: Амулет. Требуется: уровень 44.</p><h3>База предмета</h3><p><a href="/ru/items/FourAmulet8">Звёздный амулет</a></p><h3>Другие уникальные: Амулет</h3><p><a href="/ru/items/unique-hinekora_s_will">Воля Хинекоры</a> · <a href="/ru/items/unique-bonemeld">Слияние костей</a> · <a href="/ru/items/unique-dreadroar">Ужасный рёв</a> · <a href="/ru/items/unique-fellflight">Павший полёт</a> · <a href="/ru/items/unique-nighthowl">Вой в ночи</a> · <a href="/ru/items/unique-fireflower">Пламенный цветок</a> · <a href="/ru/items/unique-%D0%BA%D1%80%D0%B8%D0%BA_%D0%B1%D0%BE%D1%80%D1%8C%D0%B1%D1%8B">Крик борьбы</a> · <a href="/ru/items/unique-the_pandemonius">Обитель демонов</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-hinekora_s_sight">English</a></p></main></div>

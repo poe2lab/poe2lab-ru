@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/trinity" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/trinity" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/trinity" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/trinity" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/trinity" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/trinity" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/trinity" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/trinity" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/trinity" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/trinity" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Dreieinigkeit (Trinity)","item":"https://poe2lab.net/de/skills/trinity"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Dreieinigkeit</h1><p>Macht Euch alle Elemente zunutze, indem Ihr Feuer-, Kälte- und Blitz-Affinität aufbaut, die auf dem höchsten Elementarschaden-Typ basiert, den Ihr mit Euren Treffern verursacht habt. Euer Elementarschaden wird verstärkt, desto mehr Affinität Ihr habt.</p><ul><li>Stärkung, Dauerhaft, Blitz, Kälte, Feuer</li><li>Reservierung: 100 Wille</li></ul><h3>Über Dreieinigkeit</h3><p>Dreieinigkeit ist eine Willegemme in Path of Exile 2: ein dauerhafter Effekt, der Wille reserviert. Wird aus einer ungeschliffenen Gemme ab Stufe 14 geschliffen. Passende Unterstützungen: 36 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Wille</th></tr><tr><td>1</td><td>100</td></tr><tr><td>5</td><td>100</td></tr><tr><td>10</td><td>100</td></tr><tr><td>15</td><td>100</td></tr><tr><td>20</td><td>100</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>15% erhöhte Fertigkeitengeschwindigkeit, während gesamte Affinität über 250 beträgt</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/precision-i">Präzision I</a> · <a href="/de/skills/vitality-i">Vitalität I</a> · <a href="/de/skills/direstrike-i">Verhängnisvoller Schlag I</a> · <a href="/de/skills/herbalism-i">Kräuterkunde I</a> · <a href="/de/skills/warm-blooded">Warmblüter</a> · <a href="/de/skills/strong-hearted">Hartgesotten</a> · <a href="/de/skills/vitality-ii">Vitalität II</a> · <a href="/de/skills/precision-ii">Präzision II</a> · <a href="/de/skills/cold-mastery">Kältebeherrschung</a> · <a href="/de/skills/fire-mastery">Feuerbeherrschung</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/herald-of-ice">Herold des Eises</a> · <a href="/de/skills/herald-of-thunder">Herold des Donners</a> · <a href="/de/skills/alchemists-boon">Segen des Alchemisten</a> · <a href="/de/skills/barkskin">Rindenhaut</a> · <a href="/de/skills/briarpatch">Dornengestrüpp</a> · <a href="/de/skills/combat-frenzy">Kampfraserei</a> · <a href="/de/skills/feral-invocation">Wilde Beschwörung</a> · <a href="/de/skills/herald-of-ash">Herold der Asche</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/trinity">English</a> · <a href="/ru/skills/trinity">Русский</a> · <a href="/ko/skills/trinity">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Dreieinigkeit</h1><p>Macht Euch alle Elemente zunutze, indem Ihr Feuer-, Kälte- und Blitz-Affinität aufbaut, die auf dem höchsten Elementarschaden-Typ basiert, den Ihr mit Euren Treffern verursacht habt. Euer Elementarschaden wird verstärkt, desto mehr Affinität Ihr habt.</p><ul><li>Stärkung, Dauerhaft, Blitz, Kälte, Feuer</li><li>Reservierung: 100 Wille</li></ul><h3>Über Dreieinigkeit</h3><p>Dreieinigkeit ist eine Willegemme in Path of Exile 2: ein dauerhafter Effekt, der Wille reserviert. Wird aus einer ungeschliffenen Gemme ab Stufe 14 geschliffen. Passende Unterstützungen: 36 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Wille</th></tr><tr><td>1</td><td>100</td></tr><tr><td>5</td><td>100</td></tr><tr><td>10</td><td>100</td></tr><tr><td>15</td><td>100</td></tr><tr><td>20</td><td>100</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>15% erhöhte Fertigkeitengeschwindigkeit, während gesamte Affinität über 250 beträgt</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/precision-i">Präzision I</a> · <a href="/de/skills/vitality-i">Vitalität I</a> · <a href="/de/skills/direstrike-i">Verhängnisvoller Schlag I</a> · <a href="/de/skills/herbalism-i">Kräuterkunde I</a> · <a href="/de/skills/warm-blooded">Warmblüter</a> · <a href="/de/skills/strong-hearted">Hartgesotten</a> · <a href="/de/skills/vitality-ii">Vitalität II</a> · <a href="/de/skills/precision-ii">Präzision II</a> · <a href="/de/skills/cold-mastery">Kältebeherrschung</a> · <a href="/de/skills/fire-mastery">Feuerbeherrschung</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/herald-of-ice">Herold des Eises</a> · <a href="/de/skills/herald-of-thunder">Herold des Donners</a> · <a href="/de/skills/alchemists-boon">Segen des Alchemisten</a> · <a href="/de/skills/barkskin">Rindenhaut</a> · <a href="/de/skills/briarpatch">Dornengestrüpp</a> · <a href="/de/skills/combat-frenzy">Kampfraserei</a> · <a href="/de/skills/feral-invocation">Wilde Beschwörung</a> · <a href="/de/skills/herald-of-ash">Herold der Asche</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/trinity">English</a> · <a href="/ru/skills/trinity">Русский</a> · <a href="/fr/skills/trinity">Français</a> · <a href="/es/skills/trinity">Español</a> · <a href="/pt/skills/trinity">Português</a> · <a href="/ko/skills/trinity">한국어</a> · <a href="/ja/skills/trinity">日本語</a> · <a href="/tw/skills/trinity">繁體中文</a></p></main></div>
   </body>
 </html>

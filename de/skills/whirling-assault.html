@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/whirling-assault" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/whirling-assault" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/whirling-assault" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/whirling-assault" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/whirling-assault" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/whirling-assault" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/whirling-assault" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/whirling-assault" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/whirling-assault" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/whirling-assault" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Wirbelnder Angriff (Whirling Assault)","item":"https://poe2lab.net/de/skills/whirling-assault"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Wirbelnder Angriff</h1><p>Bewegt Euch fort, während Ihr Gegner um Euch herum mit einer Reihe von wirbelnden Schlägen trefft.</p><ul><li>Angriff, Nahkampf, Schlag, Wirkungsbereich</li><li>Kosten auf Stufe 20: 126 Mana</li></ul><h3>Über Wirbelnder Angriff</h3><p>Wirbelnder Angriff ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 11 geschliffen. Passende Unterstützungen: 239 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Waffenschaden</th><th>Mana</th></tr><tr><td>1</td><td>40%</td><td>18</td></tr><tr><td>5</td><td>58%</td><td>31</td></tr><tr><td>10</td><td>82%</td><td>53</td></tr><tr><td>15</td><td>114%</td><td>84</td></tr><tr><td>20</td><td>163%</td><td>126</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>30% mehr Betäubungsaufbau</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/rage-i">Rausch I</a> · <a href="/de/skills/rapid-attacks-i">Schnelle Angriffe I</a> · <a href="/de/skills/brutality-i">Brutalität I</a> · <a href="/de/skills/brutality-ii">Brutalität II</a> · <a href="/de/skills/defy-i">Trotzen I</a> · <a href="/de/skills/momentum">Momentum</a> · <a href="/de/skills/practiced-combo">Geübte Kombo</a> · <a href="/de/skills/close-combat-i">Gefecht I</a> · <a href="/de/skills/ancestral-call-i">Ruf der Ahnen I</a> · <a href="/de/skills/rage-ii">Rausch II</a> · <a href="/de/skills/heavy-swing">Großer Schwung</a> · <a href="/de/skills/ancestral-call-ii">Ruf der Ahnen II</a> · <a href="/de/skills/pure-brutality">Reine Brutalität</a> · <a href="/de/skills/heft">Muskelkraft</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/flicker-strike">Flimmerschlag</a> · <a href="/de/skills/hand-of-chayula">Hand von Chayula</a> · <a href="/de/skills/ice-strike">Eisschlag</a> · <a href="/de/skills/killing-palm">Tödliche Hand</a> · <a href="/de/skills/shattering-palm">Zerschmetternde Hand</a> · <a href="/de/skills/siphoning-strike">Entkräftender Schlag</a> · <a href="/de/skills/staggering-palm">Wuchtige Hand</a> · <a href="/de/skills/tempest-flurry">Stürmischer Schlaghagel</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/whirling-assault">English</a> · <a href="/ru/skills/whirling-assault">Русский</a> · <a href="/ko/skills/whirling-assault">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Wirbelnder Angriff</h1><p>Bewegt Euch fort, während Ihr Gegner um Euch herum mit einer Reihe von wirbelnden Schlägen trefft.</p><ul><li>Angriff, Nahkampf, Schlag, Wirkungsbereich</li><li>Kosten auf Stufe 20: 126 Mana</li></ul><h3>Über Wirbelnder Angriff</h3><p>Wirbelnder Angriff ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 11 geschliffen. Passende Unterstützungen: 239 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Waffenschaden</th><th>Mana</th></tr><tr><td>1</td><td>40%</td><td>18</td></tr><tr><td>5</td><td>58%</td><td>31</td></tr><tr><td>10</td><td>82%</td><td>53</td></tr><tr><td>15</td><td>114%</td><td>84</td></tr><tr><td>20</td><td>163%</td><td>126</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>30% mehr Betäubungsaufbau</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/rage-i">Rausch I</a> · <a href="/de/skills/rapid-attacks-i">Schnelle Angriffe I</a> · <a href="/de/skills/brutality-i">Brutalität I</a> · <a href="/de/skills/brutality-ii">Brutalität II</a> · <a href="/de/skills/defy-i">Trotzen I</a> · <a href="/de/skills/momentum">Momentum</a> · <a href="/de/skills/practiced-combo">Geübte Kombo</a> · <a href="/de/skills/close-combat-i">Gefecht I</a> · <a href="/de/skills/ancestral-call-i">Ruf der Ahnen I</a> · <a href="/de/skills/rage-ii">Rausch II</a> · <a href="/de/skills/heavy-swing">Großer Schwung</a> · <a href="/de/skills/ancestral-call-ii">Ruf der Ahnen II</a> · <a href="/de/skills/pure-brutality">Reine Brutalität</a> · <a href="/de/skills/heft">Muskelkraft</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/flicker-strike">Flimmerschlag</a> · <a href="/de/skills/hand-of-chayula">Hand von Chayula</a> · <a href="/de/skills/ice-strike">Eisschlag</a> · <a href="/de/skills/killing-palm">Tödliche Hand</a> · <a href="/de/skills/shattering-palm">Zerschmetternde Hand</a> · <a href="/de/skills/siphoning-strike">Entkräftender Schlag</a> · <a href="/de/skills/staggering-palm">Wuchtige Hand</a> · <a href="/de/skills/tempest-flurry">Stürmischer Schlaghagel</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/whirling-assault">English</a> · <a href="/ru/skills/whirling-assault">Русский</a> · <a href="/fr/skills/whirling-assault">Français</a> · <a href="/es/skills/whirling-assault">Español</a> · <a href="/pt/skills/whirling-assault">Português</a> · <a href="/ko/skills/whirling-assault">한국어</a> · <a href="/ja/skills/whirling-assault">日本語</a> · <a href="/tw/skills/whirling-assault">繁體中文</a></p></main></div>
   </body>
 </html>

@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/fury-of-the-mountain" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/fury-of-the-mountain" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/fury-of-the-mountain" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/fury-of-the-mountain" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/fury-of-the-mountain" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/fury-of-the-mountain" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/fury-of-the-mountain" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/fury-of-the-mountain" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/fury-of-the-mountain" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/fury-of-the-mountain" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Fury of the Mountain","item":"https://poe2lab.net/skills/fury-of-the-mountain"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Fury of the Mountain</h1><p>Shapeshift into a Bear and repeatedly pound the ground, creating Molten Fissures that travel randomly in a wide arc in front of you.</p><ul><li>Attack, Shapeshift, Bear, Melee, Slam, AoE, Sustained, Fire, Duration, Channelling</li></ul><h3>About Fury of the Mountain</h3><p>Fury of the Mountain is a skill gem in Path of Exile 2. Cut from an uncut gem of level 5 or higher. Compatible supports: 243 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th></tr><tr><td>1</td><td>55%</td></tr><tr><td>5</td><td>77%</td></tr><tr><td>10</td><td>101%</td></tr><tr><td>15</td><td>122%</td></tr><tr><td>20</td><td>145%</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Gain 2 Rage on Hit</li></ul><h3>Recommended supports</h3><p><a href="/skills/fire-attunement">Fire Attunement</a> · <a href="/skills/aftershock-i">Aftershock I</a> · <a href="/skills/elemental-armament-ii">Elemental Armament II</a> · <a href="/skills/rapid-attacks-ii">Rapid Attacks II</a> · <a href="/skills/aftershock-ii">Aftershock II</a> · <a href="/skills/rage-iii">Rage III</a> · <a href="/skills/upheaval">Upheaval</a> · <a href="/skills/rage-i">Rage I</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/skills/rage-ii">Rage II</a> · <a href="/skills/deadly-resolve">Deadly Resolve</a> · <a href="/skills/cadence">Cadence</a></p><h3>Similar skills</h3><p><a href="/skills/rampage">Rampage</a> · <a href="/skills/flame-breath">Flame Breath</a> · <a href="/skills/furious-slam">Furious Slam</a> · <a href="/skills/oil-barrage">Oil Barrage</a> · <a href="/skills/pounce">Pounce</a> · <a href="/skills/walking-calamity">Walking Calamity</a> · <a href="/skills/devour">Devour</a> · <a href="/skills/volcano">Volcano</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/fury-of-the-mountain">Русский</a> · <a href="/de/skills/fury-of-the-mountain">Deutsch</a> · <a href="/ko/skills/fury-of-the-mountain">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Fury of the Mountain</h1><p>Shapeshift into a Bear and repeatedly pound the ground, creating Molten Fissures that travel randomly in a wide arc in front of you.</p><ul><li>Attack, Shapeshift, Bear, Melee, Slam, AoE, Sustained, Fire, Duration, Channelling</li></ul><h3>About Fury of the Mountain</h3><p>Fury of the Mountain is a skill gem in Path of Exile 2. Cut from an uncut gem of level 5 or higher. Compatible supports: 243 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th></tr><tr><td>1</td><td>55%</td></tr><tr><td>5</td><td>77%</td></tr><tr><td>10</td><td>101%</td></tr><tr><td>15</td><td>122%</td></tr><tr><td>20</td><td>145%</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Gain 2 Rage on Hit</li></ul><h3>Recommended supports</h3><p><a href="/skills/fire-attunement">Fire Attunement</a> · <a href="/skills/aftershock-i">Aftershock I</a> · <a href="/skills/elemental-armament-ii">Elemental Armament II</a> · <a href="/skills/rapid-attacks-ii">Rapid Attacks II</a> · <a href="/skills/aftershock-ii">Aftershock II</a> · <a href="/skills/rage-iii">Rage III</a> · <a href="/skills/upheaval">Upheaval</a> · <a href="/skills/rage-i">Rage I</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/skills/rage-ii">Rage II</a> · <a href="/skills/deadly-resolve">Deadly Resolve</a> · <a href="/skills/cadence">Cadence</a></p><h3>Similar skills</h3><p><a href="/skills/rampage">Rampage</a> · <a href="/skills/flame-breath">Flame Breath</a> · <a href="/skills/furious-slam">Furious Slam</a> · <a href="/skills/oil-barrage">Oil Barrage</a> · <a href="/skills/pounce">Pounce</a> · <a href="/skills/walking-calamity">Walking Calamity</a> · <a href="/skills/devour">Devour</a> · <a href="/skills/volcano">Volcano</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/fury-of-the-mountain">Русский</a> · <a href="/de/skills/fury-of-the-mountain">Deutsch</a> · <a href="/fr/skills/fury-of-the-mountain">Français</a> · <a href="/es/skills/fury-of-the-mountain">Español</a> · <a href="/pt/skills/fury-of-the-mountain">Português</a> · <a href="/ko/skills/fury-of-the-mountain">한국어</a> · <a href="/ja/skills/fury-of-the-mountain">日本語</a> · <a href="/tw/skills/fury-of-the-mountain">繁體中文</a></p></main></div>
   </body>
 </html>

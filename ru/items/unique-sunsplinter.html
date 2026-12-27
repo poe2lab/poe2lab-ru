@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Осколок солнца</h1><p>Колющий баклер · Баклер</p><ul><li>Уклонение: 540</li><li>Шанс блока: 20%</li><li>Требования: уровень 59, ловкость 83</li></ul><ul><li>(100-300)% увеличение уклонения</li><li>+1% к максимальному сопротивлению огню</li><li>+2% к максимальному сопротивлению холоду</li><li>+3% к максимальному сопротивлению молнии</li><li>Даёт умение: Парирование</li></ul><h3>О предмете: Осколок солнца</h3><p>Осколок солнца — уникальный предмет в Path of Exile 2 на базе «Колющий баклер», тип: Баклер. Требуется: уровень 59, ловкость 83. Вариантов свойств на выбор: 9. Можно перековать на Веризиевой наковальне.</p><h3>Даёт умение: Парирование</h3><p>Герой готовится парировать баклером или тарджетом следующий удар, который попадёт в него: блокирует удар и отвечает быстрой подсечкой, которая выбивает врагов из равновесия, кратковременно заставляя их получать резко увеличенный урон от атак. Парирование вынуждает героя накапливать сильное оглушение. От парируемого удара нельзя уклониться, но уклонение вместо этого дарует равный шанс избежать накопления сильного оглушения. При использовании умения с оружием наизготовку герой совершает рывок к цели, прежде чем парировать её.</p><h3>База предмета</h3><p><a href="/ru/items/FourShieldDex12">Колющий баклер</a></p><h3>Другие уникальные: Баклер</h3><p><a href="/ru/items/unique-calgyra_s_arc">Дуга Кальгиры</a> · <a href="/ru/items/unique-stalwart_ode">Ода верности</a> · <a href="/ru/items/unique-silverthorne">Серебряный шип</a> · <a href="/ru/items/unique-kaltenhalt">Кальтенхалт</a> · <a href="/ru/items/unique-bloodbarrier">Кровавый заслон</a> · <a href="/ru/items/unique-rondel_de_ezo">Рондель де Эзо</a> · <a href="/ru/items/unique-nocturne">Ноктюрн</a> · <a href="/ru/items/unique-dunkelhalt">Тёмная хватка</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-sunsplinter">English</a></p></main></div>

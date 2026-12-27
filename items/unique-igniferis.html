@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Igniferis</h1><p>Crimson Amulet · Amulet</p><ul><li>Requires: level 1</li></ul><ul><li>(2-4) Life Regeneration per second</li><li>+(10-20)% to Fire Resistance</li><li>(20-30)% increased Mana Regeneration Rate</li><li>25% increased Light Radius</li><li>Life Recovery from Regeneration is not applied</li><li>Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration</li><li>Grants Skill: Warmth</li></ul><h3>About Igniferis</h3><p>Igniferis is a unique item in Path of Exile 2 based on Crimson Amulet, type: Amulet.</p><h3>Grants skill: Warmth</h3><p>Emit an Aura that grants Damage Recouped as Life and Mana to you and Allies in your Presence.</p><h3>Item base</h3><p><a href="/items/FourAmulet1">Crimson Amulet</a></p><h3>Other uniques: Amulet</h3><p><a href="/items/unique-the_everlasting_gaze">The Everlasting Gaze</a> · <a href="/items/unique-carnage_heart">Carnage Heart</a> · <a href="/items/unique-revered_resin">Revered Resin</a> · <a href="/items/unique-stone_of_lazhwar">Stone of Lazhwar</a> · <a href="/items/unique-surefooted_sigil">Surefooted Sigil</a> · <a href="/items/unique-rondel_of_fragility">Rondel of Fragility</a> · <a href="/items/unique-the_anvil">The Anvil</a> · <a href="/items/unique-yoke_of_suffering">Yoke of Suffering</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-igniferis">Русский</a></p></main></div>

@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/electrocution-trap" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/electrocution-trap" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/electrocution-trap" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/electrocution-trap" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/electrocution-trap" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/electrocution-trap" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/electrocution-trap" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/electrocution-trap" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/electrocution-trap" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/electrocution-trap" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Электризующая ловушка (Electrocution Trap)","item":"https://poe2lab.net/ru/skills/electrocution-trap"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Электризующая ловушка</h1><p>Герой бросает ловушку, которая при срабатывании выпускает электрический разряд, наэлектризовывая поражённые цели. Любые проколы на попавших под удар целях заряжаются и в результате наносят дополнительный урон от молнии и также наэлектризовывают при извлечении.</p><ul><li>Атака, Активатор, Ловушка, Область, Молния, Помеха</li><li>Расход на 20 ур.: 64 маны</li></ul><h3>О камне: Электризующая ловушка</h3><p>Электризующая ловушка — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 9. Подходит поддержек: 49 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Мана</th></tr><tr><td>1</td><td>9</td></tr><tr><td>5</td><td>16</td></tr><tr><td>10</td><td>27</td></tr><tr><td>15</td><td>43</td></tr><tr><td>20</td><td>64</td></tr></table><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/elemental-armament-i">Стихийное оружие I</a> · <a href="/ru/skills/innervate">Возбуждение</a> · <a href="/ru/skills/rearm-i">Повторное взведение I</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/living-lightning-i">Живая молния I</a> · <a href="/ru/skills/cooldown-recovery-i">Ускорение перезарядки I</a> · <a href="/ru/skills/static-shocks">Статический шок</a> · <a href="/ru/skills/living-lightning-ii">Живая молния II</a> · <a href="/ru/skills/rearm-ii">Повторное взведение II</a> · <a href="/ru/skills/second-wind-i">Второе дыхание I</a> · <a href="/ru/skills/grounding-rod">Заземляющий стержень</a> · <a href="/ru/skills/second-wind-ii">Второе дыхание II</a> · <a href="/ru/skills/cooldown-recovery-ii">Ускорение перезарядки II</a> · <a href="/ru/skills/elemental-confluence">Слияние стихий</a> · <a href="/ru/skills/skitterbots">Мехаботы</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/cluster-trap">Кассетная ловушка</a> · <a href="/ru/skills/concussive-trap">Сотрясающая ловушка</a> · <a href="/ru/skills/fire-trap">Огненная ловушка</a> · <a href="/ru/skills/freezing-trap">Замораживающая ловушка</a> · <a href="/ru/skills/null-trap">Ловушка пустоты</a> · <a href="/ru/skills/poison-trap">Отравляющая ловушка</a> · <a href="/ru/skills/blade-of-night">Клинок ночи</a> · <a href="/ru/skills/duplicity">Доппельгангер</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/electrocution-trap">English</a> · <a href="/de/skills/electrocution-trap">Deutsch</a> · <a href="/ko/skills/electrocution-trap">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Электризующая ловушка</h1><p>Герой бросает ловушку, которая при срабатывании выпускает электрический разряд, наэлектризовывая поражённые цели. Любые проколы на попавших под удар целях заряжаются и в результате наносят дополнительный урон от молнии и также наэлектризовывают при извлечении.</p><ul><li>Атака, Активатор, Ловушка, Область, Молния, Помеха</li><li>Расход на 20 ур.: 64 маны</li></ul><h3>О камне: Электризующая ловушка</h3><p>Электризующая ловушка — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 9. Подходит поддержек: 49 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Мана</th></tr><tr><td>1</td><td>9</td></tr><tr><td>5</td><td>16</td></tr><tr><td>10</td><td>27</td></tr><tr><td>15</td><td>43</td></tr><tr><td>20</td><td>64</td></tr></table><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/elemental-armament-i">Стихийное оружие I</a> · <a href="/ru/skills/innervate">Возбуждение</a> · <a href="/ru/skills/rearm-i">Повторное взведение I</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/living-lightning-i">Живая молния I</a> · <a href="/ru/skills/cooldown-recovery-i">Ускорение перезарядки I</a> · <a href="/ru/skills/static-shocks">Статический шок</a> · <a href="/ru/skills/living-lightning-ii">Живая молния II</a> · <a href="/ru/skills/rearm-ii">Повторное взведение II</a> · <a href="/ru/skills/second-wind-i">Второе дыхание I</a> · <a href="/ru/skills/grounding-rod">Заземляющий стержень</a> · <a href="/ru/skills/second-wind-ii">Второе дыхание II</a> · <a href="/ru/skills/cooldown-recovery-ii">Ускорение перезарядки II</a> · <a href="/ru/skills/elemental-confluence">Слияние стихий</a> · <a href="/ru/skills/skitterbots">Мехаботы</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/cluster-trap">Кассетная ловушка</a> · <a href="/ru/skills/concussive-trap">Сотрясающая ловушка</a> · <a href="/ru/skills/fire-trap">Огненная ловушка</a> · <a href="/ru/skills/freezing-trap">Замораживающая ловушка</a> · <a href="/ru/skills/null-trap">Ловушка пустоты</a> · <a href="/ru/skills/poison-trap">Отравляющая ловушка</a> · <a href="/ru/skills/blade-of-night">Клинок ночи</a> · <a href="/ru/skills/duplicity">Доппельгангер</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/electrocution-trap">English</a> · <a href="/de/skills/electrocution-trap">Deutsch</a> · <a href="/fr/skills/electrocution-trap">Français</a> · <a href="/es/skills/electrocution-trap">Español</a> · <a href="/pt/skills/electrocution-trap">Português</a> · <a href="/ko/skills/electrocution-trap">한국어</a> · <a href="/ja/skills/electrocution-trap">日本語</a> · <a href="/tw/skills/electrocution-trap">繁體中文</a></p></main></div>
   </body>
 </html>

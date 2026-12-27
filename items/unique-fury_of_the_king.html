@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Fury of the King</h1><p>Ashbark Talisman · Talisman</p><ul><li>Physical Damage: 51–107</li><li>Critical Hit Chance: 8%</li><li>Attacks per Second: 0.96</li><li>Requires: level 72, Strength 94, Intelligence 67</li></ul><ul><li>(50-80)% increased Flammability Magnitude</li><li>Adds (503-589) to (647-713) Fire Damage</li><li>Bear Skills Convert 80% of Physical Damage to Fire Damage</li><li>(15-20)% reduced Attack Speed</li><li>+(30-40) to Strength</li><li>Skills which require Glory generate (2-5) Glory every 2 seconds</li><li>Enemies in your Presence have Exposure</li><li>Grants Skill: Molten Crash</li></ul><h3>About Fury of the King</h3><p>Fury of the King is a unique item in Path of Exile 2 based on Ashbark Talisman, type: Talisman. Requires: level 72, Strength 94, Intelligence 67.</p><h3>Grants skill: Molten Crash</h3><p>Shapeshift into a burning monstrosity and leap through the air to crash down upon the earth, Slamming twice and creating Molten Fissures. Consumes Rage to create additional Molten Fissures.</p><h3>Item base</h3><p><a href="/items/Talisman3Endgame">Ashbark Talisman</a></p><h3>Other uniques: Talisman</h3><p><a href="/items/unique-surge_of_the_tide">Surge of the Tide</a> · <a href="/items/unique-the_flesh_poppet">The Flesh Poppet</a> · <a href="/items/unique-hysseg_s_claw">Hysseg's Claw</a> · <a href="/items/unique-spiteful_floret">Spiteful Floret</a> · <a href="/items/unique-amor_mandragora">Amor Mandragora</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-fury_of_the_king">Русский</a></p></main></div>

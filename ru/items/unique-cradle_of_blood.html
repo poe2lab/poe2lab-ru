@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Колыбель крови</h1><p>Бледный флакон · Флакон маны</p><ul><li>Требования: уровень 60</li></ul><ul><li>Не восстанавливает ману</li><li>Дарует (2-5) заряда(-ов), когда вы используете умение за каждый 1% мгновенного расхода максимума здоровья</li><li>(200-400)% увеличение максимума зарядов</li><li>Не требует зарядов для использования</li><li>Поглощает все заряд при использовании и дарует Колодец крови на (8-12) секунд(-ы)</li></ul><h3>О предмете: Колыбель крови</h3><p>Колыбель крови — уникальный предмет в Path of Exile 2 на базе «Бледный флакон», тип: Флакон маны. Требуется: уровень 60.</p><h3>База предмета</h3><p><a href="/ru/items/FourFlaskManaUnique1">Бледный флакон</a></p><h3>Другие уникальные: Флакон маны</h3><p><a href="/ru/items/unique-melting_maelstrom">Тающая круговерть</a> · <a href="/ru/items/unique-uhtred_s_chalice">Чаша Утреда</a> · <a href="/ru/items/unique-lavianga_s_spirits">Дух Лавианги</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-cradle_of_blood">English</a></p></main></div>

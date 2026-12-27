@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/energy-retention" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/energy-retention" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/energy-retention" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/energy-retention" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/energy-retention" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/energy-retention" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/energy-retention" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/energy-retention" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/energy-retention" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/energy-retention" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Energy Retention","item":"https://poe2lab.net/skills/energy-retention"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Energy Retention</h1><p>Supports Meta Skills. Supported Skills gain a chance to refund a portion of Energy used when Triggering other Skills.</p><ul><li>Skills Triggered by Supported Meta Skills / have 35% chance to refund half of their Energy cost</li></ul><h3>About Energy Retention</h3><p>Energy Retention is a support gem in Path of Exile 2. Support gem level: 3. Fits 9 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/cast-on-critical">Cast on Critical</a> · <a href="/skills/cast-on-dodge">Cast on Dodge</a> · <a href="/skills/cast-on-elemental-ailment">Cast on Elemental Ailment</a> · <a href="/skills/cast-on-minion-death">Cast on Minion Death</a> · <a href="/skills/elemental-invocation">Elemental Invocation</a> · <a href="/skills/feral-invocation">Feral Invocation</a> · <a href="/skills/reapers-invocation">Reaper's Invocation</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/energy-retention">Русский</a> · <a href="/de/skills/energy-retention">Deutsch</a> · <a href="/ko/skills/energy-retention">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Energy Retention</h1><p>Supports Meta Skills. Supported Skills gain a chance to refund a portion of Energy used when Triggering other Skills.</p><ul><li>Skills Triggered by Supported Meta Skills / have 35% chance to refund half of their Energy cost</li></ul><h3>About Energy Retention</h3><p>Energy Retention is a support gem in Path of Exile 2. Support gem level: 3. Fits 9 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/cast-on-critical">Cast on Critical</a> · <a href="/skills/cast-on-dodge">Cast on Dodge</a> · <a href="/skills/cast-on-elemental-ailment">Cast on Elemental Ailment</a> · <a href="/skills/cast-on-minion-death">Cast on Minion Death</a> · <a href="/skills/elemental-invocation">Elemental Invocation</a> · <a href="/skills/feral-invocation">Feral Invocation</a> · <a href="/skills/reapers-invocation">Reaper's Invocation</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/energy-retention">Русский</a> · <a href="/de/skills/energy-retention">Deutsch</a> · <a href="/fr/skills/energy-retention">Français</a> · <a href="/es/skills/energy-retention">Español</a> · <a href="/pt/skills/energy-retention">Português</a> · <a href="/ko/skills/energy-retention">한국어</a> · <a href="/ja/skills/energy-retention">日本語</a> · <a href="/tw/skills/energy-retention">繁體中文</a></p></main></div>
   </body>
 </html>

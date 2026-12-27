@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Recolector de esquirlas (Shard Scavenger) — habilidad — PoE 2</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Recolector de esquirlas (Shard Scavenger) — habilidad de Path of Exile 2. Mientras está activo, cuando consumes el congelamiento, la electrocución, la…" />
+    <link rel="canonical" href="https://poe2lab.net/es/skills/shard-scavenger" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/shard-scavenger" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/shard-scavenger" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/shard-scavenger" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/shard-scavenger" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/shard-scavenger" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/shard-scavenger" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/shard-scavenger" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/shard-scavenger" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/shard-scavenger" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/shard-scavenger" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Recolector de esquirlas (Shard Scavenger)","item":"https://poe2lab.net/es/skills/shard-scavenger"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/es/skills/shard-scavenger" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content="Recolector de esquirlas (Shard Scavenger) — habilidad — PoE 2" />
+    <meta property="og:description" content="Recolector de esquirlas (Shard Scavenger) — habilidad de Path of Exile 2. Mientras está activo, cuando consumes el congelamiento, la electrocución, la…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Recolector de esquirlas</h1><p>Mientras está activo, cuando consumes el congelamiento, la electrocución, la quemadura o la armadura completamente rota de un enemigo, se recarga tu ballesta, se restaura un uso de enfriamiento de tus granadas y recibes un efecto beneficioso que hace que los ataques de ballesta no consuman saetas durante un tiempo. Esto solo puede ocurrir una vez cada pocos segundos.</p><ul><li>Efecto beneficioso, Persistente, Físico, Rayo, Hielo, Fuego, Duración</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Recolector de esquirlas</h3><p>Recolector de esquirlas es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 8 o superior. Asistencias compatibles: 41 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Eficiencia de la reserva de las habilidades aumentada un 10%</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/prolonged-duration-i">Duración prolongada I</a> · <a href="/es/skills/precision-i">Exactitud I</a> · <a href="/es/skills/direstrike-i">Golpe desesperado I</a> · <a href="/es/skills/herbalism-i">Herbología I</a> · <a href="/es/skills/prolonged-duration-ii">Duración prolongada II</a> · <a href="/es/skills/warm-blooded">Sangre caliente</a> · <a href="/es/skills/precision-ii">Exactitud II</a> · <a href="/es/skills/vitality-ii">Vitalidad II</a> · <a href="/es/skills/physical-mastery">Maestría física</a> · <a href="/es/skills/fire-mastery">Maestría de fuego</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/defiance-banner">Estandarte de desafío</a> · <a href="/es/skills/dread-banner">Estandarte de pavor</a> · <a href="/es/skills/war-banner">Estandarte de guerra</a> · <a href="/es/skills/attrition">Atrición</a> · <a href="/es/skills/herald-of-thunder">Heraldo de trueno</a> · <a href="/es/skills/charge-regulation">Regulación de cargas</a> · <a href="/es/skills/overwhelming-presence">Presencia abrumadora</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/shard-scavenger">English</a> · <a href="/ru/skills/shard-scavenger">Русский</a> · <a href="/de/skills/shard-scavenger">Deutsch</a> · <a href="/fr/skills/shard-scavenger">Français</a> · <a href="/pt/skills/shard-scavenger">Português</a> · <a href="/ko/skills/shard-scavenger">한국어</a> · <a href="/ja/skills/shard-scavenger">日本語</a> · <a href="/tw/skills/shard-scavenger">繁體中文</a></p></main></div>
+  </body>
+</html>

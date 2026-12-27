@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/breachlords-amalgam" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/breachlords-amalgam" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/breachlords-amalgam" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/breachlords-amalgam" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/breachlords-amalgam" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/breachlords-amalgam" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/breachlords-amalgam" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/breachlords-amalgam" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/breachlords-amalgam" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/breachlords-amalgam" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Vereinigung der Rissfürsten (Breachlord's Amalgam)","item":"https://poe2lab.net/de/skills/breachlords-amalgam"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Vereinigung der Rissfürsten</h1><p>Unterstützt Blitz- oder Kältefertigkeiten, die Ihr selbst benutzt, und die Projektile abfeuern sowie keine Abklingzeit haben, wodurch eine Abklingzeit hinzugefügt und bewirkt wird, dass Projektile zurückkehren und Ziele dabei durchbohren.</p><ul><li>Projektile von unterstützten Fertigkeiten kehren zu Euch zurück</li><li>Zurückkehrende Projektile von unterstützten Fertigkeiten durchbohren alle Ziele</li></ul><h3>Über Vereinigung der Rissfürsten</h3><p>Vereinigung der Rissfürsten ist eine Abstammungs-Unterstützung in Path of Exile 2: Ein Build kann jede nur einmal haben. Passt zu 20 von 314 Fertigkeiten.</p><h3>Passt zu Fertigkeiten</h3><p><a href="/de/skills/arc">Lichtbogen</a> · <a href="/de/skills/ball-lightning">Kugelblitz</a> · <a href="/de/skills/charged-slash">Geladener Schlag</a> · <a href="/de/skills/electrocuting-arrow">Stromschlagpfeil</a> · <a href="/de/skills/eye-of-winter">Auge des Winters</a> · <a href="/de/skills/falling-thunder">Donnergrollen</a> · <a href="/de/skills/fragments-of-the-past">Fragmente der Vergangenheit</a> · <a href="/de/skills/freezing-salvo">Gefriersalve</a> · <a href="/de/skills/frost-darts">Frostpfeile</a> · <a href="/de/skills/frostbolt">Frostkugel</a> · <a href="/de/skills/glacial-lance">Eislanze</a> · <a href="/de/skills/ice-shot">Eisgeschoss</a> · <a href="/de/skills/lightning-arrow">Blitzpfeil</a> · <a href="/de/skills/lightning-spear">Blitzspeer</a> · <a href="/de/skills/magnetic-salvo">Magnetische Salve</a> · <a href="/de/skills/shockchain-arrow">Schockkettenpfeil</a> · <a href="/de/skills/snipe">Scharfschuss</a> · <a href="/de/skills/spark">Funken</a> · <a href="/de/skills/storm-lance">Sturmlanze</a> · <a href="/de/skills/stormcaller-arrow">Sturmrufer-Pfeil</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/breachlords-amalgam">English</a> · <a href="/ru/skills/breachlords-amalgam">Русский</a> · <a href="/ko/skills/breachlords-amalgam">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Vereinigung der Rissfürsten</h1><p>Unterstützt Blitz- oder Kältefertigkeiten, die Ihr selbst benutzt, und die Projektile abfeuern sowie keine Abklingzeit haben, wodurch eine Abklingzeit hinzugefügt und bewirkt wird, dass Projektile zurückkehren und Ziele dabei durchbohren.</p><ul><li>Projektile von unterstützten Fertigkeiten kehren zu Euch zurück</li><li>Zurückkehrende Projektile von unterstützten Fertigkeiten durchbohren alle Ziele</li></ul><h3>Über Vereinigung der Rissfürsten</h3><p>Vereinigung der Rissfürsten ist eine Abstammungs-Unterstützung in Path of Exile 2: Ein Build kann jede nur einmal haben. Passt zu 20 von 314 Fertigkeiten.</p><h3>Passt zu Fertigkeiten</h3><p><a href="/de/skills/arc">Lichtbogen</a> · <a href="/de/skills/ball-lightning">Kugelblitz</a> · <a href="/de/skills/charged-slash">Geladener Schlag</a> · <a href="/de/skills/electrocuting-arrow">Stromschlagpfeil</a> · <a href="/de/skills/eye-of-winter">Auge des Winters</a> · <a href="/de/skills/falling-thunder">Donnergrollen</a> · <a href="/de/skills/fragments-of-the-past">Fragmente der Vergangenheit</a> · <a href="/de/skills/freezing-salvo">Gefriersalve</a> · <a href="/de/skills/frost-darts">Frostpfeile</a> · <a href="/de/skills/frostbolt">Frostkugel</a> · <a href="/de/skills/glacial-lance">Eislanze</a> · <a href="/de/skills/ice-shot">Eisgeschoss</a> · <a href="/de/skills/lightning-arrow">Blitzpfeil</a> · <a href="/de/skills/lightning-spear">Blitzspeer</a> · <a href="/de/skills/magnetic-salvo">Magnetische Salve</a> · <a href="/de/skills/shockchain-arrow">Schockkettenpfeil</a> · <a href="/de/skills/snipe">Scharfschuss</a> · <a href="/de/skills/spark">Funken</a> · <a href="/de/skills/storm-lance">Sturmlanze</a> · <a href="/de/skills/stormcaller-arrow">Sturmrufer-Pfeil</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/breachlords-amalgam">English</a> · <a href="/ru/skills/breachlords-amalgam">Русский</a> · <a href="/fr/skills/breachlords-amalgam">Français</a> · <a href="/es/skills/breachlords-amalgam">Español</a> · <a href="/pt/skills/breachlords-amalgam">Português</a> · <a href="/ko/skills/breachlords-amalgam">한국어</a> · <a href="/ja/skills/breachlords-amalgam">日本語</a> · <a href="/tw/skills/breachlords-amalgam">繁體中文</a></p></main></div>
   </body>
 </html>

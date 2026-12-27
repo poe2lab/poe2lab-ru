@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>The Brass Dome</h1><p>Champion Cuirass · Body Armour</p><ul><li>Armour: 3122</li><li>Requires: level 58, Strength 92</li></ul><ul><li>Grants (10-15)% of this item's Armour to Allies in your Presence</li><li>(500-600)% increased Armour</li><li>+(-10--5)% to all Maximum Elemental Resistances</li><li>+(200-300) to Stun Threshold</li><li>Take no Extra Damage from Critical Hits</li></ul><h3>About The Brass Dome</h3><p>The Brass Dome is a unique item in Path of Exile 2 based on Champion Cuirass, type: Body Armour. Requires: level 58, Strength 92. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourBodyStr12">Champion Cuirass</a></p><h3>Other uniques: Body Armour</h3><p><a href="/items/unique-daresso_s_defiance">Daresso's Defiance</a> · <a href="/items/unique-vis_mortis">Vis Mortis</a> · <a href="/items/unique-voll_s_protector">Voll's Protector</a> · <a href="/items/unique-cloak_of_defiance">Cloak of Defiance</a> · <a href="/items/unique-geofri_s_sanctuary">Geofri's Sanctuary</a> · <a href="/items/unique-the_auspex">The Auspex</a> · <a href="/items/unique-the_coming_calamity">The Coming Calamity</a> · <a href="/items/unique-couture_of_crimson">Couture of Crimson</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-the_brass_dome">Русский</a></p></main></div>

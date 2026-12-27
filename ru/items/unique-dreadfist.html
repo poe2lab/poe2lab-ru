@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Охваты ужаса</h1><p>Укреплённые рукавицы · Перчатки</p><ul><li>Броня: 150</li><li>Требования: уровень 27, сила 35</li></ul><ul><li>(60-100)% повышение брони</li><li>(20-30)% увеличение бонуса к критическому урону</li><li>Критические удары накладывают прокол</li><li>От (20-31) до (32-49) физического урона шипами</li></ul><h3>О предмете: Охваты ужаса</h3><p>Охваты ужаса — уникальный предмет в Path of Exile 2 на базе «Укреплённые рукавицы», тип: Перчатки. Требуется: уровень 27, сила 35. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourGlovesStr4">Укреплённые рукавицы</a></p><h3>Другие уникальные: Перчатки</h3><p><a href="/ru/items/unique-idle_hands">Праздные руки</a> · <a href="/ru/items/unique-kitoko_s_current">Поток Китоко</a> · <a href="/ru/items/unique-atziri_s_acuity">Проницательность Атзири</a> · <a href="/ru/items/unique-blueflame_bracers">Браслеты синего пламени</a> · <a href="/ru/items/unique-deathblow">Смертельный удар</a> · <a href="/ru/items/unique-demon_stitcher">Сшиватель демонов</a> · <a href="/ru/items/unique-hand_of_wisdom_and_action">Длань мудрости и деяния</a> · <a href="/ru/items/unique-snakebite">Укус змеи</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-dreadfist">English</a></p></main></div>

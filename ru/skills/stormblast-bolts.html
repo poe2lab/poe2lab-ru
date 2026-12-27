@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/stormblast-bolts" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/stormblast-bolts" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/stormblast-bolts" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/stormblast-bolts" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/stormblast-bolts" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/stormblast-bolts" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/stormblast-bolts" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/stormblast-bolts" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/stormblast-bolts" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/stormblast-bolts" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Штормовой болт (Stormblast Bolts)","item":"https://poe2lab.net/ru/skills/stormblast-bolts"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Штормовой болт</h1><p>Заряжает самострел заряженными болтами, которые приземляются вокруг указанного места и взрываются при попадании по ним умением детонации или цепным разрядом молнии. Повторное использование умения перезаряжает магазин.</p><ul><li>Атака, Боеприпас, Снаряд, Область, Молния, Длится</li></ul><h3>О камне: Штормовой болт</h3><p>Штормовой болт — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 11. Подходит поддержек: 202 из 585.</p><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/concentrated-area">Средоточие</a> · <a href="/ru/skills/lightning-attunement">Власть молний</a> · <a href="/ru/skills/innervate">Возбуждение</a> · <a href="/ru/skills/cadence">Ритм</a> · <a href="/ru/skills/ammo-conservation-i">Сохранение боеприпаса I</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/deliberation">Целеустремлённость</a> · <a href="/ru/skills/elemental-focus">Концентрация стихий</a> · <a href="/ru/skills/static-shocks">Статический шок</a> · <a href="/ru/skills/nimble-reload">Ловкая перезарядка</a> · <a href="/ru/skills/ammo-conservation-ii">Сохранение боеприпаса II</a> · <a href="/ru/skills/rapid-attacks-ii">Быстрые атаки II</a> · <a href="/ru/skills/elemental-confluence">Слияние стихий</a> · <a href="/ru/skills/stoicism-ii">Стоицизм II</a> · <a href="/ru/skills/measured-ammo-conservation">Отмеренное сохранение боеприпаса</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/galvanic-rounds">Электризующие снаряды</a> · <a href="/ru/skills/glacial-bolt">Леденящий болт</a> · <a href="/ru/skills/ice-shards">Ледяные осколки</a> · <a href="/ru/skills/plasma-blast">Плазменный заряд</a> · <a href="/ru/skills/voltaic-grenade">Электрическая граната</a> · <a href="/ru/skills/artillery-ballista">Артиллерийская баллиста</a> · <a href="/ru/skills/explosive-shot">Взрывной выстрел</a> · <a href="/ru/skills/fragmentation-rounds">Осколочные снаряды</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/stormblast-bolts">English</a> · <a href="/de/skills/stormblast-bolts">Deutsch</a> · <a href="/ko/skills/stormblast-bolts">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Штормовой болт</h1><p>Заряжает самострел заряженными болтами, которые приземляются вокруг указанного места и взрываются при попадании по ним умением детонации или цепным разрядом молнии. Повторное использование умения перезаряжает магазин.</p><ul><li>Атака, Боеприпас, Снаряд, Область, Молния, Длится</li></ul><h3>О камне: Штормовой болт</h3><p>Штормовой болт — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 11. Подходит поддержек: 202 из 585.</p><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/concentrated-area">Средоточие</a> · <a href="/ru/skills/lightning-attunement">Власть молний</a> · <a href="/ru/skills/innervate">Возбуждение</a> · <a href="/ru/skills/cadence">Ритм</a> · <a href="/ru/skills/ammo-conservation-i">Сохранение боеприпаса I</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/deliberation">Целеустремлённость</a> · <a href="/ru/skills/elemental-focus">Концентрация стихий</a> · <a href="/ru/skills/static-shocks">Статический шок</a> · <a href="/ru/skills/nimble-reload">Ловкая перезарядка</a> · <a href="/ru/skills/ammo-conservation-ii">Сохранение боеприпаса II</a> · <a href="/ru/skills/rapid-attacks-ii">Быстрые атаки II</a> · <a href="/ru/skills/elemental-confluence">Слияние стихий</a> · <a href="/ru/skills/stoicism-ii">Стоицизм II</a> · <a href="/ru/skills/measured-ammo-conservation">Отмеренное сохранение боеприпаса</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/galvanic-rounds">Электризующие снаряды</a> · <a href="/ru/skills/glacial-bolt">Леденящий болт</a> · <a href="/ru/skills/ice-shards">Ледяные осколки</a> · <a href="/ru/skills/plasma-blast">Плазменный заряд</a> · <a href="/ru/skills/voltaic-grenade">Электрическая граната</a> · <a href="/ru/skills/artillery-ballista">Артиллерийская баллиста</a> · <a href="/ru/skills/explosive-shot">Взрывной выстрел</a> · <a href="/ru/skills/fragmentation-rounds">Осколочные снаряды</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/stormblast-bolts">English</a> · <a href="/de/skills/stormblast-bolts">Deutsch</a> · <a href="/fr/skills/stormblast-bolts">Français</a> · <a href="/es/skills/stormblast-bolts">Español</a> · <a href="/pt/skills/stormblast-bolts">Português</a> · <a href="/ko/skills/stormblast-bolts">한국어</a> · <a href="/ja/skills/stormblast-bolts">日本語</a> · <a href="/tw/skills/stormblast-bolts">繁體中文</a></p></main></div>
   </body>
 </html>

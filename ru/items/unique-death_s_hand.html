@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Рука смерти</h1><p>Скипетр хватки · Скипетр</p><ul><li>Дух: 135</li><li>Требования: уровень 36, интеллект 65</li></ul><ul><li>(30-50)% увеличение духа</li><li>Приспешники имеют (15-30)% уменьшение максимума здоровья</li><li>Дарует Нечестивое могуществво на 10 секунд(-ы) при воскрешении ваших приспешников</li><li>Ваши приспешники получают Нечестивое могущество на 10 секунд(-ы) при своем возрождении</li><li>Весь урон, наносимый приспешниками, влияет на накопление шкалы заморозки</li><li>Приспешники воскрешаются на (15-25)% быстрее</li><li>Даёт умение: Ледяное сердце</li></ul><h3>О предмете: Рука смерти</h3><p>Рука смерти — уникальный предмет в Path of Exile 2 на базе «Скипетр хватки», тип: Скипетр. Требуется: уровень 36, интеллект 65.</p><h3>Даёт умение: Ледяное сердце</h3><p>Охлаждает всех врагов в присутствии героя.</p><h3>База предмета</h3><p><a href="/ru/items/FourSceptre8">Скипетр хватки</a></p><h3>Другие уникальные: Скипетр</h3><p><a href="/ru/items/unique-hand_of_weeping_black">Рука Чёрного Плача</a> · <a href="/ru/items/unique-sacred_flame">Священное пламя</a> · <a href="/ru/items/unique-font_of_power">Купель силы</a> · <a href="/ru/items/unique-the_sands_of_time">Пески времени</a> · <a href="/ru/items/unique-sylvan_s_effigy">Чучело сильвана</a> · <a href="/ru/items/unique-guiding_palm">Направляющая длань</a> · <a href="/ru/items/unique-guiding_palm_of_the_eye">Направляющая длань ока</a> · <a href="/ru/items/unique-guiding_palm_of_the_heart">Направляющая длань сердца</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-death_s_hand">English</a></p></main></div>

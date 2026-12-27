@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/eonyrs-thunder" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/eonyrs-thunder" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/eonyrs-thunder" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/eonyrs-thunder" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/eonyrs-thunder" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/eonyrs-thunder" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/eonyrs-thunder" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/eonyrs-thunder" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/eonyrs-thunder" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/eonyrs-thunder" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Eonyr's Thunder","item":"https://poe2lab.net/skills/eonyrs-thunder"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Eonyr's Thunder</h1><p>Supports any Skill that Hits, causing its Lightning damage to Electrocute targets but preventing it from inflicting Shock. Targets slain while Electrocuted by Supported Skills explode, dealing a percentage of their maximum Life as Lightning damage.</p><ul><li>Supported Skills Cannot inflict Shock</li><li>Lightning Damage from Supported Skills Contributes to Electrocution Buildup</li><li>Enemies Electrocuted by Supported Skills Trigger Voltaic Fulmination on death</li></ul><h3>About Eonyr's Thunder</h3><p>Eonyr's Thunder is a lineage support in Path of Exile 2: a build can have only one of each. Fits 186 of 314 skills.</p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/eonyrs-thunder">Русский</a> · <a href="/de/skills/eonyrs-thunder">Deutsch</a> · <a href="/ko/skills/eonyrs-thunder">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Eonyr's Thunder</h1><p>Supports any Skill that Hits, causing its Lightning damage to Electrocute targets but preventing it from inflicting Shock. Targets slain while Electrocuted by Supported Skills explode, dealing a percentage of their maximum Life as Lightning damage.</p><ul><li>Supported Skills Cannot inflict Shock</li><li>Lightning Damage from Supported Skills Contributes to Electrocution Buildup</li><li>Enemies Electrocuted by Supported Skills Trigger Voltaic Fulmination on death</li></ul><h3>About Eonyr's Thunder</h3><p>Eonyr's Thunder is a lineage support in Path of Exile 2: a build can have only one of each. Fits 186 of 314 skills.</p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/eonyrs-thunder">Русский</a> · <a href="/de/skills/eonyrs-thunder">Deutsch</a> · <a href="/fr/skills/eonyrs-thunder">Français</a> · <a href="/es/skills/eonyrs-thunder">Español</a> · <a href="/pt/skills/eonyrs-thunder">Português</a> · <a href="/ko/skills/eonyrs-thunder">한국어</a> · <a href="/ja/skills/eonyrs-thunder">日本語</a> · <a href="/tw/skills/eonyrs-thunder">繁體中文</a></p></main></div>
   </body>
 </html>

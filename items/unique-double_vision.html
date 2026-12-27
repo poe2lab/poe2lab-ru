@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Double Vision</h1><p>Dyad Crossbow · Crossbow</p><ul><li>Physical Damage: 31–76</li><li>Critical Hit Chance: 10%</li><li>Attacks per Second: 1.55</li><li>Requires: level 20, Strength 22, Dexterity 22</li></ul><ul><li>Rain Skills fire an additional Projectile</li><li>Adds (14-21) to (25-37) Physical Damage</li><li>+5% to Critical Hit Chance</li><li>(15-25)% increased Reload speed</li><li>When you Reload, triggers Gemini Surge to alternately / gain (2-6) Cold Surges or (2-6) Fire Surges</li><li>Grants Skill: Gemini Surge</li></ul><h3>About Double Vision</h3><p>Double Vision is a unique item in Path of Exile 2 based on Dyad Crossbow, type: Crossbow. Requires: level 20, Strength 22, Dexterity 22. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Gemini Surge</h3><p>Grants your weapon Surges. Non-Melee Projectile Attacks with that weapon Consume Surges to cause the Projectiles fired to explode at the end of their flight.</p><h3>Item base</h3><p><a href="/items/FourCrossbow5">Dyad Crossbow</a></p><h3>Other uniques: Crossbow</h3><p><a href="/items/unique-rampart_raptor">Rampart Raptor</a> · <a href="/items/unique-mist_whisper">Mist Whisper</a> · <a href="/items/unique-ancestral_arbalest">Ancestral Arbalest</a> · <a href="/items/unique-penance">Penance</a> · <a href="/items/unique-redemption">Redemption</a> · <a href="/items/unique-the_last_lament">The Last Lament</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-double_vision">Русский</a></p></main></div>

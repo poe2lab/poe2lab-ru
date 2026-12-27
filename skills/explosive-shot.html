@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/explosive-shot" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/explosive-shot" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/explosive-shot" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/explosive-shot" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/explosive-shot" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/explosive-shot" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/explosive-shot" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/explosive-shot" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/explosive-shot" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/explosive-shot" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Explosive Shot","item":"https://poe2lab.net/skills/explosive-shot"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Explosive Shot</h1><p>Load your Crossbow with flaming bolts that explode on impact. The explosion will cause any Grenades in its area of effect to also explode.</p><ul><li>Attack, Ammunition, Projectile, AoE, Fire, Detonator</li></ul><h3>About Explosive Shot</h3><p>Explosive Shot is a skill gem in Path of Exile 2. Cut from an uncut gem of level 7 or higher. Compatible supports: 202 of 585.</p><h3>Effect of 20% quality</h3><ul><li>20% more Reload speed</li></ul><h3>Recommended supports</h3><p><a href="/skills/double-barrel-i">Double Barrel I</a> · <a href="/skills/double-barrel-ii">Double Barrel II</a> · <a href="/skills/elemental-armament-i">Elemental Armament I</a> · <a href="/skills/elemental-armament-ii">Elemental Armament II</a> · <a href="/skills/fire-attunement">Fire Attunement</a> · <a href="/skills/multishot-ii">Multishot II</a> · <a href="/skills/elemental-focus">Elemental Focus</a> · <a href="/skills/streamlined-rounds">Streamlined Rounds</a> · <a href="/skills/immolate">Immolate</a> · <a href="/skills/nimble-reload">Nimble Reload</a> · <a href="/skills/execute-ii">Execute II</a> · <a href="/skills/ammo-conservation-ii">Ammo Conservation II</a> · <a href="/skills/measured-ammo-conservation">Measured Ammo Conservation</a> · <a href="/skills/double-barrel-iii">Double Barrel III</a> · <a href="/skills/close-combat-ii">Close Combat II</a></p><h3>Similar skills</h3><p><a href="/skills/explosive-grenade">Explosive Grenade</a> · <a href="/skills/incendiary-shot">Incendiary Shot</a> · <a href="/skills/cluster-grenade">Cluster Grenade</a> · <a href="/skills/fragmentation-rounds">Fragmentation Rounds</a> · <a href="/skills/galvanic-rounds">Galvanic Rounds</a> · <a href="/skills/gas-grenade">Gas Grenade</a> · <a href="/skills/glacial-bolt">Glacial Bolt</a> · <a href="/skills/hailstorm-rounds">Hailstorm Rounds</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/explosive-shot">Русский</a> · <a href="/de/skills/explosive-shot">Deutsch</a> · <a href="/ko/skills/explosive-shot">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Explosive Shot</h1><p>Load your Crossbow with flaming bolts that explode on impact. The explosion will cause any Grenades in its area of effect to also explode.</p><ul><li>Attack, Ammunition, Projectile, AoE, Fire, Detonator</li></ul><h3>About Explosive Shot</h3><p>Explosive Shot is a skill gem in Path of Exile 2. Cut from an uncut gem of level 7 or higher. Compatible supports: 202 of 585.</p><h3>Effect of 20% quality</h3><ul><li>20% more Reload speed</li></ul><h3>Recommended supports</h3><p><a href="/skills/double-barrel-i">Double Barrel I</a> · <a href="/skills/double-barrel-ii">Double Barrel II</a> · <a href="/skills/elemental-armament-i">Elemental Armament I</a> · <a href="/skills/elemental-armament-ii">Elemental Armament II</a> · <a href="/skills/fire-attunement">Fire Attunement</a> · <a href="/skills/multishot-ii">Multishot II</a> · <a href="/skills/elemental-focus">Elemental Focus</a> · <a href="/skills/streamlined-rounds">Streamlined Rounds</a> · <a href="/skills/immolate">Immolate</a> · <a href="/skills/nimble-reload">Nimble Reload</a> · <a href="/skills/execute-ii">Execute II</a> · <a href="/skills/ammo-conservation-ii">Ammo Conservation II</a> · <a href="/skills/measured-ammo-conservation">Measured Ammo Conservation</a> · <a href="/skills/double-barrel-iii">Double Barrel III</a> · <a href="/skills/close-combat-ii">Close Combat II</a></p><h3>Similar skills</h3><p><a href="/skills/explosive-grenade">Explosive Grenade</a> · <a href="/skills/incendiary-shot">Incendiary Shot</a> · <a href="/skills/cluster-grenade">Cluster Grenade</a> · <a href="/skills/fragmentation-rounds">Fragmentation Rounds</a> · <a href="/skills/galvanic-rounds">Galvanic Rounds</a> · <a href="/skills/gas-grenade">Gas Grenade</a> · <a href="/skills/glacial-bolt">Glacial Bolt</a> · <a href="/skills/hailstorm-rounds">Hailstorm Rounds</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/explosive-shot">Русский</a> · <a href="/de/skills/explosive-shot">Deutsch</a> · <a href="/fr/skills/explosive-shot">Français</a> · <a href="/es/skills/explosive-shot">Español</a> · <a href="/pt/skills/explosive-shot">Português</a> · <a href="/ko/skills/explosive-shot">한국어</a> · <a href="/ja/skills/explosive-shot">日本語</a> · <a href="/tw/skills/explosive-shot">繁體中文</a></p></main></div>
   </body>
 </html>

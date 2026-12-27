@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/fire-attunement" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/fire-attunement" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/fire-attunement" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/fire-attunement" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/fire-attunement" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/fire-attunement" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/fire-attunement" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/fire-attunement" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/fire-attunement" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/fire-attunement" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"화염 조율 (Fire Attunement)","item":"https://poe2lab.net/ko/skills/fire-attunement"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>화염 조율</h1><p>명중하는 스킬에 적용됩니다. 스킬이 화염 피해를 획득하지만 냉기 피해와 번개 피해는 줄어듭니다.</p><ul><li>보조 대상 스킬이 피해의 25%를 추가 화염 피해로 획득</li><li>보조 대상 스킬로 주는 냉기 및 번개 피해 50% 감폭</li></ul><h3>화염 조율 정보</h3><p>화염 조율 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 1. 스킬 314개 중 186개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/cluster-grenade">집속 유탄</a> · <a href="/ko/skills/detonating-arrow">폭발 화살</a> · <a href="/ko/skills/explosive-grenade">폭발 유탄</a> · <a href="/ko/skills/explosive-shot">폭발성 사격</a> · <a href="/ko/skills/explosive-spear">폭발 창</a> · <a href="/ko/skills/fireball">화염구</a> · <a href="/ko/skills/flame-breath">화염 숨결</a> · <a href="/ko/skills/forge-hammer">대장간 망치</a> · <a href="/ko/skills/fury-of-the-mountain">산의 광분</a> · <a href="/ko/skills/gas-arrow">가스 화살</a> · <a href="/ko/skills/gas-grenade">가스 유탄</a> · <a href="/ko/skills/herald-of-ash">재의 전령</a> · <a href="/ko/skills/incendiary-shot">소이 사격</a> · <a href="/ko/skills/molten-blast">녹아내린 폭발</a> · <a href="/ko/skills/molten-forge">녹아내린 용광로</a> · <a href="/ko/skills/oil-grenade">기름 유탄</a> · <a href="/ko/skills/perfect-strike">완벽한 타격</a> · <a href="/ko/skills/rapid-shot">신속한 사격</a> · <a href="/ko/skills/spear-of-solaris">솔라리스의 창</a> · <a href="/ko/skills/volcanic-fissure">화산 균열</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/fire-attunement">English</a> · <a href="/ru/skills/fire-attunement">Русский</a> · <a href="/de/skills/fire-attunement">Deutsch</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>화염 조율</h1><p>명중하는 스킬에 적용됩니다. 스킬이 화염 피해를 획득하지만 냉기 피해와 번개 피해는 줄어듭니다.</p><ul><li>보조 대상 스킬이 피해의 25%를 추가 화염 피해로 획득</li><li>보조 대상 스킬로 주는 냉기 및 번개 피해 50% 감폭</li></ul><h3>화염 조율 정보</h3><p>화염 조율 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 1. 스킬 314개 중 186개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/cluster-grenade">집속 유탄</a> · <a href="/ko/skills/detonating-arrow">폭발 화살</a> · <a href="/ko/skills/explosive-grenade">폭발 유탄</a> · <a href="/ko/skills/explosive-shot">폭발성 사격</a> · <a href="/ko/skills/explosive-spear">폭발 창</a> · <a href="/ko/skills/fireball">화염구</a> · <a href="/ko/skills/flame-breath">화염 숨결</a> · <a href="/ko/skills/forge-hammer">대장간 망치</a> · <a href="/ko/skills/fury-of-the-mountain">산의 광분</a> · <a href="/ko/skills/gas-arrow">가스 화살</a> · <a href="/ko/skills/gas-grenade">가스 유탄</a> · <a href="/ko/skills/herald-of-ash">재의 전령</a> · <a href="/ko/skills/incendiary-shot">소이 사격</a> · <a href="/ko/skills/molten-blast">녹아내린 폭발</a> · <a href="/ko/skills/molten-forge">녹아내린 용광로</a> · <a href="/ko/skills/oil-grenade">기름 유탄</a> · <a href="/ko/skills/perfect-strike">완벽한 타격</a> · <a href="/ko/skills/rapid-shot">신속한 사격</a> · <a href="/ko/skills/spear-of-solaris">솔라리스의 창</a> · <a href="/ko/skills/volcanic-fissure">화산 균열</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/fire-attunement">English</a> · <a href="/ru/skills/fire-attunement">Русский</a> · <a href="/de/skills/fire-attunement">Deutsch</a> · <a href="/fr/skills/fire-attunement">Français</a> · <a href="/es/skills/fire-attunement">Español</a> · <a href="/pt/skills/fire-attunement">Português</a> · <a href="/ja/skills/fire-attunement">日本語</a> · <a href="/tw/skills/fire-attunement">繁體中文</a></p></main></div>
   </body>
 </html>

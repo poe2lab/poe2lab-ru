@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Sculpted Suffering</h1><p>Warpick · One Hand Mace</p><ul><li>Physical Damage: 45–56</li><li>Critical Hit Chance: 7%</li><li>Attacks per Second: 1.61</li><li>Requires: level 22, Strength 41</li></ul><ul><li>+(5-10)% to Critical Damage Bonus</li><li>Adds (21-26) to (25-31) Physical Damage</li><li>(10-15)% increased Attack Speed</li><li>Breaks Armour equal to 40% of damage from Hits with this weapon</li><li>Fully Armour Broken enemies you kill with Hits Shatter</li></ul><h3>About Sculpted Suffering</h3><p>Sculpted Suffering is a unique item in Path of Exile 2 based on Warpick, type: One Hand Mace. Requires: level 22, Strength 41. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourOneHandMace5">Warpick</a></p><h3>Other uniques: One Hand Mace</h3><p><a href="/items/unique-trenchtimbre">Trenchtimbre</a> · <a href="/items/unique-frostbreath">Frostbreath</a> · <a href="/items/unique-wylund_s_stake">Wylund's Stake</a> · <a href="/items/unique-brynhand_s_mark">Brynhand's Mark</a> · <a href="/items/unique-brutus_lead_sprinkler">Brutus' Lead Sprinkler</a> · <a href="/items/unique-serle_s_grit">Serle's Grit</a> · <a href="/items/unique-seeing_stars">Seeing Stars</a> · <a href="/items/unique-nebuloch">Nebuloch</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-sculpted_suffering">Русский</a></p></main></div>

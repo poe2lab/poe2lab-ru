@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/sins-lament" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/sins-lament" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/sins-lament" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/sins-lament" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/sins-lament" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/sins-lament" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/sins-lament" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/sins-lament" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/sins-lament" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/sins-lament" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Sins Klage (Sin's Lament)","item":"https://poe2lab.net/de/skills/sins-lament"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Sins Klage</h1><p>Unterstützt Fertigkeiten, die Projektile abfeuern können. Projektile von unterstützten Fertigkeiten gabeln sich immer auf, wenn das ursprüngliche Projektil eingefrorene Ziele trifft, jedoch können unterstützte Fertigkeiten selbst kein Einfrieren aufbauen.</p><ul><li>Projektile von unterstützten Fertigkeiten gabeln sich auf, nachdem sie einen eingefrorenen Gegner getroffen haben</li><li>Unterstützte Fertigkeiten können keinen Einfrierungsaufbau verursachen</li><li>Projektile von unterstützten Fertigkeiten verursachen 40 bis 60 zusätzlichen Kälteschaden, nachdem sie sich aufgegabelt haben</li></ul><h3>Über Sins Klage</h3><p>Sins Klage ist eine Abstammungs-Unterstützung in Path of Exile 2: Ein Build kann jede nur einmal haben. Passt zu 43 von 314 Fertigkeiten.</p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/sins-lament">English</a> · <a href="/ru/skills/sins-lament">Русский</a> · <a href="/ko/skills/sins-lament">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Sins Klage</h1><p>Unterstützt Fertigkeiten, die Projektile abfeuern können. Projektile von unterstützten Fertigkeiten gabeln sich immer auf, wenn das ursprüngliche Projektil eingefrorene Ziele trifft, jedoch können unterstützte Fertigkeiten selbst kein Einfrieren aufbauen.</p><ul><li>Projektile von unterstützten Fertigkeiten gabeln sich auf, nachdem sie einen eingefrorenen Gegner getroffen haben</li><li>Unterstützte Fertigkeiten können keinen Einfrierungsaufbau verursachen</li><li>Projektile von unterstützten Fertigkeiten verursachen 40 bis 60 zusätzlichen Kälteschaden, nachdem sie sich aufgegabelt haben</li></ul><h3>Über Sins Klage</h3><p>Sins Klage ist eine Abstammungs-Unterstützung in Path of Exile 2: Ein Build kann jede nur einmal haben. Passt zu 43 von 314 Fertigkeiten.</p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/sins-lament">English</a> · <a href="/ru/skills/sins-lament">Русский</a> · <a href="/fr/skills/sins-lament">Français</a> · <a href="/es/skills/sins-lament">Español</a> · <a href="/pt/skills/sins-lament">Português</a> · <a href="/ko/skills/sins-lament">한국어</a> · <a href="/ja/skills/sins-lament">日本語</a> · <a href="/tw/skills/sins-lament">繁體中文</a></p></main></div>
   </body>
 </html>

@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Nightwalker</h1><p>Frayed Shoes · Boots</p><ul><li>Evasion Rating: 36</li><li>Energy Shield: 25</li><li>Requires: level 5, Dexterity 7, Intelligence 7</li></ul><ul><li>10% increased Movement Speed</li><li>+(20-30) to Evasion Rating</li><li>+(15-25) to maximum Energy Shield</li><li>(20-30)% increased Damage with Ambushing Skills</li><li>10% increased Movement Speed while in Stealth</li><li>Grants Skill: Shadowstep</li></ul><h3>About Nightwalker</h3><p>Nightwalker is a unique item in Path of Exile 2 based on Frayed Shoes, type: Boots. Requires: level 5, Dexterity 7, Intelligence 7. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Shadowstep</h3><p>While active, replaces your dodge roll with a short-cooldown Spell that allows you to warp through the shadows, instantly reappearing a medium distance away, and leaving a Shade in the space you left.</p><h3>Item base</h3><p><a href="/items/FourBootsDexInt1">Frayed Shoes</a></p><h3>Other uniques: Boots</h3><p><a href="/items/unique-the_knight_errant">The Knight-errant</a> · <a href="/items/unique-legionstride">Legionstride</a> · <a href="/items/unique-luminous_pace">Luminous Pace</a> · <a href="/items/unique-seven_league_step">Seven-League Step</a> · <a href="/items/unique-briarpatch">Briarpatch</a> · <a href="/items/unique-corpsewade">Corpsewade</a> · <a href="/items/unique-wanderlust">Wanderlust</a> · <a href="/items/unique-beetlebite">Beetlebite</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-nightwalker">Русский</a></p></main></div>

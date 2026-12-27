@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Lochtonial Caress</h1><p>Tempered Mitts · Gloves</p><ul><li>Armour: 74</li><li>Requires: level 16, Strength 22</li></ul><ul><li>(10-15)% increased Skill Speed</li><li>+(15-25) to Armour</li><li>+(40-60) to maximum Life</li><li>(10-15)% reduced maximum Mana</li><li>Share Charges with Allies in your Presence</li></ul><h3>About Lochtonial Caress</h3><p>Lochtonial Caress is a unique item in Path of Exile 2 based on Tempered Mitts, type: Gloves. Requires: level 16, Strength 22. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourGlovesStr3">Tempered Mitts</a></p><h3>Other uniques: Gloves</h3><p><a href="/items/unique-aurseize">Aurseize</a> · <a href="/items/unique-doedre_s_tenure">Doedre's Tenure</a> · <a href="/items/unique-shackles_of_the_wretched">Shackles of the Wretched</a> · <a href="/items/unique-candlemaker">Candlemaker</a> · <a href="/items/unique-grip_of_winter">Grip of Winter</a> · <a href="/items/unique-treefingers">Treefingers</a> · <a href="/items/unique-jarngreipr">Jarngreipr</a> · <a href="/items/unique-kitoko_s_current">Kitoko's Current</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-lochtonial_caress">Русский</a></p></main></div>

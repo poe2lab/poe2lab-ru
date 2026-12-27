@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/spectral-staggershot" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/spectral-staggershot" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/spectral-staggershot" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/spectral-staggershot" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/spectral-staggershot" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/spectral-staggershot" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/spectral-staggershot" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/spectral-staggershot" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/spectral-staggershot" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/spectral-staggershot" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Spectral Staggershot","item":"https://poe2lab.net/skills/spectral-staggershot"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Spectral Staggershot</h1><p>Supports Bow or Spear Projectile Attacks you use yourself. Supported Skills generate Spectral Projectiles, which will linger and fire a short duration after no new Spectral Projectiles have been created. Spectral Projectiles have a delay between each shot fired. Cannot Support Channelling Skills, Leaping Skills, or Skills which rain Projectiles from above.</p><ul><li>Attacks with Supported Skills create a Spectral Projectile</li><li>Spectral Projectiles will fire if no Spectral Projectiles have been created in the last 2 seconds</li><li>One Spectral Projectile fires every 0.75 seconds</li><li>Supported Skills deal 30% less Damage when fired from Spectral Projectiles</li><li>Maximum 10 Spectral Projectiles</li></ul><h3>About Spectral Staggershot</h3><p>Spectral Staggershot is a support gem in Path of Exile 2. Support gem level: 5. Fits 16 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/lightning-spear">Lightning Spear</a> · <a href="/skills/twister">Twister</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/spectral-staggershot">Русский</a> · <a href="/de/skills/spectral-staggershot">Deutsch</a> · <a href="/ko/skills/spectral-staggershot">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Spectral Staggershot</h1><p>Supports Bow or Spear Projectile Attacks you use yourself. Supported Skills generate Spectral Projectiles, which will linger and fire a short duration after no new Spectral Projectiles have been created. Spectral Projectiles have a delay between each shot fired. Cannot Support Channelling Skills, Leaping Skills, or Skills which rain Projectiles from above.</p><ul><li>Attacks with Supported Skills create a Spectral Projectile</li><li>Spectral Projectiles will fire if no Spectral Projectiles have been created in the last 2 seconds</li><li>One Spectral Projectile fires every 0.75 seconds</li><li>Supported Skills deal 30% less Damage when fired from Spectral Projectiles</li><li>Maximum 10 Spectral Projectiles</li></ul><h3>About Spectral Staggershot</h3><p>Spectral Staggershot is a support gem in Path of Exile 2. Support gem level: 5. Fits 16 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/lightning-spear">Lightning Spear</a> · <a href="/skills/twister">Twister</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/spectral-staggershot">Русский</a> · <a href="/de/skills/spectral-staggershot">Deutsch</a> · <a href="/fr/skills/spectral-staggershot">Français</a> · <a href="/es/skills/spectral-staggershot">Español</a> · <a href="/pt/skills/spectral-staggershot">Português</a> · <a href="/ko/skills/spectral-staggershot">한국어</a> · <a href="/ja/skills/spectral-staggershot">日本語</a> · <a href="/tw/skills/spectral-staggershot">繁體中文</a></p></main></div>
   </body>
 </html>

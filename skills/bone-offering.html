@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/bone-offering" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/bone-offering" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/bone-offering" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/bone-offering" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/bone-offering" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/bone-offering" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/bone-offering" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/bone-offering" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/bone-offering" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/bone-offering" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Bone Offering","item":"https://poe2lab.net/skills/bone-offering"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Bone Offering</h1><p>Impale a Skeleton on a bone spike to shield your Minions while the spike remains, reducing the amount of damage taken from Hits. Taking a Hit that deals damage above a certain threshold will cause that Minion's shield to absorb all damage from that Hit, then explode. The bone spike is itself a Minion, and shields itself. If it dies, shields on your other Minions disappear.</p><ul><li>Minion, Buff, AoE, Physical, Duration, Bone</li><li>Cost at level 20: 110 mana</li></ul><h3>About Bone Offering</h3><p>Bone Offering is a skill gem in Path of Exile 2. Cut from an uncut gem of level 11 or higher. Compatible supports: 42 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Mana</th></tr><tr><td>1</td><td>25</td></tr><tr><td>5</td><td>39</td></tr><tr><td>10</td><td>59</td></tr><tr><td>15</td><td>83</td></tr><tr><td>20</td><td>110</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Damage reduction lingers for +2 seconds after Shield is lost</li></ul><h3>Recommended supports</h3><p><a href="/skills/efficiency-i">Efficiency I</a> · <a href="/skills/brutality-i">Brutality I</a> · <a href="/skills/meat-shield-i">Meat Shield I</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/sacrificial-offering">Sacrificial Offering</a> · <a href="/skills/meat-shield-ii">Meat Shield II</a> · <a href="/skills/efficiency-ii">Efficiency II</a> · <a href="/skills/pure-brutality">Pure Brutality</a> · <a href="/skills/minion-mastery">Minion Mastery</a> · <a href="/skills/heft">Heft</a> · <a href="/skills/danse-macabre">Danse Macabre</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a></p><h3>Similar skills</h3><p><a href="/skills/unearth">Unearth</a> · <a href="/skills/bone-cage">Bone Cage</a> · <a href="/skills/pain-offering">Pain Offering</a> · <a href="/skills/bonestorm">Bonestorm</a> · <a href="/skills/raise-zombie">Raise Zombie</a> · <a href="/skills/soul-offering">Soul Offering</a> · <a href="/skills/vulnerability">Vulnerability</a> · <a href="/skills/contagion">Contagion</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/bone-offering">Русский</a> · <a href="/de/skills/bone-offering">Deutsch</a> · <a href="/ko/skills/bone-offering">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Bone Offering</h1><p>Impale a Skeleton on a bone spike to shield your Minions while the spike remains, reducing the amount of damage taken from Hits. Taking a Hit that deals damage above a certain threshold will cause that Minion's shield to absorb all damage from that Hit, then explode. The bone spike is itself a Minion, and shields itself. If it dies, shields on your other Minions disappear.</p><ul><li>Minion, Buff, AoE, Physical, Duration, Bone</li><li>Cost at level 20: 110 mana</li></ul><h3>About Bone Offering</h3><p>Bone Offering is a skill gem in Path of Exile 2. Cut from an uncut gem of level 11 or higher. Compatible supports: 42 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Mana</th></tr><tr><td>1</td><td>25</td></tr><tr><td>5</td><td>39</td></tr><tr><td>10</td><td>59</td></tr><tr><td>15</td><td>83</td></tr><tr><td>20</td><td>110</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Damage reduction lingers for +2 seconds after Shield is lost</li></ul><h3>Recommended supports</h3><p><a href="/skills/efficiency-i">Efficiency I</a> · <a href="/skills/brutality-i">Brutality I</a> · <a href="/skills/meat-shield-i">Meat Shield I</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/sacrificial-offering">Sacrificial Offering</a> · <a href="/skills/meat-shield-ii">Meat Shield II</a> · <a href="/skills/efficiency-ii">Efficiency II</a> · <a href="/skills/pure-brutality">Pure Brutality</a> · <a href="/skills/minion-mastery">Minion Mastery</a> · <a href="/skills/heft">Heft</a> · <a href="/skills/danse-macabre">Danse Macabre</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a></p><h3>Similar skills</h3><p><a href="/skills/unearth">Unearth</a> · <a href="/skills/bone-cage">Bone Cage</a> · <a href="/skills/pain-offering">Pain Offering</a> · <a href="/skills/bonestorm">Bonestorm</a> · <a href="/skills/raise-zombie">Raise Zombie</a> · <a href="/skills/soul-offering">Soul Offering</a> · <a href="/skills/vulnerability">Vulnerability</a> · <a href="/skills/contagion">Contagion</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/bone-offering">Русский</a> · <a href="/de/skills/bone-offering">Deutsch</a> · <a href="/fr/skills/bone-offering">Français</a> · <a href="/es/skills/bone-offering">Español</a> · <a href="/pt/skills/bone-offering">Português</a> · <a href="/ko/skills/bone-offering">한국어</a> · <a href="/ja/skills/bone-offering">日本語</a> · <a href="/tw/skills/bone-offering">繁體中文</a></p></main></div>
   </body>
 </html>

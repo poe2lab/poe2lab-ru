@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/burgeon-i" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/burgeon-i" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/burgeon-i" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/burgeon-i" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/burgeon-i" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/burgeon-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/burgeon-i" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/burgeon-i" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/burgeon-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/burgeon-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Gedeihen I (Burgeon I)","item":"https://poe2lab.net/de/skills/burgeon-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Gedeihen I</h1><p>Unterstützt Kanalisierungsfertigkeiten, die Ihr selbst benutzt, und lässt diese viel mehr Schaden verursachen, desto länger sie kanalisiert wurden.</p><ul><li>Unterstützte Fertigkeiten verursachen 10% mehr Schaden pro Sekunde des Kanalisierens, bis zu 40%</li></ul><h3>Über Gedeihen I</h3><p>Gedeihen I ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 1. Passt zu 22 von 314 Fertigkeiten.</p><h3>Andere Ränge dieser Unterstützung</h3><p><a href="/de/skills/burgeon-ii">Gedeihen II</a></p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/blade-plunge">Klingenstich</a> · <a href="/de/skills/blade-vortex">Klingenwirbel</a> · <a href="/de/skills/detonating-arrow">Sprengpfeil</a> · <a href="/de/skills/flameblast">Flammenexplosion</a> · <a href="/de/skills/incinerate">Verbrennen</a> · <a href="/de/skills/rampage">Wüten</a> · <a href="/de/skills/soul-extraction">Seelenentzug</a> · <a href="/de/skills/supercharged-slam">Supergeladener Hieb</a> · <a href="/de/skills/volcano">Vulkan</a> · <a href="/de/skills/worldcutter">Weltenschnitzer</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/burgeon-i">English</a> · <a href="/ru/skills/burgeon-i">Русский</a> · <a href="/ko/skills/burgeon-i">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Gedeihen I</h1><p>Unterstützt Kanalisierungsfertigkeiten, die Ihr selbst benutzt, und lässt diese viel mehr Schaden verursachen, desto länger sie kanalisiert wurden.</p><ul><li>Unterstützte Fertigkeiten verursachen 10% mehr Schaden pro Sekunde des Kanalisierens, bis zu 40%</li></ul><h3>Über Gedeihen I</h3><p>Gedeihen I ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 1. Passt zu 22 von 314 Fertigkeiten.</p><h3>Andere Ränge dieser Unterstützung</h3><p><a href="/de/skills/burgeon-ii">Gedeihen II</a></p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/blade-plunge">Klingenstich</a> · <a href="/de/skills/blade-vortex">Klingenwirbel</a> · <a href="/de/skills/detonating-arrow">Sprengpfeil</a> · <a href="/de/skills/flameblast">Flammenexplosion</a> · <a href="/de/skills/incinerate">Verbrennen</a> · <a href="/de/skills/rampage">Wüten</a> · <a href="/de/skills/soul-extraction">Seelenentzug</a> · <a href="/de/skills/supercharged-slam">Supergeladener Hieb</a> · <a href="/de/skills/volcano">Vulkan</a> · <a href="/de/skills/worldcutter">Weltenschnitzer</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/burgeon-i">English</a> · <a href="/ru/skills/burgeon-i">Русский</a> · <a href="/fr/skills/burgeon-i">Français</a> · <a href="/es/skills/burgeon-i">Español</a> · <a href="/pt/skills/burgeon-i">Português</a> · <a href="/ko/skills/burgeon-i">한국어</a> · <a href="/ja/skills/burgeon-i">日本語</a> · <a href="/tw/skills/burgeon-i">繁體中文</a></p></main></div>
   </body>
 </html>

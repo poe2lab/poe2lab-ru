@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/cannibalism-i" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/cannibalism-i" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/cannibalism-i" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/cannibalism-i" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/cannibalism-i" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/cannibalism-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/cannibalism-i" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/cannibalism-i" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/cannibalism-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/cannibalism-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Cannibalism I","item":"https://poe2lab.net/skills/cannibalism-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Cannibalism I</h1><p>Supports Persistent Buff Skills, causing you to recover Life on kill while the Skill is active.</p><ul><li>2% of maximum Life recovered on kill while a Supported Skill is active</li></ul><h3>About Cannibalism I</h3><p>Cannibalism I is a support gem in Path of Exile 2. Support gem level: 3. Fits 63 of 314 skills. Adds 15 to Spirit reservation.</p><h3>Other tiers of this support</h3><p><a href="/skills/cannibalism-ii">Cannibalism II</a></p><h3>Recommended for skills</h3><p><a href="/skills/alchemists-boon">Alchemist's Boon</a> · <a href="/skills/barkskin">Barkskin</a> · <a href="/skills/berserk">Berserk</a> · <a href="/skills/briarpatch">Briarpatch</a> · <a href="/skills/charge-regulation">Charge Regulation</a> · <a href="/skills/cloak-of-darkness">Cloak of Darkness</a> · <a href="/skills/eternal-rage">Eternal Rage</a> · <a href="/skills/grim-bargain">Grim Bargain</a> · <a href="/skills/herald-of-plague">Herald of Plague</a> · <a href="/skills/jagged-edge">Jagged Edge</a> · <a href="/skills/overwhelming-presence">Overwhelming Presence</a> · <a href="/skills/plague-bearer">Plague Bearer</a> · <a href="/skills/remnants-of-kalguur">Remnants of Kalguur</a> · <a href="/skills/savage-fury">Savage Fury</a> · <a href="/skills/scavenged-plating">Scavenged Plating</a> · <a href="/skills/time-of-need">Time of Need</a> · <a href="/skills/wind-dancer">Wind Dancer</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/cannibalism-i">Русский</a> · <a href="/de/skills/cannibalism-i">Deutsch</a> · <a href="/ko/skills/cannibalism-i">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Cannibalism I</h1><p>Supports Persistent Buff Skills, causing you to recover Life on kill while the Skill is active.</p><ul><li>2% of maximum Life recovered on kill while a Supported Skill is active</li></ul><h3>About Cannibalism I</h3><p>Cannibalism I is a support gem in Path of Exile 2. Support gem level: 3. Fits 63 of 314 skills. Adds 15 to Spirit reservation.</p><h3>Other tiers of this support</h3><p><a href="/skills/cannibalism-ii">Cannibalism II</a></p><h3>Recommended for skills</h3><p><a href="/skills/alchemists-boon">Alchemist's Boon</a> · <a href="/skills/barkskin">Barkskin</a> · <a href="/skills/berserk">Berserk</a> · <a href="/skills/briarpatch">Briarpatch</a> · <a href="/skills/charge-regulation">Charge Regulation</a> · <a href="/skills/cloak-of-darkness">Cloak of Darkness</a> · <a href="/skills/eternal-rage">Eternal Rage</a> · <a href="/skills/grim-bargain">Grim Bargain</a> · <a href="/skills/herald-of-plague">Herald of Plague</a> · <a href="/skills/jagged-edge">Jagged Edge</a> · <a href="/skills/overwhelming-presence">Overwhelming Presence</a> · <a href="/skills/plague-bearer">Plague Bearer</a> · <a href="/skills/remnants-of-kalguur">Remnants of Kalguur</a> · <a href="/skills/savage-fury">Savage Fury</a> · <a href="/skills/scavenged-plating">Scavenged Plating</a> · <a href="/skills/time-of-need">Time of Need</a> · <a href="/skills/wind-dancer">Wind Dancer</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/cannibalism-i">Русский</a> · <a href="/de/skills/cannibalism-i">Deutsch</a> · <a href="/fr/skills/cannibalism-i">Français</a> · <a href="/es/skills/cannibalism-i">Español</a> · <a href="/pt/skills/cannibalism-i">Português</a> · <a href="/ko/skills/cannibalism-i">한국어</a> · <a href="/ja/skills/cannibalism-i">日本語</a> · <a href="/tw/skills/cannibalism-i">繁體中文</a></p></main></div>
   </body>
 </html>

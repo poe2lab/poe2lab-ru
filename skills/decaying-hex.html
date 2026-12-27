@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/decaying-hex" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/decaying-hex" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/decaying-hex" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/decaying-hex" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/decaying-hex" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/decaying-hex" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/decaying-hex" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/decaying-hex" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/decaying-hex" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/decaying-hex" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Decaying Hex","item":"https://poe2lab.net/skills/decaying-hex"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Decaying Hex</h1><p>Supports Curse Skills. Supported Skills Trigger Profane Decay on each target they curse to inflict a non-damaging Debuff that inflicts Decay.</p><ul><li>Supported Skills trigger Profane Decay on each target Cursed</li></ul><h3>About Decaying Hex</h3><p>Decaying Hex is a support gem in Path of Exile 2. Support gem level: 3. Fits 6 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/despair">Despair</a> · <a href="/skills/elemental-weakness">Elemental Weakness</a> · <a href="/skills/enfeeble">Enfeeble</a> · <a href="/skills/repulsion">Repulsion</a> · <a href="/skills/temporal-chains">Temporal Chains</a> · <a href="/skills/vulnerability">Vulnerability</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/decaying-hex">Русский</a> · <a href="/de/skills/decaying-hex">Deutsch</a> · <a href="/ko/skills/decaying-hex">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Decaying Hex</h1><p>Supports Curse Skills. Supported Skills Trigger Profane Decay on each target they curse to inflict a non-damaging Debuff that inflicts Decay.</p><ul><li>Supported Skills trigger Profane Decay on each target Cursed</li></ul><h3>About Decaying Hex</h3><p>Decaying Hex is a support gem in Path of Exile 2. Support gem level: 3. Fits 6 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/despair">Despair</a> · <a href="/skills/elemental-weakness">Elemental Weakness</a> · <a href="/skills/enfeeble">Enfeeble</a> · <a href="/skills/repulsion">Repulsion</a> · <a href="/skills/temporal-chains">Temporal Chains</a> · <a href="/skills/vulnerability">Vulnerability</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/decaying-hex">Русский</a> · <a href="/de/skills/decaying-hex">Deutsch</a> · <a href="/fr/skills/decaying-hex">Français</a> · <a href="/es/skills/decaying-hex">Español</a> · <a href="/pt/skills/decaying-hex">Português</a> · <a href="/ko/skills/decaying-hex">한국어</a> · <a href="/ja/skills/decaying-hex">日本語</a> · <a href="/tw/skills/decaying-hex">繁體中文</a></p></main></div>
   </body>
 </html>

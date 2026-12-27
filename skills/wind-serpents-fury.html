@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/wind-serpents-fury" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/wind-serpents-fury" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/wind-serpents-fury" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/wind-serpents-fury" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/wind-serpents-fury" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/wind-serpents-fury" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/wind-serpents-fury" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/wind-serpents-fury" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/wind-serpents-fury" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/wind-serpents-fury" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Wind Serpent's Fury","item":"https://poe2lab.net/skills/wind-serpents-fury"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Wind Serpent's Fury</h1><p>Consume all Frenzy Charges to perform a gigantic spear thrust that Knocks Back enemies. For each Frenzy Charge consumed, a Wind Serpent follows in the spear's wake. Each Serpent also damages and Knocks Back enemies.</p><ul><li>Attack, Melee, AoE, Sustained, Conditional, Wind</li><li>Cost at level 20: 69 mana</li></ul><h3>About Wind Serpent's Fury</h3><p>Wind Serpent's Fury is a skill gem in Path of Exile 2. Cut from an uncut gem of level 13 or higher. Compatible supports: 218 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>165%</td><td>10</td></tr><tr><td>5</td><td>236%</td><td>17</td></tr><tr><td>10</td><td>326%</td><td>29</td></tr><tr><td>15</td><td>437%</td><td>46</td></tr><tr><td>20</td><td>598%</td><td>69</td></tr></table><h3>Effect of 20% quality</h3><ul><li>30% more Knockback Distance</li></ul><h3>Recommended supports</h3><p><a href="/skills/hourglass">Hourglass</a> · <a href="/skills/perpetual-charge">Perpetual Charge</a> · <a href="/skills/heightened-charges">Heightened Charges</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/stoicism-i">Stoicism I</a> · <a href="/skills/pursuit-ii">Pursuit II</a> · <a href="/skills/impale">Impale</a> · <a href="/skills/heavy-swing">Heavy Swing</a> · <a href="/skills/concentrated-area">Concentrated Area</a> · <a href="/skills/ambrosia-i">Ambrosia I</a> · <a href="/skills/magnified-area-ii">Magnified Area II</a> · <a href="/skills/execute-ii">Execute II</a> · <a href="/skills/close-combat-ii">Close Combat II</a> · <a href="/skills/stoicism-ii">Stoicism II</a> · <a href="/skills/rageforged-ii">Rageforged II</a></p><h3>Similar skills</h3><p><a href="/skills/spear-of-solaris">Spear of Solaris</a> · <a href="/skills/spearfield">Spearfield</a> · <a href="/skills/whirling-slash">Whirling Slash</a> · <a href="/skills/blood-hunt">Blood Hunt</a> · <a href="/skills/cull-the-weak">Cull The Weak</a> · <a href="/skills/disengage">Disengage</a> · <a href="/skills/elemental-sundering">Elemental Sundering</a> · <a href="/skills/fangs-of-frost">Fangs of Frost</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/wind-serpents-fury">Русский</a> · <a href="/de/skills/wind-serpents-fury">Deutsch</a> · <a href="/ko/skills/wind-serpents-fury">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Wind Serpent's Fury</h1><p>Consume all Frenzy Charges to perform a gigantic spear thrust that Knocks Back enemies. For each Frenzy Charge consumed, a Wind Serpent follows in the spear's wake. Each Serpent also damages and Knocks Back enemies.</p><ul><li>Attack, Melee, AoE, Sustained, Conditional, Wind</li><li>Cost at level 20: 69 mana</li></ul><h3>About Wind Serpent's Fury</h3><p>Wind Serpent's Fury is a skill gem in Path of Exile 2. Cut from an uncut gem of level 13 or higher. Compatible supports: 218 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>165%</td><td>10</td></tr><tr><td>5</td><td>236%</td><td>17</td></tr><tr><td>10</td><td>326%</td><td>29</td></tr><tr><td>15</td><td>437%</td><td>46</td></tr><tr><td>20</td><td>598%</td><td>69</td></tr></table><h3>Effect of 20% quality</h3><ul><li>30% more Knockback Distance</li></ul><h3>Recommended supports</h3><p><a href="/skills/hourglass">Hourglass</a> · <a href="/skills/perpetual-charge">Perpetual Charge</a> · <a href="/skills/heightened-charges">Heightened Charges</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/stoicism-i">Stoicism I</a> · <a href="/skills/pursuit-ii">Pursuit II</a> · <a href="/skills/impale">Impale</a> · <a href="/skills/heavy-swing">Heavy Swing</a> · <a href="/skills/concentrated-area">Concentrated Area</a> · <a href="/skills/ambrosia-i">Ambrosia I</a> · <a href="/skills/magnified-area-ii">Magnified Area II</a> · <a href="/skills/execute-ii">Execute II</a> · <a href="/skills/close-combat-ii">Close Combat II</a> · <a href="/skills/stoicism-ii">Stoicism II</a> · <a href="/skills/rageforged-ii">Rageforged II</a></p><h3>Similar skills</h3><p><a href="/skills/spear-of-solaris">Spear of Solaris</a> · <a href="/skills/spearfield">Spearfield</a> · <a href="/skills/whirling-slash">Whirling Slash</a> · <a href="/skills/blood-hunt">Blood Hunt</a> · <a href="/skills/cull-the-weak">Cull The Weak</a> · <a href="/skills/disengage">Disengage</a> · <a href="/skills/elemental-sundering">Elemental Sundering</a> · <a href="/skills/fangs-of-frost">Fangs of Frost</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/wind-serpents-fury">Русский</a> · <a href="/de/skills/wind-serpents-fury">Deutsch</a> · <a href="/fr/skills/wind-serpents-fury">Français</a> · <a href="/es/skills/wind-serpents-fury">Español</a> · <a href="/pt/skills/wind-serpents-fury">Português</a> · <a href="/ko/skills/wind-serpents-fury">한국어</a> · <a href="/ja/skills/wind-serpents-fury">日本語</a> · <a href="/tw/skills/wind-serpents-fury">繁體中文</a></p></main></div>
   </body>
 </html>

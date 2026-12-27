@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/rage-ii" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/rage-ii" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/rage-ii" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/rage-ii" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/rage-ii" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/rage-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/rage-ii" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/rage-ii" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/rage-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/rage-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"격노 II (Rage II)","item":"https://poe2lab.net/ko/skills/rage-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>격노 II</h1><p>명중하는 근접 공격에 적용됩니다. 공격 명중 시 격노를 획득합니다.</p><ul><li>보조 대상 스킬로 근접 명중 시 격노 5 획득</li></ul><h3>격노 II 정보</h3><p>격노 II — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 4. 스킬 314개 중 77개와 호환됩니다.</p><h3>이 보조의 다른 단계</h3><p><a href="/ko/skills/rage-i">격노 I</a> · <a href="/ko/skills/rage-iii">격노 III</a></p><h3>추천 스킬</h3><p><a href="/ko/skills/armour-breaker">방어구 파괴자</a> · <a href="/ko/skills/cyclone">회오리바람</a> · <a href="/ko/skills/disengage">철수</a> · <a href="/ko/skills/earthrend">대지 분리</a> · <a href="/ko/skills/forge-hammer">대장간 망치</a> · <a href="/ko/skills/fury-of-the-mountain">산의 광분</a> · <a href="/ko/skills/hand-of-chayula">차율라의 손</a> · <a href="/ko/skills/killing-palm">살상 장법</a> · <a href="/ko/skills/molten-forge">녹아내린 용광로</a> · <a href="/ko/skills/resonating-shield">공명하는 방패</a> · <a href="/ko/skills/sandblast">모래돌풍</a> · <a href="/ko/skills/shield-wall">방패의 벽</a> · <a href="/ko/skills/siphoning-strike">착취 타격</a> · <a href="/ko/skills/skewer">꿰기</a> · <a href="/ko/skills/spearfield">창의 지대</a> · <a href="/ko/skills/volcanic-fissure">화산 균열</a> · <a href="/ko/skills/whirling-assault">선회 공격</a> · <a href="/ko/skills/whirling-slash">소용돌이 베기</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/rage-ii">English</a> · <a href="/ru/skills/rage-ii">Русский</a> · <a href="/de/skills/rage-ii">Deutsch</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>격노 II</h1><p>명중하는 근접 공격에 적용됩니다. 공격 명중 시 격노를 획득합니다.</p><ul><li>보조 대상 스킬로 근접 명중 시 격노 5 획득</li></ul><h3>격노 II 정보</h3><p>격노 II — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 4. 스킬 314개 중 77개와 호환됩니다.</p><h3>이 보조의 다른 단계</h3><p><a href="/ko/skills/rage-i">격노 I</a> · <a href="/ko/skills/rage-iii">격노 III</a></p><h3>추천 스킬</h3><p><a href="/ko/skills/armour-breaker">방어구 파괴자</a> · <a href="/ko/skills/cyclone">회오리바람</a> · <a href="/ko/skills/disengage">철수</a> · <a href="/ko/skills/earthrend">대지 분리</a> · <a href="/ko/skills/forge-hammer">대장간 망치</a> · <a href="/ko/skills/fury-of-the-mountain">산의 광분</a> · <a href="/ko/skills/hand-of-chayula">차율라의 손</a> · <a href="/ko/skills/killing-palm">살상 장법</a> · <a href="/ko/skills/molten-forge">녹아내린 용광로</a> · <a href="/ko/skills/resonating-shield">공명하는 방패</a> · <a href="/ko/skills/sandblast">모래돌풍</a> · <a href="/ko/skills/shield-wall">방패의 벽</a> · <a href="/ko/skills/siphoning-strike">착취 타격</a> · <a href="/ko/skills/skewer">꿰기</a> · <a href="/ko/skills/spearfield">창의 지대</a> · <a href="/ko/skills/volcanic-fissure">화산 균열</a> · <a href="/ko/skills/whirling-assault">선회 공격</a> · <a href="/ko/skills/whirling-slash">소용돌이 베기</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/rage-ii">English</a> · <a href="/ru/skills/rage-ii">Русский</a> · <a href="/de/skills/rage-ii">Deutsch</a> · <a href="/fr/skills/rage-ii">Français</a> · <a href="/es/skills/rage-ii">Español</a> · <a href="/pt/skills/rage-ii">Português</a> · <a href="/ja/skills/rage-ii">日本語</a> · <a href="/tw/skills/rage-ii">繁體中文</a></p></main></div>
   </body>
 </html>

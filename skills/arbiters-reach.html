@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/arbiters-reach" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/arbiters-reach" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/arbiters-reach" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/arbiters-reach" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/arbiters-reach" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/arbiters-reach" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/arbiters-reach" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/arbiters-reach" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/arbiters-reach" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/arbiters-reach" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Arbiter's Reach","item":"https://poe2lab.net/skills/arbiters-reach"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Arbiter's Reach</h1><p>Supports Persistent Buff Skills, causing you periodically grant Guard to allies in your Presence while the Skill is active.</p><ul><li>Allies in your Presence gain Guard equal to 10% of your maximum Life for 6 seconds, every 6 seconds while / a Supported Skill is active</li></ul><h3>About Arbiter's Reach</h3><p>Arbiter's Reach is a lineage support in Path of Exile 2: a build can have only one of each. Fits 63 of 314 skills. Adds 30 to Spirit reservation.</p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/arbiters-reach">Русский</a> · <a href="/de/skills/arbiters-reach">Deutsch</a> · <a href="/ko/skills/arbiters-reach">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Arbiter's Reach</h1><p>Supports Persistent Buff Skills, causing you periodically grant Guard to allies in your Presence while the Skill is active.</p><ul><li>Allies in your Presence gain Guard equal to 10% of your maximum Life for 6 seconds, every 6 seconds while / a Supported Skill is active</li></ul><h3>About Arbiter's Reach</h3><p>Arbiter's Reach is a lineage support in Path of Exile 2: a build can have only one of each. Fits 63 of 314 skills. Adds 30 to Spirit reservation.</p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/arbiters-reach">Русский</a> · <a href="/de/skills/arbiters-reach">Deutsch</a> · <a href="/fr/skills/arbiters-reach">Français</a> · <a href="/es/skills/arbiters-reach">Español</a> · <a href="/pt/skills/arbiters-reach">Português</a> · <a href="/ko/skills/arbiters-reach">한국어</a> · <a href="/ja/skills/arbiters-reach">日本語</a> · <a href="/tw/skills/arbiters-reach">繁體中文</a></p></main></div>
   </body>
 </html>

@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Эссентия Сангиус</h1><p>Скрытые обмотки · Перчатки</p><ul><li>Уклонение: 116</li><li>Энергетический щит: 36</li><li>Требования: уровень 54, ловкость 37, интеллект 37</li></ul><ul><li>(50-70)% увеличение уклонения и энергетического щита</li><li>Добавляет от 1 до (30-50) урона от молнии к атакам</li><li>+(15-25) к интеллекту</li><li>+(25-35)% к сопротивлению молнии</li><li>Похищение здоровья становится похищением энергетического щита</li></ul><h3>О предмете: Эссентия Сангиус</h3><p>Эссентия Сангиус — уникальный предмет в Path of Exile 2 на базе «Скрытые обмотки», тип: Перчатки. Требуется: уровень 54, ловкость 37, интеллект 37. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourGlovesDexInt5">Скрытые обмотки</a></p><h3>Другие уникальные: Перчатки</h3><p><a href="/ru/items/unique-caged_mammoth">Caged Mammoth</a> · <a href="/ru/items/unique-empire_s_grasp">Имперская хватка</a> · <a href="/ru/items/unique-leopold_s_applause">Рукоплескание Леопольда</a> · <a href="/ru/items/unique-pledge_of_absolution">Обет прощения</a> · <a href="/ru/items/unique-dreamer_s_benediction">Благоволение Спящего</a> · <a href="/ru/items/unique-blessed_bonds">Благословенные узы</a> · <a href="/ru/items/unique-hateforge">Кузня ненависти</a> · <a href="/ru/items/unique-death_articulated">Суставчатая смерть</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-essentia_sanguis">English</a></p></main></div>

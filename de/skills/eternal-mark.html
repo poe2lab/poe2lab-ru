@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/eternal-mark" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/eternal-mark" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/eternal-mark" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/eternal-mark" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/eternal-mark" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/eternal-mark" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/eternal-mark" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/eternal-mark" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/eternal-mark" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/eternal-mark" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Ewiges Mal (Eternal Mark)","item":"https://poe2lab.net/de/skills/eternal-mark"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Ewiges Mal</h1><p>Unterstützt Mal-Fertigkeiten, wodurch diese bei ihrer ersten Aktivierung nicht verbraucht werden.</p><ul><li>Male von unterstützten Fertigkeiten werden bei ihrer ersten / Aktivierung nicht verbraucht</li></ul><h3>Über Ewiges Mal</h3><p>Ewiges Mal ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 3. Passt zu 4 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/bloodhounds-mark">Mal des Bluthunds</a> · <a href="/de/skills/freezing-mark">Einfrierendes Mal</a> · <a href="/de/skills/snipers-mark">Mal des Scharfschützen</a> · <a href="/de/skills/voltaic-mark">Voltaisches Mal</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/eternal-mark">English</a> · <a href="/ru/skills/eternal-mark">Русский</a> · <a href="/ko/skills/eternal-mark">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Ewiges Mal</h1><p>Unterstützt Mal-Fertigkeiten, wodurch diese bei ihrer ersten Aktivierung nicht verbraucht werden.</p><ul><li>Male von unterstützten Fertigkeiten werden bei ihrer ersten / Aktivierung nicht verbraucht</li></ul><h3>Über Ewiges Mal</h3><p>Ewiges Mal ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 3. Passt zu 4 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/bloodhounds-mark">Mal des Bluthunds</a> · <a href="/de/skills/freezing-mark">Einfrierendes Mal</a> · <a href="/de/skills/snipers-mark">Mal des Scharfschützen</a> · <a href="/de/skills/voltaic-mark">Voltaisches Mal</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/eternal-mark">English</a> · <a href="/ru/skills/eternal-mark">Русский</a> · <a href="/fr/skills/eternal-mark">Français</a> · <a href="/es/skills/eternal-mark">Español</a> · <a href="/pt/skills/eternal-mark">Português</a> · <a href="/ko/skills/eternal-mark">한국어</a> · <a href="/ja/skills/eternal-mark">日本語</a> · <a href="/tw/skills/eternal-mark">繁體中文</a></p></main></div>
   </body>
 </html>

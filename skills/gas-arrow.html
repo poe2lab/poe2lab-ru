@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/gas-arrow" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/gas-arrow" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/gas-arrow" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/gas-arrow" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/gas-arrow" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/gas-arrow" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/gas-arrow" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/gas-arrow" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/gas-arrow" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/gas-arrow" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Gas Arrow","item":"https://poe2lab.net/skills/gas-arrow"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Gas Arrow</h1><p>Fire a noxious arrow at the ground, creating a cloud of flammable gas that inflicts Necrotic Poison on enemies within it. The cloud will detonate if hit by a Detonator Skill, creating a fiery blast.</p><ul><li>Attack, Projectile, AoE, Fire, Chaos, Duration, Repeatable</li><li>Cost at level 20: 62 mana</li></ul><h3>About Gas Arrow</h3><p>Gas Arrow is a skill gem in Path of Exile 2. Cut from an uncut gem of level 7 or higher. Compatible supports: 241 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>30%</td><td>9</td></tr><tr><td>5</td><td>43%</td><td>15</td></tr><tr><td>10</td><td>57%</td><td>26</td></tr><tr><td>15</td><td>73%</td><td>41</td></tr><tr><td>20</td><td>94%</td><td>62</td></tr></table><h3>Effect of 20% quality</h3><ul><li>+0.4 metres to impact radius</li></ul><h3>Recommended supports</h3><p><a href="/skills/corrosion">Corrosion</a> · <a href="/skills/fire-attunement">Fire Attunement</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/bursting-plague">Bursting Plague</a> · <a href="/skills/deadly-poison-i">Deadly Poison I</a> · <a href="/skills/salvo">Salvo</a> · <a href="/skills/persistent-ground-ii">Persistent Ground II</a> · <a href="/skills/burst-nova">Burst Nova</a> · <a href="/skills/overabundance-ii">Overabundance II</a> · <a href="/skills/deadly-poison-ii">Deadly Poison II</a> · <a href="/skills/chaos-mastery">Chaos Mastery</a> · <a href="/skills/persistent-ground-i">Persistent Ground I</a> · <a href="/skills/encroaching-ground">Encroaching Ground</a> · <a href="/skills/cloud-of-vipers">Cloud Of Vipers</a> · <a href="/skills/toxic-residue">Toxic Residue</a></p><h3>Similar skills</h3><p><a href="/skills/poisonburst-arrow">Poisonburst Arrow</a> · <a href="/skills/vine-arrow">Vine Arrow</a> · <a href="/skills/detonating-arrow">Detonating Arrow</a> · <a href="/skills/electrocuting-arrow">Electrocuting Arrow</a> · <a href="/skills/lightning-rod">Lightning Rod</a> · <a href="/skills/shockchain-arrow">Shockchain Arrow</a> · <a href="/skills/stormcaller-arrow">Stormcaller Arrow</a> · <a href="/skills/tornado-shot">Tornado Shot</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/gas-arrow">Русский</a> · <a href="/de/skills/gas-arrow">Deutsch</a> · <a href="/ko/skills/gas-arrow">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Gas Arrow</h1><p>Fire a noxious arrow at the ground, creating a cloud of flammable gas that inflicts Necrotic Poison on enemies within it. The cloud will detonate if hit by a Detonator Skill, creating a fiery blast.</p><ul><li>Attack, Projectile, AoE, Fire, Chaos, Duration, Repeatable</li><li>Cost at level 20: 62 mana</li></ul><h3>About Gas Arrow</h3><p>Gas Arrow is a skill gem in Path of Exile 2. Cut from an uncut gem of level 7 or higher. Compatible supports: 241 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Weapon damage</th><th>Mana</th></tr><tr><td>1</td><td>30%</td><td>9</td></tr><tr><td>5</td><td>43%</td><td>15</td></tr><tr><td>10</td><td>57%</td><td>26</td></tr><tr><td>15</td><td>73%</td><td>41</td></tr><tr><td>20</td><td>94%</td><td>62</td></tr></table><h3>Effect of 20% quality</h3><ul><li>+0.4 metres to impact radius</li></ul><h3>Recommended supports</h3><p><a href="/skills/corrosion">Corrosion</a> · <a href="/skills/fire-attunement">Fire Attunement</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/bursting-plague">Bursting Plague</a> · <a href="/skills/deadly-poison-i">Deadly Poison I</a> · <a href="/skills/salvo">Salvo</a> · <a href="/skills/persistent-ground-ii">Persistent Ground II</a> · <a href="/skills/burst-nova">Burst Nova</a> · <a href="/skills/overabundance-ii">Overabundance II</a> · <a href="/skills/deadly-poison-ii">Deadly Poison II</a> · <a href="/skills/chaos-mastery">Chaos Mastery</a> · <a href="/skills/persistent-ground-i">Persistent Ground I</a> · <a href="/skills/encroaching-ground">Encroaching Ground</a> · <a href="/skills/cloud-of-vipers">Cloud Of Vipers</a> · <a href="/skills/toxic-residue">Toxic Residue</a></p><h3>Similar skills</h3><p><a href="/skills/poisonburst-arrow">Poisonburst Arrow</a> · <a href="/skills/vine-arrow">Vine Arrow</a> · <a href="/skills/detonating-arrow">Detonating Arrow</a> · <a href="/skills/electrocuting-arrow">Electrocuting Arrow</a> · <a href="/skills/lightning-rod">Lightning Rod</a> · <a href="/skills/shockchain-arrow">Shockchain Arrow</a> · <a href="/skills/stormcaller-arrow">Stormcaller Arrow</a> · <a href="/skills/tornado-shot">Tornado Shot</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/gas-arrow">Русский</a> · <a href="/de/skills/gas-arrow">Deutsch</a> · <a href="/fr/skills/gas-arrow">Français</a> · <a href="/es/skills/gas-arrow">Español</a> · <a href="/pt/skills/gas-arrow">Português</a> · <a href="/ko/skills/gas-arrow">한국어</a> · <a href="/ja/skills/gas-arrow">日本語</a> · <a href="/tw/skills/gas-arrow">繁體中文</a></p></main></div>
   </body>
 </html>

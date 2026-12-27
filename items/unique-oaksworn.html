@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -63,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Oaksworn</h1><p>Sigil Crest Shield · Shield</p><ul><li>Armour: 44</li><li>Energy Shield: 20</li><li>Block chance: 32%</li><li>Requires: level 7, Strength 8, Intelligence 8</li></ul><ul><li>(20-30)% increased Block chance</li><li>(80-120)% increased Armour and Energy Shield</li><li>+(17-23)% to Chaos Resistance</li><li>50% increased Life Regeneration rate</li><li>Grants Skill: Raise Shield</li></ul><h3>About Oaksworn</h3><p>Oaksworn is a unique item in Path of Exile 2 based on Sigil Crest Shield, type: Shield. Requires: level 7, Strength 8, Intelligence 8. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Raise Shield</h3><p>Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.</p><h3>Item base</h3><p><a href="/items/FourShieldStrInt2">Sigil Crest Shield</a></p><h3>Other uniques: Shield</h3><p><a href="/items/unique-merit_of_service">Merit of Service</a> · <a href="/items/unique-wulfsbane">Wulfsbane</a> · <a href="/items/unique-doomgate">Doomgate</a> · <a href="/items/unique-alkem_eira">Alkem Eira</a> · <a href="/items/unique-arvil_s_wheel">Arvil's Wheel</a> · <a href="/items/unique-dionadair">Dionadair</a> · <a href="/items/unique-saffell_s_frame">Saffell's Frame</a> · <a href="/items/unique-window_to_paradise">Window to Paradise</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-oaksworn">Русский</a></p></main></div>

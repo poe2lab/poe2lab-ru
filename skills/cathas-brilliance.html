@@ -11,11 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|ko)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|ko)$/.test(s || "")) s = (navigator.language || "").slice(0, 2).toLowerCase();
-        if (!/^(ru|de|ko)$/.test(s)) return;
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -51,7 +54,12 @@
     <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/cathas-brilliance" />
     <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/cathas-brilliance" />
     <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/cathas-brilliance" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/cathas-brilliance" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/cathas-brilliance" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/cathas-brilliance" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/cathas-brilliance" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/cathas-brilliance" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/cathas-brilliance" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/cathas-brilliance" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Catha's Brilliance","item":"https://poe2lab.net/skills/cathas-brilliance"}]}</script>
     <meta property="og:type" content="website" />
@@ -65,10 +73,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-CRJr-YKC.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-nOdEsNBo.css">
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Catha's Brilliance</h1><p>Supports Skills which summon Companions, causing enemies near those Companions to be Blinded and Ignited. The damage of the Ignite is based on the Life of the Supported Minion.</p><ul><li>Minions from Supported Skills Blind Enemies within a 2 metre radius</li><li>Minions from Supported Skills Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to 10% of Minion's Maximum Life</li></ul><h3>About Catha's Brilliance</h3><p>Catha's Brilliance is a lineage support in Path of Exile 2: a build can have only one of each. Fits 3 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/rhoa-mount">Rhoa Mount</a> · <a href="/skills/tame-beast">Tame Beast</a> · <a href="/skills/wolf-pack">Wolf Pack</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/cathas-brilliance">Русский</a> · <a href="/de/skills/cathas-brilliance">Deutsch</a> · <a href="/ko/skills/cathas-brilliance">한국어</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Catha's Brilliance</h1><p>Supports Skills which summon Companions, causing enemies near those Companions to be Blinded and Ignited. The damage of the Ignite is based on the Life of the Supported Minion.</p><ul><li>Minions from Supported Skills Blind Enemies within a 2 metre radius</li><li>Minions from Supported Skills Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to 10% of Minion's Maximum Life</li></ul><h3>About Catha's Brilliance</h3><p>Catha's Brilliance is a lineage support in Path of Exile 2: a build can have only one of each. Fits 3 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/rhoa-mount">Rhoa Mount</a> · <a href="/skills/tame-beast">Tame Beast</a> · <a href="/skills/wolf-pack">Wolf Pack</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/cathas-brilliance">Русский</a> · <a href="/de/skills/cathas-brilliance">Deutsch</a> · <a href="/fr/skills/cathas-brilliance">Français</a> · <a href="/es/skills/cathas-brilliance">Español</a> · <a href="/pt/skills/cathas-brilliance">Português</a> · <a href="/ko/skills/cathas-brilliance">한국어</a> · <a href="/ja/skills/cathas-brilliance">日本語</a> · <a href="/tw/skills/cathas-brilliance">繁體中文</a></p></main></div>
   </body>
 </html>

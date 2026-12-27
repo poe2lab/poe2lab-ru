@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Clérigo Descarnado (Skeletal Cleric) — habilidade — PoE 2</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Clérigo Descarnado (Skeletal Cleric) — habilidade de Path of Exile 2. Ative para invocar Clérigos Descarnados reviventes, que curam outros lacaios e revivem…" />
+    <link rel="canonical" href="https://poe2lab.net/pt/skills/skeletal-cleric" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/skeletal-cleric" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/skeletal-cleric" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/skeletal-cleric" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/skeletal-cleric" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/skeletal-cleric" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/skeletal-cleric" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/skeletal-cleric" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/skeletal-cleric" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/skeletal-cleric" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/skeletal-cleric" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Clérigo Descarnado (Skeletal Cleric)","item":"https://poe2lab.net/pt/skills/skeletal-cleric"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/pt/skills/skeletal-cleric" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Clérigo Descarnado (Skeletal Cleric) — habilidade — PoE 2" />
+    <meta property="og:description" content="Clérigo Descarnado (Skeletal Cleric) — habilidade de Path of Exile 2. Ative para invocar Clérigos Descarnados reviventes, que curam outros lacaios e revivem…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-DSb6YQs4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CkgrdneJ.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Clérigo Descarnado</h1><p>Ative para invocar Clérigos Descarnados reviventes, que curam outros lacaios e revivem esqueletos destruídos.</p><ul><li>Lacaio, Recorrente, Morto-vivo</li><li>Reserva: 20 Espírito</li></ul><h3>Sobre Clérigo Descarnado</h3><p>Clérigo Descarnado é uma Gema Espiritual de Path of Exile 2: um efeito permanente que reserva Espírito. É lapidada a partir de uma gema bruta de nível 13 ou maior. Reforços compatíveis: 29 de 585.</p><h3>Valores por nível da gema</h3><table><tr><th>Nível</th><th>Espírito</th></tr><tr><td>1</td><td>60</td></tr><tr><td>5</td><td>25</td></tr><tr><td>10</td><td>22</td></tr><tr><td>15</td><td>21</td></tr><tr><td>20</td><td>20</td></tr></table><h3>Efeito de 20% de qualidade</h3><ul><li>Esqueletos revividos são imunes a dano por 3 segundos após serem revividos</li></ul><h3>Reforços recomendados</h3><p><a href="/pt/skills/last-gasp">Último Suspiro</a> · <a href="/pt/skills/rapid-casting-i">Conjuração Rápida I</a> · <a href="/pt/skills/deathmarch">Marcha Fúnebre</a> · <a href="/pt/skills/meat-shield-ii">Bucha de Canhão II</a> · <a href="/pt/skills/essence-harvest">Colheita de Essência</a> · <a href="/pt/skills/rapid-casting-ii">Conjuração Rápida II</a> · <a href="/pt/skills/minion-mastery">Domínio de Lacaios</a> · <a href="/pt/skills/elemental-army">Exército Elemental</a></p><h3>Habilidades parecidas</h3><p><a href="/pt/skills/raging-spirits">Espíritos Furiosos</a> · <a href="/pt/skills/skeletal-arsonist">Incendiário Descarnado</a> · <a href="/pt/skills/skeletal-brute">Brutamontes Descarnado</a> · <a href="/pt/skills/skeletal-frost-mage">Mago da Geada Descarnado</a> · <a href="/pt/skills/skeletal-reaver">Aniquilador Descarnado</a> · <a href="/pt/skills/skeletal-sniper">Franco-atirador Descarnado</a> · <a href="/pt/skills/skeletal-storm-mage">Mago da Tempestade Descarnado</a> · <a href="/pt/skills/bind-spectre">Vincular Espectro</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/skeletal-cleric">English</a> · <a href="/ru/skills/skeletal-cleric">Русский</a> · <a href="/de/skills/skeletal-cleric">Deutsch</a> · <a href="/fr/skills/skeletal-cleric">Français</a> · <a href="/es/skills/skeletal-cleric">Español</a> · <a href="/ko/skills/skeletal-cleric">한국어</a> · <a href="/ja/skills/skeletal-cleric">日本語</a> · <a href="/tw/skills/skeletal-cleric">繁體中文</a></p></main></div>
+  </body>
+</html>
