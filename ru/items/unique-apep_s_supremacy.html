@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Главенство Апепа</h1><p>Фокус вуду · Фокус</p><ul><li>Энергетический щит: 102</li><li>Требования: уровень 33, интеллект 48</li></ul><ul><li>(100-200)% увеличение энергетического щита</li><li>(30-50)% повышение скорости перезарядки энергетического щита</li><li>20% получаемого урона от стихий от ударов становится уроном хаосом</li><li>+25% шанс получить отравление</li><li>100% шанс отравить врагов при нанесении урона от чар ударами</li></ul><h3>О предмете: Главенство Апепа</h3><p>Главенство Апепа — уникальный предмет в Path of Exile 2 на базе «Фокус вуду», тип: Фокус. Требуется: уровень 33, интеллект 48. Культивирующая сфера ваал может дать одно из дополнительных свойств, всего их 3. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourFocus7">Фокус вуду</a></p><h3>Другие уникальные: Фокус</h3><p><a href="/ru/items/unique-the_eternal_spark">Вечная искра</a> · <a href="/ru/items/unique-serpent_s_lesson">Урок змеи</a> · <a href="/ru/items/unique-carrion_call">Трупный зов</a> · <a href="/ru/items/unique-effigy_of_cruelty">Жестокое чучело</a> · <a href="/ru/items/unique-threaded_light">Нить света</a> · <a href="/ru/items/unique-deathrattle">Предсмертный хрип</a> · <a href="/ru/items/unique-rathpith_globe">Сфера мёртвых</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-apep_s_supremacy">English</a></p></main></div>

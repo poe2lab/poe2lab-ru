@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/armour-piercing-rounds" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/armour-piercing-rounds" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/armour-piercing-rounds" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/armour-piercing-rounds" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/armour-piercing-rounds" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/armour-piercing-rounds" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/armour-piercing-rounds" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/armour-piercing-rounds" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/armour-piercing-rounds" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"방어구 관통 탄환 (Armour Piercing Rounds)","item":"https://poe2lab.net/ko/skills/armour-piercing-rounds"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>방어구 관통 탄환</h1><p>고속으로 발사하여 적의 방어구를 파괴하는 볼트 탄창을 석궁에 장전합니다. 이 스킬을 다시 사용하면 탄창을 재장전합니다.</p><ul><li>공격, 탄약, 투사체, 물리</li></ul><h3>방어구 관통 탄환 정보</h3><p>방어구 관통 탄환 — Path of Exile 2의 스킬 젬입니다. 1레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 202개.</p><h3>추천 보조</h3><p><a href="/ko/skills/armour-demolisher-i">방어구 철거자 I</a> · <a href="/ko/skills/multishot-i">다중 사격 I</a> · <a href="/ko/skills/multishot-ii">다중 사격 II</a> · <a href="/ko/skills/gambleshot">도박 사격</a> · <a href="/ko/skills/mobility">기동성</a> · <a href="/ko/skills/armour-demolisher-ii">방어구 철거자 II</a> · <a href="/ko/skills/nimble-reload">가뿐한 재장전</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a> · <a href="/ko/skills/physical-mastery">물리 숙련</a> · <a href="/ko/skills/armour-explosion">방어구 폭발</a> · <a href="/ko/skills/fresh-clip">새 탄창</a> · <a href="/ko/skills/chain-ii">연쇄 II</a> · <a href="/ko/skills/ricochet-ii">튕겨 쏘기 II</a> · <a href="/ko/skills/measured-ammo-conservation">계획적인 탄약 보존</a> · <a href="/ko/skills/chain-iii">연쇄 III</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/high-velocity-rounds">고속 탄환</a> · <a href="/ko/skills/explosive-shot">폭발성 사격</a> · <a href="/ko/skills/fragmentation-rounds">파편 탄환</a> · <a href="/ko/skills/galvanic-rounds">충격 탄환</a> · <a href="/ko/skills/glacial-bolt">빙하 볼트</a> · <a href="/ko/skills/hailstorm-rounds">우박폭풍 탄환</a> · <a href="/ko/skills/ice-shards">얼음 파편</a> · <a href="/ko/skills/incendiary-shot">소이 사격</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/armour-piercing-rounds">English</a> · <a href="/ru/skills/armour-piercing-rounds">Русский</a> · <a href="/de/skills/armour-piercing-rounds">Deutsch</a> · <a href="/fr/skills/armour-piercing-rounds">Français</a> · <a href="/es/skills/armour-piercing-rounds">Español</a> · <a href="/pt/skills/armour-piercing-rounds">Português</a> · <a href="/ja/skills/armour-piercing-rounds">日本語</a> · <a href="/tw/skills/armour-piercing-rounds">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>방어구 관통 탄환</h1><p>고속으로 발사하여 적의 방어구를 파괴하는 볼트 탄창을 석궁에 장전합니다. 이 스킬을 다시 사용하면 탄창을 재장전합니다.</p><ul><li>공격, 탄약, 투사체, 물리</li></ul><h3>방어구 관통 탄환 정보</h3><p>방어구 관통 탄환 — Path of Exile 2의 스킬 젬입니다. 1레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 202개.</p><h3>추천 보조</h3><p><a href="/ko/skills/armour-demolisher-i">방어구 철거자 I</a> · <a href="/ko/skills/multishot-i">다중 사격 I</a> · <a href="/ko/skills/multishot-ii">다중 사격 II</a> · <a href="/ko/skills/gambleshot">도박 사격</a> · <a href="/ko/skills/mobility">기동성</a> · <a href="/ko/skills/armour-demolisher-ii">방어구 철거자 II</a> · <a href="/ko/skills/nimble-reload">가뿐한 재장전</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a> · <a href="/ko/skills/physical-mastery">물리 숙련</a> · <a href="/ko/skills/armour-explosion">방어구 폭발</a> · <a href="/ko/skills/fresh-clip">새 탄창</a> · <a href="/ko/skills/chain-ii">연쇄 II</a> · <a href="/ko/skills/ricochet-ii">튕겨 쏘기 II</a> · <a href="/ko/skills/measured-ammo-conservation">계획적인 탄약 보존</a> · <a href="/ko/skills/chain-iii">연쇄 III</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/high-velocity-rounds">고속 탄환</a> · <a href="/ko/skills/explosive-shot">폭발성 사격</a> · <a href="/ko/skills/fragmentation-rounds">파편 탄환</a> · <a href="/ko/skills/galvanic-rounds">충격 탄환</a> · <a href="/ko/skills/glacial-bolt">빙하 볼트</a> · <a href="/ko/skills/hailstorm-rounds">우박폭풍 탄환</a> · <a href="/ko/skills/ice-shards">얼음 파편</a> · <a href="/ko/skills/incendiary-shot">소이 사격</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/armour-piercing-rounds">English</a> · <a href="/ru/skills/armour-piercing-rounds">Русский</a> · <a href="/de/skills/armour-piercing-rounds">Deutsch</a> · <a href="/fr/skills/armour-piercing-rounds">Français</a> · <a href="/es/skills/armour-piercing-rounds">Español</a> · <a href="/pt/skills/armour-piercing-rounds">Português</a> · <a href="/tr/skills/armour-piercing-rounds">Türkçe</a> · <a href="/ja/skills/armour-piercing-rounds">日本語</a> · <a href="/tw/skills/armour-piercing-rounds">繁體中文</a> · <a href="/th/skills/armour-piercing-rounds">ไทย</a></p></main></div>
   </body>
 </html>

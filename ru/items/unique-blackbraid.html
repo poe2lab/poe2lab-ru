@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Чёрное плетение</h1><p>Меховой доспех · Нательный доспех</p><ul><li>Броня: 126</li><li>Требования: уровень 4, сила 10</li></ul><ul><li>+(40-60) к броне</li><li>+(5-15) к силе</li><li>+(5-15) к интеллекту</li><li>+10% к сопротивлению всем стихиям</li><li>+(100-150)% брони также применяется к получаемому урону от стихий</li><li>+(40-60) к порогу оглушения</li></ul><h3>О предмете: Чёрное плетение</h3><p>Чёрное плетение — уникальный предмет в Path of Exile 2 на базе «Меховой доспех», тип: Нательный доспех. Требуется: уровень 4, сила 10. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourBodyStr2">Меховой доспех</a></p><h3>Другие уникальные: Нательный доспех</h3><p><a href="/ru/items/unique-foxshade">Лисья тень</a> · <a href="/ru/items/unique-bitterbloom">Жестокое цветение</a> · <a href="/ru/items/unique-apron_of_emiran">Передник Эмирана</a> · <a href="/ru/items/unique-bramblejack">Колючий панцирь</a> · <a href="/ru/items/unique-bristleboar">Ощетинившийся вепрь</a> · <a href="/ru/items/unique-coat_of_red">Алый покров</a> · <a href="/ru/items/unique-enfolding_dawn">Окутывающий рассвет</a> · <a href="/ru/items/unique-ghostwrithe">Призрачные изгибы</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-blackbraid">English</a></p></main></div>

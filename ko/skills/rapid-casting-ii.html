@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/rapid-casting-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/rapid-casting-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/rapid-casting-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/rapid-casting-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/rapid-casting-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/rapid-casting-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/rapid-casting-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/rapid-casting-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/rapid-casting-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"빠른 시전 II (Rapid Casting II)","item":"https://poe2lab.net/ko/skills/rapid-casting-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>빠른 시전 II</h1><p>주문에 적용되어 더 빨리 시전되게 해 줍니다.</p><ul><li>보조 대상 스킬의 시전 속도 20% 증가</li></ul><h3>빠른 시전 II 정보</h3><p>빠른 시전 II — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 4. 스킬 314개 중 65개와 호환됩니다.</p><h3>이 보조의 다른 단계</h3><p><a href="/ko/skills/rapid-casting-i">빠른 시전 I</a></p><h3>추천 스킬</h3><p><a href="/ko/skills/animus-exchange">아니무스 교환</a> · <a href="/ko/skills/arc">연쇄 번개</a> · <a href="/ko/skills/ball-lightning">구형 번개</a> · <a href="/ko/skills/bitter-dead">원통한 망자</a> · <a href="/ko/skills/bone-cage">뼈 창살</a> · <a href="/ko/skills/bonestorm">뼈 폭풍</a> · <a href="/ko/skills/contagion">전염</a> · <a href="/ko/skills/echoing-strikes">메아리치는 타격</a> · <a href="/ko/skills/eclipse">일식</a> · <a href="/ko/skills/ember-fusillade">불씨 일제 사격</a> · <a href="/ko/skills/entangle">얽어매기</a> · <a href="/ko/skills/essence-drain">정수 흡수</a> · <a href="/ko/skills/eye-of-winter">겨울의 눈</a> · <a href="/ko/skills/fireball">화염구</a> · <a href="/ko/skills/flame-wall">화염 벽</a> · <a href="/ko/skills/flameblast">화염파</a> · <a href="/ko/skills/frost-darts">서리 화살침</a> · <a href="/ko/skills/frost-wall">서리 방벽</a> · <a href="/ko/skills/frostbolt">서리 구체</a> · <a href="/ko/skills/hexblast">사술 폭발</a> · <a href="/ko/skills/ice-nova">얼음 폭발</a> · <a href="/ko/skills/lightning-conduit">번개 도관</a> · <a href="/ko/skills/profane-ritual">부정한 의식</a> · <a href="/ko/skills/refutation">부인</a> · <a href="/ko/skills/skyfall">하늘 붕괴</a> · <a href="/ko/skills/snap">돌발</a> · <a href="/ko/skills/spark">전기불꽃</a> · <a href="/ko/skills/spirits-of-solerai">솔레라이의 혼백</a> · <a href="/ko/skills/tornado">회오리</a> · <a href="/ko/skills/triskelion-cascade">트리스켈리온의 폭포</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/rapid-casting-ii">English</a> · <a href="/ru/skills/rapid-casting-ii">Русский</a> · <a href="/de/skills/rapid-casting-ii">Deutsch</a> · <a href="/fr/skills/rapid-casting-ii">Français</a> · <a href="/es/skills/rapid-casting-ii">Español</a> · <a href="/pt/skills/rapid-casting-ii">Português</a> · <a href="/ja/skills/rapid-casting-ii">日本語</a> · <a href="/tw/skills/rapid-casting-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>빠른 시전 II</h1><p>주문에 적용되어 더 빨리 시전되게 해 줍니다.</p><ul><li>보조 대상 스킬의 시전 속도 20% 증가</li></ul><h3>빠른 시전 II 정보</h3><p>빠른 시전 II — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 4. 스킬 314개 중 65개와 호환됩니다.</p><h3>이 보조의 다른 단계</h3><p><a href="/ko/skills/rapid-casting-i">빠른 시전 I</a></p><h3>추천 스킬</h3><p><a href="/ko/skills/animus-exchange">아니무스 교환</a> · <a href="/ko/skills/arc">연쇄 번개</a> · <a href="/ko/skills/ball-lightning">구형 번개</a> · <a href="/ko/skills/bitter-dead">원통한 망자</a> · <a href="/ko/skills/bone-cage">뼈 창살</a> · <a href="/ko/skills/bonestorm">뼈 폭풍</a> · <a href="/ko/skills/contagion">전염</a> · <a href="/ko/skills/echoing-strikes">메아리치는 타격</a> · <a href="/ko/skills/eclipse">일식</a> · <a href="/ko/skills/ember-fusillade">불씨 일제 사격</a> · <a href="/ko/skills/entangle">얽어매기</a> · <a href="/ko/skills/essence-drain">정수 흡수</a> · <a href="/ko/skills/eye-of-winter">겨울의 눈</a> · <a href="/ko/skills/fireball">화염구</a> · <a href="/ko/skills/flame-wall">화염 벽</a> · <a href="/ko/skills/flameblast">화염파</a> · <a href="/ko/skills/frost-darts">서리 화살침</a> · <a href="/ko/skills/frost-wall">서리 방벽</a> · <a href="/ko/skills/frostbolt">서리 구체</a> · <a href="/ko/skills/hexblast">사술 폭발</a> · <a href="/ko/skills/ice-nova">얼음 폭발</a> · <a href="/ko/skills/lightning-conduit">번개 도관</a> · <a href="/ko/skills/profane-ritual">부정한 의식</a> · <a href="/ko/skills/refutation">부인</a> · <a href="/ko/skills/skyfall">하늘 붕괴</a> · <a href="/ko/skills/snap">돌발</a> · <a href="/ko/skills/spark">전기불꽃</a> · <a href="/ko/skills/spirits-of-solerai">솔레라이의 혼백</a> · <a href="/ko/skills/tornado">회오리</a> · <a href="/ko/skills/triskelion-cascade">트리스켈리온의 폭포</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/rapid-casting-ii">English</a> · <a href="/ru/skills/rapid-casting-ii">Русский</a> · <a href="/de/skills/rapid-casting-ii">Deutsch</a> · <a href="/fr/skills/rapid-casting-ii">Français</a> · <a href="/es/skills/rapid-casting-ii">Español</a> · <a href="/pt/skills/rapid-casting-ii">Português</a> · <a href="/tr/skills/rapid-casting-ii">Türkçe</a> · <a href="/ja/skills/rapid-casting-ii">日本語</a> · <a href="/tw/skills/rapid-casting-ii">繁體中文</a> · <a href="/th/skills/rapid-casting-ii">ไทย</a></p></main></div>
   </body>
 </html>

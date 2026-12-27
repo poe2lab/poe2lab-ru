@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/slicing-winds" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/slicing-winds" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/slicing-winds" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/slicing-winds" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/slicing-winds" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/slicing-winds" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/slicing-winds" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/slicing-winds" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/slicing-winds" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"風切居合 (Slicing Winds)","item":"https://poe2lab.net/tw/skills/slicing-winds"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>風切居合</h1><p>消耗所有狂怒球以疾風包覆你的劍，附加物理傷害，使你的劍攻擊施加疾風刀刃，並為你的劍攻擊附加一道物理風浪。在該增益效果作用期間再次使用此技能會增加該增益效果的持續時間與傷害。</p><ul><li>法術, 攻擊, 增益效果, 劍, 範圍效果, 物理, 持續時間, 條件</li><li>20 級消耗：65 魔力</li></ul><h3>關於風切居合</h3><p>風切居合是 Path of Exile 2 的技能寶石。 可由 7 級以上的未切割寶石切割而成。 相容輔助：33 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>魔力</th></tr><tr><td>1</td><td>15</td></tr><tr><td>5</td><td>23</td></tr><tr><td>10</td><td>35</td></tr><tr><td>15</td><td>49</td></tr><tr><td>20</td><td>65</td></tr></table><h3>20% 品質的效果</h3><ul><li>增加20%技能效果持續時間</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/dismember-i">肢解 I</a> · <a href="/tw/skills/dismember-ii">肢解 II</a> · <a href="/tw/skills/concentrated-area">集中範圍</a> · <a href="/tw/skills/prolonged-duration-i">延長持續時間 I</a> · <a href="/tw/skills/prolonged-duration-ii">延長持續時間 II</a> · <a href="/tw/skills/brutality-ii">野性殘暴 II</a> · <a href="/tw/skills/life-leech-i">生命偷取 I</a> · <a href="/tw/skills/life-leech-ii">生命偷取 II</a> · <a href="/tw/skills/culling-strike-i">撲殺 I</a> · <a href="/tw/skills/impale">穿刺</a> · <a href="/tw/skills/physical-mastery">物理專精</a> · <a href="/tw/skills/life-leech-iii">生命偷取 III</a> · <a href="/tw/skills/heft">分量</a></p><h3>相似技能</h3><p><a href="/tw/skills/sandblast">沙暴衝擊</a> · <a href="/tw/skills/shock-and-awe">雷霆震懾</a> · <a href="/tw/skills/blade-plunge">裂地刃落</a> · <a href="/tw/skills/eviscerate">剔骨</a> · <a href="/tw/skills/gladiators-prowess">角鬥士之威</a> · <a href="/tw/skills/perforate">裂地刺穿</a> · <a href="/tw/skills/rain-of-steel">鋼鐵暴雨</a> · <a href="/tw/skills/blade-conduit">雷刃聚導</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/slicing-winds">English</a> · <a href="/ru/skills/slicing-winds">Русский</a> · <a href="/de/skills/slicing-winds">Deutsch</a> · <a href="/fr/skills/slicing-winds">Français</a> · <a href="/es/skills/slicing-winds">Español</a> · <a href="/pt/skills/slicing-winds">Português</a> · <a href="/ko/skills/slicing-winds">한국어</a> · <a href="/ja/skills/slicing-winds">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>風切居合</h1><p>消耗所有狂怒球以疾風包覆你的劍，附加物理傷害，使你的劍攻擊施加疾風刀刃，並為你的劍攻擊附加一道物理風浪。在該增益效果作用期間再次使用此技能會增加該增益效果的持續時間與傷害。</p><ul><li>法術, 攻擊, 增益效果, 劍, 範圍效果, 物理, 持續時間, 條件</li><li>20 級消耗：65 魔力</li></ul><h3>關於風切居合</h3><p>風切居合是 Path of Exile 2 的技能寶石。 可由 7 級以上的未切割寶石切割而成。 相容輔助：33 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>魔力</th></tr><tr><td>1</td><td>15</td></tr><tr><td>5</td><td>23</td></tr><tr><td>10</td><td>35</td></tr><tr><td>15</td><td>49</td></tr><tr><td>20</td><td>65</td></tr></table><h3>20% 品質的效果</h3><ul><li>增加20%技能效果持續時間</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/dismember-i">肢解 I</a> · <a href="/tw/skills/dismember-ii">肢解 II</a> · <a href="/tw/skills/concentrated-area">集中範圍</a> · <a href="/tw/skills/prolonged-duration-i">延長持續時間 I</a> · <a href="/tw/skills/prolonged-duration-ii">延長持續時間 II</a> · <a href="/tw/skills/brutality-ii">野性殘暴 II</a> · <a href="/tw/skills/life-leech-i">生命偷取 I</a> · <a href="/tw/skills/life-leech-ii">生命偷取 II</a> · <a href="/tw/skills/culling-strike-i">撲殺 I</a> · <a href="/tw/skills/impale">穿刺</a> · <a href="/tw/skills/physical-mastery">物理專精</a> · <a href="/tw/skills/life-leech-iii">生命偷取 III</a> · <a href="/tw/skills/heft">分量</a></p><h3>相似技能</h3><p><a href="/tw/skills/sandblast">沙暴衝擊</a> · <a href="/tw/skills/shock-and-awe">雷霆震懾</a> · <a href="/tw/skills/blade-plunge">裂地刃落</a> · <a href="/tw/skills/eviscerate">剔骨</a> · <a href="/tw/skills/gladiators-prowess">角鬥士之威</a> · <a href="/tw/skills/perforate">裂地刺穿</a> · <a href="/tw/skills/rain-of-steel">鋼鐵暴雨</a> · <a href="/tw/skills/blade-conduit">雷刃聚導</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/slicing-winds">English</a> · <a href="/ru/skills/slicing-winds">Русский</a> · <a href="/de/skills/slicing-winds">Deutsch</a> · <a href="/fr/skills/slicing-winds">Français</a> · <a href="/es/skills/slicing-winds">Español</a> · <a href="/pt/skills/slicing-winds">Português</a> · <a href="/tr/skills/slicing-winds">Türkçe</a> · <a href="/ko/skills/slicing-winds">한국어</a> · <a href="/ja/skills/slicing-winds">日本語</a> · <a href="/th/skills/slicing-winds">ไทย</a></p></main></div>
   </body>
 </html>

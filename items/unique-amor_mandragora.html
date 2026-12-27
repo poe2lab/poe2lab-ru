@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Amor Mandragora</h1><p>Changeling Talisman · Talisman</p><ul><li>Physical Damage: 28–40</li><li>Critical Hit Chance: 8%</li><li>Attacks per Second: 1.25</li><li>Requires: level 1</li></ul><ul><li>Adds (16-20) to (23-27) Physical Damage</li><li>+(8-15) to Intelligence</li><li>(10-15)% increased Skill Effect Duration</li><li>Enemies in your Presence are Hindered</li><li>Gain 1 Druidic Prowess for every 20 total Rage spent</li></ul><h3>About Amor Mandragora</h3><p>Amor Mandragora is a unique item in Path of Exile 2 based on Changeling Talisman, type: Talisman. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/Talisman1">Changeling Talisman</a></p><h3>Other uniques: Talisman</h3><p><a href="/items/unique-spiteful_floret">Spiteful Floret</a> · <a href="/items/unique-hysseg_s_claw">Hysseg's Claw</a> · <a href="/items/unique-the_flesh_poppet">The Flesh Poppet</a> · <a href="/items/unique-surge_of_the_tide">Surge of the Tide</a> · <a href="/items/unique-fury_of_the_king">Fury of the King</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-amor_mandragora">Русский</a></p></main></div>

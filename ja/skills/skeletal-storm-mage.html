@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/skeletal-storm-mage" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/skeletal-storm-mage" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/skeletal-storm-mage" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/skeletal-storm-mage" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/skeletal-storm-mage" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/skeletal-storm-mage" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/skeletal-storm-mage" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/skeletal-storm-mage" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/skeletal-storm-mage" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"スケルトンストームメイジ (Skeletal Storm Mage)","item":"https://poe2lab.net/ja/skills/skeletal-storm-mage"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>スケルトンストームメイジ</h1><p>アクティベートすることで、復活するスケルトンストームメイジを召喚する。コマンドすることで死亡したスケルトンの位置に雷を降らせることができる。</p><ul><li>ミニオン, 永続, 雷, アンデッド</li><li>リザーブ： 39 スピリット</li></ul><h3>スケルトンストームメイジについて</h3><p>スケルトンストームメイジは Path of Exile 2 のスピリットジェムです。スピリットをリザーブする永続効果を持ちます。 レベル11以上のジェムの原石からカットできます。 対応サポート：585個中34個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>スピリット</th></tr><tr><td>1</td><td>120</td></tr><tr><td>5</td><td>49</td></tr><tr><td>10</td><td>42</td></tr><tr><td>15</td><td>40</td></tr><tr><td>20</td><td>39</td></tr></table><h3>品質20%の効果</h3><ul><li>ミニオンはその最大ライフの20%を追加の最大エナジーシールドとして獲得する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/shock">感電</a> · <a href="/ja/skills/bidding-i">命令 I</a> · <a href="/ja/skills/muster">招集</a> · <a href="/ja/skills/feeding-frenzy-i">狂乱の餌付け I</a> · <a href="/ja/skills/feeding-frenzy-ii">狂乱の餌付け II</a> · <a href="/ja/skills/overamplification">過剰増幅</a> · <a href="/ja/skills/bidding-ii">命令 II</a> · <a href="/ja/skills/lightning-mastery">雷マスタリー</a> · <a href="/ja/skills/chain-iii">連鎖 III</a> · <a href="/ja/skills/lightning-attunement">ライトニングアチューンメント</a> · <a href="/ja/skills/controlled-destruction">破壊制御</a> · <a href="/ja/skills/amplification">増幅</a> · <a href="/ja/skills/elemental-penetration">元素耐性貫通</a> · <a href="/ja/skills/deliberation">歩行狙撃</a> · <a href="/ja/skills/masters-will">主人の意志</a></p><h3>似たスキル</h3><p><a href="/ja/skills/raging-spirits">レイジングスピリット</a> · <a href="/ja/skills/skeletal-arsonist">スケルトンアーソニスト</a> · <a href="/ja/skills/skeletal-brute">スケルトンブルート</a> · <a href="/ja/skills/skeletal-cleric">スケルトンクレリック</a> · <a href="/ja/skills/skeletal-frost-mage">スケルトンフロストメイジ</a> · <a href="/ja/skills/skeletal-reaver">スケルトンリーバー</a> · <a href="/ja/skills/skeletal-sniper">スケルトンスナイパー</a> · <a href="/ja/skills/bind-spectre">バインドスペクター</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/skeletal-storm-mage">English</a> · <a href="/ru/skills/skeletal-storm-mage">Русский</a> · <a href="/de/skills/skeletal-storm-mage">Deutsch</a> · <a href="/fr/skills/skeletal-storm-mage">Français</a> · <a href="/es/skills/skeletal-storm-mage">Español</a> · <a href="/pt/skills/skeletal-storm-mage">Português</a> · <a href="/ko/skills/skeletal-storm-mage">한국어</a> · <a href="/tw/skills/skeletal-storm-mage">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>スケルトンストームメイジ</h1><p>アクティベートすることで、復活するスケルトンストームメイジを召喚する。コマンドすることで死亡したスケルトンの位置に雷を降らせることができる。</p><ul><li>ミニオン, 永続, 雷, アンデッド</li><li>リザーブ： 39 スピリット</li></ul><h3>スケルトンストームメイジについて</h3><p>スケルトンストームメイジは Path of Exile 2 のスピリットジェムです。スピリットをリザーブする永続効果を持ちます。 レベル11以上のジェムの原石からカットできます。 対応サポート：585個中34個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>スピリット</th></tr><tr><td>1</td><td>120</td></tr><tr><td>5</td><td>49</td></tr><tr><td>10</td><td>42</td></tr><tr><td>15</td><td>40</td></tr><tr><td>20</td><td>39</td></tr></table><h3>品質20%の効果</h3><ul><li>ミニオンはその最大ライフの20%を追加の最大エナジーシールドとして獲得する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/shock">感電</a> · <a href="/ja/skills/bidding-i">命令 I</a> · <a href="/ja/skills/muster">招集</a> · <a href="/ja/skills/feeding-frenzy-i">狂乱の餌付け I</a> · <a href="/ja/skills/feeding-frenzy-ii">狂乱の餌付け II</a> · <a href="/ja/skills/overamplification">過剰増幅</a> · <a href="/ja/skills/bidding-ii">命令 II</a> · <a href="/ja/skills/lightning-mastery">雷マスタリー</a> · <a href="/ja/skills/chain-iii">連鎖 III</a> · <a href="/ja/skills/lightning-attunement">ライトニングアチューンメント</a> · <a href="/ja/skills/controlled-destruction">破壊制御</a> · <a href="/ja/skills/amplification">増幅</a> · <a href="/ja/skills/elemental-penetration">元素耐性貫通</a> · <a href="/ja/skills/deliberation">歩行狙撃</a> · <a href="/ja/skills/masters-will">主人の意志</a></p><h3>似たスキル</h3><p><a href="/ja/skills/raging-spirits">レイジングスピリット</a> · <a href="/ja/skills/skeletal-arsonist">スケルトンアーソニスト</a> · <a href="/ja/skills/skeletal-brute">スケルトンブルート</a> · <a href="/ja/skills/skeletal-cleric">スケルトンクレリック</a> · <a href="/ja/skills/skeletal-frost-mage">スケルトンフロストメイジ</a> · <a href="/ja/skills/skeletal-reaver">スケルトンリーバー</a> · <a href="/ja/skills/skeletal-sniper">スケルトンスナイパー</a> · <a href="/ja/skills/bind-spectre">バインドスペクター</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/skeletal-storm-mage">English</a> · <a href="/ru/skills/skeletal-storm-mage">Русский</a> · <a href="/de/skills/skeletal-storm-mage">Deutsch</a> · <a href="/fr/skills/skeletal-storm-mage">Français</a> · <a href="/es/skills/skeletal-storm-mage">Español</a> · <a href="/pt/skills/skeletal-storm-mage">Português</a> · <a href="/tr/skills/skeletal-storm-mage">Türkçe</a> · <a href="/ko/skills/skeletal-storm-mage">한국어</a> · <a href="/tw/skills/skeletal-storm-mage">繁體中文</a> · <a href="/th/skills/skeletal-storm-mage">ไทย</a></p></main></div>
   </body>
 </html>

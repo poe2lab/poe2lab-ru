@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Hiltless</h1><p>Arced Blade · Two Hand Sword</p><ul><li>Physical Damage: 63–115</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.45</li><li>Requires: level 27, Strength 33, Dexterity 24</li></ul><ul><li>(90-130)% increased Physical Damage</li><li>(8-12)% increased Attack Speed</li><li>You are Blood-Soaked</li><li>Attacks that consume Blood-Soaked deal 3 to 6 Added Physical  / Damage per 10 Blood Loss on you</li><li>Take Physical Damage equal to 8% of your maximum Life when you use an Attack /  Physical damage taken this way causes Blood Loss</li></ul><h3>About Hiltless</h3><p>Hiltless is a unique item in Path of Exile 2 based on Arced Blade, type: Two Hand Sword. Requires: level 27, Strength 33, Dexterity 24. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourTwoHandSword6">Arced Blade</a></p><h3>Other uniques: Two Hand Sword</h3><p><a href="/items/unique-edge_of_confluence">Edge of Confluence</a> · <a href="/items/unique-agnar">Agnar</a> · <a href="/items/unique-shiversting">Shiversting</a> · <a href="/items/unique-oro_s_sacrifice">Oro's Sacrifice</a> · <a href="/items/unique-makoto">Makoto</a> · <a href="/items/unique-sable_edge">Sable Edge</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-hiltless">Русский</a></p></main></div>

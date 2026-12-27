@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/maim" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/maim" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/maim" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/maim" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/maim" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/maim" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/maim" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/maim" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/maim" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Lisiar (Maim)","item":"https://poe2lab.net/es/skills/maim"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Lisiar</h1><p>Asiste ataques que impactan para que lisien a los objetivos.</p><ul><li>Los ataques asistidos siempre lisian al impactar</li></ul><h3>Sobre Lisiar</h3><p>Lisiar es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 145 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/armour-breaker">Rompearmaduras</a> · <a href="/es/skills/blood-hunt">Cacería de sangre</a> · <a href="/es/skills/cross-slash">Corte cruzado</a> · <a href="/es/skills/disengage">Retroceso</a> · <a href="/es/skills/earthrend">Desgarro terrestre</a> · <a href="/es/skills/electrocuting-arrow">Flecha paralizante</a> · <a href="/es/skills/engage">Agresión</a> · <a href="/es/skills/herald-of-blood">Heraldo de sangre</a> · <a href="/es/skills/pestilent-volley">Salva pestilente</a> · <a href="/es/skills/shroud">Ocultación</a> · <a href="/es/skills/skewer">Ensartar</a> · <a href="/es/skills/tornado-shot">Disparo de tornado</a> · <a href="/es/skills/whirling-slash">Corte giratorio</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/maim">English</a> · <a href="/ru/skills/maim">Русский</a> · <a href="/de/skills/maim">Deutsch</a> · <a href="/fr/skills/maim">Français</a> · <a href="/pt/skills/maim">Português</a> · <a href="/ko/skills/maim">한국어</a> · <a href="/ja/skills/maim">日本語</a> · <a href="/tw/skills/maim">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Lisiar</h1><p>Asiste ataques que impactan para que lisien a los objetivos.</p><ul><li>Los ataques asistidos siempre lisian al impactar</li></ul><h3>Sobre Lisiar</h3><p>Lisiar es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 145 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/armour-breaker">Rompearmaduras</a> · <a href="/es/skills/blood-hunt">Cacería de sangre</a> · <a href="/es/skills/cross-slash">Corte cruzado</a> · <a href="/es/skills/disengage">Retroceso</a> · <a href="/es/skills/earthrend">Desgarro terrestre</a> · <a href="/es/skills/electrocuting-arrow">Flecha paralizante</a> · <a href="/es/skills/engage">Agresión</a> · <a href="/es/skills/herald-of-blood">Heraldo de sangre</a> · <a href="/es/skills/pestilent-volley">Salva pestilente</a> · <a href="/es/skills/shroud">Ocultación</a> · <a href="/es/skills/skewer">Ensartar</a> · <a href="/es/skills/tornado-shot">Disparo de tornado</a> · <a href="/es/skills/whirling-slash">Corte giratorio</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/maim">English</a> · <a href="/ru/skills/maim">Русский</a> · <a href="/de/skills/maim">Deutsch</a> · <a href="/fr/skills/maim">Français</a> · <a href="/pt/skills/maim">Português</a> · <a href="/tr/skills/maim">Türkçe</a> · <a href="/ko/skills/maim">한국어</a> · <a href="/ja/skills/maim">日本語</a> · <a href="/tw/skills/maim">繁體中文</a> · <a href="/th/skills/maim">ไทย</a></p></main></div>
   </body>
 </html>

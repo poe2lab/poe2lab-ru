@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/fist-of-kalguur" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/fist-of-kalguur" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/fist-of-kalguur" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/fist-of-kalguur" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/fist-of-kalguur" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/fist-of-kalguur" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/fist-of-kalguur" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/fist-of-kalguur" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/fist-of-kalguur" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"フィストオブカルグール (Fist Of Kalguur)","item":"https://poe2lab.net/ja/skills/fist-of-kalguur"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>フィストオブカルグール</h1><p>プレイヤー自身が使用するスラムをサポートし、大量のルーンワードを使用するようにするが、ルーンの加護を受けるようにする。ルーンの加護を受けたスラムは追加の物理ダメージで強化され、敵を最初にヒットした時にルーンを生成する。ルーンは持続時間の後に余震として噴出する。チャネリングスキルをサポートできない。</p><ul><li>アクティブなルーンの上限 1個</li><li>ルーンの加護を受けたスキルはダメージの / 20%を追加物理ダメージとして獲得する</li><li>サポートされたスキルはもし可能ならばそのライフおよびマナコストの150%と同量のルーンワードを使用しルーンの加護を受ける</li></ul><h3>フィストオブカルグールについて</h3><p>フィストオブカルグールは Path of Exile 2 のサポートジェムです。 314個中16個のスキルに対応します。</p><h3>対応するスキル</h3><p><a href="/ja/skills/devour">デバウアー</a> · <a href="/ja/skills/earthquake">アースクエイク</a> · <a href="/ja/skills/earthshatter">アースシャッター</a> · <a href="/ja/skills/falling-thunder">フォーリングサンダー</a> · <a href="/ja/skills/forge-hammer">フォージハンマー</a> · <a href="/ja/skills/furious-slam">フューリアススラム</a> · <a href="/ja/skills/hammer-of-the-gods">ハンマーオブゴッド</a> · <a href="/ja/skills/leap-slam">リープスラム</a> · <a href="/ja/skills/molten-forge">モルテンフォージ</a> · <a href="/ja/skills/pounce">パウンス</a> · <a href="/ja/skills/rolling-slam">ローリングスラム</a> · <a href="/ja/skills/stampede">スタンピード</a> · <a href="/ja/skills/sunder">サンダー</a> · <a href="/ja/skills/thunderous-leap">サンダラスリープ</a> · <a href="/ja/skills/vaulting-impact">ヴォルティングインパクト</a> · <a href="/ja/skills/volcanic-fissure">ヴォルカニックフィッシャー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/fist-of-kalguur">English</a> · <a href="/ru/skills/fist-of-kalguur">Русский</a> · <a href="/de/skills/fist-of-kalguur">Deutsch</a> · <a href="/fr/skills/fist-of-kalguur">Français</a> · <a href="/es/skills/fist-of-kalguur">Español</a> · <a href="/pt/skills/fist-of-kalguur">Português</a> · <a href="/ko/skills/fist-of-kalguur">한국어</a> · <a href="/tw/skills/fist-of-kalguur">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>フィストオブカルグール</h1><p>プレイヤー自身が使用するスラムをサポートし、大量のルーンワードを使用するようにするが、ルーンの加護を受けるようにする。ルーンの加護を受けたスラムは追加の物理ダメージで強化され、敵を最初にヒットした時にルーンを生成する。ルーンは持続時間の後に余震として噴出する。チャネリングスキルをサポートできない。</p><ul><li>アクティブなルーンの上限 1個</li><li>ルーンの加護を受けたスキルはダメージの / 20%を追加物理ダメージとして獲得する</li><li>サポートされたスキルはもし可能ならばそのライフおよびマナコストの150%と同量のルーンワードを使用しルーンの加護を受ける</li></ul><h3>フィストオブカルグールについて</h3><p>フィストオブカルグールは Path of Exile 2 のサポートジェムです。 314個中16個のスキルに対応します。</p><h3>対応するスキル</h3><p><a href="/ja/skills/devour">デバウアー</a> · <a href="/ja/skills/earthquake">アースクエイク</a> · <a href="/ja/skills/earthshatter">アースシャッター</a> · <a href="/ja/skills/falling-thunder">フォーリングサンダー</a> · <a href="/ja/skills/forge-hammer">フォージハンマー</a> · <a href="/ja/skills/furious-slam">フューリアススラム</a> · <a href="/ja/skills/hammer-of-the-gods">ハンマーオブゴッド</a> · <a href="/ja/skills/leap-slam">リープスラム</a> · <a href="/ja/skills/molten-forge">モルテンフォージ</a> · <a href="/ja/skills/pounce">パウンス</a> · <a href="/ja/skills/rolling-slam">ローリングスラム</a> · <a href="/ja/skills/stampede">スタンピード</a> · <a href="/ja/skills/sunder">サンダー</a> · <a href="/ja/skills/thunderous-leap">サンダラスリープ</a> · <a href="/ja/skills/vaulting-impact">ヴォルティングインパクト</a> · <a href="/ja/skills/volcanic-fissure">ヴォルカニックフィッシャー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/fist-of-kalguur">English</a> · <a href="/ru/skills/fist-of-kalguur">Русский</a> · <a href="/de/skills/fist-of-kalguur">Deutsch</a> · <a href="/fr/skills/fist-of-kalguur">Français</a> · <a href="/es/skills/fist-of-kalguur">Español</a> · <a href="/pt/skills/fist-of-kalguur">Português</a> · <a href="/tr/skills/fist-of-kalguur">Türkçe</a> · <a href="/ko/skills/fist-of-kalguur">한국어</a> · <a href="/tw/skills/fist-of-kalguur">繁體中文</a> · <a href="/th/skills/fist-of-kalguur">ไทย</a></p></main></div>
   </body>
 </html>

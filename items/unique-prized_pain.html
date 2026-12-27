@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Prized Pain</h1><p>Iron Ring · Ring</p><ul><li>Requires: level 48</li></ul><ul><li>Adds 1 to 4 Physical Damage to Attacks</li><li>+(20-30) to Strength</li><li>Skills Gain 10% of Mana Cost as Extra Life Cost</li><li>(24-35) to (36-53) Physical Thorns damage</li><li>(15-25)% chance to deal your Thorns Damage to Enemies you Hit with Melee Attacks</li></ul><h3>About Prized Pain</h3><p>Prized Pain is a unique item in Path of Exile 2 based on Iron Ring, type: Ring. Requires: level 48.</p><h3>Item base</h3><p><a href="/items/FourRing1">Iron Ring</a></p><h3>Other uniques: Ring</h3><p><a href="/items/unique-berek_s_grip">Berek's Grip</a> · <a href="/items/unique-berek_s_pass">Berek's Pass</a> · <a href="/items/unique-berek_s_respite">Berek's Respite</a> · <a href="/items/unique-the_taming">The Taming</a> · <a href="/items/unique-andvarius">Andvarius</a> · <a href="/items/unique-eshtera_s_path">Eshtera's Path</a> · <a href="/items/unique-grip_of_kulemak">Grip of Kulemak</a> · <a href="/items/unique-perandus_seal">Perandus Seal</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-prized_pain">Русский</a></p></main></div>

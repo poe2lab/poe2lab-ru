@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Цепное жало</h1><p>Охотничье копьё · Копьё</p><ul><li>Физический урон: 27–45</li><li>Шанс критического удара: 5%</li><li>Атак в секунду: 1.71</li><li>Требования: уровень 10, сила 9, ловкость 17</li></ul><ul><li>(15-25)% шанс изувечить при нанесении удара</li><li>Добавляет от (13-17) до (22-28) физического урона</li><li>+(100-150) к меткости</li><li>10% повышение скорости атаки</li><li>Весь урон от ударов этим оружием влияет на накопление шкалы пригвождения</li><li>(20-30)% повышение скорости снарядов от этого оружия</li><li>Даёт умение: Бросок копья</li></ul><h3>О предмете: Цепное жало</h3><p>Цепное жало — уникальный предмет в Path of Exile 2 на базе «Охотничье копьё», тип: Копьё. Требуется: уровень 10, сила 9, ловкость 17. Можно перековать на Веризиевой наковальне.</p><h3>Даёт умение: Бросок копья</h3><p>Герой с силой метает копьё. Поглощает заряд ярости при его наличии, чтобы копьё взорвалось в конце полёта.</p><h3>База предмета</h3><p><a href="/ru/items/FourSpear3">Охотничье копьё</a></p><h3>Другие уникальные: Копьё</h3><p><a href="/ru/items/unique-tyranny_s_grip">Хватка тирании</a> · <a href="/ru/items/unique-skysliver">Небесный осколок</a> · <a href="/ru/items/unique-splinter_of_lorrata">Осколок Лоратты</a> · <a href="/ru/items/unique-daevata_s_wind">Ветер Дэваты</a> · <a href="/ru/items/unique-tangletongue">Плетёный язык</a> · <a href="/ru/items/unique-saitha_s_spear">Копьё Саитхи</a> · <a href="/ru/items/unique-riptide">Быстрина</a> · <a href="/ru/items/unique-spire_of_ire">Виток гнева</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-chainsting">English</a></p></main></div>

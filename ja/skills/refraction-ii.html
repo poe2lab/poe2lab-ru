@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/refraction-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/refraction-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/refraction-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/refraction-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/refraction-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/refraction-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/refraction-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/refraction-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/refraction-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"屈折装甲 II (Refraction II)","item":"https://poe2lab.net/ja/skills/refraction-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>屈折装甲 II</h1><p>バナースキルをサポートし、バナーのオーラの影響を受けたものに屈折装甲のバフを付与する。そのバフは受け流し力を付与し、アーマーを元素ヒットダメージの一部に適用するようにする。</p><ul><li>屈折装甲は回避力の20%と同量の受け流し力を付与する</li><li>屈折装甲はアーマーの30%を受ける元素ヒットダメージに適用されるようにする</li></ul><h3>屈折装甲 IIについて</h3><p>屈折装甲 IIは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中3個のスキルに対応します。 スピリットのリザーブが10増えます。</p><h3>このサポートの他のティア</h3><p><a href="/ja/skills/refraction-i">屈折装甲 I</a></p><h3>おすすめのスキル</h3><p><a href="/ja/skills/defiance-banner">ディファイアンスバナー</a> · <a href="/ja/skills/dread-banner">ドレッドバナー</a> · <a href="/ja/skills/war-banner">ウォーバナー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/refraction-ii">English</a> · <a href="/ru/skills/refraction-ii">Русский</a> · <a href="/de/skills/refraction-ii">Deutsch</a> · <a href="/fr/skills/refraction-ii">Français</a> · <a href="/es/skills/refraction-ii">Español</a> · <a href="/pt/skills/refraction-ii">Português</a> · <a href="/ko/skills/refraction-ii">한국어</a> · <a href="/tw/skills/refraction-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>屈折装甲 II</h1><p>バナースキルをサポートし、バナーのオーラの影響を受けたものに屈折装甲のバフを付与する。そのバフは受け流し力を付与し、アーマーを元素ヒットダメージの一部に適用するようにする。</p><ul><li>屈折装甲は回避力の20%と同量の受け流し力を付与する</li><li>屈折装甲はアーマーの30%を受ける元素ヒットダメージに適用されるようにする</li></ul><h3>屈折装甲 IIについて</h3><p>屈折装甲 IIは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中3個のスキルに対応します。 スピリットのリザーブが10増えます。</p><h3>このサポートの他のティア</h3><p><a href="/ja/skills/refraction-i">屈折装甲 I</a></p><h3>おすすめのスキル</h3><p><a href="/ja/skills/defiance-banner">ディファイアンスバナー</a> · <a href="/ja/skills/dread-banner">ドレッドバナー</a> · <a href="/ja/skills/war-banner">ウォーバナー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/refraction-ii">English</a> · <a href="/ru/skills/refraction-ii">Русский</a> · <a href="/de/skills/refraction-ii">Deutsch</a> · <a href="/fr/skills/refraction-ii">Français</a> · <a href="/es/skills/refraction-ii">Español</a> · <a href="/pt/skills/refraction-ii">Português</a> · <a href="/tr/skills/refraction-ii">Türkçe</a> · <a href="/ko/skills/refraction-ii">한국어</a> · <a href="/tw/skills/refraction-ii">繁體中文</a> · <a href="/th/skills/refraction-ii">ไทย</a></p></main></div>
   </body>
 </html>

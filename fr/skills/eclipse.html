@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/eclipse" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/eclipse" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/eclipse" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/eclipse" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/eclipse" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/eclipse" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/eclipse" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/eclipse" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/eclipse" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Éclipse (Eclipse)","item":"https://poe2lab.net/fr/skills/eclipse"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Éclipse</h1><p>Accumulez de la Gloire en gagnant des Ténèbres. Lorsque vous atteignez le maximum de Gloire, vous pouvez implorer l'aide de Prospéro, liant vos Ombres à votre volonté. Tant que cette Aptitude est active, chacune de vos Attaques est considérée comme étant utilisée depuis la Furtivité et vos Ombres ne peuvent pas expirer. En contrepartie, vos Ténèbres se consument à un rythme de plus en plus rapide, et l'Aptitude prend fin lorsque vous n'en avez plus.</p><ul><li>Sort, Effet bénéfique, Conditionnel</li><li>Coût au niveau 20 : 116 Mana</li></ul><h3>À propos : Éclipse</h3><p>Éclipse est une gemme d'aptitude de Path of Exile 2. Se taille dans une gemme brute de niveau 13 ou plus. Soutiens compatibles : 27 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Mana</th></tr><tr><td>1</td><td>17</td></tr><tr><td>5</td><td>29</td></tr><tr><td>10</td><td>49</td></tr><tr><td>15</td><td>77</td></tr><tr><td>20</td><td>116</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>25% de chances de conserver 40% de la Gloire à l'utilisation</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/efficiency-i">Efficacité I</a> · <a href="/fr/skills/glorious-carnage">Carnage glorieux</a> · <a href="/fr/skills/delayed-gratification">Gratification différée</a> · <a href="/fr/skills/lifetap">Ponction vitale</a> · <a href="/fr/skills/mobility">Mobilité</a> · <a href="/fr/skills/reprieve">Répit</a> · <a href="/fr/skills/efficiency-ii">Efficacité II</a> · <a href="/fr/skills/rapid-casting-ii">Incantation rapide II</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/contingency-plan">Plan de secours</a> · <a href="/fr/skills/detonate">Détonation</a> · <a href="/fr/skills/nightmare">Cauchemar</a> · <a href="/fr/skills/blade-of-night">Lame de la nuit</a> · <a href="/fr/skills/blade-vortex">Vortex de lames</a> · <a href="/fr/skills/cluster-trap">Piège à dispersion</a> · <a href="/fr/skills/cobra-lash">Croc de cobra</a> · <a href="/fr/skills/concussive-trap">Piège percutant</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/eclipse">English</a> · <a href="/ru/skills/eclipse">Русский</a> · <a href="/de/skills/eclipse">Deutsch</a> · <a href="/es/skills/eclipse">Español</a> · <a href="/pt/skills/eclipse">Português</a> · <a href="/ko/skills/eclipse">한국어</a> · <a href="/ja/skills/eclipse">日本語</a> · <a href="/tw/skills/eclipse">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Éclipse</h1><p>Accumulez de la Gloire en gagnant des Ténèbres. Lorsque vous atteignez le maximum de Gloire, vous pouvez implorer l'aide de Prospéro, liant vos Ombres à votre volonté. Tant que cette Aptitude est active, chacune de vos Attaques est considérée comme étant utilisée depuis la Furtivité et vos Ombres ne peuvent pas expirer. En contrepartie, vos Ténèbres se consument à un rythme de plus en plus rapide, et l'Aptitude prend fin lorsque vous n'en avez plus.</p><ul><li>Sort, Effet bénéfique, Conditionnel</li><li>Coût au niveau 20 : 116 Mana</li></ul><h3>À propos : Éclipse</h3><p>Éclipse est une gemme d'aptitude de Path of Exile 2. Se taille dans une gemme brute de niveau 13 ou plus. Soutiens compatibles : 27 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Mana</th></tr><tr><td>1</td><td>17</td></tr><tr><td>5</td><td>29</td></tr><tr><td>10</td><td>49</td></tr><tr><td>15</td><td>77</td></tr><tr><td>20</td><td>116</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>25% de chances de conserver 40% de la Gloire à l'utilisation</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/efficiency-i">Efficacité I</a> · <a href="/fr/skills/glorious-carnage">Carnage glorieux</a> · <a href="/fr/skills/delayed-gratification">Gratification différée</a> · <a href="/fr/skills/lifetap">Ponction vitale</a> · <a href="/fr/skills/mobility">Mobilité</a> · <a href="/fr/skills/reprieve">Répit</a> · <a href="/fr/skills/efficiency-ii">Efficacité II</a> · <a href="/fr/skills/rapid-casting-ii">Incantation rapide II</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/contingency-plan">Plan de secours</a> · <a href="/fr/skills/detonate">Détonation</a> · <a href="/fr/skills/nightmare">Cauchemar</a> · <a href="/fr/skills/blade-of-night">Lame de la nuit</a> · <a href="/fr/skills/blade-vortex">Vortex de lames</a> · <a href="/fr/skills/cluster-trap">Piège à dispersion</a> · <a href="/fr/skills/cobra-lash">Croc de cobra</a> · <a href="/fr/skills/concussive-trap">Piège percutant</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/eclipse">English</a> · <a href="/ru/skills/eclipse">Русский</a> · <a href="/de/skills/eclipse">Deutsch</a> · <a href="/es/skills/eclipse">Español</a> · <a href="/pt/skills/eclipse">Português</a> · <a href="/tr/skills/eclipse">Türkçe</a> · <a href="/ko/skills/eclipse">한국어</a> · <a href="/ja/skills/eclipse">日本語</a> · <a href="/tw/skills/eclipse">繁體中文</a> · <a href="/th/skills/eclipse">ไทย</a></p></main></div>
   </body>
 </html>

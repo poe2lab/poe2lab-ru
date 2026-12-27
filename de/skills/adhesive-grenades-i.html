@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/adhesive-grenades-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/adhesive-grenades-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/adhesive-grenades-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/adhesive-grenades-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/adhesive-grenades-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/adhesive-grenades-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/adhesive-grenades-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/adhesive-grenades-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/adhesive-grenades-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Haftgranaten I (Adhesive Grenades I)","item":"https://poe2lab.net/de/skills/adhesive-grenades-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Haftgranaten I</h1><p>Unterstützt Granaten-Fertigkeiten. Granaten von unterstützten Fertigkeiten springen nicht, sondern verbleiben dort, wo sie ursprünglich gelandet sind.</p><ul><li>Unterstützte Granaten-Fertigkeiten bleiben dort liegen, wo sie primär landen</li></ul><h3>Über Haftgranaten I</h3><p>Haftgranaten I ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 2. Passt zu 7 von 314 Fertigkeiten.</p><h3>Andere Ränge dieser Unterstützung</h3><p><a href="/de/skills/adhesive-grenades-ii">Haftgranaten II</a></p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/cluster-grenade">Cluster-Granate</a> · <a href="/de/skills/explosive-grenade">Sprengstoffgranate</a> · <a href="/de/skills/flash-grenade">Blendgranate</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/adhesive-grenades-i">English</a> · <a href="/ru/skills/adhesive-grenades-i">Русский</a> · <a href="/fr/skills/adhesive-grenades-i">Français</a> · <a href="/es/skills/adhesive-grenades-i">Español</a> · <a href="/pt/skills/adhesive-grenades-i">Português</a> · <a href="/ko/skills/adhesive-grenades-i">한국어</a> · <a href="/ja/skills/adhesive-grenades-i">日本語</a> · <a href="/tw/skills/adhesive-grenades-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Haftgranaten I</h1><p>Unterstützt Granaten-Fertigkeiten. Granaten von unterstützten Fertigkeiten springen nicht, sondern verbleiben dort, wo sie ursprünglich gelandet sind.</p><ul><li>Unterstützte Granaten-Fertigkeiten bleiben dort liegen, wo sie primär landen</li></ul><h3>Über Haftgranaten I</h3><p>Haftgranaten I ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 2. Passt zu 7 von 314 Fertigkeiten.</p><h3>Andere Ränge dieser Unterstützung</h3><p><a href="/de/skills/adhesive-grenades-ii">Haftgranaten II</a></p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/cluster-grenade">Cluster-Granate</a> · <a href="/de/skills/explosive-grenade">Sprengstoffgranate</a> · <a href="/de/skills/flash-grenade">Blendgranate</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/adhesive-grenades-i">English</a> · <a href="/ru/skills/adhesive-grenades-i">Русский</a> · <a href="/fr/skills/adhesive-grenades-i">Français</a> · <a href="/es/skills/adhesive-grenades-i">Español</a> · <a href="/pt/skills/adhesive-grenades-i">Português</a> · <a href="/tr/skills/adhesive-grenades-i">Türkçe</a> · <a href="/ko/skills/adhesive-grenades-i">한국어</a> · <a href="/ja/skills/adhesive-grenades-i">日本語</a> · <a href="/tw/skills/adhesive-grenades-i">繁體中文</a> · <a href="/th/skills/adhesive-grenades-i">ไทย</a></p></main></div>
   </body>
 </html>

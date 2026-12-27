@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/long-fuse-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/long-fuse-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/long-fuse-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/long-fuse-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/long-fuse-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/long-fuse-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/long-fuse-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/long-fuse-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/long-fuse-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"遅延起爆 I (Long Fuse I)","item":"https://poe2lab.net/ja/skills/long-fuse-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>遅延起爆 I</h1><p>起爆時間を持つスキルをサポートし、そのスキルの起爆時間が大幅に長くなる代わりにダメージを大幅に上昇させる。</p><ul><li>起爆時間が50%増加する</li><li>サポートされたスキルによる爆発はダメージが30%上昇する</li></ul><h3>遅延起爆 Iについて</h3><p>遅延起爆 Iは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：4。 314個中12個のスキルに対応します。</p><h3>このサポートの他のティア</h3><p><a href="/ja/skills/long-fuse-ii">遅延起爆 II</a></p><h3>おすすめのスキル</h3><p><a href="/ja/skills/explosive-grenade">エクスプローシブグレネード</a> · <a href="/ja/skills/explosive-spear">エクスプローシブスピア</a> · <a href="/ja/skills/flash-grenade">フラッシュグレネード</a> · <a href="/ja/skills/frost-bomb">フロストボム</a> · <a href="/ja/skills/pestilent-volley">ぺシティレントボレー</a> · <a href="/ja/skills/toxic-domain">トキシックドメイン</a> · <a href="/ja/skills/voltaic-grenade">ボルタイックグレネード</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/long-fuse-i">English</a> · <a href="/ru/skills/long-fuse-i">Русский</a> · <a href="/de/skills/long-fuse-i">Deutsch</a> · <a href="/fr/skills/long-fuse-i">Français</a> · <a href="/es/skills/long-fuse-i">Español</a> · <a href="/pt/skills/long-fuse-i">Português</a> · <a href="/ko/skills/long-fuse-i">한국어</a> · <a href="/tw/skills/long-fuse-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>遅延起爆 I</h1><p>起爆時間を持つスキルをサポートし、そのスキルの起爆時間が大幅に長くなる代わりにダメージを大幅に上昇させる。</p><ul><li>起爆時間が50%増加する</li><li>サポートされたスキルによる爆発はダメージが30%上昇する</li></ul><h3>遅延起爆 Iについて</h3><p>遅延起爆 Iは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：4。 314個中12個のスキルに対応します。</p><h3>このサポートの他のティア</h3><p><a href="/ja/skills/long-fuse-ii">遅延起爆 II</a></p><h3>おすすめのスキル</h3><p><a href="/ja/skills/explosive-grenade">エクスプローシブグレネード</a> · <a href="/ja/skills/explosive-spear">エクスプローシブスピア</a> · <a href="/ja/skills/flash-grenade">フラッシュグレネード</a> · <a href="/ja/skills/frost-bomb">フロストボム</a> · <a href="/ja/skills/pestilent-volley">ぺシティレントボレー</a> · <a href="/ja/skills/toxic-domain">トキシックドメイン</a> · <a href="/ja/skills/voltaic-grenade">ボルタイックグレネード</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/long-fuse-i">English</a> · <a href="/ru/skills/long-fuse-i">Русский</a> · <a href="/de/skills/long-fuse-i">Deutsch</a> · <a href="/fr/skills/long-fuse-i">Français</a> · <a href="/es/skills/long-fuse-i">Español</a> · <a href="/pt/skills/long-fuse-i">Português</a> · <a href="/tr/skills/long-fuse-i">Türkçe</a> · <a href="/ko/skills/long-fuse-i">한국어</a> · <a href="/tw/skills/long-fuse-i">繁體中文</a> · <a href="/th/skills/long-fuse-i">ไทย</a></p></main></div>
   </body>
 </html>

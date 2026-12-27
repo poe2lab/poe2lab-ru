@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/seviras-malice" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/seviras-malice" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/seviras-malice" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/seviras-malice" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/seviras-malice" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/seviras-malice" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/seviras-malice" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/seviras-malice" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/seviras-malice" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Malfaisance de Sévira (Sevira's Malice)","item":"https://poe2lab.net/fr/skills/seviras-malice"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Malfaisance de Sévira</h1><p>Supports any Skill that Hits, causing it to Consume Freeze on the target to inflict Corrupted Blood. Cannot Support Skills that already Consume Freeze.</p><ul><li>Les Aptitudes modifiées Consomment le Gel affectant les ennemis pour infliger une quantité de Sang corrompu équivalente à 60% des Dégâts infligés</li><li>Les Dégâts au Toucher découlant des Aptitudes modifiées ne retirent / pas de Sang corrompu</li><li>Les Aptitudes modifiées ne peuvent pas Accumuler du Gel</li></ul><h3>À propos : Malfaisance de Sévira</h3><p>Malfaisance de Sévira est un soutien de Lignage de Path of Exile 2 : un build ne peut en avoir qu'un exemplaire. Convient à 182 aptitudes sur 314.</p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/seviras-malice">English</a> · <a href="/ru/skills/seviras-malice">Русский</a> · <a href="/de/skills/seviras-malice">Deutsch</a> · <a href="/es/skills/seviras-malice">Español</a> · <a href="/pt/skills/seviras-malice">Português</a> · <a href="/ko/skills/seviras-malice">한국어</a> · <a href="/ja/skills/seviras-malice">日本語</a> · <a href="/tw/skills/seviras-malice">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Malfaisance de Sévira</h1><p>Supports any Skill that Hits, causing it to Consume Freeze on the target to inflict Corrupted Blood. Cannot Support Skills that already Consume Freeze.</p><ul><li>Les Aptitudes modifiées Consomment le Gel affectant les ennemis pour infliger une quantité de Sang corrompu équivalente à 60% des Dégâts infligés</li><li>Les Dégâts au Toucher découlant des Aptitudes modifiées ne retirent / pas de Sang corrompu</li><li>Les Aptitudes modifiées ne peuvent pas Accumuler du Gel</li></ul><h3>À propos : Malfaisance de Sévira</h3><p>Malfaisance de Sévira est un soutien de Lignage de Path of Exile 2 : un build ne peut en avoir qu'un exemplaire. Convient à 182 aptitudes sur 314.</p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/seviras-malice">English</a> · <a href="/ru/skills/seviras-malice">Русский</a> · <a href="/de/skills/seviras-malice">Deutsch</a> · <a href="/es/skills/seviras-malice">Español</a> · <a href="/pt/skills/seviras-malice">Português</a> · <a href="/tr/skills/seviras-malice">Türkçe</a> · <a href="/ko/skills/seviras-malice">한국어</a> · <a href="/ja/skills/seviras-malice">日本語</a> · <a href="/tw/skills/seviras-malice">繁體中文</a> · <a href="/th/skills/seviras-malice">ไทย</a></p></main></div>
   </body>
 </html>

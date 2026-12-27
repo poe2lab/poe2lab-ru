@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/siege-cascade" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/siege-cascade" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/siege-cascade" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/siege-cascade" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/siege-cascade" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/siege-cascade" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/siege-cascade" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/siege-cascade" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/siege-cascade" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Cascada de asedio (Siege Cascade)","item":"https://poe2lab.net/es/skills/siege-cascade"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Cascada de asedio</h1><p>Cargas tu ballesta con cargas explosivas que se dirigen hacia los enemigos y que se disparan al aire para que dejen caer una saeta cerca de cada enemigo que esté en el área objetivo. Estas saetas se clavan en el suelo y explotan tras una pequeña demora.</p><ul><li>Ataque, Munición, Proyectil, AdE, Sostenida</li></ul><h3>Sobre Cascada de asedio</h3><p>Cascada de asedio es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 13 o superior. Asistencias compatibles: 202 de 585.</p><h3>Asistencias recomendadas</h3><p><a href="/es/skills/double-barrel-i">Cañón doble I</a> · <a href="/es/skills/double-barrel-ii">Cañón doble II</a> · <a href="/es/skills/ammo-conservation-i">Conservación de munición I</a> · <a href="/es/skills/deliberation">Deliberación</a> · <a href="/es/skills/impale">Empalar</a> · <a href="/es/skills/pure-brutality">Brutalidad pura</a> · <a href="/es/skills/double-barrel-iii">Cañón doble III</a> · <a href="/es/skills/brutality-i">Brutalidad I</a> · <a href="/es/skills/concentrated-area">Área concentrada</a> · <a href="/es/skills/brutality-ii">Brutalidad II</a> · <a href="/es/skills/streamlined-rounds">Saetas aerodinámicas</a> · <a href="/es/skills/heavy-projectiles-ii">Proyectiles pesados II</a> · <a href="/es/skills/ammo-conservation-ii">Conservación de munición II</a> · <a href="/es/skills/nimble-reload">Recarga veloz</a> · <a href="/es/skills/stoicism-ii">Estoicismo II</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/hailstorm-rounds">Saetas de granizo</a> · <a href="/es/skills/ice-shards">Esquirlas de hielo</a> · <a href="/es/skills/artillery-ballista">Balista de artillería</a> · <a href="/es/skills/explosive-shot">Disparo explosivo</a> · <a href="/es/skills/fragmentation-rounds">Saetas de fragmentación</a> · <a href="/es/skills/galvanic-rounds">Saetas galvánicas</a> · <a href="/es/skills/glacial-bolt">Saeta glacial</a> · <a href="/es/skills/incendiary-shot">Disparo incendiario</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/siege-cascade">English</a> · <a href="/ru/skills/siege-cascade">Русский</a> · <a href="/de/skills/siege-cascade">Deutsch</a> · <a href="/fr/skills/siege-cascade">Français</a> · <a href="/pt/skills/siege-cascade">Português</a> · <a href="/ko/skills/siege-cascade">한국어</a> · <a href="/ja/skills/siege-cascade">日本語</a> · <a href="/tw/skills/siege-cascade">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Cascada de asedio</h1><p>Cargas tu ballesta con cargas explosivas que se dirigen hacia los enemigos y que se disparan al aire para que dejen caer una saeta cerca de cada enemigo que esté en el área objetivo. Estas saetas se clavan en el suelo y explotan tras una pequeña demora.</p><ul><li>Ataque, Munición, Proyectil, AdE, Sostenida</li></ul><h3>Sobre Cascada de asedio</h3><p>Cascada de asedio es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 13 o superior. Asistencias compatibles: 202 de 585.</p><h3>Asistencias recomendadas</h3><p><a href="/es/skills/double-barrel-i">Cañón doble I</a> · <a href="/es/skills/double-barrel-ii">Cañón doble II</a> · <a href="/es/skills/ammo-conservation-i">Conservación de munición I</a> · <a href="/es/skills/deliberation">Deliberación</a> · <a href="/es/skills/impale">Empalar</a> · <a href="/es/skills/pure-brutality">Brutalidad pura</a> · <a href="/es/skills/double-barrel-iii">Cañón doble III</a> · <a href="/es/skills/brutality-i">Brutalidad I</a> · <a href="/es/skills/concentrated-area">Área concentrada</a> · <a href="/es/skills/brutality-ii">Brutalidad II</a> · <a href="/es/skills/streamlined-rounds">Saetas aerodinámicas</a> · <a href="/es/skills/heavy-projectiles-ii">Proyectiles pesados II</a> · <a href="/es/skills/ammo-conservation-ii">Conservación de munición II</a> · <a href="/es/skills/nimble-reload">Recarga veloz</a> · <a href="/es/skills/stoicism-ii">Estoicismo II</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/hailstorm-rounds">Saetas de granizo</a> · <a href="/es/skills/ice-shards">Esquirlas de hielo</a> · <a href="/es/skills/artillery-ballista">Balista de artillería</a> · <a href="/es/skills/explosive-shot">Disparo explosivo</a> · <a href="/es/skills/fragmentation-rounds">Saetas de fragmentación</a> · <a href="/es/skills/galvanic-rounds">Saetas galvánicas</a> · <a href="/es/skills/glacial-bolt">Saeta glacial</a> · <a href="/es/skills/incendiary-shot">Disparo incendiario</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/siege-cascade">English</a> · <a href="/ru/skills/siege-cascade">Русский</a> · <a href="/de/skills/siege-cascade">Deutsch</a> · <a href="/fr/skills/siege-cascade">Français</a> · <a href="/pt/skills/siege-cascade">Português</a> · <a href="/tr/skills/siege-cascade">Türkçe</a> · <a href="/ko/skills/siege-cascade">한국어</a> · <a href="/ja/skills/siege-cascade">日本語</a> · <a href="/tw/skills/siege-cascade">繁體中文</a> · <a href="/th/skills/siege-cascade">ไทย</a></p></main></div>
   </body>
 </html>

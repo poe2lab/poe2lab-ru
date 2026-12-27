@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/sacrifice" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/sacrifice" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/sacrifice" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/sacrifice" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/sacrifice" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/sacrifice" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/sacrifice" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/sacrifice" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/sacrifice" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Sacrifice","item":"https://poe2lab.net/skills/sacrifice"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Sacrifice</h1><p>While active, your Undead Reviving Minions can be used in place of Corpses by your skills, but your Minions Revive more slowly.</p><ul><li>Buff, Minion, Persistent</li><li>Reservation: 60 Spirit</li></ul><h3>About Sacrifice</h3><p>Sacrifice is a spirit gem in Path of Exile 2: a persistent effect that reserves Spirit. Cut from an uncut gem of level 14 or higher. Compatible supports: 38 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Spirit</th></tr><tr><td>1</td><td>60</td></tr><tr><td>5</td><td>60</td></tr><tr><td>10</td><td>60</td></tr><tr><td>15</td><td>60</td></tr><tr><td>20</td><td>60</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Minions Revive +5% more quickly</li></ul><h3>Recommended supports</h3><p><a href="/skills/clarity-i">Clarity I</a> · <a href="/skills/vitality-i">Vitality I</a> · <a href="/skills/mysticism-i">Mysticism I</a> · <a href="/skills/warm-blooded">Warm Blooded</a> · <a href="/skills/strong-hearted">Strong Hearted</a> · <a href="/skills/clarity-ii">Clarity II</a> · <a href="/skills/mysticism-ii">Mysticism II</a> · <a href="/skills/minion-mastery">Minion Mastery</a></p><h3>Similar skills</h3><p><a href="/skills/cast-on-minion-death">Cast on Minion Death</a> · <a href="/skills/grim-feast">Grim Feast</a> · <a href="/skills/raging-spirits">Raging Spirits</a> · <a href="/skills/ravenous-swarm">Ravenous Swarm</a> · <a href="/skills/barrier-invocation">Barrier Invocation</a> · <a href="/skills/bind-spectre">Bind Spectre</a> · <a href="/skills/blasphemy">Blasphemy</a> · <a href="/skills/cast-on-critical">Cast on Critical</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/sacrifice">Русский</a> · <a href="/de/skills/sacrifice">Deutsch</a> · <a href="/fr/skills/sacrifice">Français</a> · <a href="/es/skills/sacrifice">Español</a> · <a href="/pt/skills/sacrifice">Português</a> · <a href="/ko/skills/sacrifice">한국어</a> · <a href="/ja/skills/sacrifice">日本語</a> · <a href="/tw/skills/sacrifice">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Sacrifice</h1><p>While active, your Undead Reviving Minions can be used in place of Corpses by your skills, but your Minions Revive more slowly.</p><ul><li>Buff, Minion, Persistent</li><li>Reservation: 60 Spirit</li></ul><h3>About Sacrifice</h3><p>Sacrifice is a spirit gem in Path of Exile 2: a persistent effect that reserves Spirit. Cut from an uncut gem of level 14 or higher. Compatible supports: 38 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Spirit</th></tr><tr><td>1</td><td>60</td></tr><tr><td>5</td><td>60</td></tr><tr><td>10</td><td>60</td></tr><tr><td>15</td><td>60</td></tr><tr><td>20</td><td>60</td></tr></table><h3>Effect of 20% quality</h3><ul><li>Minions Revive +5% more quickly</li></ul><h3>Recommended supports</h3><p><a href="/skills/clarity-i">Clarity I</a> · <a href="/skills/vitality-i">Vitality I</a> · <a href="/skills/mysticism-i">Mysticism I</a> · <a href="/skills/warm-blooded">Warm Blooded</a> · <a href="/skills/strong-hearted">Strong Hearted</a> · <a href="/skills/clarity-ii">Clarity II</a> · <a href="/skills/mysticism-ii">Mysticism II</a> · <a href="/skills/minion-mastery">Minion Mastery</a></p><h3>Similar skills</h3><p><a href="/skills/cast-on-minion-death">Cast on Minion Death</a> · <a href="/skills/grim-feast">Grim Feast</a> · <a href="/skills/raging-spirits">Raging Spirits</a> · <a href="/skills/ravenous-swarm">Ravenous Swarm</a> · <a href="/skills/barrier-invocation">Barrier Invocation</a> · <a href="/skills/bind-spectre">Bind Spectre</a> · <a href="/skills/blasphemy">Blasphemy</a> · <a href="/skills/cast-on-critical">Cast on Critical</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/sacrifice">Русский</a> · <a href="/de/skills/sacrifice">Deutsch</a> · <a href="/fr/skills/sacrifice">Français</a> · <a href="/es/skills/sacrifice">Español</a> · <a href="/pt/skills/sacrifice">Português</a> · <a href="/tr/skills/sacrifice">Türkçe</a> · <a href="/ko/skills/sacrifice">한국어</a> · <a href="/ja/skills/sacrifice">日本語</a> · <a href="/tw/skills/sacrifice">繁體中文</a> · <a href="/th/skills/sacrifice">ไทย</a></p></main></div>
   </body>
 </html>

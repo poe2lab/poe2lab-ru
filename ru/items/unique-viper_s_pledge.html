@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Верность Гадюки</h1><p>Кинжал кровопускателя · Кинжал</p><ul><li>Физический урон: 29–76</li><li>Шанс критического удара: 19.07%</li><li>Атак в секунду: 1.7</li><li>Требования: уровень 39, ловкость 46, интеллект 33</li></ul><ul><li>Удары этим оружием из засады накладывают оскверненную кровь / при нанесении удара в размере (21-37)% от урона</li><li>(120-140)% увеличение физического урона</li><li>+(3-6)% к шансу критического удара</li><li>Регенерирует 0.33 здоровья в секунду за каждые 10 оскверненной крови, удаленной недавно вашими ударами</li><li>(30-60)% увеличение области действия присутствия</li><li>50% шанс наложить кровотечение при нанесении удара</li><li>Снаряды от умений кинжалов могут наносить удар по цепи по любому количеству истекающих кровью врагов</li><li>Даёт умение: Кровавое жертвоприношение</li></ul><h3>О предмете: Верность Гадюки</h3><p>Верность Гадюки — уникальный предмет в Path of Exile 2 на базе «Кинжал кровопускателя», тип: Кинжал. Требуется: уровень 39, ловкость 46, интеллект 33. Можно перековать на Веризиевой наковальне.</p><h3>Даёт умение: Кровавое жертвоприношение</h3><p>Sacrifice a portion of your Life to gain Blood Sacrament, causing your Attack Hits to always inflict Bleeding and enemies in your Presence to gain Corrupted Blood. Duration is extended based on Life sacrificed.</p><h3>База предмета</h3><p><a href="/ru/items/FourDagger8">Кинжал кровопускателя</a></p><h3>Другие уникальные: Кинжал</h3><p><a href="/ru/items/unique-belmund_s_bane">Погибель Бельмунда</a> · <a href="/ru/items/unique-seske_s_spoon">Ложка Сеске</a> · <a href="/ru/items/unique-winter_s_bite">Укус зимы</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-viper_s_pledge">English</a></p></main></div>

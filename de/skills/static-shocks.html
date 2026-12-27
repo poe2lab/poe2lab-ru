@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/static-shocks" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/static-shocks" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/static-shocks" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/static-shocks" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/static-shocks" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/static-shocks" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/static-shocks" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/static-shocks" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/static-shocks" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Statische Schocks (Static Shocks)","item":"https://poe2lab.net/de/skills/static-shocks"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Statische Schocks</h1><p>Unterstützt Fertigkeiten, die treffen. Wenn ein Ziel durch Treffer von unterstützten Fertigkeiten geschockt oder elektrisiert wird, löst dies Statische Schocks aus, sodass dieses Ziel zu einer Quelle von Blitzschaden wird und Impulse an Ziele im Umkreis sendet.</p><ul><li>Unterstützte Fertigkeiten lösen die passende Statische-Schocks-Fertigkeit aus, wenn sie einen Gegner schocken oder elektrisieren</li></ul><h3>Über Statische Schocks</h3><p>Statische Schocks ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 3. Passt zu 184 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/arc">Lichtbogen</a> · <a href="/de/skills/ball-lightning">Kugelblitz</a> · <a href="/de/skills/charged-slash">Geladener Schlag</a> · <a href="/de/skills/galvanic-rounds">Galvanische Bolzen</a> · <a href="/de/skills/lightning-spear">Blitzspeer</a> · <a href="/de/skills/orb-of-storms">Gewittersphäre</a> · <a href="/de/skills/storm-lance">Sturmlanze</a> · <a href="/de/skills/stormblast-bolts">Sturmexplosion-Bolzen</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/static-shocks">English</a> · <a href="/ru/skills/static-shocks">Русский</a> · <a href="/fr/skills/static-shocks">Français</a> · <a href="/es/skills/static-shocks">Español</a> · <a href="/pt/skills/static-shocks">Português</a> · <a href="/ko/skills/static-shocks">한국어</a> · <a href="/ja/skills/static-shocks">日本語</a> · <a href="/tw/skills/static-shocks">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Statische Schocks</h1><p>Unterstützt Fertigkeiten, die treffen. Wenn ein Ziel durch Treffer von unterstützten Fertigkeiten geschockt oder elektrisiert wird, löst dies Statische Schocks aus, sodass dieses Ziel zu einer Quelle von Blitzschaden wird und Impulse an Ziele im Umkreis sendet.</p><ul><li>Unterstützte Fertigkeiten lösen die passende Statische-Schocks-Fertigkeit aus, wenn sie einen Gegner schocken oder elektrisieren</li></ul><h3>Über Statische Schocks</h3><p>Statische Schocks ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 3. Passt zu 184 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/arc">Lichtbogen</a> · <a href="/de/skills/ball-lightning">Kugelblitz</a> · <a href="/de/skills/charged-slash">Geladener Schlag</a> · <a href="/de/skills/galvanic-rounds">Galvanische Bolzen</a> · <a href="/de/skills/lightning-spear">Blitzspeer</a> · <a href="/de/skills/orb-of-storms">Gewittersphäre</a> · <a href="/de/skills/storm-lance">Sturmlanze</a> · <a href="/de/skills/stormblast-bolts">Sturmexplosion-Bolzen</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/static-shocks">English</a> · <a href="/ru/skills/static-shocks">Русский</a> · <a href="/fr/skills/static-shocks">Français</a> · <a href="/es/skills/static-shocks">Español</a> · <a href="/pt/skills/static-shocks">Português</a> · <a href="/tr/skills/static-shocks">Türkçe</a> · <a href="/ko/skills/static-shocks">한국어</a> · <a href="/ja/skills/static-shocks">日本語</a> · <a href="/tw/skills/static-shocks">繁體中文</a> · <a href="/th/skills/static-shocks">ไทย</a></p></main></div>
   </body>
 </html>

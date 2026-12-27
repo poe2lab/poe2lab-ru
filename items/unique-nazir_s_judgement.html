@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Nazir's Judgement</h1><p>Steelpoint Quarterstaff · Quarterstaff</p><ul><li>Physical Damage: 63–130</li><li>Critical Hit Chance: 10%</li><li>Attacks per Second: 1.35</li><li>Requires: level 28, Dexterity 41, Intelligence 18</li></ul><ul><li>Adds (30-36) to (75-81) Physical Damage</li><li>+(50-100) to Accuracy Rating</li><li>(10-20)% increased Stun Duration</li><li>Dazes on Hit</li><li>(35-50)% increased Melee Damage against Heavy Stunned enemies</li></ul><h3>About Nazir's Judgement</h3><p>Nazir's Judgement is a unique item in Path of Exile 2 based on Steelpoint Quarterstaff, type: Quarterstaff. Requires: level 28, Dexterity 41, Intelligence 18. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourQuarterstaff6">Steelpoint Quarterstaff</a></p><h3>Other uniques: Quarterstaff</h3><p><a href="/items/unique-matsya">Matsya</a> · <a href="/items/unique-ako_s_answer">Ako's Answer</a> · <a href="/items/unique-the_sentry">The Sentry</a> · <a href="/items/unique-pillar_of_the_caged_god">Pillar of the Caged God</a> · <a href="/items/unique-the_blood_thorn">The Blood Thorn</a> · <a href="/items/unique-collapsing_horizon">Collapsing Horizon</a> · <a href="/items/unique-duality">Duality</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-nazir_s_judgement">Русский</a></p></main></div>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/leap-slam" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/leap-slam" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/leap-slam" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/leap-slam" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/leap-slam" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/leap-slam" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/leap-slam" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/leap-slam" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/leap-slam" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Salto con impacto (Leap Slam)","item":"https://poe2lab.net/es/skills/leap-slam"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,11 +75,11 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Salto con impacto</h1><p>Saltas por los aires para infligir daño y empujar a los enemigos con tu maza en el lugar donde caes. Empujas a los enemigos
-sobre los que caerías fuera de tu camino.</p><ul><li>Ataque, Cuerpo a cuerpo, Embate, AdE, Viaje, Compensación</li><li>Coste en nivel 20: 97 de maná</li></ul><h3>Sobre Salto con impacto</h3><p>Salto con impacto es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 7 o superior. Asistencias compatibles: 236 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Daño del arma</th><th>Maná</th></tr><tr><td>1</td><td>110%</td><td>14</td></tr><tr><td>5</td><td>160%</td><td>24</td></tr><tr><td>10</td><td>226%</td><td>41</td></tr><tr><td>15</td><td>313%</td><td>65</td></tr><tr><td>20</td><td>449%</td><td>97</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>20% más de daño contra los objetivos que tienen la armadura completamente rota</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/brink-i">Brío I</a> · <a href="/es/skills/magnified-area-i">Área magnificada I</a> · <a href="/es/skills/crater">Cráter</a> · <a href="/es/skills/stun-i">Aturdimiento I</a> · <a href="/es/skills/fist-of-war-ii">Puño de guerra II</a> · <a href="/es/skills/brink-ii">Brío II</a> · <a href="/es/skills/close-combat-i">Combate cercano I</a> · <a href="/es/skills/enduring-impact-ii">Impacto duradero II</a> · <a href="/es/skills/stun-ii">Aturdimiento II</a> · <a href="/es/skills/holy-descent">Descenso sagrado</a> · <a href="/es/skills/heft">Peso</a> · <a href="/es/skills/opening-move">Apertura</a> · <a href="/es/skills/aftershock-i">Réplica I</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/stampede">Estampida</a> · <a href="/es/skills/sunder">Fisurar</a> · <a href="/es/skills/ancestral-cry">Grito ancestral</a> · <a href="/es/skills/earthquake">Terremoto</a> · <a href="/es/skills/earthshatter">Foco sísmico</a> · <a href="/es/skills/forge-hammer">Martillo de la forja</a> · <a href="/es/skills/hammer-of-the-gods">Martillo de los dioses</a> · <a href="/es/skills/molten-forge">Forja fundida</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/leap-slam">English</a> · <a href="/ru/skills/leap-slam">Русский</a> · <a href="/de/skills/leap-slam">Deutsch</a> · <a href="/fr/skills/leap-slam">Français</a> · <a href="/pt/skills/leap-slam">Português</a> · <a href="/ko/skills/leap-slam">한국어</a> · <a href="/ja/skills/leap-slam">日本語</a> · <a href="/tw/skills/leap-slam">繁體中文</a></p></main></div>
+sobre los que caerías fuera de tu camino.</p><ul><li>Ataque, Cuerpo a cuerpo, Embate, AdE, Viaje, Compensación</li><li>Coste en nivel 20: 97 de maná</li></ul><h3>Sobre Salto con impacto</h3><p>Salto con impacto es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 7 o superior. Asistencias compatibles: 236 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Daño del arma</th><th>Maná</th></tr><tr><td>1</td><td>110%</td><td>14</td></tr><tr><td>5</td><td>160%</td><td>24</td></tr><tr><td>10</td><td>226%</td><td>41</td></tr><tr><td>15</td><td>313%</td><td>65</td></tr><tr><td>20</td><td>449%</td><td>97</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>20% más de daño contra los objetivos que tienen la armadura completamente rota</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/brink-i">Brío I</a> · <a href="/es/skills/magnified-area-i">Área magnificada I</a> · <a href="/es/skills/crater">Cráter</a> · <a href="/es/skills/stun-i">Aturdimiento I</a> · <a href="/es/skills/fist-of-war-ii">Puño de guerra II</a> · <a href="/es/skills/brink-ii">Brío II</a> · <a href="/es/skills/close-combat-i">Combate cercano I</a> · <a href="/es/skills/enduring-impact-ii">Impacto duradero II</a> · <a href="/es/skills/stun-ii">Aturdimiento II</a> · <a href="/es/skills/holy-descent">Descenso sagrado</a> · <a href="/es/skills/heft">Peso</a> · <a href="/es/skills/opening-move">Apertura</a> · <a href="/es/skills/aftershock-i">Réplica I</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/stampede">Estampida</a> · <a href="/es/skills/sunder">Fisurar</a> · <a href="/es/skills/ancestral-cry">Grito ancestral</a> · <a href="/es/skills/earthquake">Terremoto</a> · <a href="/es/skills/earthshatter">Foco sísmico</a> · <a href="/es/skills/forge-hammer">Martillo de la forja</a> · <a href="/es/skills/hammer-of-the-gods">Martillo de los dioses</a> · <a href="/es/skills/molten-forge">Forja fundida</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/leap-slam">English</a> · <a href="/ru/skills/leap-slam">Русский</a> · <a href="/de/skills/leap-slam">Deutsch</a> · <a href="/fr/skills/leap-slam">Français</a> · <a href="/pt/skills/leap-slam">Português</a> · <a href="/tr/skills/leap-slam">Türkçe</a> · <a href="/ko/skills/leap-slam">한국어</a> · <a href="/ja/skills/leap-slam">日本語</a> · <a href="/tw/skills/leap-slam">繁體中文</a> · <a href="/th/skills/leap-slam">ไทย</a></p></main></div>
   </body>
 </html>

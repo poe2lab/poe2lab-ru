@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/dominus-grasp" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/dominus-grasp" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/dominus-grasp" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/dominus-grasp" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/dominus-grasp" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/dominus-grasp" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/dominus-grasp" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/dominus-grasp" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/dominus-grasp" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"神主的掌握 (Dominus' Grasp)","item":"https://poe2lab.net/tw/skills/dominus-grasp"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>神主的掌握</h1><p>輔助投射物和任何可以連鎖的技能，使他們連鎖更多次。</p><ul><li>被輔助技能的連鎖次數增加100%</li></ul><h3>關於神主的掌握</h3><p>神主的掌握是 Path of Exile 2 的族裔輔助：每個流派同一種只能使用一顆。 適用於 314 個技能中的 42 個。</p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/dominus-grasp">English</a> · <a href="/ru/skills/dominus-grasp">Русский</a> · <a href="/de/skills/dominus-grasp">Deutsch</a> · <a href="/fr/skills/dominus-grasp">Français</a> · <a href="/es/skills/dominus-grasp">Español</a> · <a href="/pt/skills/dominus-grasp">Português</a> · <a href="/ko/skills/dominus-grasp">한국어</a> · <a href="/ja/skills/dominus-grasp">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>神主的掌握</h1><p>輔助投射物和任何可以連鎖的技能，使他們連鎖更多次。</p><ul><li>被輔助技能的連鎖次數增加100%</li></ul><h3>關於神主的掌握</h3><p>神主的掌握是 Path of Exile 2 的族裔輔助：每個流派同一種只能使用一顆。 適用於 314 個技能中的 42 個。</p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/dominus-grasp">English</a> · <a href="/ru/skills/dominus-grasp">Русский</a> · <a href="/de/skills/dominus-grasp">Deutsch</a> · <a href="/fr/skills/dominus-grasp">Français</a> · <a href="/es/skills/dominus-grasp">Español</a> · <a href="/pt/skills/dominus-grasp">Português</a> · <a href="/tr/skills/dominus-grasp">Türkçe</a> · <a href="/ko/skills/dominus-grasp">한국어</a> · <a href="/ja/skills/dominus-grasp">日本語</a> · <a href="/th/skills/dominus-grasp">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/grim-feast" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/grim-feast" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/grim-feast" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/grim-feast" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/grim-feast" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/grim-feast" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/grim-feast" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/grim-feast" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/grim-feast" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Festin sinistre (Grim Feast)","item":"https://poe2lab.net/fr/skills/grim-feast"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Festin sinistre</h1><p>Tant que cette aptitude est active, vos Créatures Récurrentes stockent un pourcentage de leur Vie maximale dans un Reliquat sinistre à collecter à leur mort. Utiliser Résurrection sinistre consomme la Vie que vous avez collectée pour Réanimer jusqu'à ce montant total de Vie de Créatures mortes.</p><ul><li>Effet bénéfique, Sort, Créature, Persistant, Reliquat</li><li>Réservation : 30 Esprit</li></ul><h3>À propos : Festin sinistre</h3><p>Festin sinistre est une gemme d'esprit de Path of Exile 2 : un effet permanent qui réserve de l'Esprit. Se taille dans une gemme brute de niveau 4 ou plus. Soutiens compatibles : 45 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Esprit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>Les Reliquats emmagasinent 5% de la Vie maximale des Créatures</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/clarity-i">Clarté I</a> · <a href="/fr/skills/harmonic-remnants-i">Reliquats harmonieux I</a> · <a href="/fr/skills/remnant-potency">Puissance des Reliquats</a> · <a href="/fr/skills/abundant-remnants-i">Reliquats abondants I</a> · <a href="/fr/skills/abundant-remnants-ii">Reliquats abondants II</a> · <a href="/fr/skills/remnant-resonance">Résonance des Reliquats</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/cast-on-minion-death">Déclenchement lors de la mort d'une Créature</a> · <a href="/fr/skills/raging-spirits">Esprits enragés</a> · <a href="/fr/skills/ravenous-swarm">Essaim vorace</a> · <a href="/fr/skills/sacrifice">Sacrifice</a> · <a href="/fr/skills/barrier-invocation">Évocation de barrière</a> · <a href="/fr/skills/bind-spectre">Adjonction spectrale</a> · <a href="/fr/skills/blasphemy">Blasphème</a> · <a href="/fr/skills/cast-on-critical">Déclenchement lors de Critiques</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/grim-feast">English</a> · <a href="/ru/skills/grim-feast">Русский</a> · <a href="/de/skills/grim-feast">Deutsch</a> · <a href="/es/skills/grim-feast">Español</a> · <a href="/pt/skills/grim-feast">Português</a> · <a href="/ko/skills/grim-feast">한국어</a> · <a href="/ja/skills/grim-feast">日本語</a> · <a href="/tw/skills/grim-feast">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Festin sinistre</h1><p>Tant que cette aptitude est active, vos Créatures Récurrentes stockent un pourcentage de leur Vie maximale dans un Reliquat sinistre à collecter à leur mort. Utiliser Résurrection sinistre consomme la Vie que vous avez collectée pour Réanimer jusqu'à ce montant total de Vie de Créatures mortes.</p><ul><li>Effet bénéfique, Sort, Créature, Persistant, Reliquat</li><li>Réservation : 30 Esprit</li></ul><h3>À propos : Festin sinistre</h3><p>Festin sinistre est une gemme d'esprit de Path of Exile 2 : un effet permanent qui réserve de l'Esprit. Se taille dans une gemme brute de niveau 4 ou plus. Soutiens compatibles : 45 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Esprit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>Les Reliquats emmagasinent 5% de la Vie maximale des Créatures</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/clarity-i">Clarté I</a> · <a href="/fr/skills/harmonic-remnants-i">Reliquats harmonieux I</a> · <a href="/fr/skills/remnant-potency">Puissance des Reliquats</a> · <a href="/fr/skills/abundant-remnants-i">Reliquats abondants I</a> · <a href="/fr/skills/abundant-remnants-ii">Reliquats abondants II</a> · <a href="/fr/skills/remnant-resonance">Résonance des Reliquats</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/cast-on-minion-death">Déclenchement lors de la mort d'une Créature</a> · <a href="/fr/skills/raging-spirits">Esprits enragés</a> · <a href="/fr/skills/ravenous-swarm">Essaim vorace</a> · <a href="/fr/skills/sacrifice">Sacrifice</a> · <a href="/fr/skills/barrier-invocation">Évocation de barrière</a> · <a href="/fr/skills/bind-spectre">Adjonction spectrale</a> · <a href="/fr/skills/blasphemy">Blasphème</a> · <a href="/fr/skills/cast-on-critical">Déclenchement lors de Critiques</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/grim-feast">English</a> · <a href="/ru/skills/grim-feast">Русский</a> · <a href="/de/skills/grim-feast">Deutsch</a> · <a href="/es/skills/grim-feast">Español</a> · <a href="/pt/skills/grim-feast">Português</a> · <a href="/tr/skills/grim-feast">Türkçe</a> · <a href="/ko/skills/grim-feast">한국어</a> · <a href="/ja/skills/grim-feast">日本語</a> · <a href="/tw/skills/grim-feast">繁體中文</a> · <a href="/th/skills/grim-feast">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/prototype-seventeen" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/prototype-seventeen" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/prototype-seventeen" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/prototype-seventeen" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/prototype-seventeen" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/prototype-seventeen" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/prototype-seventeen" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/prototype-seventeen" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/prototype-seventeen" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Prototype dix-sept (Prototype Seventeen)","item":"https://poe2lab.net/fr/skills/prototype-seventeen"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Prototype dix-sept</h1><p>Supports non-Channelling Skills you use yourself that Hit, causing them to gain Critical Hit chance based on your Rage, but also remove all Rage upon Critically Hitting.</p><ul><li>Les Aptitudes modifiées gagnent 20% d'Augmentation de chances de Touche Critique tous les 5 de Rage</li><li>Vous perdez toute votre Rage lorsque vous infligez une Touche critique avec les Aptitudes modifiées</li></ul><h3>À propos : Prototype dix-sept</h3><p>Prototype dix-sept est un soutien de Lignage de Path of Exile 2 : un build ne peut en avoir qu'un exemplaire. Convient à 159 aptitudes sur 314.</p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/prototype-seventeen">English</a> · <a href="/ru/skills/prototype-seventeen">Русский</a> · <a href="/de/skills/prototype-seventeen">Deutsch</a> · <a href="/es/skills/prototype-seventeen">Español</a> · <a href="/pt/skills/prototype-seventeen">Português</a> · <a href="/ko/skills/prototype-seventeen">한국어</a> · <a href="/ja/skills/prototype-seventeen">日本語</a> · <a href="/tw/skills/prototype-seventeen">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Prototype dix-sept</h1><p>Supports non-Channelling Skills you use yourself that Hit, causing them to gain Critical Hit chance based on your Rage, but also remove all Rage upon Critically Hitting.</p><ul><li>Les Aptitudes modifiées gagnent 20% d'Augmentation de chances de Touche Critique tous les 5 de Rage</li><li>Vous perdez toute votre Rage lorsque vous infligez une Touche critique avec les Aptitudes modifiées</li></ul><h3>À propos : Prototype dix-sept</h3><p>Prototype dix-sept est un soutien de Lignage de Path of Exile 2 : un build ne peut en avoir qu'un exemplaire. Convient à 159 aptitudes sur 314.</p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/prototype-seventeen">English</a> · <a href="/ru/skills/prototype-seventeen">Русский</a> · <a href="/de/skills/prototype-seventeen">Deutsch</a> · <a href="/es/skills/prototype-seventeen">Español</a> · <a href="/pt/skills/prototype-seventeen">Português</a> · <a href="/tr/skills/prototype-seventeen">Türkçe</a> · <a href="/ko/skills/prototype-seventeen">한국어</a> · <a href="/ja/skills/prototype-seventeen">日本語</a> · <a href="/tw/skills/prototype-seventeen">繁體中文</a> · <a href="/th/skills/prototype-seventeen">ไทย</a></p></main></div>
   </body>
 </html>

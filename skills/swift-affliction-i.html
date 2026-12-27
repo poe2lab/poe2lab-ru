@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/swift-affliction-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/swift-affliction-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/swift-affliction-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/swift-affliction-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/swift-affliction-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/swift-affliction-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/swift-affliction-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/swift-affliction-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/swift-affliction-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Swift Affliction I","item":"https://poe2lab.net/skills/swift-affliction-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Swift Affliction I</h1><p>Supports any Skill that deals damage, causing it to deal more damage over time but have a shorter duration.</p><ul><li>Supported Skills deal 30% more non-Ailment Damage over Time</li><li>30% more Magnitude of Damaging Ailments inflicted with Supported Skills</li><li>20% less Duration of Supported Skills and Damaging Ailments they inflict</li></ul><h3>About Swift Affliction I</h3><p>Swift Affliction I is a support gem in Path of Exile 2. Support gem level: 1. Fits 190 of 314 skills.</p><h3>Other tiers of this support</h3><p><a href="/skills/swift-affliction-ii">Swift Affliction II</a></p><h3>Recommended for skills</h3><p><a href="/skills/essence-drain">Essence Drain</a> · <a href="/skills/soul-extraction">Soul Extraction</a> · <a href="/skills/spear-of-solaris">Spear of Solaris</a> · <a href="/skills/toxic-growth">Toxic Growth</a> · <a href="/skills/vipers-bite">Viper's Bite</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/swift-affliction-i">Русский</a> · <a href="/de/skills/swift-affliction-i">Deutsch</a> · <a href="/fr/skills/swift-affliction-i">Français</a> · <a href="/es/skills/swift-affliction-i">Español</a> · <a href="/pt/skills/swift-affliction-i">Português</a> · <a href="/ko/skills/swift-affliction-i">한국어</a> · <a href="/ja/skills/swift-affliction-i">日本語</a> · <a href="/tw/skills/swift-affliction-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Swift Affliction I</h1><p>Supports any Skill that deals damage, causing it to deal more damage over time but have a shorter duration.</p><ul><li>Supported Skills deal 30% more non-Ailment Damage over Time</li><li>30% more Magnitude of Damaging Ailments inflicted with Supported Skills</li><li>20% less Duration of Supported Skills and Damaging Ailments they inflict</li></ul><h3>About Swift Affliction I</h3><p>Swift Affliction I is a support gem in Path of Exile 2. Support gem level: 1. Fits 190 of 314 skills.</p><h3>Other tiers of this support</h3><p><a href="/skills/swift-affliction-ii">Swift Affliction II</a></p><h3>Recommended for skills</h3><p><a href="/skills/essence-drain">Essence Drain</a> · <a href="/skills/soul-extraction">Soul Extraction</a> · <a href="/skills/spear-of-solaris">Spear of Solaris</a> · <a href="/skills/toxic-growth">Toxic Growth</a> · <a href="/skills/vipers-bite">Viper's Bite</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/swift-affliction-i">Русский</a> · <a href="/de/skills/swift-affliction-i">Deutsch</a> · <a href="/fr/skills/swift-affliction-i">Français</a> · <a href="/es/skills/swift-affliction-i">Español</a> · <a href="/pt/skills/swift-affliction-i">Português</a> · <a href="/tr/skills/swift-affliction-i">Türkçe</a> · <a href="/ko/skills/swift-affliction-i">한국어</a> · <a href="/ja/skills/swift-affliction-i">日本語</a> · <a href="/tw/skills/swift-affliction-i">繁體中文</a> · <a href="/th/skills/swift-affliction-i">ไทย</a></p></main></div>
   </body>
 </html>

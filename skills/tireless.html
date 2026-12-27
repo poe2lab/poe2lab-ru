@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/tireless" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/tireless" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/tireless" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/tireless" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/tireless" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/tireless" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/tireless" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/tireless" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/tireless" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Tireless","item":"https://poe2lab.net/skills/tireless"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Tireless</h1><p>Supports Skills that can Empower a specific number of other Skills. Attacks Empowered by Supported Skills have a chance not to lower the Empowerment count of Supported Skills when they are used.</p><ul><li>Supported Skills have 25% chance to not count Attacks they Empower</li></ul><h3>About Tireless</h3><p>Tireless is a support gem in Path of Exile 2. Support gem level: 1. Fits 15 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/arctic-howl">Arctic Howl</a> · <a href="/skills/echoing-strikes">Echoing Strikes</a> · <a href="/skills/ferocious-roar">Ferocious Roar</a> · <a href="/skills/infernal-cry">Infernal Cry</a> · <a href="/skills/intimidate">Intimidate</a> · <a href="/skills/seismic-cry">Seismic Cry</a> · <a href="/skills/whispers-of-the-damned">Whispers of the Damned</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/tireless">Русский</a> · <a href="/de/skills/tireless">Deutsch</a> · <a href="/fr/skills/tireless">Français</a> · <a href="/es/skills/tireless">Español</a> · <a href="/pt/skills/tireless">Português</a> · <a href="/ko/skills/tireless">한국어</a> · <a href="/ja/skills/tireless">日本語</a> · <a href="/tw/skills/tireless">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Tireless</h1><p>Supports Skills that can Empower a specific number of other Skills. Attacks Empowered by Supported Skills have a chance not to lower the Empowerment count of Supported Skills when they are used.</p><ul><li>Supported Skills have 25% chance to not count Attacks they Empower</li></ul><h3>About Tireless</h3><p>Tireless is a support gem in Path of Exile 2. Support gem level: 1. Fits 15 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/arctic-howl">Arctic Howl</a> · <a href="/skills/echoing-strikes">Echoing Strikes</a> · <a href="/skills/ferocious-roar">Ferocious Roar</a> · <a href="/skills/infernal-cry">Infernal Cry</a> · <a href="/skills/intimidate">Intimidate</a> · <a href="/skills/seismic-cry">Seismic Cry</a> · <a href="/skills/whispers-of-the-damned">Whispers of the Damned</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/tireless">Русский</a> · <a href="/de/skills/tireless">Deutsch</a> · <a href="/fr/skills/tireless">Français</a> · <a href="/es/skills/tireless">Español</a> · <a href="/pt/skills/tireless">Português</a> · <a href="/tr/skills/tireless">Türkçe</a> · <a href="/ko/skills/tireless">한국어</a> · <a href="/ja/skills/tireless">日本語</a> · <a href="/tw/skills/tireless">繁體中文</a> · <a href="/th/skills/tireless">ไทย</a></p></main></div>
   </body>
 </html>

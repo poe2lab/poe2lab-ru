@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/multishot-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/multishot-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/multishot-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/multishot-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/multishot-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/multishot-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/multishot-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/multishot-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/multishot-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Mehrfachschuss II (Multishot II)","item":"https://poe2lab.net/de/skills/multishot-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Mehrfachschuss II</h1><p>Unterstützt Projektilfertigkeiten und lässt sie zusätzliche Projektile feuern. Verringert außerdem die Angriffs- und Zaubergeschwindigkeit von unterstützten Fertigkeiten und verringert ihren Schaden.</p><ul><li>Unterstützte Fertigkeiten verursachen 25% weniger Schaden</li><li>Unterstützte Fertigkeiten feuern 2 zusätzliche Projektile</li><li>Unterstützte Fertigkeiten haben 20% weniger Fertigkeitengeschwindigkeit</li></ul><h3>Über Mehrfachschuss II</h3><p>Mehrfachschuss II ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 2. Passt zu 50 von 314 Fertigkeiten.</p><h3>Andere Ränge dieser Unterstützung</h3><p><a href="/de/skills/multishot-i">Mehrfachschuss I</a></p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/ball-lightning">Kugelblitz</a> · <a href="/de/skills/cobra-lash">Kobraschlag</a> · <a href="/de/skills/electrocuting-arrow">Stromschlagpfeil</a> · <a href="/de/skills/ember-fusillade">Glühende Salve</a> · <a href="/de/skills/fireball">Feuerball</a> · <a href="/de/skills/frostbolt">Frostkugel</a> · <a href="/de/skills/poisonburst-arrow">Giftexplosionspfeil</a> · <a href="/de/skills/rolling-magma">Magmakugel</a> · <a href="/de/skills/seething-metal">Schmelzendes Metall</a> · <a href="/de/skills/twister">Windhose</a> · <a href="/de/skills/whirlwind-lance">Wirbelwindlanze</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/multishot-ii">English</a> · <a href="/ru/skills/multishot-ii">Русский</a> · <a href="/fr/skills/multishot-ii">Français</a> · <a href="/es/skills/multishot-ii">Español</a> · <a href="/pt/skills/multishot-ii">Português</a> · <a href="/ko/skills/multishot-ii">한국어</a> · <a href="/ja/skills/multishot-ii">日本語</a> · <a href="/tw/skills/multishot-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Mehrfachschuss II</h1><p>Unterstützt Projektilfertigkeiten und lässt sie zusätzliche Projektile feuern. Verringert außerdem die Angriffs- und Zaubergeschwindigkeit von unterstützten Fertigkeiten und verringert ihren Schaden.</p><ul><li>Unterstützte Fertigkeiten verursachen 25% weniger Schaden</li><li>Unterstützte Fertigkeiten feuern 2 zusätzliche Projektile</li><li>Unterstützte Fertigkeiten haben 20% weniger Fertigkeitengeschwindigkeit</li></ul><h3>Über Mehrfachschuss II</h3><p>Mehrfachschuss II ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 2. Passt zu 50 von 314 Fertigkeiten.</p><h3>Andere Ränge dieser Unterstützung</h3><p><a href="/de/skills/multishot-i">Mehrfachschuss I</a></p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/ball-lightning">Kugelblitz</a> · <a href="/de/skills/cobra-lash">Kobraschlag</a> · <a href="/de/skills/electrocuting-arrow">Stromschlagpfeil</a> · <a href="/de/skills/ember-fusillade">Glühende Salve</a> · <a href="/de/skills/fireball">Feuerball</a> · <a href="/de/skills/frostbolt">Frostkugel</a> · <a href="/de/skills/poisonburst-arrow">Giftexplosionspfeil</a> · <a href="/de/skills/rolling-magma">Magmakugel</a> · <a href="/de/skills/seething-metal">Schmelzendes Metall</a> · <a href="/de/skills/twister">Windhose</a> · <a href="/de/skills/whirlwind-lance">Wirbelwindlanze</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/multishot-ii">English</a> · <a href="/ru/skills/multishot-ii">Русский</a> · <a href="/fr/skills/multishot-ii">Français</a> · <a href="/es/skills/multishot-ii">Español</a> · <a href="/pt/skills/multishot-ii">Português</a> · <a href="/tr/skills/multishot-ii">Türkçe</a> · <a href="/ko/skills/multishot-ii">한국어</a> · <a href="/ja/skills/multishot-ii">日本語</a> · <a href="/tw/skills/multishot-ii">繁體中文</a> · <a href="/th/skills/multishot-ii">ไทย</a></p></main></div>
   </body>
 </html>

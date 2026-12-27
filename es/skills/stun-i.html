@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/stun-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/stun-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/stun-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/stun-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/stun-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/stun-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/stun-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/stun-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/stun-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Aturdimiento I (Stun I)","item":"https://poe2lab.net/es/skills/stun-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Aturdimiento I</h1><p>Asiste cualquier habilidad que impacte para que acumule aturdimiento más rápido.</p><ul><li>Los impactos de las habilidades asistidas acumulan un 50% más de aturdimiento</li></ul><h3>Sobre Aturdimiento I</h3><p>Aturdimiento I es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 186 de 314 habilidades.</p><h3>Otros grados de esta asistencia</h3><p><a href="/es/skills/stun-ii">Aturdimiento II</a></p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/blade-plunge">Clavada de filos</a> · <a href="/es/skills/detonate-living">Detonar vivos</a> · <a href="/es/skills/engage">Agresión</a> · <a href="/es/skills/flash-grenade">Granada aturdidora</a> · <a href="/es/skills/gladiators-prowess">Destreza del gladiador</a> · <a href="/es/skills/herald-of-blood">Heraldo de sangre</a> · <a href="/es/skills/leap-slam">Salto con impacto</a> · <a href="/es/skills/rolling-slam">Embate rodante</a> · <a href="/es/skills/sand-scour">Erosión por arena</a> · <a href="/es/skills/seismic-cry">Grito sísmico</a> · <a href="/es/skills/shield-charge">Carga con escudo</a> · <a href="/es/skills/supercharged-slam">Embate sobrecargado</a> · <a href="/es/skills/vaulting-impact">Embate impetuoso</a> · <a href="/es/skills/wind-blast">Golpe de viento</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/stun-i">English</a> · <a href="/ru/skills/stun-i">Русский</a> · <a href="/de/skills/stun-i">Deutsch</a> · <a href="/fr/skills/stun-i">Français</a> · <a href="/pt/skills/stun-i">Português</a> · <a href="/ko/skills/stun-i">한국어</a> · <a href="/ja/skills/stun-i">日本語</a> · <a href="/tw/skills/stun-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Aturdimiento I</h1><p>Asiste cualquier habilidad que impacte para que acumule aturdimiento más rápido.</p><ul><li>Los impactos de las habilidades asistidas acumulan un 50% más de aturdimiento</li></ul><h3>Sobre Aturdimiento I</h3><p>Aturdimiento I es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 186 de 314 habilidades.</p><h3>Otros grados de esta asistencia</h3><p><a href="/es/skills/stun-ii">Aturdimiento II</a></p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/blade-plunge">Clavada de filos</a> · <a href="/es/skills/detonate-living">Detonar vivos</a> · <a href="/es/skills/engage">Agresión</a> · <a href="/es/skills/flash-grenade">Granada aturdidora</a> · <a href="/es/skills/gladiators-prowess">Destreza del gladiador</a> · <a href="/es/skills/herald-of-blood">Heraldo de sangre</a> · <a href="/es/skills/leap-slam">Salto con impacto</a> · <a href="/es/skills/rolling-slam">Embate rodante</a> · <a href="/es/skills/sand-scour">Erosión por arena</a> · <a href="/es/skills/seismic-cry">Grito sísmico</a> · <a href="/es/skills/shield-charge">Carga con escudo</a> · <a href="/es/skills/supercharged-slam">Embate sobrecargado</a> · <a href="/es/skills/vaulting-impact">Embate impetuoso</a> · <a href="/es/skills/wind-blast">Golpe de viento</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/stun-i">English</a> · <a href="/ru/skills/stun-i">Русский</a> · <a href="/de/skills/stun-i">Deutsch</a> · <a href="/fr/skills/stun-i">Français</a> · <a href="/pt/skills/stun-i">Português</a> · <a href="/tr/skills/stun-i">Türkçe</a> · <a href="/ko/skills/stun-i">한국어</a> · <a href="/ja/skills/stun-i">日本語</a> · <a href="/tw/skills/stun-i">繁體中文</a> · <a href="/th/skills/stun-i">ไทย</a></p></main></div>
   </body>
 </html>

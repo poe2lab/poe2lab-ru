@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Rondel of Fragility</h1><p>Lunar Amulet · Amulet</p><ul><li>Requires: level 14</li></ul><ul><li>+(20-30) to maximum Energy Shield</li><li>10% increased Skill Speed</li><li>(12-15)% increased Critical Hit Chance</li><li>-10% to all Elemental Resistances</li><li>(20-30)% increased Damage</li><li>Grants Skill: Empower Medallion</li></ul><h3>About Rondel of Fragility</h3><p>Rondel of Fragility is a unique item in Path of Exile 2 based on Lunar Amulet, type: Amulet. Requires: level 14.</p><h3>Grants skill: Empower Medallion</h3><p>Draw out latent power from your amulet for a short time, granting you a Buff that increases the bonuses gained from your equipped Amulet. Channelling gains stages, making the Buff more powerful and refreshing it's duration.</p><h3>Item base</h3><p><a href="/items/FourAmulet6">Lunar Amulet</a></p><h3>Other uniques: Amulet</h3><p><a href="/items/unique-the_anvil">The Anvil</a> · <a href="/items/unique-yoke_of_suffering">Yoke of Suffering</a> · <a href="/items/unique-carnage_heart">Carnage Heart</a> · <a href="/items/unique-revered_resin">Revered Resin</a> · <a href="/items/unique-stone_of_lazhwar">Stone of Lazhwar</a> · <a href="/items/unique-surefooted_sigil">Surefooted Sigil</a> · <a href="/items/unique-idol_of_uldurn">Idol of Uldurn</a> · <a href="/items/unique-astramentis">Astramentis</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-rondel_of_fragility">Русский</a></p></main></div>

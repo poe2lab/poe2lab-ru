@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Drillneck</h1><p>Penetrating Quiver · Quiver</p><ul><li>Requires: level 54</li></ul><ul><li>+100% Surpassing chance to Pierce a target</li><li>+(60-90) to maximum Life</li><li>(8-12)% increased Attack Speed</li><li>Gain Deflection Rating equal to (24-32)% of Evasion Rating</li><li>Attack Projectiles Return if they Pierced at least (2-4) times</li><li>Projectiles deal (42-64)% increased Damage with Hits for each time they have Pierced</li><li>Projectiles have (42-64)% increased Critical Hit chance for each time they have Pierced</li></ul><h3>About Drillneck</h3><p>Drillneck is a unique item in Path of Exile 2 based on Penetrating Quiver, type: Quiver. Requires: level 54. A Vaal Cultivation Orb can add one of 3 extra modifiers.</p><h3>Item base</h3><p><a href="/items/FourQuiver9">Penetrating Quiver</a></p><h3>Other uniques: Quiver</h3><p><a href="/items/unique-spinehail">Spinehail</a> · <a href="/items/unique-the_thaumic_draw">The Thaumic Draw</a> · <a href="/items/unique-beyond_reach">Beyond Reach</a> · <a href="/items/unique-cadiro_s_gambit">Cadiro's Gambit</a> · <a href="/items/unique-murkshaft">Murkshaft</a> · <a href="/items/unique-rearguard">Rearguard</a> · <a href="/items/unique-the_lethal_draw">The Lethal Draw</a> · <a href="/items/unique-blackgleam">Blackgleam</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-drillneck">Русский</a></p></main></div>

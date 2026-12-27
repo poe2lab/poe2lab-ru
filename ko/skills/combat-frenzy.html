@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/combat-frenzy" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/combat-frenzy" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/combat-frenzy" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/combat-frenzy" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/combat-frenzy" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/combat-frenzy" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/combat-frenzy" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/combat-frenzy" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/combat-frenzy" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"전투 격분 (Combat Frenzy)","item":"https://poe2lab.net/ko/skills/combat-frenzy"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>전투 격분</h1><p>활성화된 동안 플레이어가 적을 동결시키거나 전기 처형하거나 고정하면 격분 충전을 부여받습니다. 몇 초에 한 번씩만 발동합니다.</p><ul><li>버프, 유지형</li><li>점유: 30 정신력</li></ul><h3>전투 격분 정보</h3><p>전투 격분 — Path of Exile 2의 정신력 젬입니다. 정신력을 점유하는 지속 효과입니다. 8레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 39개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>정신력</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>10%의 확률로 충전 1개 추가 획득</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/charge-profusion-i">넘치는 충전 I</a> · <a href="/ko/skills/vitality-i">활력 I</a> · <a href="/ko/skills/strong-hearted">강심장</a> · <a href="/ko/skills/direstrike-i">극한타격 I</a> · <a href="/ko/skills/herbalism-i">약초학 I</a> · <a href="/ko/skills/warm-blooded">따뜻한 피</a> · <a href="/ko/skills/charge-profusion-ii">넘치는 충전 II</a> · <a href="/ko/skills/vitality-ii">활력 II</a> · <a href="/ko/skills/precision-ii">정밀함 II</a> · <a href="/ko/skills/lunar-bombardment">달의 포격</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/alchemists-boon">연금술사의 은혜</a> · <a href="/ko/skills/arcane-parry">비전 흘려보내기</a> · <a href="/ko/skills/defiance-banner">저항의 깃발</a> · <a href="/ko/skills/dread-banner">공포의 깃발</a> · <a href="/ko/skills/herald-of-blood">피의 전령</a> · <a href="/ko/skills/herald-of-ice">얼음의 전령</a> · <a href="/ko/skills/herald-of-plague">역병의 전령</a> · <a href="/ko/skills/herald-of-thunder">천둥의 전령</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/combat-frenzy">English</a> · <a href="/ru/skills/combat-frenzy">Русский</a> · <a href="/de/skills/combat-frenzy">Deutsch</a> · <a href="/fr/skills/combat-frenzy">Français</a> · <a href="/es/skills/combat-frenzy">Español</a> · <a href="/pt/skills/combat-frenzy">Português</a> · <a href="/ja/skills/combat-frenzy">日本語</a> · <a href="/tw/skills/combat-frenzy">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>전투 격분</h1><p>활성화된 동안 플레이어가 적을 동결시키거나 전기 처형하거나 고정하면 격분 충전을 부여받습니다. 몇 초에 한 번씩만 발동합니다.</p><ul><li>버프, 유지형</li><li>점유: 30 정신력</li></ul><h3>전투 격분 정보</h3><p>전투 격분 — Path of Exile 2의 정신력 젬입니다. 정신력을 점유하는 지속 효과입니다. 8레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 39개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>정신력</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>10%의 확률로 충전 1개 추가 획득</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/charge-profusion-i">넘치는 충전 I</a> · <a href="/ko/skills/vitality-i">활력 I</a> · <a href="/ko/skills/strong-hearted">강심장</a> · <a href="/ko/skills/direstrike-i">극한타격 I</a> · <a href="/ko/skills/herbalism-i">약초학 I</a> · <a href="/ko/skills/warm-blooded">따뜻한 피</a> · <a href="/ko/skills/charge-profusion-ii">넘치는 충전 II</a> · <a href="/ko/skills/vitality-ii">활력 II</a> · <a href="/ko/skills/precision-ii">정밀함 II</a> · <a href="/ko/skills/lunar-bombardment">달의 포격</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/alchemists-boon">연금술사의 은혜</a> · <a href="/ko/skills/arcane-parry">비전 흘려보내기</a> · <a href="/ko/skills/defiance-banner">저항의 깃발</a> · <a href="/ko/skills/dread-banner">공포의 깃발</a> · <a href="/ko/skills/herald-of-blood">피의 전령</a> · <a href="/ko/skills/herald-of-ice">얼음의 전령</a> · <a href="/ko/skills/herald-of-plague">역병의 전령</a> · <a href="/ko/skills/herald-of-thunder">천둥의 전령</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/combat-frenzy">English</a> · <a href="/ru/skills/combat-frenzy">Русский</a> · <a href="/de/skills/combat-frenzy">Deutsch</a> · <a href="/fr/skills/combat-frenzy">Français</a> · <a href="/es/skills/combat-frenzy">Español</a> · <a href="/pt/skills/combat-frenzy">Português</a> · <a href="/tr/skills/combat-frenzy">Türkçe</a> · <a href="/ja/skills/combat-frenzy">日本語</a> · <a href="/tw/skills/combat-frenzy">繁體中文</a> · <a href="/th/skills/combat-frenzy">ไทย</a></p></main></div>
   </body>
 </html>

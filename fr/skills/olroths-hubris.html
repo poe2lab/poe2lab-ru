@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/olroths-hubris" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/olroths-hubris" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/olroths-hubris" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/olroths-hubris" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/olroths-hubris" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/olroths-hubris" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/olroths-hubris" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/olroths-hubris" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/olroths-hubris" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Orgueil d'Olroth (Olroth's Hubris)","item":"https://poe2lab.net/fr/skills/olroths-hubris"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Orgueil d'Olroth</h1><p>Supports Attacks you use or Trigger yourself that Hit, causing them to cost Runic Ward to use but deal additional Physical and Cold damage based on their Runic Ward cost, in addition to causing Physical damage to Contribute to Freeze buildup. Cannot Support Channelling Skills, Sustained Skills, or Skills without a cost.</p><ul><li>Les Aptitudes modifiées ont un coût supplémentaire équivalent à 20% de / votre Sauvegarde runique maximale</li><li>Les Aptitudes modifiées infligent des Dégâts de Froid supplémentaires équivalents / à 15% de leur coût en Sauvegarde runique</li><li>Les Aptitudes modifiées infligent des dégâts Physiques supplémentaires équivalents / à 15% de leur coût en Sauvegarde runique</li></ul><h3>À propos : Orgueil d'Olroth</h3><p>Orgueil d'Olroth est un soutien de Lignage de Path of Exile 2 : un build ne peut en avoir qu'un exemplaire. Convient à 110 aptitudes sur 314.</p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/olroths-hubris">English</a> · <a href="/ru/skills/olroths-hubris">Русский</a> · <a href="/de/skills/olroths-hubris">Deutsch</a> · <a href="/es/skills/olroths-hubris">Español</a> · <a href="/pt/skills/olroths-hubris">Português</a> · <a href="/ko/skills/olroths-hubris">한국어</a> · <a href="/ja/skills/olroths-hubris">日本語</a> · <a href="/tw/skills/olroths-hubris">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Orgueil d'Olroth</h1><p>Supports Attacks you use or Trigger yourself that Hit, causing them to cost Runic Ward to use but deal additional Physical and Cold damage based on their Runic Ward cost, in addition to causing Physical damage to Contribute to Freeze buildup. Cannot Support Channelling Skills, Sustained Skills, or Skills without a cost.</p><ul><li>Les Aptitudes modifiées ont un coût supplémentaire équivalent à 20% de / votre Sauvegarde runique maximale</li><li>Les Aptitudes modifiées infligent des Dégâts de Froid supplémentaires équivalents / à 15% de leur coût en Sauvegarde runique</li><li>Les Aptitudes modifiées infligent des dégâts Physiques supplémentaires équivalents / à 15% de leur coût en Sauvegarde runique</li></ul><h3>À propos : Orgueil d'Olroth</h3><p>Orgueil d'Olroth est un soutien de Lignage de Path of Exile 2 : un build ne peut en avoir qu'un exemplaire. Convient à 110 aptitudes sur 314.</p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/olroths-hubris">English</a> · <a href="/ru/skills/olroths-hubris">Русский</a> · <a href="/de/skills/olroths-hubris">Deutsch</a> · <a href="/es/skills/olroths-hubris">Español</a> · <a href="/pt/skills/olroths-hubris">Português</a> · <a href="/tr/skills/olroths-hubris">Türkçe</a> · <a href="/ko/skills/olroths-hubris">한국어</a> · <a href="/ja/skills/olroths-hubris">日本語</a> · <a href="/tw/skills/olroths-hubris">繁體中文</a> · <a href="/th/skills/olroths-hubris">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/soul-extraction" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/soul-extraction" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/soul-extraction" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/soul-extraction" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/soul-extraction" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/soul-extraction" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/soul-extraction" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/soul-extraction" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/soul-extraction" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"ソウルエクストラクション (Soul Extraction)","item":"https://poe2lab.net/ja/skills/soul-extraction"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>ソウルエクストラクション</h1><p>前方に手を伸ばしてチャネリングし、正面の敵の魂を引き裂いて混沌ダメージを与える。敵の腐敗を取り除くと、その敵に与えるダメージが大幅に増加する。</p><ul><li>スペル, 範囲効果, 維持, 混沌, 持続時間, チャネリング</li></ul><h3>ソウルエクストラクションについて</h3><p>ソウルエクストラクションは Path of Exile 2 のスキルジェムです。 レベル11以上のジェムの原石からカットできます。 対応サポート：585個中59個。</p><h3>品質20%の効果</h3><ul><li>コーン状範囲の角度が20%増加する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/burgeon-i">チャネリング蓄積 I</a> · <a href="/ja/skills/profanity">死体冒涜</a> · <a href="/ja/skills/swift-affliction-i">スウィフトアフリクション I</a> · <a href="/ja/skills/overchannel">オーバーチャネリング</a> · <a href="/ja/skills/chaotic-freeze">混沌凍結</a> · <a href="/ja/skills/acrimony">蝕み</a> · <a href="/ja/skills/considered-casting">熟考詠唱</a> · <a href="/ja/skills/magnified-area-ii">効果範囲拡大 II</a> · <a href="/ja/skills/burgeon-ii">チャネリング蓄積 II</a> · <a href="/ja/skills/swift-affliction-ii">スウィフトアフリクション II</a> · <a href="/ja/skills/efficiency-ii">コスト軽減 II</a> · <a href="/ja/skills/minion-pact-ii">ミニオンパクト II</a> · <a href="/ja/skills/chaos-mastery">混沌マスタリー</a> · <a href="/ja/skills/pervasive-profanity">蔓延する死体冒涜</a></p><h3>似たスキル</h3><p><a href="/ja/skills/contagion">コンテージョン</a> · <a href="/ja/skills/dark-effigy">ダークエフィジー</a> · <a href="/ja/skills/despair">ディスペア</a> · <a href="/ja/skills/profane-ritual">プロファンリチュアル</a> · <a href="/ja/skills/bone-cage">ボーンケージ</a> · <a href="/ja/skills/bonestorm">ボーンストーム</a> · <a href="/ja/skills/enfeeble">エンフィーブル</a> · <a href="/ja/skills/essence-drain">エッセンスドレイン</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/soul-extraction">English</a> · <a href="/ru/skills/soul-extraction">Русский</a> · <a href="/de/skills/soul-extraction">Deutsch</a> · <a href="/fr/skills/soul-extraction">Français</a> · <a href="/es/skills/soul-extraction">Español</a> · <a href="/pt/skills/soul-extraction">Português</a> · <a href="/ko/skills/soul-extraction">한국어</a> · <a href="/tw/skills/soul-extraction">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>ソウルエクストラクション</h1><p>前方に手を伸ばしてチャネリングし、正面の敵の魂を引き裂いて混沌ダメージを与える。敵の腐敗を取り除くと、その敵に与えるダメージが大幅に増加する。</p><ul><li>スペル, 範囲効果, 維持, 混沌, 持続時間, チャネリング</li></ul><h3>ソウルエクストラクションについて</h3><p>ソウルエクストラクションは Path of Exile 2 のスキルジェムです。 レベル11以上のジェムの原石からカットできます。 対応サポート：585個中59個。</p><h3>品質20%の効果</h3><ul><li>コーン状範囲の角度が20%増加する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/burgeon-i">チャネリング蓄積 I</a> · <a href="/ja/skills/profanity">死体冒涜</a> · <a href="/ja/skills/swift-affliction-i">スウィフトアフリクション I</a> · <a href="/ja/skills/overchannel">オーバーチャネリング</a> · <a href="/ja/skills/chaotic-freeze">混沌凍結</a> · <a href="/ja/skills/acrimony">蝕み</a> · <a href="/ja/skills/considered-casting">熟考詠唱</a> · <a href="/ja/skills/magnified-area-ii">効果範囲拡大 II</a> · <a href="/ja/skills/burgeon-ii">チャネリング蓄積 II</a> · <a href="/ja/skills/swift-affliction-ii">スウィフトアフリクション II</a> · <a href="/ja/skills/efficiency-ii">コスト軽減 II</a> · <a href="/ja/skills/minion-pact-ii">ミニオンパクト II</a> · <a href="/ja/skills/chaos-mastery">混沌マスタリー</a> · <a href="/ja/skills/pervasive-profanity">蔓延する死体冒涜</a></p><h3>似たスキル</h3><p><a href="/ja/skills/contagion">コンテージョン</a> · <a href="/ja/skills/dark-effigy">ダークエフィジー</a> · <a href="/ja/skills/despair">ディスペア</a> · <a href="/ja/skills/profane-ritual">プロファンリチュアル</a> · <a href="/ja/skills/bone-cage">ボーンケージ</a> · <a href="/ja/skills/bonestorm">ボーンストーム</a> · <a href="/ja/skills/enfeeble">エンフィーブル</a> · <a href="/ja/skills/essence-drain">エッセンスドレイン</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/soul-extraction">English</a> · <a href="/ru/skills/soul-extraction">Русский</a> · <a href="/de/skills/soul-extraction">Deutsch</a> · <a href="/fr/skills/soul-extraction">Français</a> · <a href="/es/skills/soul-extraction">Español</a> · <a href="/pt/skills/soul-extraction">Português</a> · <a href="/tr/skills/soul-extraction">Türkçe</a> · <a href="/ko/skills/soul-extraction">한국어</a> · <a href="/tw/skills/soul-extraction">繁體中文</a> · <a href="/th/skills/soul-extraction">ไทย</a></p></main></div>
   </body>
 </html>

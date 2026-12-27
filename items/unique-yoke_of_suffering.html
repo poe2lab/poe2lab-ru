@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Yoke of Suffering</h1><p>Bloodstone Amulet · Amulet</p><ul><li>Requires: level 18</li></ul><ul><li>+(30-40) to maximum Life</li><li>+(10-15)% to all Elemental Resistances</li><li>(15-30)% increased Elemental Damage</li><li>Enemies take (15-20)% increased Damage for each Elemental Ailment type among / your Ailments on them</li><li>(30-40)% reduced Duration of Ignite, Shock and Chill on Enemies</li></ul><h3>About Yoke of Suffering</h3><p>Yoke of Suffering is a unique item in Path of Exile 2 based on Bloodstone Amulet, type: Amulet. Requires: level 18.</p><h3>Item base</h3><p><a href="/items/FourAmulet7">Bloodstone Amulet</a></p><h3>Other uniques: Amulet</h3><p><a href="/items/unique-the_anvil">The Anvil</a> · <a href="/items/unique-rondel_of_fragility">Rondel of Fragility</a> · <a href="/items/unique-idol_of_uldurn">Idol of Uldurn</a> · <a href="/items/unique-astramentis">Astramentis</a> · <a href="/items/unique-fixation_of_yix">Fixation of Yix</a> · <a href="/items/unique-ungil_s_harmony">Ungil's Harmony</a> · <a href="/items/unique-carnage_heart">Carnage Heart</a> · <a href="/items/unique-revered_resin">Revered Resin</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-yoke_of_suffering">Русский</a></p></main></div>

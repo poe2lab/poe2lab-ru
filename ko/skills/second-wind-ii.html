@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/second-wind-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/second-wind-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/second-wind-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/second-wind-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/second-wind-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/second-wind-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/second-wind-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/second-wind-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/second-wind-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"새로운 활력 II (Second Wind II)","item":"https://poe2lab.net/ko/skills/second-wind-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>새로운 활력 II</h1><p>직접 사용하고 재사용 대기시간이 있는 비-즉시 시전 스킬에 적용되어, 재사용 횟수를 추가해 줍니다.</p><ul><li>보조 대상 스킬의 재사용 대기시간 회복 속도 40% 감폭</li><li>보조 대상 스킬의 재사용 횟수 2배</li></ul><h3>새로운 활력 II 정보</h3><p>새로운 활력 II — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 4. 스킬 314개 중 54개와 호환됩니다.</p><h3>이 보조의 다른 단계</h3><p><a href="/ko/skills/second-wind-i">새로운 활력 I</a> · <a href="/ko/skills/second-wind-iii">새로운 활력 III</a></p><h3>추천 스킬</h3><p><a href="/ko/skills/arctic-howl">한기의 울부짖음</a> · <a href="/ko/skills/blade-conduit">칼날 도관</a> · <a href="/ko/skills/blood-rage">피의 격노</a> · <a href="/ko/skills/contingency-plan">비상 대책</a> · <a href="/ko/skills/disengage">철수</a> · <a href="/ko/skills/echoing-strikes">메아리치는 타격</a> · <a href="/ko/skills/electrocution-trap">전기 처형 덫</a> · <a href="/ko/skills/frost-wall">서리 방벽</a> · <a href="/ko/skills/null-trap">무의 덫</a> · <a href="/ko/skills/powered-by-verisium">베리시움 동력 공급</a> · <a href="/ko/skills/rending-dash">찢는 질주</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/second-wind-ii">English</a> · <a href="/ru/skills/second-wind-ii">Русский</a> · <a href="/de/skills/second-wind-ii">Deutsch</a> · <a href="/fr/skills/second-wind-ii">Français</a> · <a href="/es/skills/second-wind-ii">Español</a> · <a href="/pt/skills/second-wind-ii">Português</a> · <a href="/ja/skills/second-wind-ii">日本語</a> · <a href="/tw/skills/second-wind-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>새로운 활력 II</h1><p>직접 사용하고 재사용 대기시간이 있는 비-즉시 시전 스킬에 적용되어, 재사용 횟수를 추가해 줍니다.</p><ul><li>보조 대상 스킬의 재사용 대기시간 회복 속도 40% 감폭</li><li>보조 대상 스킬의 재사용 횟수 2배</li></ul><h3>새로운 활력 II 정보</h3><p>새로운 활력 II — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 4. 스킬 314개 중 54개와 호환됩니다.</p><h3>이 보조의 다른 단계</h3><p><a href="/ko/skills/second-wind-i">새로운 활력 I</a> · <a href="/ko/skills/second-wind-iii">새로운 활력 III</a></p><h3>추천 스킬</h3><p><a href="/ko/skills/arctic-howl">한기의 울부짖음</a> · <a href="/ko/skills/blade-conduit">칼날 도관</a> · <a href="/ko/skills/blood-rage">피의 격노</a> · <a href="/ko/skills/contingency-plan">비상 대책</a> · <a href="/ko/skills/disengage">철수</a> · <a href="/ko/skills/echoing-strikes">메아리치는 타격</a> · <a href="/ko/skills/electrocution-trap">전기 처형 덫</a> · <a href="/ko/skills/frost-wall">서리 방벽</a> · <a href="/ko/skills/null-trap">무의 덫</a> · <a href="/ko/skills/powered-by-verisium">베리시움 동력 공급</a> · <a href="/ko/skills/rending-dash">찢는 질주</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/second-wind-ii">English</a> · <a href="/ru/skills/second-wind-ii">Русский</a> · <a href="/de/skills/second-wind-ii">Deutsch</a> · <a href="/fr/skills/second-wind-ii">Français</a> · <a href="/es/skills/second-wind-ii">Español</a> · <a href="/pt/skills/second-wind-ii">Português</a> · <a href="/tr/skills/second-wind-ii">Türkçe</a> · <a href="/ja/skills/second-wind-ii">日本語</a> · <a href="/tw/skills/second-wind-ii">繁體中文</a> · <a href="/th/skills/second-wind-ii">ไทย</a></p></main></div>
   </body>
 </html>

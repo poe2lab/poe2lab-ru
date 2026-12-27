@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/bind-spectre" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/bind-spectre" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/bind-spectre" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/bind-spectre" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/bind-spectre" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/bind-spectre" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/bind-spectre" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/bind-spectre" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/bind-spectre" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Vincular espectro (Bind Spectre)","item":"https://poe2lab.net/es/skills/bind-spectre"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Vincular espectro</h1><p>Captura el espíritu de un monstruo derrotado. Esto transforma la gema para que, en su lugar, te permita invocar el fantasma del monstruo como un esbirro que revive.</p><ul><li>Esbirro, Persistente</li><li>Coste en nivel 20: 99 de maná</li></ul><h3>Sobre Vincular espectro</h3><p>Vincular espectro es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 7 o superior. Asistencias compatibles: 14 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Maná</th></tr><tr><td>1</td><td>22</td></tr><tr><td>5</td><td>35</td></tr><tr><td>10</td><td>53</td></tr><tr><td>15</td><td>74</td></tr><tr><td>20</td><td>99</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Minions deal 20% more damage</li></ul><h3>Habilidades similares</h3><p><a href="/es/skills/cast-on-minion-death">Lanzar con muerte de esbirro</a> · <a href="/es/skills/grim-feast">Festín sombrío</a> · <a href="/es/skills/raging-spirits">Espíritus encolerizados</a> · <a href="/es/skills/ravenous-swarm">Enjambre voraz</a> · <a href="/es/skills/sacrifice">Sacrificio</a> · <a href="/es/skills/skeletal-arsonist">Pirómano esqueleto</a> · <a href="/es/skills/skeletal-brute">Bruto esqueleto</a> · <a href="/es/skills/skeletal-cleric">Clérigo esqueleto</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/bind-spectre">English</a> · <a href="/ru/skills/bind-spectre">Русский</a> · <a href="/de/skills/bind-spectre">Deutsch</a> · <a href="/fr/skills/bind-spectre">Français</a> · <a href="/pt/skills/bind-spectre">Português</a> · <a href="/ko/skills/bind-spectre">한국어</a> · <a href="/ja/skills/bind-spectre">日本語</a> · <a href="/tw/skills/bind-spectre">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Vincular espectro</h1><p>Captura el espíritu de un monstruo derrotado. Esto transforma la gema para que, en su lugar, te permita invocar el fantasma del monstruo como un esbirro que revive.</p><ul><li>Esbirro, Persistente</li><li>Coste en nivel 20: 99 de maná</li></ul><h3>Sobre Vincular espectro</h3><p>Vincular espectro es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 7 o superior. Asistencias compatibles: 14 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Maná</th></tr><tr><td>1</td><td>22</td></tr><tr><td>5</td><td>35</td></tr><tr><td>10</td><td>53</td></tr><tr><td>15</td><td>74</td></tr><tr><td>20</td><td>99</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Minions deal 20% more damage</li></ul><h3>Habilidades similares</h3><p><a href="/es/skills/cast-on-minion-death">Lanzar con muerte de esbirro</a> · <a href="/es/skills/grim-feast">Festín sombrío</a> · <a href="/es/skills/raging-spirits">Espíritus encolerizados</a> · <a href="/es/skills/ravenous-swarm">Enjambre voraz</a> · <a href="/es/skills/sacrifice">Sacrificio</a> · <a href="/es/skills/skeletal-arsonist">Pirómano esqueleto</a> · <a href="/es/skills/skeletal-brute">Bruto esqueleto</a> · <a href="/es/skills/skeletal-cleric">Clérigo esqueleto</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/bind-spectre">English</a> · <a href="/ru/skills/bind-spectre">Русский</a> · <a href="/de/skills/bind-spectre">Deutsch</a> · <a href="/fr/skills/bind-spectre">Français</a> · <a href="/pt/skills/bind-spectre">Português</a> · <a href="/tr/skills/bind-spectre">Türkçe</a> · <a href="/ko/skills/bind-spectre">한국어</a> · <a href="/ja/skills/bind-spectre">日本語</a> · <a href="/tw/skills/bind-spectre">繁體中文</a> · <a href="/th/skills/bind-spectre">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Шелка преклонения</h1><p>Колдовские одежды · Нательный доспех</p><ul><li>Энергетический щит: 414</li><li>Требования: уровень 67, интеллект 116</li></ul><ul><li>+1 к максимальному количеству стихийных насыщений</li><li>(150-200)% увеличение энергетического щита</li><li>+(30-50) к духу</li><li>+(20-30) к интеллекту</li><li>(30-50)% повышение скорости перезарядки энергетического щита</li><li>Текущий энергетический щит также дарует уменьшение получаемого урона от стихий</li></ul><h3>О предмете: Шелка преклонения</h3><p>Шелка преклонения — уникальный предмет в Path of Exile 2 на базе «Колдовские одежды», тип: Нательный доспех. Требуется: уровень 67, интеллект 116. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourBodyInt14">Колдовские одежды</a></p><h3>Другие уникальные: Нательный доспех</h3><p><a href="/ru/items/unique-kaom_s_heart">Сердце Каома</a> · <a href="/ru/items/unique-sacrosanctum">Святейший Собор</a> · <a href="/ru/items/unique-atziri_s_splendour">Величие Атзири</a> · <a href="/ru/items/unique-morior_invictus">Мориор Инвиктус</a> · <a href="/ru/items/unique-pragmatism">Прагматизм</a> · <a href="/ru/items/unique-zerphi_s_serape">Сарапе Зерфи</a> · <a href="/ru/items/unique-decree_of_loyalty">Указ о верности</a> · <a href="/ru/items/unique-forgotten_warden">Забытый смотритель</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-silks_of_veneration">English</a></p></main></div>

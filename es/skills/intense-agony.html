@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/intense-agony" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/intense-agony" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/intense-agony" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/intense-agony" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/intense-agony" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/intense-agony" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/intense-agony" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/intense-agony" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/intense-agony" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Agonía intensa (Intense Agony)","item":"https://poe2lab.net/es/skills/intense-agony"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Agonía intensa</h1><p>Asiste hechizos que infligen daño degenerativo que no proviene de los estados alterados para que tengan una duración menor pero inflijan bastante más daño degenerativo con los efectos nocivos aplicados a los objetivos que tienen la vida llena.</p><ul><li>El daño degenerativo de los efectos nocivos que no son estados alterados y que aplican las habilidades asistidas a los enemigos que tienen la vida llena inflige un 50% más de daño</li><li>Las habilidades asistidas tienen un 25% menos de duración del efecto de la habilidad</li></ul><h3>Sobre Agonía intensa</h3><p>Agonía intensa es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 7 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/contagion">Contagio</a> · <a href="/es/skills/essence-drain">Drenar esencia</a> · <a href="/es/skills/profane-ritual">Ritual profano</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/intense-agony">English</a> · <a href="/ru/skills/intense-agony">Русский</a> · <a href="/de/skills/intense-agony">Deutsch</a> · <a href="/fr/skills/intense-agony">Français</a> · <a href="/pt/skills/intense-agony">Português</a> · <a href="/ko/skills/intense-agony">한국어</a> · <a href="/ja/skills/intense-agony">日本語</a> · <a href="/tw/skills/intense-agony">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Agonía intensa</h1><p>Asiste hechizos que infligen daño degenerativo que no proviene de los estados alterados para que tengan una duración menor pero inflijan bastante más daño degenerativo con los efectos nocivos aplicados a los objetivos que tienen la vida llena.</p><ul><li>El daño degenerativo de los efectos nocivos que no son estados alterados y que aplican las habilidades asistidas a los enemigos que tienen la vida llena inflige un 50% más de daño</li><li>Las habilidades asistidas tienen un 25% menos de duración del efecto de la habilidad</li></ul><h3>Sobre Agonía intensa</h3><p>Agonía intensa es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 7 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/contagion">Contagio</a> · <a href="/es/skills/essence-drain">Drenar esencia</a> · <a href="/es/skills/profane-ritual">Ritual profano</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/intense-agony">English</a> · <a href="/ru/skills/intense-agony">Русский</a> · <a href="/de/skills/intense-agony">Deutsch</a> · <a href="/fr/skills/intense-agony">Français</a> · <a href="/pt/skills/intense-agony">Português</a> · <a href="/tr/skills/intense-agony">Türkçe</a> · <a href="/ko/skills/intense-agony">한국어</a> · <a href="/ja/skills/intense-agony">日本語</a> · <a href="/tw/skills/intense-agony">繁體中文</a> · <a href="/th/skills/intense-agony">ไทย</a></p></main></div>
   </body>
 </html>

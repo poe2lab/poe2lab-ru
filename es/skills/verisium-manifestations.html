@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/verisium-manifestations" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/verisium-manifestations" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/verisium-manifestations" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/verisium-manifestations" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/verisium-manifestations" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/verisium-manifestations" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/verisium-manifestations" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/verisium-manifestations" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/verisium-manifestations" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Manifestaciones de verisium (Verisium Manifestations)","item":"https://poe2lab.net/es/skills/verisium-manifestations"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Manifestaciones de verisium</h1><p>Mientras está activa, si impactas con un ataque, se gastará barrera rúnica para invocar una manifestación de verisium, un esbirro temporal de corta duración que ataca rápidamente a los enemigos cercanos e ignora las órdenes. Los enemigos no entran en contacto directo con estos esbirros y pueden atravesarlos. </p><ul><li>Efecto beneficioso, Esbirro, Persistente, Duración</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Manifestaciones de verisium</h3><p>Manifestaciones de verisium es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Asistencias compatibles: 56 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Asistencias recomendadas</h3><p><a href="/es/skills/prolonged-duration-i">Duración prolongada I</a> · <a href="/es/skills/rapid-attacks-i">Ataques rápidos I</a> · <a href="/es/skills/pierce-i">Perforar I</a> · <a href="/es/skills/infernal-legion-i">Legión infernal I</a> · <a href="/es/skills/chain-ii">Encadenamiento II</a> · <a href="/es/skills/feeding-frenzy-i">Frenesí voraz I</a> · <a href="/es/skills/prolonged-duration-ii">Duración prolongada II</a> · <a href="/es/skills/feeding-frenzy-ii">Frenesí voraz II</a> · <a href="/es/skills/rapid-attacks-ii">Ataques rápidos II</a> · <a href="/es/skills/ricochet-ii">Rebote II</a> · <a href="/es/skills/pierce-iii">Perforar III</a> · <a href="/es/skills/heft">Peso</a> · <a href="/es/skills/minion-mastery">Maestría de esbirros</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/explosive-transmutation">Transmutación explosiva</a> · <a href="/es/skills/leylines">Líneas ley</a> · <a href="/es/skills/remnants-of-kalguur">Remanentes de Kalguur</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/verisium-manifestations">English</a> · <a href="/ru/skills/verisium-manifestations">Русский</a> · <a href="/de/skills/verisium-manifestations">Deutsch</a> · <a href="/fr/skills/verisium-manifestations">Français</a> · <a href="/pt/skills/verisium-manifestations">Português</a> · <a href="/ko/skills/verisium-manifestations">한국어</a> · <a href="/ja/skills/verisium-manifestations">日本語</a> · <a href="/tw/skills/verisium-manifestations">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Manifestaciones de verisium</h1><p>Mientras está activa, si impactas con un ataque, se gastará barrera rúnica para invocar una manifestación de verisium, un esbirro temporal de corta duración que ataca rápidamente a los enemigos cercanos e ignora las órdenes. Los enemigos no entran en contacto directo con estos esbirros y pueden atravesarlos. </p><ul><li>Efecto beneficioso, Esbirro, Persistente, Duración</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Manifestaciones de verisium</h3><p>Manifestaciones de verisium es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Asistencias compatibles: 56 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Asistencias recomendadas</h3><p><a href="/es/skills/prolonged-duration-i">Duración prolongada I</a> · <a href="/es/skills/rapid-attacks-i">Ataques rápidos I</a> · <a href="/es/skills/pierce-i">Perforar I</a> · <a href="/es/skills/infernal-legion-i">Legión infernal I</a> · <a href="/es/skills/chain-ii">Encadenamiento II</a> · <a href="/es/skills/feeding-frenzy-i">Frenesí voraz I</a> · <a href="/es/skills/prolonged-duration-ii">Duración prolongada II</a> · <a href="/es/skills/feeding-frenzy-ii">Frenesí voraz II</a> · <a href="/es/skills/rapid-attacks-ii">Ataques rápidos II</a> · <a href="/es/skills/ricochet-ii">Rebote II</a> · <a href="/es/skills/pierce-iii">Perforar III</a> · <a href="/es/skills/heft">Peso</a> · <a href="/es/skills/minion-mastery">Maestría de esbirros</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/explosive-transmutation">Transmutación explosiva</a> · <a href="/es/skills/leylines">Líneas ley</a> · <a href="/es/skills/remnants-of-kalguur">Remanentes de Kalguur</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/verisium-manifestations">English</a> · <a href="/ru/skills/verisium-manifestations">Русский</a> · <a href="/de/skills/verisium-manifestations">Deutsch</a> · <a href="/fr/skills/verisium-manifestations">Français</a> · <a href="/pt/skills/verisium-manifestations">Português</a> · <a href="/tr/skills/verisium-manifestations">Türkçe</a> · <a href="/ko/skills/verisium-manifestations">한국어</a> · <a href="/ja/skills/verisium-manifestations">日本語</a> · <a href="/tw/skills/verisium-manifestations">繁體中文</a> · <a href="/th/skills/verisium-manifestations">ไทย</a></p></main></div>
   </body>
 </html>

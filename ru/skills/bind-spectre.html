@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/bind-spectre" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/bind-spectre" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/bind-spectre" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/bind-spectre" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/bind-spectre" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/bind-spectre" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/bind-spectre" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/bind-spectre" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/bind-spectre" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Поимка призрака (Bind Spectre)","item":"https://poe2lab.net/ru/skills/bind-spectre"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Поимка призрака</h1><p>Ловит дух побеждённого монстра, преобразуя этот камень так, чтобы герой мог призвать призрак монстра в виде возрождающегося приспешника.</p><ul><li>Приспешник, Постоянное</li><li>Расход на 20 ур.: 99 маны</li></ul><h3>О камне: Поимка призрака</h3><p>Поимка призрака — камень духа в Path of Exile 2: постоянный эффект, который резервирует дух. Вырезается из необработанного камня, начиная с уровня 7. Подходит поддержек: 14 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Мана</th></tr><tr><td>1</td><td>22</td></tr><tr><td>5</td><td>35</td></tr><tr><td>10</td><td>53</td></tr><tr><td>15</td><td>74</td></tr><tr><td>20</td><td>99</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Minions deal 20% more damage</li></ul><h3>Похожие умения</h3><p><a href="/ru/skills/cast-on-minion-death">Сотворение чар при смерти приспешников</a> · <a href="/ru/skills/grim-feast">Мрачный пир</a> · <a href="/ru/skills/raging-spirits">Неистовые духи</a> · <a href="/ru/skills/ravenous-swarm">Прожорливый рой</a> · <a href="/ru/skills/sacrifice">Принесение в жертву</a> · <a href="/ru/skills/skeletal-arsonist">Скелет-поджигатель</a> · <a href="/ru/skills/skeletal-brute">Скелет-громила</a> · <a href="/ru/skills/skeletal-cleric">Скелет-клерик</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/bind-spectre">English</a> · <a href="/de/skills/bind-spectre">Deutsch</a> · <a href="/fr/skills/bind-spectre">Français</a> · <a href="/es/skills/bind-spectre">Español</a> · <a href="/pt/skills/bind-spectre">Português</a> · <a href="/ko/skills/bind-spectre">한국어</a> · <a href="/ja/skills/bind-spectre">日本語</a> · <a href="/tw/skills/bind-spectre">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Поимка призрака</h1><p>Ловит дух побеждённого монстра, преобразуя этот камень так, чтобы герой мог призвать призрак монстра в виде возрождающегося приспешника.</p><ul><li>Приспешник, Постоянное</li><li>Расход на 20 ур.: 99 маны</li></ul><h3>О камне: Поимка призрака</h3><p>Поимка призрака — камень духа в Path of Exile 2: постоянный эффект, который резервирует дух. Вырезается из необработанного камня, начиная с уровня 7. Подходит поддержек: 14 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Мана</th></tr><tr><td>1</td><td>22</td></tr><tr><td>5</td><td>35</td></tr><tr><td>10</td><td>53</td></tr><tr><td>15</td><td>74</td></tr><tr><td>20</td><td>99</td></tr></table><h3>Эффект качества 20%</h3><ul><li>Minions deal 20% more damage</li></ul><h3>Похожие умения</h3><p><a href="/ru/skills/cast-on-minion-death">Сотворение чар при смерти приспешников</a> · <a href="/ru/skills/grim-feast">Мрачный пир</a> · <a href="/ru/skills/raging-spirits">Неистовые духи</a> · <a href="/ru/skills/ravenous-swarm">Прожорливый рой</a> · <a href="/ru/skills/sacrifice">Принесение в жертву</a> · <a href="/ru/skills/skeletal-arsonist">Скелет-поджигатель</a> · <a href="/ru/skills/skeletal-brute">Скелет-громила</a> · <a href="/ru/skills/skeletal-cleric">Скелет-клерик</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/bind-spectre">English</a> · <a href="/de/skills/bind-spectre">Deutsch</a> · <a href="/fr/skills/bind-spectre">Français</a> · <a href="/es/skills/bind-spectre">Español</a> · <a href="/pt/skills/bind-spectre">Português</a> · <a href="/tr/skills/bind-spectre">Türkçe</a> · <a href="/ko/skills/bind-spectre">한국어</a> · <a href="/ja/skills/bind-spectre">日本語</a> · <a href="/tw/skills/bind-spectre">繁體中文</a> · <a href="/th/skills/bind-spectre">ไทย</a></p></main></div>
   </body>
 </html>

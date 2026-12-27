@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/nightmare" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/nightmare" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/nightmare" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/nightmare" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/nightmare" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/nightmare" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/nightmare" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/nightmare" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/nightmare" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Nightmare","item":"https://poe2lab.net/skills/nightmare"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Nightmare</h1><p>Build Glory by creating Shades. When you have maximum Glory, invoke unspeakable powers to create a new Shade, then transform all of your Shades into invulnerable creatures of nightmare. These demonic shades act on their own and no longer copy your Skills or deal your damage, but can move and Attack freely until the energy animating them expires.</p><ul><li>Attack, Melee, Strike, AoE, Duration, Conditional</li><li>Cost at level 20: 121 mana</li></ul><h3>About Nightmare</h3><p>Nightmare is a skill gem in Path of Exile 2. Cut from an uncut gem of level 13 or higher. Compatible supports: 202 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Mana</th></tr><tr><td>1</td><td>17</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>51</td></tr><tr><td>15</td><td>81</td></tr><tr><td>20</td><td>121</td></tr></table><h3>Recommended supports</h3><p><a href="/skills/glorious-carnage">Glorious Carnage</a> · <a href="/skills/brutality-i">Brutality I</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/delayed-gratification">Delayed Gratification</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/chaos-attunement">Chaos Attunement</a> · <a href="/skills/impale">Impale</a> · <a href="/skills/close-combat-ii">Close Combat II</a> · <a href="/skills/close-combat-i">Close Combat I</a> · <a href="/skills/excision">Excision</a> · <a href="/skills/heavy-swing">Heavy Swing</a> · <a href="/skills/rapid-attacks-ii">Rapid Attacks II</a> · <a href="/skills/close-combat-ii">Close Combat II</a> · <a href="/skills/heft">Heft</a></p><h3>Similar skills</h3><p><a href="/skills/blade-of-night">Blade of Night</a> · <a href="/skills/shadow-assault">Shadow Assault</a> · <a href="/skills/shadow-extraction">Shadow Extraction</a> · <a href="/skills/duplicity">Duplicity</a> · <a href="/skills/shroud">Shroud</a> · <a href="/skills/viper-strike">Viper Strike</a> · <a href="/skills/vipers-bite">Viper's Bite</a> · <a href="/skills/blade-vortex">Blade Vortex</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/nightmare">Русский</a> · <a href="/de/skills/nightmare">Deutsch</a> · <a href="/fr/skills/nightmare">Français</a> · <a href="/es/skills/nightmare">Español</a> · <a href="/pt/skills/nightmare">Português</a> · <a href="/ko/skills/nightmare">한국어</a> · <a href="/ja/skills/nightmare">日本語</a> · <a href="/tw/skills/nightmare">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Nightmare</h1><p>Build Glory by creating Shades. When you have maximum Glory, invoke unspeakable powers to create a new Shade, then transform all of your Shades into invulnerable creatures of nightmare. These demonic shades act on their own and no longer copy your Skills or deal your damage, but can move and Attack freely until the energy animating them expires.</p><ul><li>Attack, Melee, Strike, AoE, Duration, Conditional</li><li>Cost at level 20: 121 mana</li></ul><h3>About Nightmare</h3><p>Nightmare is a skill gem in Path of Exile 2. Cut from an uncut gem of level 13 or higher. Compatible supports: 202 of 585.</p><h3>Values by gem level</h3><table><tr><th>Level</th><th>Mana</th></tr><tr><td>1</td><td>17</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>51</td></tr><tr><td>15</td><td>81</td></tr><tr><td>20</td><td>121</td></tr></table><h3>Recommended supports</h3><p><a href="/skills/glorious-carnage">Glorious Carnage</a> · <a href="/skills/brutality-i">Brutality I</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/delayed-gratification">Delayed Gratification</a> · <a href="/skills/brutality-ii">Brutality II</a> · <a href="/skills/chaos-attunement">Chaos Attunement</a> · <a href="/skills/impale">Impale</a> · <a href="/skills/close-combat-ii">Close Combat II</a> · <a href="/skills/close-combat-i">Close Combat I</a> · <a href="/skills/excision">Excision</a> · <a href="/skills/heavy-swing">Heavy Swing</a> · <a href="/skills/rapid-attacks-ii">Rapid Attacks II</a> · <a href="/skills/close-combat-ii">Close Combat II</a> · <a href="/skills/heft">Heft</a></p><h3>Similar skills</h3><p><a href="/skills/blade-of-night">Blade of Night</a> · <a href="/skills/shadow-assault">Shadow Assault</a> · <a href="/skills/shadow-extraction">Shadow Extraction</a> · <a href="/skills/duplicity">Duplicity</a> · <a href="/skills/shroud">Shroud</a> · <a href="/skills/viper-strike">Viper Strike</a> · <a href="/skills/vipers-bite">Viper's Bite</a> · <a href="/skills/blade-vortex">Blade Vortex</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/nightmare">Русский</a> · <a href="/de/skills/nightmare">Deutsch</a> · <a href="/fr/skills/nightmare">Français</a> · <a href="/es/skills/nightmare">Español</a> · <a href="/pt/skills/nightmare">Português</a> · <a href="/tr/skills/nightmare">Türkçe</a> · <a href="/ko/skills/nightmare">한국어</a> · <a href="/ja/skills/nightmare">日本語</a> · <a href="/tw/skills/nightmare">繁體中文</a> · <a href="/th/skills/nightmare">ไทย</a></p></main></div>
   </body>
 </html>

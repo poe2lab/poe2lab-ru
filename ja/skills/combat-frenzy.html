@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/combat-frenzy" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/combat-frenzy" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/combat-frenzy" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/combat-frenzy" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/combat-frenzy" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/combat-frenzy" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/combat-frenzy" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/combat-frenzy" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/combat-frenzy" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"コンバットフレンジー (Combat Frenzy)","item":"https://poe2lab.net/ja/skills/combat-frenzy"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>コンバットフレンジー</h1><p>アクティブ中、プレイヤーが敵を凍結、麻痺または足止めした時に、プレイヤーにフレンジーチャージを付与する。これは数秒に一度しか起きない。</p><ul><li>バフ, 永続</li><li>リザーブ： 30 スピリット</li></ul><h3>コンバットフレンジーについて</h3><p>コンバットフレンジーは Path of Exile 2 のスピリットジェムです。スピリットをリザーブする永続効果を持ちます。 レベル8以上のジェムの原石からカットできます。 対応サポート：585個中39個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>スピリット</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>品質20%の効果</h3><ul><li>10%の確率でチャージを追加で1個獲得する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/charge-profusion-i">チャージ追加付与 I</a> · <a href="/ja/skills/vitality-i">バイタリティー I</a> · <a href="/ja/skills/strong-hearted">強心</a> · <a href="/ja/skills/direstrike-i">ダイアストライク I</a> · <a href="/ja/skills/herbalism-i">薬草学 I</a> · <a href="/ja/skills/warm-blooded">温血</a> · <a href="/ja/skills/charge-profusion-ii">チャージ追加付与 II</a> · <a href="/ja/skills/vitality-ii">バイタリティー II</a> · <a href="/ja/skills/precision-ii">プレシジョン II</a> · <a href="/ja/skills/lunar-bombardment">月の爆撃</a></p><h3>似たスキル</h3><p><a href="/ja/skills/alchemists-boon">錬金術師の恩恵</a> · <a href="/ja/skills/arcane-parry">アーケインパリィ</a> · <a href="/ja/skills/defiance-banner">ディファイアンスバナー</a> · <a href="/ja/skills/dread-banner">ドレッドバナー</a> · <a href="/ja/skills/herald-of-blood">ヘラルドオブブラッド</a> · <a href="/ja/skills/herald-of-ice">ヘラルドオブアイス</a> · <a href="/ja/skills/herald-of-plague">ヘラルドオブプレイグ</a> · <a href="/ja/skills/herald-of-thunder">ヘラルドオブサンダー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/combat-frenzy">English</a> · <a href="/ru/skills/combat-frenzy">Русский</a> · <a href="/de/skills/combat-frenzy">Deutsch</a> · <a href="/fr/skills/combat-frenzy">Français</a> · <a href="/es/skills/combat-frenzy">Español</a> · <a href="/pt/skills/combat-frenzy">Português</a> · <a href="/ko/skills/combat-frenzy">한국어</a> · <a href="/tw/skills/combat-frenzy">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>コンバットフレンジー</h1><p>アクティブ中、プレイヤーが敵を凍結、麻痺または足止めした時に、プレイヤーにフレンジーチャージを付与する。これは数秒に一度しか起きない。</p><ul><li>バフ, 永続</li><li>リザーブ： 30 スピリット</li></ul><h3>コンバットフレンジーについて</h3><p>コンバットフレンジーは Path of Exile 2 のスピリットジェムです。スピリットをリザーブする永続効果を持ちます。 レベル8以上のジェムの原石からカットできます。 対応サポート：585個中39個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>スピリット</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>品質20%の効果</h3><ul><li>10%の確率でチャージを追加で1個獲得する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/charge-profusion-i">チャージ追加付与 I</a> · <a href="/ja/skills/vitality-i">バイタリティー I</a> · <a href="/ja/skills/strong-hearted">強心</a> · <a href="/ja/skills/direstrike-i">ダイアストライク I</a> · <a href="/ja/skills/herbalism-i">薬草学 I</a> · <a href="/ja/skills/warm-blooded">温血</a> · <a href="/ja/skills/charge-profusion-ii">チャージ追加付与 II</a> · <a href="/ja/skills/vitality-ii">バイタリティー II</a> · <a href="/ja/skills/precision-ii">プレシジョン II</a> · <a href="/ja/skills/lunar-bombardment">月の爆撃</a></p><h3>似たスキル</h3><p><a href="/ja/skills/alchemists-boon">錬金術師の恩恵</a> · <a href="/ja/skills/arcane-parry">アーケインパリィ</a> · <a href="/ja/skills/defiance-banner">ディファイアンスバナー</a> · <a href="/ja/skills/dread-banner">ドレッドバナー</a> · <a href="/ja/skills/herald-of-blood">ヘラルドオブブラッド</a> · <a href="/ja/skills/herald-of-ice">ヘラルドオブアイス</a> · <a href="/ja/skills/herald-of-plague">ヘラルドオブプレイグ</a> · <a href="/ja/skills/herald-of-thunder">ヘラルドオブサンダー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/combat-frenzy">English</a> · <a href="/ru/skills/combat-frenzy">Русский</a> · <a href="/de/skills/combat-frenzy">Deutsch</a> · <a href="/fr/skills/combat-frenzy">Français</a> · <a href="/es/skills/combat-frenzy">Español</a> · <a href="/pt/skills/combat-frenzy">Português</a> · <a href="/tr/skills/combat-frenzy">Türkçe</a> · <a href="/ko/skills/combat-frenzy">한국어</a> · <a href="/tw/skills/combat-frenzy">繁體中文</a> · <a href="/th/skills/combat-frenzy">ไทย</a></p></main></div>
   </body>
 </html>

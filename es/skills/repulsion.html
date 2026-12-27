@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/repulsion" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/repulsion" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/repulsion" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/repulsion" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/repulsion" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/repulsion" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/repulsion" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/repulsion" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/repulsion" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Repulsión (Repulsion)","item":"https://poe2lab.net/es/skills/repulsion"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Repulsión</h1><p>Gasta barrera rúnica para maldecir a los enemigos con una runa de verisium que les aplica Fragilidad. Si impactas a esos enemigos, la maldición se elimina para activar una explosión que empuja a los enemigos cercanos y provoca más acumulación de aturdimiento en función de la Fragilidad del objetivo impactado.</p><ul><li>Hechizo, Ataque, Activación, AdE, Físico, Duración, Maldición, Repetible</li></ul><h3>Sobre Repulsión</h3><p>Repulsión es una gema de habilidad de Path of Exile 2. Asistencias compatibles: 55 de 585.</p><h3>Asistencias recomendadas</h3><p><a href="/es/skills/heightened-curse">Maldición mejorada</a> · <a href="/es/skills/impending-doom">Perdición inminente</a> · <a href="/es/skills/focused-curse">Maldición concentrada</a> · <a href="/es/skills/stun-i">Aturdimiento I</a> · <a href="/es/skills/maim">Lisiar</a> · <a href="/es/skills/cursed-ground">Suelo maldito</a> · <a href="/es/skills/practical-magic">Magia práctica</a> · <a href="/es/skills/stun-ii">Aturdimiento II</a> · <a href="/es/skills/efficiency-ii">Eficiencia II</a> · <a href="/es/skills/cooldown-recovery-ii">Recuperación de enfriamiento II</a> · <a href="/es/skills/expand">Expansión</a> · <a href="/es/skills/relentless-stun">Aturdimiento incesante</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/skyfall">Caída del cielo</a> · <a href="/es/skills/bitter-dead">Muertos implacables</a> · <a href="/es/skills/detonate-living">Detonar vivos</a> · <a href="/es/skills/fragments-of-the-past">Fragmentos del pasado</a> · <a href="/es/skills/rain-of-blades">Lluvia de filos</a> · <a href="/es/skills/voltaic-barrier">Barrera voltaica</a> · <a href="/es/skills/conductive-runes">Runas conductoras</a> · <a href="/es/skills/frostflame-nova">Nova de llamas heladas</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/repulsion">English</a> · <a href="/ru/skills/repulsion">Русский</a> · <a href="/de/skills/repulsion">Deutsch</a> · <a href="/fr/skills/repulsion">Français</a> · <a href="/pt/skills/repulsion">Português</a> · <a href="/ko/skills/repulsion">한국어</a> · <a href="/ja/skills/repulsion">日本語</a> · <a href="/tw/skills/repulsion">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Repulsión</h1><p>Gasta barrera rúnica para maldecir a los enemigos con una runa de verisium que les aplica Fragilidad. Si impactas a esos enemigos, la maldición se elimina para activar una explosión que empuja a los enemigos cercanos y provoca más acumulación de aturdimiento en función de la Fragilidad del objetivo impactado.</p><ul><li>Hechizo, Ataque, Activación, AdE, Físico, Duración, Maldición, Repetible</li></ul><h3>Sobre Repulsión</h3><p>Repulsión es una gema de habilidad de Path of Exile 2. Asistencias compatibles: 55 de 585.</p><h3>Asistencias recomendadas</h3><p><a href="/es/skills/heightened-curse">Maldición mejorada</a> · <a href="/es/skills/impending-doom">Perdición inminente</a> · <a href="/es/skills/focused-curse">Maldición concentrada</a> · <a href="/es/skills/stun-i">Aturdimiento I</a> · <a href="/es/skills/maim">Lisiar</a> · <a href="/es/skills/cursed-ground">Suelo maldito</a> · <a href="/es/skills/practical-magic">Magia práctica</a> · <a href="/es/skills/stun-ii">Aturdimiento II</a> · <a href="/es/skills/efficiency-ii">Eficiencia II</a> · <a href="/es/skills/cooldown-recovery-ii">Recuperación de enfriamiento II</a> · <a href="/es/skills/expand">Expansión</a> · <a href="/es/skills/relentless-stun">Aturdimiento incesante</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/skyfall">Caída del cielo</a> · <a href="/es/skills/bitter-dead">Muertos implacables</a> · <a href="/es/skills/detonate-living">Detonar vivos</a> · <a href="/es/skills/fragments-of-the-past">Fragmentos del pasado</a> · <a href="/es/skills/rain-of-blades">Lluvia de filos</a> · <a href="/es/skills/voltaic-barrier">Barrera voltaica</a> · <a href="/es/skills/conductive-runes">Runas conductoras</a> · <a href="/es/skills/frostflame-nova">Nova de llamas heladas</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/repulsion">English</a> · <a href="/ru/skills/repulsion">Русский</a> · <a href="/de/skills/repulsion">Deutsch</a> · <a href="/fr/skills/repulsion">Français</a> · <a href="/pt/skills/repulsion">Português</a> · <a href="/tr/skills/repulsion">Türkçe</a> · <a href="/ko/skills/repulsion">한국어</a> · <a href="/ja/skills/repulsion">日本語</a> · <a href="/tw/skills/repulsion">繁體中文</a> · <a href="/th/skills/repulsion">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/calculated-traps" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/calculated-traps" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/calculated-traps" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/calculated-traps" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/calculated-traps" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/calculated-traps" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/calculated-traps" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/calculated-traps" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/calculated-traps" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Calculated Traps","item":"https://poe2lab.net/skills/calculated-traps"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Calculated Traps</h1><p>Supports Trap Skills, preventing them from being Triggered when enemies approach them, but instead allow them to be Detonated by Detonators, dealing more Damage.</p><ul><li>Supported Skills deal 15% more Trap Damage</li><li>Supported Traps cannot be Triggered by Enemies</li><li>Supported Traps can be Detonated by Detonator skills</li></ul><h3>About Calculated Traps</h3><p>Calculated Traps is a support gem in Path of Exile 2. Support gem level: 4. Fits 8 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/poison-trap">Poison Trap</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/calculated-traps">Русский</a> · <a href="/de/skills/calculated-traps">Deutsch</a> · <a href="/fr/skills/calculated-traps">Français</a> · <a href="/es/skills/calculated-traps">Español</a> · <a href="/pt/skills/calculated-traps">Português</a> · <a href="/ko/skills/calculated-traps">한국어</a> · <a href="/ja/skills/calculated-traps">日本語</a> · <a href="/tw/skills/calculated-traps">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Calculated Traps</h1><p>Supports Trap Skills, preventing them from being Triggered when enemies approach them, but instead allow them to be Detonated by Detonators, dealing more Damage.</p><ul><li>Supported Skills deal 15% more Trap Damage</li><li>Supported Traps cannot be Triggered by Enemies</li><li>Supported Traps can be Detonated by Detonator skills</li></ul><h3>About Calculated Traps</h3><p>Calculated Traps is a support gem in Path of Exile 2. Support gem level: 4. Fits 8 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/poison-trap">Poison Trap</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/calculated-traps">Русский</a> · <a href="/de/skills/calculated-traps">Deutsch</a> · <a href="/fr/skills/calculated-traps">Français</a> · <a href="/es/skills/calculated-traps">Español</a> · <a href="/pt/skills/calculated-traps">Português</a> · <a href="/tr/skills/calculated-traps">Türkçe</a> · <a href="/ko/skills/calculated-traps">한국어</a> · <a href="/ja/skills/calculated-traps">日本語</a> · <a href="/tw/skills/calculated-traps">繁體中文</a> · <a href="/th/skills/calculated-traps">ไทย</a></p></main></div>
   </body>
 </html>

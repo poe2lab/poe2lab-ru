@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/rage-iii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/rage-iii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/rage-iii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/rage-iii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/rage-iii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/rage-iii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/rage-iii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/rage-iii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/rage-iii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"憤怒 III (Rage III)","item":"https://poe2lab.net/ja/skills/rage-iii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>憤怒 III</h1><p>近接アタックスキルをサポートし、ヒット時に憤怒を付与するようにする。サポートされたスキルはプレイヤーまたはサポートされたミニオンの憤怒が最大値でない時にアタックスピードが大幅に速くなる。</p><ul><li>サポートされたスキルは近接ヒット時に憤怒を5付与する</li><li>サポートされたスキルは憤怒が最大値でない時にアタックスピードが10%増加する</li></ul><h3>憤怒 IIIについて</h3><p>憤怒 IIIは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：5。 314個中79個のスキルに対応します。</p><h3>このサポートの他のティア</h3><p><a href="/ja/skills/rage-i">憤怒 I</a> · <a href="/ja/skills/rage-ii">憤怒 II</a></p><h3>おすすめのスキル</h3><p><a href="/ja/skills/armour-breaker">アーマーブレイカー</a> · <a href="/ja/skills/bloodied-blade">ブラッディドブレード</a> · <a href="/ja/skills/charged-slash">チャージスラッシュ</a> · <a href="/ja/skills/cull-the-weak">カルザウィーク</a> · <a href="/ja/skills/earthrend">アースレンド</a> · <a href="/ja/skills/fangs-of-frost">ファングオブフロスト</a> · <a href="/ja/skills/fury-of-the-mountain">フューリーオブザマウンテン</a> · <a href="/ja/skills/gladiators-prowess">グラディエイターズプロウェス</a> · <a href="/ja/skills/haemorrhage">ヘモレージ</a> · <a href="/ja/skills/hand-of-chayula">チャユラの手</a> · <a href="/ja/skills/lunar-assault">ルナーアサルト</a> · <a href="/ja/skills/molten-forge">モルテンフォージ</a> · <a href="/ja/skills/perforate">パーフォレイト</a> · <a href="/ja/skills/resonating-shield">レゾーネーティングシールド</a> · <a href="/ja/skills/sand-scour">サンドスカー</a> · <a href="/ja/skills/sandblast">サンドブラスト</a> · <a href="/ja/skills/skewer">スキュワー</a> · <a href="/ja/skills/spearfield">スピアフィールド</a> · <a href="/ja/skills/tempest-bell">テンペストベル</a> · <a href="/ja/skills/tempest-flurry">テンペストフラリィ</a> · <a href="/ja/skills/whirling-slash">ワーリングスラッシュ</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/rage-iii">English</a> · <a href="/ru/skills/rage-iii">Русский</a> · <a href="/de/skills/rage-iii">Deutsch</a> · <a href="/fr/skills/rage-iii">Français</a> · <a href="/es/skills/rage-iii">Español</a> · <a href="/pt/skills/rage-iii">Português</a> · <a href="/ko/skills/rage-iii">한국어</a> · <a href="/tw/skills/rage-iii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>憤怒 III</h1><p>近接アタックスキルをサポートし、ヒット時に憤怒を付与するようにする。サポートされたスキルはプレイヤーまたはサポートされたミニオンの憤怒が最大値でない時にアタックスピードが大幅に速くなる。</p><ul><li>サポートされたスキルは近接ヒット時に憤怒を5付与する</li><li>サポートされたスキルは憤怒が最大値でない時にアタックスピードが10%増加する</li></ul><h3>憤怒 IIIについて</h3><p>憤怒 IIIは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：5。 314個中79個のスキルに対応します。</p><h3>このサポートの他のティア</h3><p><a href="/ja/skills/rage-i">憤怒 I</a> · <a href="/ja/skills/rage-ii">憤怒 II</a></p><h3>おすすめのスキル</h3><p><a href="/ja/skills/armour-breaker">アーマーブレイカー</a> · <a href="/ja/skills/bloodied-blade">ブラッディドブレード</a> · <a href="/ja/skills/charged-slash">チャージスラッシュ</a> · <a href="/ja/skills/cull-the-weak">カルザウィーク</a> · <a href="/ja/skills/earthrend">アースレンド</a> · <a href="/ja/skills/fangs-of-frost">ファングオブフロスト</a> · <a href="/ja/skills/fury-of-the-mountain">フューリーオブザマウンテン</a> · <a href="/ja/skills/gladiators-prowess">グラディエイターズプロウェス</a> · <a href="/ja/skills/haemorrhage">ヘモレージ</a> · <a href="/ja/skills/hand-of-chayula">チャユラの手</a> · <a href="/ja/skills/lunar-assault">ルナーアサルト</a> · <a href="/ja/skills/molten-forge">モルテンフォージ</a> · <a href="/ja/skills/perforate">パーフォレイト</a> · <a href="/ja/skills/resonating-shield">レゾーネーティングシールド</a> · <a href="/ja/skills/sand-scour">サンドスカー</a> · <a href="/ja/skills/sandblast">サンドブラスト</a> · <a href="/ja/skills/skewer">スキュワー</a> · <a href="/ja/skills/spearfield">スピアフィールド</a> · <a href="/ja/skills/tempest-bell">テンペストベル</a> · <a href="/ja/skills/tempest-flurry">テンペストフラリィ</a> · <a href="/ja/skills/whirling-slash">ワーリングスラッシュ</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/rage-iii">English</a> · <a href="/ru/skills/rage-iii">Русский</a> · <a href="/de/skills/rage-iii">Deutsch</a> · <a href="/fr/skills/rage-iii">Français</a> · <a href="/es/skills/rage-iii">Español</a> · <a href="/pt/skills/rage-iii">Português</a> · <a href="/tr/skills/rage-iii">Türkçe</a> · <a href="/ko/skills/rage-iii">한국어</a> · <a href="/tw/skills/rage-iii">繁體中文</a> · <a href="/th/skills/rage-iii">ไทย</a></p></main></div>
   </body>
 </html>

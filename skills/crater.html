@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/crater" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/crater" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/crater" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/crater" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/crater" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/crater" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/crater" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/crater" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/crater" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Crater","item":"https://poe2lab.net/skills/crater"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Crater</h1><p>Supports Melee Attacks you use yourself that leap into the air, causing them to Trigger Crater when you land.</p><ul><li>Supported Skills Trigger Crater on landing</li></ul><h3>About Crater</h3><p>Crater is a support gem in Path of Exile 2. Support gem level: 2. Fits 8 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/devour">Devour</a> · <a href="/skills/leap-slam">Leap Slam</a> · <a href="/skills/pounce">Pounce</a> · <a href="/skills/thunderous-leap">Thunderous Leap</a> · <a href="/skills/vaulting-impact">Vaulting Impact</a> · <a href="/skills/wave-of-frost">Wave of Frost</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/crater">Русский</a> · <a href="/de/skills/crater">Deutsch</a> · <a href="/fr/skills/crater">Français</a> · <a href="/es/skills/crater">Español</a> · <a href="/pt/skills/crater">Português</a> · <a href="/ko/skills/crater">한국어</a> · <a href="/ja/skills/crater">日本語</a> · <a href="/tw/skills/crater">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Crater</h1><p>Supports Melee Attacks you use yourself that leap into the air, causing them to Trigger Crater when you land.</p><ul><li>Supported Skills Trigger Crater on landing</li></ul><h3>About Crater</h3><p>Crater is a support gem in Path of Exile 2. Support gem level: 2. Fits 8 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/devour">Devour</a> · <a href="/skills/leap-slam">Leap Slam</a> · <a href="/skills/pounce">Pounce</a> · <a href="/skills/thunderous-leap">Thunderous Leap</a> · <a href="/skills/vaulting-impact">Vaulting Impact</a> · <a href="/skills/wave-of-frost">Wave of Frost</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/crater">Русский</a> · <a href="/de/skills/crater">Deutsch</a> · <a href="/fr/skills/crater">Français</a> · <a href="/es/skills/crater">Español</a> · <a href="/pt/skills/crater">Português</a> · <a href="/tr/skills/crater">Türkçe</a> · <a href="/ko/skills/crater">한국어</a> · <a href="/ja/skills/crater">日本語</a> · <a href="/tw/skills/crater">繁體中文</a> · <a href="/th/skills/crater">ไทย</a></p></main></div>
   </body>
 </html>

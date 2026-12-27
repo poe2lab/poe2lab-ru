@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/soul-offering" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/soul-offering" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/soul-offering" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/soul-offering" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/soul-offering" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/soul-offering" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/soul-offering" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/soul-offering" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/soul-offering" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Ofrenda de almas (Soul Offering)","item":"https://poe2lab.net/es/skills/soul-offering"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,11 +75,11 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Ofrenda de almas</h1><p>Ensarta un esqueleto en una estaca de hueso, lo que te otorga un efecto beneficioso poderoso de daño de hechizos, siempre y cuando permanezca la estaca. No afecta a tus esbirros.
-La estaca de hueso es un esbirro. Si muere, el efecto termina inmediatamente. </p><ul><li>Esbirro, Efecto beneficioso, Duración</li><li>Coste en nivel 20: 141 de maná</li></ul><h3>Sobre Ofrenda de almas</h3><p>Ofrenda de almas es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 13 o superior. Asistencias compatibles: 37 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Maná</th></tr><tr><td>1</td><td>32</td></tr><tr><td>5</td><td>50</td></tr><tr><td>10</td><td>76</td></tr><tr><td>15</td><td>106</td></tr><tr><td>20</td><td>141</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>+1 seconds to Spike duration</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/prolonged-duration-i">Duración prolongada I</a> · <a href="/es/skills/meat-shield-i">Escudo de carne I</a> · <a href="/es/skills/efficiency-i">Eficiencia I</a> · <a href="/es/skills/lifetap">Transfusión de vida</a> · <a href="/es/skills/danse-macabre">Danza macabra</a> · <a href="/es/skills/sacrificial-offering">Ofrenda sacrificial</a> · <a href="/es/skills/prolonged-duration-ii">Duración prolongada II</a> · <a href="/es/skills/meat-shield-ii">Escudo de carne II</a> · <a href="/es/skills/efficiency-ii">Eficiencia II</a> · <a href="/es/skills/minion-mastery">Maestría de esbirros</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/bone-offering">Ofrenda de hueso</a> · <a href="/es/skills/pain-offering">Ofrenda de dolor</a> · <a href="/es/skills/raise-zombie">Levantar zombi</a> · <a href="/es/skills/unearth">Exhumar</a> · <a href="/es/skills/bone-cage">Jaula de huesos</a> · <a href="/es/skills/contagion">Contagio</a> · <a href="/es/skills/dark-effigy">Efigie oscura</a> · <a href="/es/skills/despair">Desesperación</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/soul-offering">English</a> · <a href="/ru/skills/soul-offering">Русский</a> · <a href="/de/skills/soul-offering">Deutsch</a> · <a href="/fr/skills/soul-offering">Français</a> · <a href="/pt/skills/soul-offering">Português</a> · <a href="/ko/skills/soul-offering">한국어</a> · <a href="/ja/skills/soul-offering">日本語</a> · <a href="/tw/skills/soul-offering">繁體中文</a></p></main></div>
+La estaca de hueso es un esbirro. Si muere, el efecto termina inmediatamente. </p><ul><li>Esbirro, Efecto beneficioso, Duración</li><li>Coste en nivel 20: 141 de maná</li></ul><h3>Sobre Ofrenda de almas</h3><p>Ofrenda de almas es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 13 o superior. Asistencias compatibles: 37 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Maná</th></tr><tr><td>1</td><td>32</td></tr><tr><td>5</td><td>50</td></tr><tr><td>10</td><td>76</td></tr><tr><td>15</td><td>106</td></tr><tr><td>20</td><td>141</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>+1 seconds to Spike duration</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/prolonged-duration-i">Duración prolongada I</a> · <a href="/es/skills/meat-shield-i">Escudo de carne I</a> · <a href="/es/skills/efficiency-i">Eficiencia I</a> · <a href="/es/skills/lifetap">Transfusión de vida</a> · <a href="/es/skills/danse-macabre">Danza macabra</a> · <a href="/es/skills/sacrificial-offering">Ofrenda sacrificial</a> · <a href="/es/skills/prolonged-duration-ii">Duración prolongada II</a> · <a href="/es/skills/meat-shield-ii">Escudo de carne II</a> · <a href="/es/skills/efficiency-ii">Eficiencia II</a> · <a href="/es/skills/minion-mastery">Maestría de esbirros</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/bone-offering">Ofrenda de hueso</a> · <a href="/es/skills/pain-offering">Ofrenda de dolor</a> · <a href="/es/skills/raise-zombie">Levantar zombi</a> · <a href="/es/skills/unearth">Exhumar</a> · <a href="/es/skills/bone-cage">Jaula de huesos</a> · <a href="/es/skills/contagion">Contagio</a> · <a href="/es/skills/dark-effigy">Efigie oscura</a> · <a href="/es/skills/despair">Desesperación</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/soul-offering">English</a> · <a href="/ru/skills/soul-offering">Русский</a> · <a href="/de/skills/soul-offering">Deutsch</a> · <a href="/fr/skills/soul-offering">Français</a> · <a href="/pt/skills/soul-offering">Português</a> · <a href="/tr/skills/soul-offering">Türkçe</a> · <a href="/ko/skills/soul-offering">한국어</a> · <a href="/ja/skills/soul-offering">日本語</a> · <a href="/tw/skills/soul-offering">繁體中文</a> · <a href="/th/skills/soul-offering">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Obern's Bastion</h1><p>Stacked Sabatons · Boots</p><ul><li>Armour: 219</li><li>Evasion Rating: 195</li><li>Requires: level 33, Strength 26, Dexterity 26</li></ul><ul><li>(150-200)% increased Armour and Evasion</li><li>(20-25) Life Regeneration per second</li><li>200% increased Stun Recovery</li><li>(30-50)% reduced Chill Duration on you</li><li>(30-50)% reduced Freeze Duration on you</li><li>(30-50)% reduced Shock duration on you</li><li>Grants Skill: Bastion of Light</li></ul><h3>About Obern's Bastion</h3><p>Obern's Bastion is a unique item in Path of Exile 2 based on Stacked Sabatons, type: Boots. Requires: level 33, Strength 26, Dexterity 26. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Bastion of Light</h3><p>While stationary a Bastion of Light starts to charge. When fully charged, Consecrated Ground is placed at your feet and grants the Bastion of Light Buff which provides Life Regeneration, Movement Speed, Elemental Ailment Immunity and Light Stun Immunity.</p><h3>Item base</h3><p><a href="/items/FourBootsStrDex3">Stacked Sabatons</a></p><h3>Other uniques: Boots</h3><p><a href="/items/unique-birth_of_fury">Birth of Fury</a> · <a href="/items/unique-bushwhack">Bushwhack</a> · <a href="/items/unique-powertread">Powertread</a> · <a href="/items/unique-windscream">Windscream</a> · <a href="/items/unique-trampletoe">Trampletoe</a> · <a href="/items/unique-wondertrap">Wondertrap</a> · <a href="/items/unique-shankgonne">Shankgonne</a> · <a href="/items/unique-torchoak_step">Torchoak Step</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-obern_s_bastion">Русский</a></p></main></div>

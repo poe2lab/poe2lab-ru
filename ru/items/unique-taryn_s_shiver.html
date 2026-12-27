@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Дрожь Тарина</h1><p>Студёный посох · Посох</p><ul><li>Требования: уровень 2</li></ul><ul><li>На (53-59)% больше урона от чар</li><li>(10-20)% повышение скорости сотворения чар</li><li>30% повышение скорости накопления шкалы заморозки</li><li>Замороженные вами враги получают увеличенный на 100% урон</li><li>Даёт умение: Морозные осколки</li></ul><h3>О предмете: Дрожь Тарина</h3><p>Дрожь Тарина — уникальный предмет в Path of Exile 2 на базе «Студёный посох», тип: Посох. Требуется: уровень 2.</p><h3>Даёт умение: Морозные осколки</h3><p>Герой запускает ледяные снаряды по широкой дуге. Одного и того же врага могут поразить несколько снарядов.</p><h3>База предмета</h3><p><a href="/ru/items/FourStaff2">Студёный посох</a></p><h3>Другие уникальные: Посох</h3><p><a href="/ru/items/unique-earthbound">Грозоотвод</a> · <a href="/ru/items/unique-dusk_vigil">Сумеречный дозор</a> · <a href="/ru/items/unique-ervig_s_cane">Трость Эрвига</a> · <a href="/ru/items/unique-the_searing_touch">Опаляющее касание</a> · <a href="/ru/items/unique-sire_of_shards">Повелитель осколков</a> · <a href="/ru/items/unique-screamcatcher">Ловец воплей</a> · <a href="/ru/items/unique-the_burden_of_shadows">Гнёт теней</a> · <a href="/ru/items/unique-the_raven_s_flock">Стая Ворона</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-taryn_s_shiver">English</a></p></main></div>

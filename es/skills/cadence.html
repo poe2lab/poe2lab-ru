@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/cadence" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/cadence" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/cadence" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/cadence" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/cadence" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/cadence" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/cadence" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/cadence" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/cadence" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Cadencia (Cadence)","item":"https://poe2lab.net/es/skills/cadence"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Cadencia</h1><p>Asiste ataques que usas tú mismo. Las habilidades asistidas ganan más velocidad de ataque cada vez que las usas, pero se volverán inutilizables si las usas con demasiada frecuencia en poco tiempo. Las habilidades sostenidas, en lugar de eso, ganarán velocidad de ataque periódicamente mientras las usas.</p><ul><li>Las habilidades asistidas tienen un 8% más de velocidad de ataque por cada vez que se hayan usado recientemente</li><li>Las habilidades asistidas no se pueden usar durante 10 segundos después de haberse usado 6 o más veces en un período de cuatro segundos</li></ul><h3>Sobre Cadencia</h3><p>Cadencia es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 147 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/armour-breaker">Rompearmaduras</a> · <a href="/es/skills/blade-vortex">Vórtice de filos</a> · <a href="/es/skills/earthshatter">Foco sísmico</a> · <a href="/es/skills/fury-of-the-mountain">Furia de la montaña</a> · <a href="/es/skills/ice-strike">Golpe de hielo</a> · <a href="/es/skills/primal-strikes">Golpes primitivos</a> · <a href="/es/skills/stormblast-bolts">Saetas de tormenta explosiva</a> · <a href="/es/skills/volcanic-fissure">Fisura volcánica</a> · <a href="/es/skills/weavers-trap">Trampa del tejedor</a> · <a href="/es/skills/whirling-slash">Corte giratorio</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/cadence">English</a> · <a href="/ru/skills/cadence">Русский</a> · <a href="/de/skills/cadence">Deutsch</a> · <a href="/fr/skills/cadence">Français</a> · <a href="/pt/skills/cadence">Português</a> · <a href="/ko/skills/cadence">한국어</a> · <a href="/ja/skills/cadence">日本語</a> · <a href="/tw/skills/cadence">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Cadencia</h1><p>Asiste ataques que usas tú mismo. Las habilidades asistidas ganan más velocidad de ataque cada vez que las usas, pero se volverán inutilizables si las usas con demasiada frecuencia en poco tiempo. Las habilidades sostenidas, en lugar de eso, ganarán velocidad de ataque periódicamente mientras las usas.</p><ul><li>Las habilidades asistidas tienen un 8% más de velocidad de ataque por cada vez que se hayan usado recientemente</li><li>Las habilidades asistidas no se pueden usar durante 10 segundos después de haberse usado 6 o más veces en un período de cuatro segundos</li></ul><h3>Sobre Cadencia</h3><p>Cadencia es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 147 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/armour-breaker">Rompearmaduras</a> · <a href="/es/skills/blade-vortex">Vórtice de filos</a> · <a href="/es/skills/earthshatter">Foco sísmico</a> · <a href="/es/skills/fury-of-the-mountain">Furia de la montaña</a> · <a href="/es/skills/ice-strike">Golpe de hielo</a> · <a href="/es/skills/primal-strikes">Golpes primitivos</a> · <a href="/es/skills/stormblast-bolts">Saetas de tormenta explosiva</a> · <a href="/es/skills/volcanic-fissure">Fisura volcánica</a> · <a href="/es/skills/weavers-trap">Trampa del tejedor</a> · <a href="/es/skills/whirling-slash">Corte giratorio</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/cadence">English</a> · <a href="/ru/skills/cadence">Русский</a> · <a href="/de/skills/cadence">Deutsch</a> · <a href="/fr/skills/cadence">Français</a> · <a href="/pt/skills/cadence">Português</a> · <a href="/tr/skills/cadence">Türkçe</a> · <a href="/ko/skills/cadence">한국어</a> · <a href="/ja/skills/cadence">日本語</a> · <a href="/tw/skills/cadence">繁體中文</a> · <a href="/th/skills/cadence">ไทย</a></p></main></div>
   </body>
 </html>

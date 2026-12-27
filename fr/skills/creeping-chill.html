@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/creeping-chill" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/creeping-chill" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/creeping-chill" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/creeping-chill" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/creeping-chill" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/creeping-chill" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/creeping-chill" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/creeping-chill" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/creeping-chill" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Frigorification expansive (Creeping Chill)","item":"https://poe2lab.net/fr/skills/creeping-chill"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Frigorification expansive</h1><p>Modifie n'importe quelle Aptitude qui crée des Cristaux de glace, permettant à cette Aptitude de Consommer une Charge de pouvoir si possible pour créer du Sol frigorifiant autour du Cristal. Ne peut pas modifier les Aptitudes qui consomment déjà des Charges de pouvoir.</p><ul><li>Vous consommez une Charge de pouvoir pour Déclencher Frigorification expansive sur un Cristal de glace créé par les Aptitudes modifiées</li></ul><h3>À propos : Frigorification expansive</h3><p>Frigorification expansive est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 1. Convient à 3 aptitudes sur 314.</p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/grim-pillars">Piliers sinistres</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/creeping-chill">English</a> · <a href="/ru/skills/creeping-chill">Русский</a> · <a href="/de/skills/creeping-chill">Deutsch</a> · <a href="/es/skills/creeping-chill">Español</a> · <a href="/pt/skills/creeping-chill">Português</a> · <a href="/ko/skills/creeping-chill">한국어</a> · <a href="/ja/skills/creeping-chill">日本語</a> · <a href="/tw/skills/creeping-chill">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Frigorification expansive</h1><p>Modifie n'importe quelle Aptitude qui crée des Cristaux de glace, permettant à cette Aptitude de Consommer une Charge de pouvoir si possible pour créer du Sol frigorifiant autour du Cristal. Ne peut pas modifier les Aptitudes qui consomment déjà des Charges de pouvoir.</p><ul><li>Vous consommez une Charge de pouvoir pour Déclencher Frigorification expansive sur un Cristal de glace créé par les Aptitudes modifiées</li></ul><h3>À propos : Frigorification expansive</h3><p>Frigorification expansive est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 1. Convient à 3 aptitudes sur 314.</p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/grim-pillars">Piliers sinistres</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/creeping-chill">English</a> · <a href="/ru/skills/creeping-chill">Русский</a> · <a href="/de/skills/creeping-chill">Deutsch</a> · <a href="/es/skills/creeping-chill">Español</a> · <a href="/pt/skills/creeping-chill">Português</a> · <a href="/tr/skills/creeping-chill">Türkçe</a> · <a href="/ko/skills/creeping-chill">한국어</a> · <a href="/ja/skills/creeping-chill">日本語</a> · <a href="/tw/skills/creeping-chill">繁體中文</a> · <a href="/th/skills/creeping-chill">ไทย</a></p></main></div>
   </body>
 </html>

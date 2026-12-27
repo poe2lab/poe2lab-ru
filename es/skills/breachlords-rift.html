@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/breachlords-rift" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/breachlords-rift" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/breachlords-rift" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/breachlords-rift" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/breachlords-rift" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/breachlords-rift" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/breachlords-rift" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/breachlords-rift" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/breachlords-rift" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Grieta del Señor de la fisura (Breachlord's Rift)","item":"https://poe2lab.net/es/skills/breachlords-rift"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Grieta del Señor de la fisura</h1><p>Asiste cualquier habilidad que impacte para que rompa la armadura de los objetivos a los que congela o paraliza. Además, aumenta el daño de hielo y rayo recibido cuando se rompe completamente la armadura.</p><ul><li>Las habilidades asistidas rompen el 50% de la armadura al congelar o paralizar a los objetivos</li><li>La armadura completamente rota aplicada por las habilidades asistidas también aumenta el daño de hielo y de rayo recibido de los impactos</li></ul><h3>Sobre Grieta del Señor de la fisura</h3><p>Grieta del Señor de la fisura es una asistencia de linaje de Path of Exile 2: una build solo puede tener una de cada. Sirve para 314 de 314 habilidades.</p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/breachlords-rift">English</a> · <a href="/ru/skills/breachlords-rift">Русский</a> · <a href="/de/skills/breachlords-rift">Deutsch</a> · <a href="/fr/skills/breachlords-rift">Français</a> · <a href="/pt/skills/breachlords-rift">Português</a> · <a href="/ko/skills/breachlords-rift">한국어</a> · <a href="/ja/skills/breachlords-rift">日本語</a> · <a href="/tw/skills/breachlords-rift">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Grieta del Señor de la fisura</h1><p>Asiste cualquier habilidad que impacte para que rompa la armadura de los objetivos a los que congela o paraliza. Además, aumenta el daño de hielo y rayo recibido cuando se rompe completamente la armadura.</p><ul><li>Las habilidades asistidas rompen el 50% de la armadura al congelar o paralizar a los objetivos</li><li>La armadura completamente rota aplicada por las habilidades asistidas también aumenta el daño de hielo y de rayo recibido de los impactos</li></ul><h3>Sobre Grieta del Señor de la fisura</h3><p>Grieta del Señor de la fisura es una asistencia de linaje de Path of Exile 2: una build solo puede tener una de cada. Sirve para 314 de 314 habilidades.</p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/breachlords-rift">English</a> · <a href="/ru/skills/breachlords-rift">Русский</a> · <a href="/de/skills/breachlords-rift">Deutsch</a> · <a href="/fr/skills/breachlords-rift">Français</a> · <a href="/pt/skills/breachlords-rift">Português</a> · <a href="/tr/skills/breachlords-rift">Türkçe</a> · <a href="/ko/skills/breachlords-rift">한국어</a> · <a href="/ja/skills/breachlords-rift">日本語</a> · <a href="/tw/skills/breachlords-rift">繁體中文</a> · <a href="/th/skills/breachlords-rift">ไทย</a></p></main></div>
   </body>
 </html>

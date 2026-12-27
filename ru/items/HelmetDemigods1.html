@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Золотой лик</h1><p>Шлем</p><ul><li>Требования: уровень 12</li></ul><ul><li>+(8-16)% к сопротивлению всем стихиям</li></ul><h3>О предмете: Золотой лик</h3><p>Золотой лик — база предмета в Path of Exile 2, тип: Шлем. Требуется: уровень 12.</p><h3>Похожие базы: Шлем</h3><p><a href="/ru/items/FourHelmetStr2">Большой шлем солдата</a> · <a href="/ru/items/FourHelmetStrDex2">Шлем с забралом</a> · <a href="/ru/items/FourHelmetDexInt2">Лицевая маска</a> · <a href="/ru/items/FourHelmetDex2">Войлочная шляпа</a> · <a href="/ru/items/FourHelmetStrInt2">Корона с рогами</a> · <a href="/ru/items/FourHelmetInt2">Тиара из прутьев</a> · <a href="/ru/items/FourHelmetInt3">Обруч с чётками</a> · <a href="/ru/items/FourHelmetStrInt3">Корона культиста</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/HelmetDemigods1">English</a></p></main></div>

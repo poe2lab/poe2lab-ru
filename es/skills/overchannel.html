@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/overchannel" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/overchannel" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/overchannel" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/overchannel" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/overchannel" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/overchannel" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/overchannel" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/overchannel" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/overchannel" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Sobrecanalización (Overchannel)","item":"https://poe2lab.net/es/skills/overchannel"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Sobrecanalización</h1><p>Asiste habilidades de canalización. Si canalizas una habilidad asistida durante el tiempo suficiente, infligirá más daño. Si usas una habilidad que no sea de canalización inmediatamente después de terminar de canalizar, se potencia esa habilidad con la misma bonificación.</p><ul><li>Ganas sobrecanalización después de canalizar / las habilidades asistidas durante 1.5 segundos</li><li>Sobrecanalización otorga a las habilidades un 15% más de daño</li></ul><h3>Sobre Sobrecanalización</h3><p>Sobrecanalización es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 22 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/blade-plunge">Clavada de filos</a> · <a href="/es/skills/blade-vortex">Vórtice de filos</a> · <a href="/es/skills/flameblast">Explosión de llamas</a> · <a href="/es/skills/soul-extraction">Extracción de almas</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/overchannel">English</a> · <a href="/ru/skills/overchannel">Русский</a> · <a href="/de/skills/overchannel">Deutsch</a> · <a href="/fr/skills/overchannel">Français</a> · <a href="/pt/skills/overchannel">Português</a> · <a href="/ko/skills/overchannel">한국어</a> · <a href="/ja/skills/overchannel">日本語</a> · <a href="/tw/skills/overchannel">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Sobrecanalización</h1><p>Asiste habilidades de canalización. Si canalizas una habilidad asistida durante el tiempo suficiente, infligirá más daño. Si usas una habilidad que no sea de canalización inmediatamente después de terminar de canalizar, se potencia esa habilidad con la misma bonificación.</p><ul><li>Ganas sobrecanalización después de canalizar / las habilidades asistidas durante 1.5 segundos</li><li>Sobrecanalización otorga a las habilidades un 15% más de daño</li></ul><h3>Sobre Sobrecanalización</h3><p>Sobrecanalización es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 22 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/blade-plunge">Clavada de filos</a> · <a href="/es/skills/blade-vortex">Vórtice de filos</a> · <a href="/es/skills/flameblast">Explosión de llamas</a> · <a href="/es/skills/soul-extraction">Extracción de almas</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/overchannel">English</a> · <a href="/ru/skills/overchannel">Русский</a> · <a href="/de/skills/overchannel">Deutsch</a> · <a href="/fr/skills/overchannel">Français</a> · <a href="/pt/skills/overchannel">Português</a> · <a href="/tr/skills/overchannel">Türkçe</a> · <a href="/ko/skills/overchannel">한국어</a> · <a href="/ja/skills/overchannel">日本語</a> · <a href="/tw/skills/overchannel">繁體中文</a> · <a href="/th/skills/overchannel">ไทย</a></p></main></div>
   </body>
 </html>

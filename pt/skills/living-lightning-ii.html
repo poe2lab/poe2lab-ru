@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/living-lightning-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/living-lightning-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/living-lightning-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/living-lightning-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/living-lightning-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/living-lightning-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/living-lightning-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/living-lightning-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/living-lightning-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Relâmpago Vivo II (Living Lightning II)","item":"https://poe2lab.net/pt/skills/living-lightning-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Relâmpago Vivo II</h1><p>Reforça habilidades capazes de atingir. Quando essas habilidades causam dano elétrico, ativam Relâmpago Vivo, invocando descargas de eletricidade viva que utilizam a habilidade Relâmpago Vivo correspondente diversas vezes. Os alvos não atacam essas setas de relâmpago diretamente e podem atravessá-las. Não afeta habilidades usadas por lacaios.</p><ul><li>Ativa Relâmpago Vivo ao causar dano elétrico</li></ul><h3>Sobre Relâmpago Vivo II</h3><p>Relâmpago Vivo II é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 4. Serve para 186 de 314 habilidades.</p><h3>Outros níveis deste reforço</h3><p><a href="/pt/skills/living-lightning-i">Relâmpago Vivo I</a></p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/arc">Arco Voltaico</a> · <a href="/pt/skills/ball-lightning">Esfera de Raios</a> · <a href="/pt/skills/blade-conduit">Condutor de Lâmina</a> · <a href="/pt/skills/charged-slash">Corte Energizado</a> · <a href="/pt/skills/conductive-runes">Runas Condutoras</a> · <a href="/pt/skills/electrocuting-arrow">Flecha Eletrocutante</a> · <a href="/pt/skills/falling-thunder">Pancada Trovejante</a> · <a href="/pt/skills/galvanic-rounds">Munições Galvânicas</a> · <a href="/pt/skills/herald-of-thunder">Arauto Trovejante</a> · <a href="/pt/skills/lightning-conduit">Conduíte de Raios</a> · <a href="/pt/skills/lightning-spear">Lança Relampejante</a> · <a href="/pt/skills/lightning-warp">Teletransporte Relampejante</a> · <a href="/pt/skills/orb-of-storms">Orbe Trovejante</a> · <a href="/pt/skills/shockburst-shards">Estilhaços Eletrosivos</a> · <a href="/pt/skills/siphoning-strike">Golpe Ionizante</a> · <a href="/pt/skills/spark">Centelha</a> · <a href="/pt/skills/storm-lance">Lança da Tempestade</a> · <a href="/pt/skills/storm-wave">Onda Tempestuosa</a> · <a href="/pt/skills/thunderous-leap">Salto Trovejante</a> · <a href="/pt/skills/thunderstorm">Tempestade Relampejante</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/living-lightning-ii">English</a> · <a href="/ru/skills/living-lightning-ii">Русский</a> · <a href="/de/skills/living-lightning-ii">Deutsch</a> · <a href="/fr/skills/living-lightning-ii">Français</a> · <a href="/es/skills/living-lightning-ii">Español</a> · <a href="/ko/skills/living-lightning-ii">한국어</a> · <a href="/ja/skills/living-lightning-ii">日本語</a> · <a href="/tw/skills/living-lightning-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Relâmpago Vivo II</h1><p>Reforça habilidades capazes de atingir. Quando essas habilidades causam dano elétrico, ativam Relâmpago Vivo, invocando descargas de eletricidade viva que utilizam a habilidade Relâmpago Vivo correspondente diversas vezes. Os alvos não atacam essas setas de relâmpago diretamente e podem atravessá-las. Não afeta habilidades usadas por lacaios.</p><ul><li>Ativa Relâmpago Vivo ao causar dano elétrico</li></ul><h3>Sobre Relâmpago Vivo II</h3><p>Relâmpago Vivo II é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 4. Serve para 186 de 314 habilidades.</p><h3>Outros níveis deste reforço</h3><p><a href="/pt/skills/living-lightning-i">Relâmpago Vivo I</a></p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/arc">Arco Voltaico</a> · <a href="/pt/skills/ball-lightning">Esfera de Raios</a> · <a href="/pt/skills/blade-conduit">Condutor de Lâmina</a> · <a href="/pt/skills/charged-slash">Corte Energizado</a> · <a href="/pt/skills/conductive-runes">Runas Condutoras</a> · <a href="/pt/skills/electrocuting-arrow">Flecha Eletrocutante</a> · <a href="/pt/skills/falling-thunder">Pancada Trovejante</a> · <a href="/pt/skills/galvanic-rounds">Munições Galvânicas</a> · <a href="/pt/skills/herald-of-thunder">Arauto Trovejante</a> · <a href="/pt/skills/lightning-conduit">Conduíte de Raios</a> · <a href="/pt/skills/lightning-spear">Lança Relampejante</a> · <a href="/pt/skills/lightning-warp">Teletransporte Relampejante</a> · <a href="/pt/skills/orb-of-storms">Orbe Trovejante</a> · <a href="/pt/skills/shockburst-shards">Estilhaços Eletrosivos</a> · <a href="/pt/skills/siphoning-strike">Golpe Ionizante</a> · <a href="/pt/skills/spark">Centelha</a> · <a href="/pt/skills/storm-lance">Lança da Tempestade</a> · <a href="/pt/skills/storm-wave">Onda Tempestuosa</a> · <a href="/pt/skills/thunderous-leap">Salto Trovejante</a> · <a href="/pt/skills/thunderstorm">Tempestade Relampejante</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/living-lightning-ii">English</a> · <a href="/ru/skills/living-lightning-ii">Русский</a> · <a href="/de/skills/living-lightning-ii">Deutsch</a> · <a href="/fr/skills/living-lightning-ii">Français</a> · <a href="/es/skills/living-lightning-ii">Español</a> · <a href="/tr/skills/living-lightning-ii">Türkçe</a> · <a href="/ko/skills/living-lightning-ii">한국어</a> · <a href="/ja/skills/living-lightning-ii">日本語</a> · <a href="/tw/skills/living-lightning-ii">繁體中文</a> · <a href="/th/skills/living-lightning-ii">ไทย</a></p></main></div>
   </body>
 </html>

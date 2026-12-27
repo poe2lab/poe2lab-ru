@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/essence-drain" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/essence-drain" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/essence-drain" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/essence-drain" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/essence-drain" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/essence-drain" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/essence-drain" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/essence-drain" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/essence-drain" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"정수 흡수 (Essence Drain)","item":"https://poe2lab.net/ko/skills/essence-drain"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>정수 흡수</h1><p>명중한 적에게 강력한 지속 카오스 피해 디버프를 유발하는 투사체를 발사합니다.</p><ul><li>주문, 투사체, 카오스, 지속시간, 반복 가능</li><li>20레벨 소모량: 마나 57</li><li>시전 시간: 0.80 초</li><li>치명타 확률: 7.00%</li></ul><h3>정수 흡수 정보</h3><p>정수 흡수 — Path of Exile 2의 스킬 젬입니다. 3레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 195개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>카오스 피해 피해</th><th>마나</th></tr><tr><td>1</td><td>5–9</td><td>5</td></tr><tr><td>5</td><td>14–26</td><td>10</td></tr><tr><td>10</td><td>34–64</td><td>19</td></tr><tr><td>15</td><td>71–133</td><td>34</td></tr><tr><td>20</td><td>138–257</td><td>57</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>+1 seconds to Debuff duration</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/zenith-i">북극성 I</a> · <a href="/ko/skills/swift-affliction-i">고통 격화 I</a> · <a href="/ko/skills/profanity">불경</a> · <a href="/ko/skills/considered-casting">신중한 시전</a> · <a href="/ko/skills/acrimony">신랄</a> · <a href="/ko/skills/intense-agony">격렬한 고통</a> · <a href="/ko/skills/decay">부패</a> · <a href="/ko/skills/swift-affliction-ii">고통 격화 II</a> · <a href="/ko/skills/zenith-ii">북극성 II</a> · <a href="/ko/skills/derange">분란</a> · <a href="/ko/skills/minion-pact-ii">소환수 맹약 II</a> · <a href="/ko/skills/rapid-casting-ii">빠른 시전 II</a> · <a href="/ko/skills/chaos-mastery">카오스 숙련</a> · <a href="/ko/skills/pervasive-profanity">만연한 불경</a> · <a href="/ko/skills/chain-iii">연쇄 III</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/contagion">전염</a> · <a href="/ko/skills/dark-effigy">어둠의 제웅</a> · <a href="/ko/skills/despair">절망</a> · <a href="/ko/skills/profane-ritual">부정한 의식</a> · <a href="/ko/skills/bone-cage">뼈 창살</a> · <a href="/ko/skills/enfeeble">쇠약화</a> · <a href="/ko/skills/hexblast">사술 폭발</a> · <a href="/ko/skills/soul-extraction">영혼 추출</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/essence-drain">English</a> · <a href="/ru/skills/essence-drain">Русский</a> · <a href="/de/skills/essence-drain">Deutsch</a> · <a href="/fr/skills/essence-drain">Français</a> · <a href="/es/skills/essence-drain">Español</a> · <a href="/pt/skills/essence-drain">Português</a> · <a href="/ja/skills/essence-drain">日本語</a> · <a href="/tw/skills/essence-drain">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>정수 흡수</h1><p>명중한 적에게 강력한 지속 카오스 피해 디버프를 유발하는 투사체를 발사합니다.</p><ul><li>주문, 투사체, 카오스, 지속시간, 반복 가능</li><li>20레벨 소모량: 마나 57</li><li>시전 시간: 0.80 초</li><li>치명타 확률: 7.00%</li></ul><h3>정수 흡수 정보</h3><p>정수 흡수 — Path of Exile 2의 스킬 젬입니다. 3레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 195개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>카오스 피해 피해</th><th>마나</th></tr><tr><td>1</td><td>5–9</td><td>5</td></tr><tr><td>5</td><td>14–26</td><td>10</td></tr><tr><td>10</td><td>34–64</td><td>19</td></tr><tr><td>15</td><td>71–133</td><td>34</td></tr><tr><td>20</td><td>138–257</td><td>57</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>+1 seconds to Debuff duration</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/zenith-i">북극성 I</a> · <a href="/ko/skills/swift-affliction-i">고통 격화 I</a> · <a href="/ko/skills/profanity">불경</a> · <a href="/ko/skills/considered-casting">신중한 시전</a> · <a href="/ko/skills/acrimony">신랄</a> · <a href="/ko/skills/intense-agony">격렬한 고통</a> · <a href="/ko/skills/decay">부패</a> · <a href="/ko/skills/swift-affliction-ii">고통 격화 II</a> · <a href="/ko/skills/zenith-ii">북극성 II</a> · <a href="/ko/skills/derange">분란</a> · <a href="/ko/skills/minion-pact-ii">소환수 맹약 II</a> · <a href="/ko/skills/rapid-casting-ii">빠른 시전 II</a> · <a href="/ko/skills/chaos-mastery">카오스 숙련</a> · <a href="/ko/skills/pervasive-profanity">만연한 불경</a> · <a href="/ko/skills/chain-iii">연쇄 III</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/contagion">전염</a> · <a href="/ko/skills/dark-effigy">어둠의 제웅</a> · <a href="/ko/skills/despair">절망</a> · <a href="/ko/skills/profane-ritual">부정한 의식</a> · <a href="/ko/skills/bone-cage">뼈 창살</a> · <a href="/ko/skills/enfeeble">쇠약화</a> · <a href="/ko/skills/hexblast">사술 폭발</a> · <a href="/ko/skills/soul-extraction">영혼 추출</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/essence-drain">English</a> · <a href="/ru/skills/essence-drain">Русский</a> · <a href="/de/skills/essence-drain">Deutsch</a> · <a href="/fr/skills/essence-drain">Français</a> · <a href="/es/skills/essence-drain">Español</a> · <a href="/pt/skills/essence-drain">Português</a> · <a href="/tr/skills/essence-drain">Türkçe</a> · <a href="/ja/skills/essence-drain">日本語</a> · <a href="/tw/skills/essence-drain">繁體中文</a> · <a href="/th/skills/essence-drain">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/tawhoas-tending" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/tawhoas-tending" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/tawhoas-tending" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/tawhoas-tending" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/tawhoas-tending" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/tawhoas-tending" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/tawhoas-tending" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/tawhoas-tending" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/tawhoas-tending" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Predisposición de Tawhoa (Tawhoa's Tending)","item":"https://poe2lab.net/es/skills/tawhoas-tending"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Predisposición de Tawhoa</h1><p>Asiste habilidades que crean tótems para que esos tótems tengan más vida. Los tótems creados por las habilidades asistidas explotan al morir e infligen daño físico en función de su vida.</p><ul><li>Los tótems creados por las habilidades asistidas tienen un 25% más de vida máxima</li><li>Los tótems creados por las habilidades asistidas activan Venganza de Tawhoa al morir</li></ul><h3>Sobre Predisposición de Tawhoa</h3><p>Predisposición de Tawhoa es una asistencia de linaje de Path of Exile 2: una build solo puede tener una de cada. Sirve para 7 de 314 habilidades.</p><h3>Sirve para habilidades</h3><p><a href="/es/skills/ancestral-warrior-totem">Tótem de guerrero ancestral</a> · <a href="/es/skills/artillery-ballista">Balista de artillería</a> · <a href="/es/skills/dark-effigy">Efigie oscura</a> · <a href="/es/skills/mortar-cannon">Cañón de mortero</a> · <a href="/es/skills/shockwave-totem">Tótem de onda sísmica</a> · <a href="/es/skills/siege-ballista">Balista de asedio</a> · <a href="/es/skills/spell-totem">Tótem de hechizos</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/tawhoas-tending">English</a> · <a href="/ru/skills/tawhoas-tending">Русский</a> · <a href="/de/skills/tawhoas-tending">Deutsch</a> · <a href="/fr/skills/tawhoas-tending">Français</a> · <a href="/pt/skills/tawhoas-tending">Português</a> · <a href="/ko/skills/tawhoas-tending">한국어</a> · <a href="/ja/skills/tawhoas-tending">日本語</a> · <a href="/tw/skills/tawhoas-tending">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Predisposición de Tawhoa</h1><p>Asiste habilidades que crean tótems para que esos tótems tengan más vida. Los tótems creados por las habilidades asistidas explotan al morir e infligen daño físico en función de su vida.</p><ul><li>Los tótems creados por las habilidades asistidas tienen un 25% más de vida máxima</li><li>Los tótems creados por las habilidades asistidas activan Venganza de Tawhoa al morir</li></ul><h3>Sobre Predisposición de Tawhoa</h3><p>Predisposición de Tawhoa es una asistencia de linaje de Path of Exile 2: una build solo puede tener una de cada. Sirve para 7 de 314 habilidades.</p><h3>Sirve para habilidades</h3><p><a href="/es/skills/ancestral-warrior-totem">Tótem de guerrero ancestral</a> · <a href="/es/skills/artillery-ballista">Balista de artillería</a> · <a href="/es/skills/dark-effigy">Efigie oscura</a> · <a href="/es/skills/mortar-cannon">Cañón de mortero</a> · <a href="/es/skills/shockwave-totem">Tótem de onda sísmica</a> · <a href="/es/skills/siege-ballista">Balista de asedio</a> · <a href="/es/skills/spell-totem">Tótem de hechizos</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/tawhoas-tending">English</a> · <a href="/ru/skills/tawhoas-tending">Русский</a> · <a href="/de/skills/tawhoas-tending">Deutsch</a> · <a href="/fr/skills/tawhoas-tending">Français</a> · <a href="/pt/skills/tawhoas-tending">Português</a> · <a href="/tr/skills/tawhoas-tending">Türkçe</a> · <a href="/ko/skills/tawhoas-tending">한국어</a> · <a href="/ja/skills/tawhoas-tending">日本語</a> · <a href="/tw/skills/tawhoas-tending">繁體中文</a> · <a href="/th/skills/tawhoas-tending">ไทย</a></p></main></div>
   </body>
 </html>

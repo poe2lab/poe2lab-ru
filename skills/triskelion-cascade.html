@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/triskelion-cascade" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/triskelion-cascade" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/triskelion-cascade" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Triskelion Cascade","item":"https://poe2lab.net/skills/triskelion-cascade"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Triskelion Cascade</h1><p>Tap into the power of the Triskelion Flame to Empower the next Cascadable Spell you cast at the cost of Runic Ward. The Empowered Spell becomes centred on your location, and Cascades to six areas around you in a Triskelion pattern.</p><ul><li>Spell, Buff</li></ul><h3>About Triskelion Cascade</h3><p>Triskelion Cascade is a skill gem in Path of Exile 2. Compatible supports: 36 of 585.</p><h3>Effect of 20% quality</h3><ul><li>Empowered Skill deals 10% more damage</li></ul><h3>Recommended supports</h3><p><a href="/skills/cooldown-recovery-i">Cooldown Recovery I</a> · <a href="/skills/rapid-casting-i">Rapid Casting I</a> · <a href="/skills/second-wind-i">Second Wind I</a> · <a href="/skills/efficiency-i">Efficiency I</a> · <a href="/skills/efficiency-ii">Efficiency II</a> · <a href="/skills/rapid-casting-ii">Rapid Casting II</a> · <a href="/skills/cooldown-recovery-ii">Cooldown Recovery II</a></p><h3>Similar skills</h3><p><a href="/skills/hollow-shell">Hollow Shell</a> · <a href="/skills/refutation">Refutation</a> · <a href="/skills/animus-exchange">Animus Exchange</a> · <a href="/skills/bitter-dead">Bitter Dead</a> · <a href="/skills/detonate-living">Detonate Living</a> · <a href="/skills/eternal-march">Eternal March</a> · <a href="/skills/frostflame-nova">Frostflame Nova</a> · <a href="/skills/grim-pillars">Grim Pillars</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/triskelion-cascade">Русский</a> · <a href="/de/skills/triskelion-cascade">Deutsch</a> · <a href="/fr/skills/triskelion-cascade">Français</a> · <a href="/es/skills/triskelion-cascade">Español</a> · <a href="/pt/skills/triskelion-cascade">Português</a> · <a href="/ko/skills/triskelion-cascade">한국어</a> · <a href="/ja/skills/triskelion-cascade">日本語</a> · <a href="/tw/skills/triskelion-cascade">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Triskelion Cascade</h1><p>Tap into the power of the Triskelion Flame to Empower the next Cascadable Spell you cast at the cost of Runic Ward. The Empowered Spell becomes centred on your location, and Cascades to six areas around you in a Triskelion pattern.</p><ul><li>Spell, Buff</li></ul><h3>About Triskelion Cascade</h3><p>Triskelion Cascade is a skill gem in Path of Exile 2. Compatible supports: 36 of 585.</p><h3>Effect of 20% quality</h3><ul><li>Empowered Skill deals 10% more damage</li></ul><h3>Recommended supports</h3><p><a href="/skills/cooldown-recovery-i">Cooldown Recovery I</a> · <a href="/skills/rapid-casting-i">Rapid Casting I</a> · <a href="/skills/second-wind-i">Second Wind I</a> · <a href="/skills/efficiency-i">Efficiency I</a> · <a href="/skills/efficiency-ii">Efficiency II</a> · <a href="/skills/rapid-casting-ii">Rapid Casting II</a> · <a href="/skills/cooldown-recovery-ii">Cooldown Recovery II</a></p><h3>Similar skills</h3><p><a href="/skills/hollow-shell">Hollow Shell</a> · <a href="/skills/refutation">Refutation</a> · <a href="/skills/animus-exchange">Animus Exchange</a> · <a href="/skills/bitter-dead">Bitter Dead</a> · <a href="/skills/detonate-living">Detonate Living</a> · <a href="/skills/eternal-march">Eternal March</a> · <a href="/skills/frostflame-nova">Frostflame Nova</a> · <a href="/skills/grim-pillars">Grim Pillars</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/triskelion-cascade">Русский</a> · <a href="/de/skills/triskelion-cascade">Deutsch</a> · <a href="/fr/skills/triskelion-cascade">Français</a> · <a href="/es/skills/triskelion-cascade">Español</a> · <a href="/pt/skills/triskelion-cascade">Português</a> · <a href="/tr/skills/triskelion-cascade">Türkçe</a> · <a href="/ko/skills/triskelion-cascade">한국어</a> · <a href="/ja/skills/triskelion-cascade">日本語</a> · <a href="/tw/skills/triskelion-cascade">繁體中文</a> · <a href="/th/skills/triskelion-cascade">ไทย</a></p></main></div>
   </body>
 </html>

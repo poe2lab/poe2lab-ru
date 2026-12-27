@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/devour" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/devour" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/devour" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/devour" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/devour" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/devour" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/devour" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/devour" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/devour" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"吞噬 (Devour)","item":"https://poe2lab.net/tw/skills/devour"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>吞噬</h1><p>變形 成 飛龍型態並吞噬一具屍體或可撲殺的敵人，以及額外的周遭屍體。根據每一吞噬的敵人或屍體數量回復自身生命並獲得一顆暴擊球。如果目標距離夠遠，則會跳躍至目標並對著地位置周遭敵人造成傷害。當以周遭敵人或屍體做為目標時並不會跳躍或重擊。</p><ul><li>攻擊, 變形, 龍, 近戰, 重擊, 範圍效果</li><li>20 級消耗：55 魔力</li></ul><h3>關於吞噬</h3><p>吞噬是 Path of Exile 2 的技能寶石。 可由 5 級以上的未切割寶石切割而成。 相容輔助：247 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>武器傷害</th><th>魔力</th></tr><tr><td>1</td><td>65%</td><td>8</td></tr><tr><td>5</td><td>93%</td><td>13</td></tr><tr><td>10</td><td>128%</td><td>23</td></tr><tr><td>15</td><td>172%</td><td>37</td></tr><tr><td>20</td><td>235%</td><td>55</td></tr></table><h3>20% 品質的效果</h3><ul><li>吞噬屍體時有50%機率獲得視為打倒敵人的藥劑和護符充能</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/soul-drain">魂魄吸取</a> · <a href="/tw/skills/corpse-conservation">屍體保存</a> · <a href="/tw/skills/rapid-attacks-ii">疾速攻擊 II</a> · <a href="/tw/skills/efficiency-ii">效率 II</a> · <a href="/tw/skills/culling-strike-ii">撲殺 II</a> · <a href="/tw/skills/rapid-attacks-i">疾速攻擊 I</a> · <a href="/tw/skills/charge-profusion-i">充能滿盈 I</a> · <a href="/tw/skills/thrill-of-the-kill-i">殺戮渴望 I</a> · <a href="/tw/skills/crater">隕石坑</a> · <a href="/tw/skills/charge-profusion-ii">充能滿盈 II</a> · <a href="/tw/skills/brambleslam">荊棘猛擊</a> · <a href="/tw/skills/gorge">峽谷</a> · <a href="/tw/skills/thrill-of-the-kill-ii">殺戮渴望II</a> · <a href="/tw/skills/charged-sparks">蓄能電球</a> · <a href="/tw/skills/polar-sparks">極性電球</a></p><h3>相似技能</h3><p><a href="/tw/skills/furious-slam">狂暴重擊</a> · <a href="/tw/skills/fury-of-the-mountain">山嶺之怒</a> · <a href="/tw/skills/pounce">猛撲</a> · <a href="/tw/skills/rampage">暴怒</a> · <a href="/tw/skills/wing-blast">翅翼猛襲</a> · <a href="/tw/skills/cross-slash">縱橫劈斬</a> · <a href="/tw/skills/flame-breath">火焰吐息</a> · <a href="/tw/skills/lunar-assault">月光突襲</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/devour">English</a> · <a href="/ru/skills/devour">Русский</a> · <a href="/de/skills/devour">Deutsch</a> · <a href="/fr/skills/devour">Français</a> · <a href="/es/skills/devour">Español</a> · <a href="/pt/skills/devour">Português</a> · <a href="/ko/skills/devour">한국어</a> · <a href="/ja/skills/devour">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>吞噬</h1><p>變形 成 飛龍型態並吞噬一具屍體或可撲殺的敵人，以及額外的周遭屍體。根據每一吞噬的敵人或屍體數量回復自身生命並獲得一顆暴擊球。如果目標距離夠遠，則會跳躍至目標並對著地位置周遭敵人造成傷害。當以周遭敵人或屍體做為目標時並不會跳躍或重擊。</p><ul><li>攻擊, 變形, 龍, 近戰, 重擊, 範圍效果</li><li>20 級消耗：55 魔力</li></ul><h3>關於吞噬</h3><p>吞噬是 Path of Exile 2 的技能寶石。 可由 5 級以上的未切割寶石切割而成。 相容輔助：247 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>武器傷害</th><th>魔力</th></tr><tr><td>1</td><td>65%</td><td>8</td></tr><tr><td>5</td><td>93%</td><td>13</td></tr><tr><td>10</td><td>128%</td><td>23</td></tr><tr><td>15</td><td>172%</td><td>37</td></tr><tr><td>20</td><td>235%</td><td>55</td></tr></table><h3>20% 品質的效果</h3><ul><li>吞噬屍體時有50%機率獲得視為打倒敵人的藥劑和護符充能</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/soul-drain">魂魄吸取</a> · <a href="/tw/skills/corpse-conservation">屍體保存</a> · <a href="/tw/skills/rapid-attacks-ii">疾速攻擊 II</a> · <a href="/tw/skills/efficiency-ii">效率 II</a> · <a href="/tw/skills/culling-strike-ii">撲殺 II</a> · <a href="/tw/skills/rapid-attacks-i">疾速攻擊 I</a> · <a href="/tw/skills/charge-profusion-i">充能滿盈 I</a> · <a href="/tw/skills/thrill-of-the-kill-i">殺戮渴望 I</a> · <a href="/tw/skills/crater">隕石坑</a> · <a href="/tw/skills/charge-profusion-ii">充能滿盈 II</a> · <a href="/tw/skills/brambleslam">荊棘猛擊</a> · <a href="/tw/skills/gorge">峽谷</a> · <a href="/tw/skills/thrill-of-the-kill-ii">殺戮渴望II</a> · <a href="/tw/skills/charged-sparks">蓄能電球</a> · <a href="/tw/skills/polar-sparks">極性電球</a></p><h3>相似技能</h3><p><a href="/tw/skills/furious-slam">狂暴重擊</a> · <a href="/tw/skills/fury-of-the-mountain">山嶺之怒</a> · <a href="/tw/skills/pounce">猛撲</a> · <a href="/tw/skills/rampage">暴怒</a> · <a href="/tw/skills/wing-blast">翅翼猛襲</a> · <a href="/tw/skills/cross-slash">縱橫劈斬</a> · <a href="/tw/skills/flame-breath">火焰吐息</a> · <a href="/tw/skills/lunar-assault">月光突襲</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/devour">English</a> · <a href="/ru/skills/devour">Русский</a> · <a href="/de/skills/devour">Deutsch</a> · <a href="/fr/skills/devour">Français</a> · <a href="/es/skills/devour">Español</a> · <a href="/pt/skills/devour">Português</a> · <a href="/tr/skills/devour">Türkçe</a> · <a href="/ko/skills/devour">한국어</a> · <a href="/ja/skills/devour">日本語</a> · <a href="/th/skills/devour">ไทย</a></p></main></div>
   </body>
 </html>

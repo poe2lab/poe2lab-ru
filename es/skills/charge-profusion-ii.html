@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/charge-profusion-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/charge-profusion-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/charge-profusion-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/charge-profusion-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/charge-profusion-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/charge-profusion-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/charge-profusion-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/charge-profusion-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/charge-profusion-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Profusión de cargas II (Charge Profusion II)","item":"https://poe2lab.net/es/skills/charge-profusion-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Profusión de cargas II</h1><p>Asiste habilidades que pueden generar cargas para otorgarles una probabilidad de generar una carga adicional cuando lo hacen, así como una probabilidad de generar una carga adicional de un tipo aleatorio.</p><ul><li>Las habilidades asistidas tienen un 30% de probabilidad de / otorgar una carga adicional</li><li>Las habilidades asistidas tienen un 15% de probabilidad de / otorgar una carga aleatoria adicional</li></ul><h3>Sobre Profusión de cargas II</h3><p>Profusión de cargas II es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 5. Sirve para 15 de 314 habilidades.</p><h3>Otros grados de esta asistencia</h3><p><a href="/es/skills/charge-profusion-i">Profusión de cargas I</a></p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/blood-rage">Furia de sangre</a> · <a href="/es/skills/combat-frenzy">Frenesí de combate</a> · <a href="/es/skills/cull-the-weak">Acabar con el débil</a> · <a href="/es/skills/devour">Devorar</a> · <a href="/es/skills/killing-palm">Palma mortal</a> · <a href="/es/skills/lingering-illusion">Ilusión persistente</a> · <a href="/es/skills/magma-barrier">Barrera de magma</a> · <a href="/es/skills/profane-ritual">Ritual profano</a> · <a href="/es/skills/rending-dash">Finta desgarradora</a> · <a href="/es/skills/siphoning-strike">Golpe de sustracción</a> · <a href="/es/skills/snipers-mark">Señal del tirador</a> · <a href="/es/skills/wing-blast">Explosión alada</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/charge-profusion-ii">English</a> · <a href="/ru/skills/charge-profusion-ii">Русский</a> · <a href="/de/skills/charge-profusion-ii">Deutsch</a> · <a href="/fr/skills/charge-profusion-ii">Français</a> · <a href="/pt/skills/charge-profusion-ii">Português</a> · <a href="/ko/skills/charge-profusion-ii">한국어</a> · <a href="/ja/skills/charge-profusion-ii">日本語</a> · <a href="/tw/skills/charge-profusion-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Profusión de cargas II</h1><p>Asiste habilidades que pueden generar cargas para otorgarles una probabilidad de generar una carga adicional cuando lo hacen, así como una probabilidad de generar una carga adicional de un tipo aleatorio.</p><ul><li>Las habilidades asistidas tienen un 30% de probabilidad de / otorgar una carga adicional</li><li>Las habilidades asistidas tienen un 15% de probabilidad de / otorgar una carga aleatoria adicional</li></ul><h3>Sobre Profusión de cargas II</h3><p>Profusión de cargas II es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 5. Sirve para 15 de 314 habilidades.</p><h3>Otros grados de esta asistencia</h3><p><a href="/es/skills/charge-profusion-i">Profusión de cargas I</a></p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/blood-rage">Furia de sangre</a> · <a href="/es/skills/combat-frenzy">Frenesí de combate</a> · <a href="/es/skills/cull-the-weak">Acabar con el débil</a> · <a href="/es/skills/devour">Devorar</a> · <a href="/es/skills/killing-palm">Palma mortal</a> · <a href="/es/skills/lingering-illusion">Ilusión persistente</a> · <a href="/es/skills/magma-barrier">Barrera de magma</a> · <a href="/es/skills/profane-ritual">Ritual profano</a> · <a href="/es/skills/rending-dash">Finta desgarradora</a> · <a href="/es/skills/siphoning-strike">Golpe de sustracción</a> · <a href="/es/skills/snipers-mark">Señal del tirador</a> · <a href="/es/skills/wing-blast">Explosión alada</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/charge-profusion-ii">English</a> · <a href="/ru/skills/charge-profusion-ii">Русский</a> · <a href="/de/skills/charge-profusion-ii">Deutsch</a> · <a href="/fr/skills/charge-profusion-ii">Français</a> · <a href="/pt/skills/charge-profusion-ii">Português</a> · <a href="/tr/skills/charge-profusion-ii">Türkçe</a> · <a href="/ko/skills/charge-profusion-ii">한국어</a> · <a href="/ja/skills/charge-profusion-ii">日本語</a> · <a href="/tw/skills/charge-profusion-ii">繁體中文</a> · <a href="/th/skills/charge-profusion-ii">ไทย</a></p></main></div>
   </body>
 </html>

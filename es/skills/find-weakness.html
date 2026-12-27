@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/find-weakness" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/find-weakness" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/find-weakness" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/find-weakness" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/find-weakness" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/find-weakness" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/find-weakness" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/find-weakness" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/find-weakness" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Encontrar debilidad (Find Weakness)","item":"https://poe2lab.net/es/skills/find-weakness"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Encontrar debilidad</h1><p>Asiste cualquier habilidad que impacte para que aplique debilidad crítica a los objetivos que tienen la vida llena.</p><ul><li>Las habilidades asistidas aplican 5 de debilidad crítica al impactar a los enemigos que tienen la vida llena</li></ul><h3>Sobre Encontrar debilidad</h3><p>Encontrar debilidad es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 1. Sirve para 186 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/blade-of-night">Filo de la noche</a> · <a href="/es/skills/eye-of-winter">Ojo del invierno</a> · <a href="/es/skills/frost-bomb">Bomba de escarcha</a> · <a href="/es/skills/frost-darts">Dardos de escarcha</a> · <a href="/es/skills/shadow-assault">Asalto sombrío</a> · <a href="/es/skills/skewer">Ensartar</a> · <a href="/es/skills/viper-strike">Golpe de víbora</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/find-weakness">English</a> · <a href="/ru/skills/find-weakness">Русский</a> · <a href="/de/skills/find-weakness">Deutsch</a> · <a href="/fr/skills/find-weakness">Français</a> · <a href="/pt/skills/find-weakness">Português</a> · <a href="/ko/skills/find-weakness">한국어</a> · <a href="/ja/skills/find-weakness">日本語</a> · <a href="/tw/skills/find-weakness">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Encontrar debilidad</h1><p>Asiste cualquier habilidad que impacte para que aplique debilidad crítica a los objetivos que tienen la vida llena.</p><ul><li>Las habilidades asistidas aplican 5 de debilidad crítica al impactar a los enemigos que tienen la vida llena</li></ul><h3>Sobre Encontrar debilidad</h3><p>Encontrar debilidad es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 1. Sirve para 186 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/blade-of-night">Filo de la noche</a> · <a href="/es/skills/eye-of-winter">Ojo del invierno</a> · <a href="/es/skills/frost-bomb">Bomba de escarcha</a> · <a href="/es/skills/frost-darts">Dardos de escarcha</a> · <a href="/es/skills/shadow-assault">Asalto sombrío</a> · <a href="/es/skills/skewer">Ensartar</a> · <a href="/es/skills/viper-strike">Golpe de víbora</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/find-weakness">English</a> · <a href="/ru/skills/find-weakness">Русский</a> · <a href="/de/skills/find-weakness">Deutsch</a> · <a href="/fr/skills/find-weakness">Français</a> · <a href="/pt/skills/find-weakness">Português</a> · <a href="/tr/skills/find-weakness">Türkçe</a> · <a href="/ko/skills/find-weakness">한국어</a> · <a href="/ja/skills/find-weakness">日本語</a> · <a href="/tw/skills/find-weakness">繁體中文</a> · <a href="/th/skills/find-weakness">ไทย</a></p></main></div>
   </body>
 </html>

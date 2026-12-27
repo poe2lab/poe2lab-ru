@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/zerphis-infamy" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/zerphis-infamy" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/zerphis-infamy" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/zerphis-infamy" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/zerphis-infamy" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/zerphis-infamy" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/zerphis-infamy" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/zerphis-infamy" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/zerphis-infamy" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Infamie de Zerphi (Zerphi's Infamy)","item":"https://poe2lab.net/fr/skills/zerphis-infamy"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Infamie de Zerphi</h1><p>Modifie les Attaques et les Cris de guerre que vous utilisez vous-même. Les Aptitudes modifiées obtiennent un prérequis de Gloire, et génèrent de la Gloire lorsque vous utilisez de la Vie pour des Aptitudes. Les Aptitudes modifiées infligent davantage de dégâts et ont une augmentation significative de zone d'effet.</p><ul><li>Les Aptitudes modifiées nécessitent 50 de Gloire pour être utilisées</li><li>Les Aptitudes modifiées gagnent un montant de Gloire équivalent à 5% de la Vie dépensée avec d'autres Aptitudes</li><li>Les Aptitudes modifiées ont 50% d'Augmentation de Zone d'effet</li><li>Les Aptitudes modifiées ont 50% Davantage de Dégâts</li></ul><h3>À propos : Infamie de Zerphi</h3><p>Infamie de Zerphi est un soutien de Lignage de Path of Exile 2 : un build ne peut en avoir qu'un exemplaire. Convient à 157 aptitudes sur 314.</p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/zerphis-infamy">English</a> · <a href="/ru/skills/zerphis-infamy">Русский</a> · <a href="/de/skills/zerphis-infamy">Deutsch</a> · <a href="/es/skills/zerphis-infamy">Español</a> · <a href="/pt/skills/zerphis-infamy">Português</a> · <a href="/ko/skills/zerphis-infamy">한국어</a> · <a href="/ja/skills/zerphis-infamy">日本語</a> · <a href="/tw/skills/zerphis-infamy">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Infamie de Zerphi</h1><p>Modifie les Attaques et les Cris de guerre que vous utilisez vous-même. Les Aptitudes modifiées obtiennent un prérequis de Gloire, et génèrent de la Gloire lorsque vous utilisez de la Vie pour des Aptitudes. Les Aptitudes modifiées infligent davantage de dégâts et ont une augmentation significative de zone d'effet.</p><ul><li>Les Aptitudes modifiées nécessitent 50 de Gloire pour être utilisées</li><li>Les Aptitudes modifiées gagnent un montant de Gloire équivalent à 5% de la Vie dépensée avec d'autres Aptitudes</li><li>Les Aptitudes modifiées ont 50% d'Augmentation de Zone d'effet</li><li>Les Aptitudes modifiées ont 50% Davantage de Dégâts</li></ul><h3>À propos : Infamie de Zerphi</h3><p>Infamie de Zerphi est un soutien de Lignage de Path of Exile 2 : un build ne peut en avoir qu'un exemplaire. Convient à 157 aptitudes sur 314.</p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/zerphis-infamy">English</a> · <a href="/ru/skills/zerphis-infamy">Русский</a> · <a href="/de/skills/zerphis-infamy">Deutsch</a> · <a href="/es/skills/zerphis-infamy">Español</a> · <a href="/pt/skills/zerphis-infamy">Português</a> · <a href="/tr/skills/zerphis-infamy">Türkçe</a> · <a href="/ko/skills/zerphis-infamy">한국어</a> · <a href="/ja/skills/zerphis-infamy">日本語</a> · <a href="/tw/skills/zerphis-infamy">繁體中文</a> · <a href="/th/skills/zerphis-infamy">ไทย</a></p></main></div>
   </body>
 </html>

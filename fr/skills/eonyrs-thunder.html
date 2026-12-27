@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/eonyrs-thunder" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/eonyrs-thunder" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/eonyrs-thunder" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/eonyrs-thunder" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/eonyrs-thunder" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/eonyrs-thunder" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/eonyrs-thunder" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/eonyrs-thunder" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/eonyrs-thunder" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Tonnerre d'Éonyr (Eonyr's Thunder)","item":"https://poe2lab.net/fr/skills/eonyrs-thunder"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Tonnerre d'Éonyr</h1><p>Modifie n'importe quelle Aptitude qui Touche, permettant à ses dégâts de Foudre de Foudroyer les cibles, mais l'empêchant d'infliger l'Électrocution. Les cibles tuées alors qu'elles sont Foudroyées par les Aptitudes modifiées explosent, infligeant un pourcentage de leur Vie maximale sous forme de dégâts de Foudre.</p><ul><li>Les Aptitudes modifiées ne peuvent pas Électrocuter</li><li>Les Dégâts de Foudre des Aptitudes modifiées Contribuent à l'Accumulation du Foudroiement</li><li>Les Ennemis Foudroyés par les Aptitudes modifiées Déclenchent Fulmination voltaïque en mourant</li></ul><h3>À propos : Tonnerre d'Éonyr</h3><p>Tonnerre d'Éonyr est un soutien de Lignage de Path of Exile 2 : un build ne peut en avoir qu'un exemplaire. Convient à 186 aptitudes sur 314.</p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/eonyrs-thunder">English</a> · <a href="/ru/skills/eonyrs-thunder">Русский</a> · <a href="/de/skills/eonyrs-thunder">Deutsch</a> · <a href="/es/skills/eonyrs-thunder">Español</a> · <a href="/pt/skills/eonyrs-thunder">Português</a> · <a href="/ko/skills/eonyrs-thunder">한국어</a> · <a href="/ja/skills/eonyrs-thunder">日本語</a> · <a href="/tw/skills/eonyrs-thunder">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Tonnerre d'Éonyr</h1><p>Modifie n'importe quelle Aptitude qui Touche, permettant à ses dégâts de Foudre de Foudroyer les cibles, mais l'empêchant d'infliger l'Électrocution. Les cibles tuées alors qu'elles sont Foudroyées par les Aptitudes modifiées explosent, infligeant un pourcentage de leur Vie maximale sous forme de dégâts de Foudre.</p><ul><li>Les Aptitudes modifiées ne peuvent pas Électrocuter</li><li>Les Dégâts de Foudre des Aptitudes modifiées Contribuent à l'Accumulation du Foudroiement</li><li>Les Ennemis Foudroyés par les Aptitudes modifiées Déclenchent Fulmination voltaïque en mourant</li></ul><h3>À propos : Tonnerre d'Éonyr</h3><p>Tonnerre d'Éonyr est un soutien de Lignage de Path of Exile 2 : un build ne peut en avoir qu'un exemplaire. Convient à 186 aptitudes sur 314.</p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/eonyrs-thunder">English</a> · <a href="/ru/skills/eonyrs-thunder">Русский</a> · <a href="/de/skills/eonyrs-thunder">Deutsch</a> · <a href="/es/skills/eonyrs-thunder">Español</a> · <a href="/pt/skills/eonyrs-thunder">Português</a> · <a href="/tr/skills/eonyrs-thunder">Türkçe</a> · <a href="/ko/skills/eonyrs-thunder">한국어</a> · <a href="/ja/skills/eonyrs-thunder">日本語</a> · <a href="/tw/skills/eonyrs-thunder">繁體中文</a> · <a href="/th/skills/eonyrs-thunder">ไทย</a></p></main></div>
   </body>
 </html>

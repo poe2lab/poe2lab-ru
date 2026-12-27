@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/tectonic-ground" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/tectonic-ground" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/tectonic-ground" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/tectonic-ground" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/tectonic-ground" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/tectonic-ground" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/tectonic-ground" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/tectonic-ground" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/tectonic-ground" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Tektonischer Boden (Tectonic Ground)","item":"https://poe2lab.net/de/skills/tectonic-ground"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Tektonischer Boden</h1><p>Unterstützt Hieb-Fertigkeiten und bewirkt, dass deren Nachbeben stellenweise zerklüfteten Boden erzeugen.</p><ul><li>Von unterstützten Fertigkeiten verursachte Nachbeben erzeugen zerklüfteten Boden</li></ul><h3>Über Tektonischer Boden</h3><p>Tektonischer Boden ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 5. Passt zu 19 von 314 Fertigkeiten.</p><h3>Passt zu Fertigkeiten</h3><p><a href="/de/skills/devour">Verschlingen</a> · <a href="/de/skills/earthquake">Erdbeben</a> · <a href="/de/skills/earthshatter">Erdspalter</a> · <a href="/de/skills/falling-thunder">Donnergrollen</a> · <a href="/de/skills/forge-hammer">Schmiedehammer</a> · <a href="/de/skills/furious-slam">Wütender Hieb</a> · <a href="/de/skills/fury-of-the-mountain">Wut des Berges</a> · <a href="/de/skills/hammer-of-the-gods">Hammer der Götter</a> · <a href="/de/skills/leap-slam">Sprunghieb</a> · <a href="/de/skills/molten-forge">Glühender Amboss</a> · <a href="/de/skills/pounce">Sprung</a> · <a href="/de/skills/rampage">Wüten</a> · <a href="/de/skills/rolling-slam">Rollender Hieb</a> · <a href="/de/skills/stampede">Stampede</a> · <a href="/de/skills/sunder">Verwüsten</a> · <a href="/de/skills/supercharged-slam">Supergeladener Hieb</a> · <a href="/de/skills/thunderous-leap">Tosender Sprung</a> · <a href="/de/skills/vaulting-impact">Sprungeinschlag</a> · <a href="/de/skills/volcanic-fissure">Vulkanische Spalte</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/tectonic-ground">English</a> · <a href="/ru/skills/tectonic-ground">Русский</a> · <a href="/fr/skills/tectonic-ground">Français</a> · <a href="/es/skills/tectonic-ground">Español</a> · <a href="/pt/skills/tectonic-ground">Português</a> · <a href="/ko/skills/tectonic-ground">한국어</a> · <a href="/ja/skills/tectonic-ground">日本語</a> · <a href="/tw/skills/tectonic-ground">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Tektonischer Boden</h1><p>Unterstützt Hieb-Fertigkeiten und bewirkt, dass deren Nachbeben stellenweise zerklüfteten Boden erzeugen.</p><ul><li>Von unterstützten Fertigkeiten verursachte Nachbeben erzeugen zerklüfteten Boden</li></ul><h3>Über Tektonischer Boden</h3><p>Tektonischer Boden ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 5. Passt zu 19 von 314 Fertigkeiten.</p><h3>Passt zu Fertigkeiten</h3><p><a href="/de/skills/devour">Verschlingen</a> · <a href="/de/skills/earthquake">Erdbeben</a> · <a href="/de/skills/earthshatter">Erdspalter</a> · <a href="/de/skills/falling-thunder">Donnergrollen</a> · <a href="/de/skills/forge-hammer">Schmiedehammer</a> · <a href="/de/skills/furious-slam">Wütender Hieb</a> · <a href="/de/skills/fury-of-the-mountain">Wut des Berges</a> · <a href="/de/skills/hammer-of-the-gods">Hammer der Götter</a> · <a href="/de/skills/leap-slam">Sprunghieb</a> · <a href="/de/skills/molten-forge">Glühender Amboss</a> · <a href="/de/skills/pounce">Sprung</a> · <a href="/de/skills/rampage">Wüten</a> · <a href="/de/skills/rolling-slam">Rollender Hieb</a> · <a href="/de/skills/stampede">Stampede</a> · <a href="/de/skills/sunder">Verwüsten</a> · <a href="/de/skills/supercharged-slam">Supergeladener Hieb</a> · <a href="/de/skills/thunderous-leap">Tosender Sprung</a> · <a href="/de/skills/vaulting-impact">Sprungeinschlag</a> · <a href="/de/skills/volcanic-fissure">Vulkanische Spalte</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/tectonic-ground">English</a> · <a href="/ru/skills/tectonic-ground">Русский</a> · <a href="/fr/skills/tectonic-ground">Français</a> · <a href="/es/skills/tectonic-ground">Español</a> · <a href="/pt/skills/tectonic-ground">Português</a> · <a href="/tr/skills/tectonic-ground">Türkçe</a> · <a href="/ko/skills/tectonic-ground">한국어</a> · <a href="/ja/skills/tectonic-ground">日本語</a> · <a href="/tw/skills/tectonic-ground">繁體中文</a> · <a href="/th/skills/tectonic-ground">ไทย</a></p></main></div>
   </body>
 </html>

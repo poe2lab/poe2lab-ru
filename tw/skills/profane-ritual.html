@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/profane-ritual" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/profane-ritual" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/profane-ritual" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/profane-ritual" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/profane-ritual" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/profane-ritual" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/profane-ritual" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/profane-ritual" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/profane-ritual" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"瀆神祭祀 (Profane Ritual)","item":"https://poe2lab.net/tw/skills/profane-ritual"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>瀆神祭祀</h1><p>以粗陋符文標記一具屍體，對周圍敵人造成混沌持續傷害。祭祀結束後會消耗該屍體，而你會獲得一個暴擊球。</p><ul><li>法術, 範圍效果, 混沌, 持續時間, 可重複</li><li>20 級消耗：65 魔力</li></ul><h3>關於瀆神祭祀</h3><p>瀆神祭祀是 Path of Exile 2 的技能寶石。 可由 7 級以上的未切割寶石切割而成。 相容輔助：72 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>魔力</th></tr><tr><td>1</td><td>6</td></tr><tr><td>5</td><td>11</td></tr><tr><td>10</td><td>22</td></tr><tr><td>15</td><td>39</td></tr><tr><td>20</td><td>65</td></tr></table><h3>20% 品質的效果</h3><ul><li>消耗的屍體有10%的機率不會被摧毀</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/spell-cascade">秘能爆發</a> · <a href="/tw/skills/charge-profusion-i">充能滿盈 I</a> · <a href="/tw/skills/rapid-casting-i">疾速施法 I</a> · <a href="/tw/skills/acrimony">毒辣</a> · <a href="/tw/skills/intense-agony">劇烈苦痛</a> · <a href="/tw/skills/corpse-conservation">屍體保存</a> · <a href="/tw/skills/derange">精神錯亂</a> · <a href="/tw/skills/rapid-casting-ii">疾速施法 II</a> · <a href="/tw/skills/charge-profusion-ii">充能滿盈 II</a> · <a href="/tw/skills/chaos-mastery">混沌專精</a> · <a href="/tw/skills/charged-sparks">蓄能電球</a> · <a href="/tw/skills/decay">衰敗</a> · <a href="/tw/skills/magnified-area-ii">增幅光環 II</a> · <a href="/tw/skills/polar-sparks">極性電球</a></p><h3>相似技能</h3><p><a href="/tw/skills/contagion">瘟疫</a> · <a href="/tw/skills/despair">絕望</a> · <a href="/tw/skills/bone-cage">骨牢</a> · <a href="/tw/skills/dark-effigy">黑暗雕像</a> · <a href="/tw/skills/enfeeble">衰弱</a> · <a href="/tw/skills/essence-drain">靈魂吸取</a> · <a href="/tw/skills/hexblast">咒術枯萎</a> · <a href="/tw/skills/soul-extraction">靈魂抽取</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/profane-ritual">English</a> · <a href="/ru/skills/profane-ritual">Русский</a> · <a href="/de/skills/profane-ritual">Deutsch</a> · <a href="/fr/skills/profane-ritual">Français</a> · <a href="/es/skills/profane-ritual">Español</a> · <a href="/pt/skills/profane-ritual">Português</a> · <a href="/ko/skills/profane-ritual">한국어</a> · <a href="/ja/skills/profane-ritual">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>瀆神祭祀</h1><p>以粗陋符文標記一具屍體，對周圍敵人造成混沌持續傷害。祭祀結束後會消耗該屍體，而你會獲得一個暴擊球。</p><ul><li>法術, 範圍效果, 混沌, 持續時間, 可重複</li><li>20 級消耗：65 魔力</li></ul><h3>關於瀆神祭祀</h3><p>瀆神祭祀是 Path of Exile 2 的技能寶石。 可由 7 級以上的未切割寶石切割而成。 相容輔助：72 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>魔力</th></tr><tr><td>1</td><td>6</td></tr><tr><td>5</td><td>11</td></tr><tr><td>10</td><td>22</td></tr><tr><td>15</td><td>39</td></tr><tr><td>20</td><td>65</td></tr></table><h3>20% 品質的效果</h3><ul><li>消耗的屍體有10%的機率不會被摧毀</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/spell-cascade">秘能爆發</a> · <a href="/tw/skills/charge-profusion-i">充能滿盈 I</a> · <a href="/tw/skills/rapid-casting-i">疾速施法 I</a> · <a href="/tw/skills/acrimony">毒辣</a> · <a href="/tw/skills/intense-agony">劇烈苦痛</a> · <a href="/tw/skills/corpse-conservation">屍體保存</a> · <a href="/tw/skills/derange">精神錯亂</a> · <a href="/tw/skills/rapid-casting-ii">疾速施法 II</a> · <a href="/tw/skills/charge-profusion-ii">充能滿盈 II</a> · <a href="/tw/skills/chaos-mastery">混沌專精</a> · <a href="/tw/skills/charged-sparks">蓄能電球</a> · <a href="/tw/skills/decay">衰敗</a> · <a href="/tw/skills/magnified-area-ii">增幅光環 II</a> · <a href="/tw/skills/polar-sparks">極性電球</a></p><h3>相似技能</h3><p><a href="/tw/skills/contagion">瘟疫</a> · <a href="/tw/skills/despair">絕望</a> · <a href="/tw/skills/bone-cage">骨牢</a> · <a href="/tw/skills/dark-effigy">黑暗雕像</a> · <a href="/tw/skills/enfeeble">衰弱</a> · <a href="/tw/skills/essence-drain">靈魂吸取</a> · <a href="/tw/skills/hexblast">咒術枯萎</a> · <a href="/tw/skills/soul-extraction">靈魂抽取</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/profane-ritual">English</a> · <a href="/ru/skills/profane-ritual">Русский</a> · <a href="/de/skills/profane-ritual">Deutsch</a> · <a href="/fr/skills/profane-ritual">Français</a> · <a href="/es/skills/profane-ritual">Español</a> · <a href="/pt/skills/profane-ritual">Português</a> · <a href="/tr/skills/profane-ritual">Türkçe</a> · <a href="/ko/skills/profane-ritual">한국어</a> · <a href="/ja/skills/profane-ritual">日本語</a> · <a href="/th/skills/profane-ritual">ไทย</a></p></main></div>
   </body>
 </html>

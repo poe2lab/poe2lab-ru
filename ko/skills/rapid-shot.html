@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/rapid-shot" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/rapid-shot" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/rapid-shot" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/rapid-shot" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/rapid-shot" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/rapid-shot" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/rapid-shot" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/rapid-shot" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/rapid-shot" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"신속한 사격 (Rapid Shot)","item":"https://poe2lab.net/ko/skills/rapid-shot"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>신속한 사격</h1><p>가열된 볼트를 탑재한 대형 탄창을 석궁에 장전합니다. 발사하는 동안 석궁에 열기가 축적됩니다. 다른 스킬들이 열기를 소모하여 추가 혜택을 볼 수 있습니다. 이 스킬을 다시 사용하면 탄창을 재장전합니다.</p><ul><li>공격, 탄약, 투사체, 화염</li></ul><h3>신속한 사격 정보</h3><p>신속한 사격 — Path of Exile 2의 스킬 젬입니다. 5레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 202개.</p><h3>추천 보조</h3><p><a href="/ko/skills/multishot-i">다중 사격 I</a> · <a href="/ko/skills/fire-attunement">화염 조율</a> · <a href="/ko/skills/rapid-attacks-i">빠른 공격 I</a> · <a href="/ko/skills/fresh-clip">새 탄창</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/gambleshot">도박 사격</a> · <a href="/ko/skills/mobility">기동성</a> · <a href="/ko/skills/rapid-clip">신속한 탄창</a> · <a href="/ko/skills/inferno">지옥불</a> · <a href="/ko/skills/nimble-reload">가뿐한 재장전</a> · <a href="/ko/skills/multishot-ii">다중 사격 II</a> · <a href="/ko/skills/pierce-iii">관통 III</a> · <a href="/ko/skills/stoicism-ii">극기 II</a> · <a href="/ko/skills/immolate">번제</a> · <a href="/ko/skills/measured-ammo-conservation">계획적인 탄약 보존</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/explosive-shot">폭발성 사격</a> · <a href="/ko/skills/incendiary-shot">소이 사격</a> · <a href="/ko/skills/armour-piercing-rounds">방어구 관통 탄환</a> · <a href="/ko/skills/cluster-grenade">집속 유탄</a> · <a href="/ko/skills/explosive-grenade">폭발 유탄</a> · <a href="/ko/skills/fragmentation-rounds">파편 탄환</a> · <a href="/ko/skills/galvanic-rounds">충격 탄환</a> · <a href="/ko/skills/gas-grenade">가스 유탄</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/rapid-shot">English</a> · <a href="/ru/skills/rapid-shot">Русский</a> · <a href="/de/skills/rapid-shot">Deutsch</a> · <a href="/fr/skills/rapid-shot">Français</a> · <a href="/es/skills/rapid-shot">Español</a> · <a href="/pt/skills/rapid-shot">Português</a> · <a href="/ja/skills/rapid-shot">日本語</a> · <a href="/tw/skills/rapid-shot">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>신속한 사격</h1><p>가열된 볼트를 탑재한 대형 탄창을 석궁에 장전합니다. 발사하는 동안 석궁에 열기가 축적됩니다. 다른 스킬들이 열기를 소모하여 추가 혜택을 볼 수 있습니다. 이 스킬을 다시 사용하면 탄창을 재장전합니다.</p><ul><li>공격, 탄약, 투사체, 화염</li></ul><h3>신속한 사격 정보</h3><p>신속한 사격 — Path of Exile 2의 스킬 젬입니다. 5레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 202개.</p><h3>추천 보조</h3><p><a href="/ko/skills/multishot-i">다중 사격 I</a> · <a href="/ko/skills/fire-attunement">화염 조율</a> · <a href="/ko/skills/rapid-attacks-i">빠른 공격 I</a> · <a href="/ko/skills/fresh-clip">새 탄창</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/gambleshot">도박 사격</a> · <a href="/ko/skills/mobility">기동성</a> · <a href="/ko/skills/rapid-clip">신속한 탄창</a> · <a href="/ko/skills/inferno">지옥불</a> · <a href="/ko/skills/nimble-reload">가뿐한 재장전</a> · <a href="/ko/skills/multishot-ii">다중 사격 II</a> · <a href="/ko/skills/pierce-iii">관통 III</a> · <a href="/ko/skills/stoicism-ii">극기 II</a> · <a href="/ko/skills/immolate">번제</a> · <a href="/ko/skills/measured-ammo-conservation">계획적인 탄약 보존</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/explosive-shot">폭발성 사격</a> · <a href="/ko/skills/incendiary-shot">소이 사격</a> · <a href="/ko/skills/armour-piercing-rounds">방어구 관통 탄환</a> · <a href="/ko/skills/cluster-grenade">집속 유탄</a> · <a href="/ko/skills/explosive-grenade">폭발 유탄</a> · <a href="/ko/skills/fragmentation-rounds">파편 탄환</a> · <a href="/ko/skills/galvanic-rounds">충격 탄환</a> · <a href="/ko/skills/gas-grenade">가스 유탄</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/rapid-shot">English</a> · <a href="/ru/skills/rapid-shot">Русский</a> · <a href="/de/skills/rapid-shot">Deutsch</a> · <a href="/fr/skills/rapid-shot">Français</a> · <a href="/es/skills/rapid-shot">Español</a> · <a href="/pt/skills/rapid-shot">Português</a> · <a href="/tr/skills/rapid-shot">Türkçe</a> · <a href="/ja/skills/rapid-shot">日本語</a> · <a href="/tw/skills/rapid-shot">繁體中文</a> · <a href="/th/skills/rapid-shot">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/grim-feast" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/grim-feast" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/grim-feast" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/grim-feast" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/grim-feast" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/grim-feast" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/grim-feast" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/grim-feast" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/grim-feast" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Festín sombrío (Grim Feast)","item":"https://poe2lab.net/es/skills/grim-feast"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Festín sombrío</h1><p>Mientras está activa, tus esbirros que reviven almacenan un porcentaje de su vida máxima en un remanente sombrío recolectable al morir. Si usas Resurrección sombría, se consumirá la vida que has recolectado para revivir a los esbirros que han muerto con hasta esa cantidad de vida total.</p><ul><li>Efecto beneficioso, Hechizo, Esbirro, Persistente, Remanente</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Festín sombrío</h3><p>Festín sombrío es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 4 o superior. Asistencias compatibles: 45 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Los remanentes almacenan el 5% de la vida máxima de los esbirros</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/clarity-i">Claridad I</a> · <a href="/es/skills/harmonic-remnants-i">Remanentes armónicos I</a> · <a href="/es/skills/remnant-potency">Potencia de remanentes</a> · <a href="/es/skills/abundant-remnants-i">Remanentes abundantes I</a> · <a href="/es/skills/abundant-remnants-ii">Remanentes abundantes II</a> · <a href="/es/skills/remnant-resonance">Resonancia de remanentes</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/cast-on-minion-death">Lanzar con muerte de esbirro</a> · <a href="/es/skills/raging-spirits">Espíritus encolerizados</a> · <a href="/es/skills/ravenous-swarm">Enjambre voraz</a> · <a href="/es/skills/sacrifice">Sacrificio</a> · <a href="/es/skills/barrier-invocation">Conjuración de barrera</a> · <a href="/es/skills/bind-spectre">Vincular espectro</a> · <a href="/es/skills/blasphemy">Blasfemia</a> · <a href="/es/skills/cast-on-critical">Lanzar al infligir impactos críticos</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/grim-feast">English</a> · <a href="/ru/skills/grim-feast">Русский</a> · <a href="/de/skills/grim-feast">Deutsch</a> · <a href="/fr/skills/grim-feast">Français</a> · <a href="/pt/skills/grim-feast">Português</a> · <a href="/ko/skills/grim-feast">한국어</a> · <a href="/ja/skills/grim-feast">日本語</a> · <a href="/tw/skills/grim-feast">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Festín sombrío</h1><p>Mientras está activa, tus esbirros que reviven almacenan un porcentaje de su vida máxima en un remanente sombrío recolectable al morir. Si usas Resurrección sombría, se consumirá la vida que has recolectado para revivir a los esbirros que han muerto con hasta esa cantidad de vida total.</p><ul><li>Efecto beneficioso, Hechizo, Esbirro, Persistente, Remanente</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Festín sombrío</h3><p>Festín sombrío es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 4 o superior. Asistencias compatibles: 45 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Los remanentes almacenan el 5% de la vida máxima de los esbirros</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/clarity-i">Claridad I</a> · <a href="/es/skills/harmonic-remnants-i">Remanentes armónicos I</a> · <a href="/es/skills/remnant-potency">Potencia de remanentes</a> · <a href="/es/skills/abundant-remnants-i">Remanentes abundantes I</a> · <a href="/es/skills/abundant-remnants-ii">Remanentes abundantes II</a> · <a href="/es/skills/remnant-resonance">Resonancia de remanentes</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/cast-on-minion-death">Lanzar con muerte de esbirro</a> · <a href="/es/skills/raging-spirits">Espíritus encolerizados</a> · <a href="/es/skills/ravenous-swarm">Enjambre voraz</a> · <a href="/es/skills/sacrifice">Sacrificio</a> · <a href="/es/skills/barrier-invocation">Conjuración de barrera</a> · <a href="/es/skills/bind-spectre">Vincular espectro</a> · <a href="/es/skills/blasphemy">Blasfemia</a> · <a href="/es/skills/cast-on-critical">Lanzar al infligir impactos críticos</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/grim-feast">English</a> · <a href="/ru/skills/grim-feast">Русский</a> · <a href="/de/skills/grim-feast">Deutsch</a> · <a href="/fr/skills/grim-feast">Français</a> · <a href="/pt/skills/grim-feast">Português</a> · <a href="/tr/skills/grim-feast">Türkçe</a> · <a href="/ko/skills/grim-feast">한국어</a> · <a href="/ja/skills/grim-feast">日本語</a> · <a href="/tw/skills/grim-feast">繁體中文</a> · <a href="/th/skills/grim-feast">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/herald-of-plague" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/herald-of-plague" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/herald-of-plague" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/herald-of-plague" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/herald-of-plague" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/herald-of-plague" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/herald-of-plague" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/herald-of-plague" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/herald-of-plague" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Heraldo de plaga (Herald of Plague)","item":"https://poe2lab.net/es/skills/herald-of-plague"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Heraldo de plaga</h1><p>Mientras está activo, si matas a un enemigo envenenado, su veneno se propaga a otros enemigos cercanos y tiene una probabilidad de entumecerlos también.</p><ul><li>Efecto beneficioso, Persistente, Caos, Heraldo</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Heraldo de plaga</h3><p>Heraldo de plaga es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 8 o superior. Asistencias compatibles: 35 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>20% de probabilidad de entumecer a los enemigos al propagarles veneno</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/precision-i">Exactitud I</a> · <a href="/es/skills/vitality-i">Vitalidad I</a> · <a href="/es/skills/herbalism-i">Herbología I</a> · <a href="/es/skills/direstrike-i">Golpe desesperado I</a> · <a href="/es/skills/cannibalism-i">Canibalismo I</a> · <a href="/es/skills/warm-blooded">Sangre caliente</a> · <a href="/es/skills/precision-ii">Exactitud II</a> · <a href="/es/skills/direstrike-ii">Golpe desesperado II</a> · <a href="/es/skills/chaos-mastery">Maestría de caos</a> · <a href="/es/skills/atmospheric-mana">Maná atmosférico</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/herald-of-ice">Heraldo de hielo</a> · <a href="/es/skills/herald-of-thunder">Heraldo de trueno</a> · <a href="/es/skills/plague-bearer">Portador de plaga</a> · <a href="/es/skills/alchemists-boon">Bendición del alquimista</a> · <a href="/es/skills/cloak-of-darkness">Manto de oscuridad</a> · <a href="/es/skills/combat-frenzy">Frenesí de combate</a> · <a href="/es/skills/ghost-dance">Baile de fantasmas</a> · <a href="/es/skills/grim-bargain">Trato sombrío</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/herald-of-plague">English</a> · <a href="/ru/skills/herald-of-plague">Русский</a> · <a href="/de/skills/herald-of-plague">Deutsch</a> · <a href="/fr/skills/herald-of-plague">Français</a> · <a href="/pt/skills/herald-of-plague">Português</a> · <a href="/ko/skills/herald-of-plague">한국어</a> · <a href="/ja/skills/herald-of-plague">日本語</a> · <a href="/tw/skills/herald-of-plague">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Heraldo de plaga</h1><p>Mientras está activo, si matas a un enemigo envenenado, su veneno se propaga a otros enemigos cercanos y tiene una probabilidad de entumecerlos también.</p><ul><li>Efecto beneficioso, Persistente, Caos, Heraldo</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Heraldo de plaga</h3><p>Heraldo de plaga es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 8 o superior. Asistencias compatibles: 35 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>20% de probabilidad de entumecer a los enemigos al propagarles veneno</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/precision-i">Exactitud I</a> · <a href="/es/skills/vitality-i">Vitalidad I</a> · <a href="/es/skills/herbalism-i">Herbología I</a> · <a href="/es/skills/direstrike-i">Golpe desesperado I</a> · <a href="/es/skills/cannibalism-i">Canibalismo I</a> · <a href="/es/skills/warm-blooded">Sangre caliente</a> · <a href="/es/skills/precision-ii">Exactitud II</a> · <a href="/es/skills/direstrike-ii">Golpe desesperado II</a> · <a href="/es/skills/chaos-mastery">Maestría de caos</a> · <a href="/es/skills/atmospheric-mana">Maná atmosférico</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/herald-of-ice">Heraldo de hielo</a> · <a href="/es/skills/herald-of-thunder">Heraldo de trueno</a> · <a href="/es/skills/plague-bearer">Portador de plaga</a> · <a href="/es/skills/alchemists-boon">Bendición del alquimista</a> · <a href="/es/skills/cloak-of-darkness">Manto de oscuridad</a> · <a href="/es/skills/combat-frenzy">Frenesí de combate</a> · <a href="/es/skills/ghost-dance">Baile de fantasmas</a> · <a href="/es/skills/grim-bargain">Trato sombrío</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/herald-of-plague">English</a> · <a href="/ru/skills/herald-of-plague">Русский</a> · <a href="/de/skills/herald-of-plague">Deutsch</a> · <a href="/fr/skills/herald-of-plague">Français</a> · <a href="/pt/skills/herald-of-plague">Português</a> · <a href="/tr/skills/herald-of-plague">Türkçe</a> · <a href="/ko/skills/herald-of-plague">한국어</a> · <a href="/ja/skills/herald-of-plague">日本語</a> · <a href="/tw/skills/herald-of-plague">繁體中文</a> · <a href="/th/skills/herald-of-plague">ไทย</a></p></main></div>
   </body>
 </html>

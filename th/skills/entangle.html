@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>รากรั้งกาย (Entangle) — สกิล — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="รากรั้งกาย (Entangle) — สกิล | Path of Exile 2. เสกรอยแยกแฝงรากที่คืบคลานไปข้างหน้าเพื่อสร้างความเสียหายต่อศัตรูในเส้นทาง ขณะที่รอยแยกนี้ยังคงอยู่…" />
+    <link rel="canonical" href="https://poe2lab.net/th/skills/entangle" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/entangle" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/entangle" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/entangle" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/entangle" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/entangle" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/entangle" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/entangle" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/entangle" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/entangle" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/entangle" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/entangle" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/entangle" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/th"},{"@type":"ListItem","position":2,"name":"หินสกิล Path of Exile 2","item":"https://poe2lab.net/th/skills"},{"@type":"ListItem","position":3,"name":"รากรั้งกาย (Entangle)","item":"https://poe2lab.net/th/skills/entangle"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/th/skills/entangle" />
+    <meta property="og:locale" content="th_TH" />
+    <meta property="og:title" content="รากรั้งกาย (Entangle) — สกิล — PoE 2 | poe2lab" />
+    <meta property="og:description" content="รากรั้งกาย (Entangle) — สกิล | Path of Exile 2. เสกรอยแยกแฝงรากที่คืบคลานไปข้างหน้าเพื่อสร้างความเสียหายต่อศัตรูในเส้นทาง ขณะที่รอยแยกนี้ยังคงอยู่…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>รากรั้งกาย</h1><p>เสกรอยแยกแฝงรากที่คืบคลานไปข้างหน้าเพื่อสร้างความเสียหายต่อศัตรูในเส้นทาง ขณะที่รอยแยกนี้ยังคงอยู่ มันจะเหวี่ยงเถาวัลย์ไปเกาะศัตรูที่อยู่ใกล้เพื่อสร้างความเสียหายและทำให้พวกมันเชื่องช้าลง</p><ul><li>เวท, พื้นที่, ทยอยปะทะ, กายภาพ, ช่วงเวลา, เกิดซ้ำได้, ต้นไม้</li><li>ค่าใช้งานที่เลเวล 20: 95 มานา</li><li>เวลาร่าย: 0.90 วิ</li><li>โอกาสปะทะคริติคอล: 10.00%</li></ul><h3>เกี่ยวกับ รากรั้งกาย</h3><p>รากรั้งกาย เป็นหินสกิลใน Path of Exile 2 สลักจากหินหยาบเลเวล 1 ขึ้นไป หินเสริมที่ใช้ได้: 176 จาก 585</p><h3>ค่าตามเลเวลหิน</h3><table><tr><th>เลเวล</th><th>ความเสียหายความเสียหายกายภาพ</th><th>มานา</th></tr><tr><td>1</td><td>4–6</td><td>9</td></tr><tr><td>5</td><td>11–17</td><td>17</td></tr><tr><td>10</td><td>28–42</td><td>32</td></tr><tr><td>15</td><td>58–86</td><td>57</td></tr><tr><td>20</td><td>111–167</td><td>95</td></tr></table><h3>ผลของค่าคุณภาพ 20%</h3><ul><li>มีโอกาสสร้างรอยแยก เพิ่มเติม 1 รอย 20%</li></ul><h3>หินเสริมแนะนำ</h3><p><a href="/th/skills/slow-potency">Slow Potency</a> · <a href="/th/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/th/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/th/skills/rapid-casting-ii">Rapid Casting II</a> · <a href="/th/skills/physical-mastery">Physical Mastery</a> · <a href="/th/skills/upheaval">Upheaval</a> · <a href="/th/skills/mana-flare">Mana Flare</a> · <a href="/th/skills/accelerated-growth">Accelerated Growth</a> · <a href="/th/skills/malignant-growth">Malignant Growth</a> · <a href="/th/skills/blazing-critical">Blazing Critical</a> · <a href="/th/skills/concussive-spells">Concussive Spells</a></p><h3>สกิลใกล้เคียง</h3><p><a href="/th/skills/thrashing-vines">เถาวัลย์ฟาดตี</a> · <a href="/th/skills/thunderstorm">พายุฟ้าผ่า</a> · <a href="/th/skills/tornado">พายุสลาตัน</a> · <a href="/th/skills/volcano">เปิดภูเขาไฟ</a> · <a href="/th/skills/flame-breath">พ่นไฟ</a> · <a href="/th/skills/fury-of-the-mountain">ศฤงค์พิโรธ</a> · <a href="/th/skills/oil-barrage">สำรอกน้ำมัน</a> · <a href="/th/skills/arctic-howl">หอนเยือกแข็ง</a></p><p><a href="/th">ห้องลองชุด</a> · <a href="/th/tree">ตารางพาสซีฟ</a> · <a href="/th/items">ไอเทม</a> · <a href="/th/runes">อักขระ</a> · <a href="/th/skills">สกิล</a> · <a href="/th/library">บิลด์ผู้เล่น</a> · <a href="/th/atlas">แอตลาส</a> · <a href="/th/about">เกี่ยวกับ</a> · <a href="/th/privacy">ความเป็นส่วนตัว</a> · <a href="/skills/entangle">English</a> · <a href="/ru/skills/entangle">Русский</a> · <a href="/de/skills/entangle">Deutsch</a> · <a href="/fr/skills/entangle">Français</a> · <a href="/es/skills/entangle">Español</a> · <a href="/pt/skills/entangle">Português</a> · <a href="/tr/skills/entangle">Türkçe</a> · <a href="/ko/skills/entangle">한국어</a> · <a href="/ja/skills/entangle">日本語</a> · <a href="/tw/skills/entangle">繁體中文</a></p></main></div>
+  </body>
+</html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/skitterbots" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/skitterbots" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/skitterbots" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/skitterbots" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/skitterbots" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/skitterbots" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/skitterbots" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/skitterbots" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/skitterbots" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Robots escurridizos (Skitterbots)","item":"https://poe2lab.net/es/skills/skitterbots"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Robots escurridizos</h1><p>Asiste habilidades de trampas para adherirles patas mecánicas que permiten que la trampa corra hacia los enemigos.</p><ul><li>Las trampas que lanzan las habilidades asistidas aterrizan delante de ti y corren hacia los enemigos para activarse cuando están a su alcance</li><li>Las trampas que lanzan las habilidades asistidas tienen un 60% menos de distancia de activación</li></ul><h3>Sobre Robots escurridizos</h3><p>Robots escurridizos es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 5. Sirve para 8 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/cluster-trap">Trampa de racimo</a> · <a href="/es/skills/concussive-trap">Trampa conmocionante</a> · <a href="/es/skills/electrocution-trap">Trampa paralizante </a> · <a href="/es/skills/fire-trap">Trampa de fuego</a> · <a href="/es/skills/freezing-trap">Trampa helada</a> · <a href="/es/skills/null-trap">Trampa nula</a> · <a href="/es/skills/poison-trap">Trampa de veneno</a> · <a href="/es/skills/weavers-trap">Trampa del tejedor</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/skitterbots">English</a> · <a href="/ru/skills/skitterbots">Русский</a> · <a href="/de/skills/skitterbots">Deutsch</a> · <a href="/fr/skills/skitterbots">Français</a> · <a href="/pt/skills/skitterbots">Português</a> · <a href="/ko/skills/skitterbots">한국어</a> · <a href="/ja/skills/skitterbots">日本語</a> · <a href="/tw/skills/skitterbots">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Robots escurridizos</h1><p>Asiste habilidades de trampas para adherirles patas mecánicas que permiten que la trampa corra hacia los enemigos.</p><ul><li>Las trampas que lanzan las habilidades asistidas aterrizan delante de ti y corren hacia los enemigos para activarse cuando están a su alcance</li><li>Las trampas que lanzan las habilidades asistidas tienen un 60% menos de distancia de activación</li></ul><h3>Sobre Robots escurridizos</h3><p>Robots escurridizos es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 5. Sirve para 8 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/cluster-trap">Trampa de racimo</a> · <a href="/es/skills/concussive-trap">Trampa conmocionante</a> · <a href="/es/skills/electrocution-trap">Trampa paralizante </a> · <a href="/es/skills/fire-trap">Trampa de fuego</a> · <a href="/es/skills/freezing-trap">Trampa helada</a> · <a href="/es/skills/null-trap">Trampa nula</a> · <a href="/es/skills/poison-trap">Trampa de veneno</a> · <a href="/es/skills/weavers-trap">Trampa del tejedor</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/skitterbots">English</a> · <a href="/ru/skills/skitterbots">Русский</a> · <a href="/de/skills/skitterbots">Deutsch</a> · <a href="/fr/skills/skitterbots">Français</a> · <a href="/pt/skills/skitterbots">Português</a> · <a href="/tr/skills/skitterbots">Türkçe</a> · <a href="/ko/skills/skitterbots">한국어</a> · <a href="/ja/skills/skitterbots">日本語</a> · <a href="/tw/skills/skitterbots">繁體中文</a> · <a href="/th/skills/skitterbots">ไทย</a></p></main></div>
   </body>
 </html>

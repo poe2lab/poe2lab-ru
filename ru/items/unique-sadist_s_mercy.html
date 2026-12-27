@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Милосердие садиста</h1><p>Оребрённый шестопёр · Одноручная булава</p><ul><li>Физический урон: 192–288</li><li>Шанс критического удара: 13%</li><li>Атак в секунду: 1.77</li><li>Требования: уровень 67, сила 134</li></ul><ul><li>(240-300)% увеличение физического урона</li><li>+(5-8)% к шансу критического удара</li><li>(14-22)% повышение скорости атаки</li><li>Удары этим оружием накладывают зарядов Мучительного безумия: (2-5)</li><li>Враги в вашем присутствии получают дополнительный уровень угрозы, равный их Мучительному безумию</li><li>Даёт умение: Предвестник безумия</li></ul><h3>О предмете: Милосердие садиста</h3><p>Милосердие садиста — уникальный предмет в Path of Exile 2 на базе «Оребрённый шестопёр», тип: Одноручная булава. Требуется: уровень 67, сила 134.</p><h3>Даёт умение: Предвестник безумия</h3><p>Герой вытаскивает наружу дремлющие страхи убитых врагов и редких или уникальных противников, которым он наносит удар, превращая их в нестабильные призраки, рвущиеся к врагам и затем взрывающиеся.</p><h3>База предмета</h3><p><a href="/ru/items/FourOneHandMace3Endgame">Оребрённый шестопёр</a></p><h3>Другие уникальные: Одноручная булава</h3><p><a href="/ru/items/unique-mj%C3%B6lner">Мьёльнир</a> · <a href="/ru/items/unique-olrovasara">Олровасара</a> · <a href="/ru/items/unique-nebuloch">Туманность</a> · <a href="/ru/items/unique-seeing_stars">Звездочёт</a> · <a href="/ru/items/unique-serle_s_grit">Выдержка Серли</a> · <a href="/ru/items/unique-brutus_lead_sprinkler">Крапило Изувера</a> · <a href="/ru/items/unique-sculpted_suffering">Точёное страдание</a> · <a href="/ru/items/unique-trenchtimbre">Траншейный звон</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-sadist_s_mercy">English</a></p></main></div>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/mana-tempest" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/mana-tempest" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/mana-tempest" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/mana-tempest" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/mana-tempest" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/mana-tempest" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/mana-tempest" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/mana-tempest" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/mana-tempest" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"マナテンペスト (Mana Tempest)","item":"https://poe2lab.net/ja/skills/mana-tempest"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>マナテンペスト</h1><p>プレイヤーが中にとどまっている間にマナをコストとしスペルを強化するアーケインエネルギーの嵐を生成する。嵐を維持するためにマナを絶えず消耗し、スペルをキャストする度に消耗速度が速くなる。嵐は外に出るかマナを使い切ると消滅する。</p><ul><li>スペル, バフ, 雷, ストーム</li></ul><h3>マナテンペストについて</h3><p>マナテンペストは Path of Exile 2 のスキルジェムです。 レベル7以上のジェムの原石からカットできます。 対応サポート：585個中38個。</p><h3>品質20%の効果</h3><ul><li>マナテンペストから離れた後2秒間マナテンペストの効果が残存する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/arcane-surge">アーケインサージ</a> · <a href="/ja/skills/efficiency-i">コスト軽減 I</a> · <a href="/ja/skills/reprieve">猶予</a> · <a href="/ja/skills/cooldown-recovery-i">クールダウン解消 I</a> · <a href="/ja/skills/cooldown-recovery-ii">クールダウン解消 II</a> · <a href="/ja/skills/efficiency-ii">コスト軽減 II</a> · <a href="/ja/skills/lightning-mastery">雷マスタリー</a></p><h3>似たスキル</h3><p><a href="/ja/skills/arc">アーク</a> · <a href="/ja/skills/ball-lightning">ボールライトニング</a> · <a href="/ja/skills/elemental-weakness">エレメンタルウィークネス</a> · <a href="/ja/skills/firestorm">ファイヤーストーム</a> · <a href="/ja/skills/lightning-conduit">ライトニングコンジット</a> · <a href="/ja/skills/lightning-warp">ライトニングワープ</a> · <a href="/ja/skills/orb-of-storms">オーブオブストーム</a> · <a href="/ja/skills/snap">スナップ</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/mana-tempest">English</a> · <a href="/ru/skills/mana-tempest">Русский</a> · <a href="/de/skills/mana-tempest">Deutsch</a> · <a href="/fr/skills/mana-tempest">Français</a> · <a href="/es/skills/mana-tempest">Español</a> · <a href="/pt/skills/mana-tempest">Português</a> · <a href="/ko/skills/mana-tempest">한국어</a> · <a href="/tw/skills/mana-tempest">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>マナテンペスト</h1><p>プレイヤーが中にとどまっている間にマナをコストとしスペルを強化するアーケインエネルギーの嵐を生成する。嵐を維持するためにマナを絶えず消耗し、スペルをキャストする度に消耗速度が速くなる。嵐は外に出るかマナを使い切ると消滅する。</p><ul><li>スペル, バフ, 雷, ストーム</li></ul><h3>マナテンペストについて</h3><p>マナテンペストは Path of Exile 2 のスキルジェムです。 レベル7以上のジェムの原石からカットできます。 対応サポート：585個中38個。</p><h3>品質20%の効果</h3><ul><li>マナテンペストから離れた後2秒間マナテンペストの効果が残存する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/arcane-surge">アーケインサージ</a> · <a href="/ja/skills/efficiency-i">コスト軽減 I</a> · <a href="/ja/skills/reprieve">猶予</a> · <a href="/ja/skills/cooldown-recovery-i">クールダウン解消 I</a> · <a href="/ja/skills/cooldown-recovery-ii">クールダウン解消 II</a> · <a href="/ja/skills/efficiency-ii">コスト軽減 II</a> · <a href="/ja/skills/lightning-mastery">雷マスタリー</a></p><h3>似たスキル</h3><p><a href="/ja/skills/arc">アーク</a> · <a href="/ja/skills/ball-lightning">ボールライトニング</a> · <a href="/ja/skills/elemental-weakness">エレメンタルウィークネス</a> · <a href="/ja/skills/firestorm">ファイヤーストーム</a> · <a href="/ja/skills/lightning-conduit">ライトニングコンジット</a> · <a href="/ja/skills/lightning-warp">ライトニングワープ</a> · <a href="/ja/skills/orb-of-storms">オーブオブストーム</a> · <a href="/ja/skills/snap">スナップ</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/mana-tempest">English</a> · <a href="/ru/skills/mana-tempest">Русский</a> · <a href="/de/skills/mana-tempest">Deutsch</a> · <a href="/fr/skills/mana-tempest">Français</a> · <a href="/es/skills/mana-tempest">Español</a> · <a href="/pt/skills/mana-tempest">Português</a> · <a href="/tr/skills/mana-tempest">Türkçe</a> · <a href="/ko/skills/mana-tempest">한국어</a> · <a href="/tw/skills/mana-tempest">繁體中文</a> · <a href="/th/skills/mana-tempest">ไทย</a></p></main></div>
   </body>
 </html>

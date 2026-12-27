@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/voltaic-barrier" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/voltaic-barrier" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/voltaic-barrier" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/voltaic-barrier" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/voltaic-barrier" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/voltaic-barrier" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/voltaic-barrier" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/voltaic-barrier" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/voltaic-barrier" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"전도성 방어막 (Voltaic Barrier)","item":"https://poe2lab.net/ko/skills/voltaic-barrier"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>전도성 방어막</h1><p>룬 수호를 소모하여 앞에 전기를 띤 탑 두 개를 세웁니다. 탑 사이에 전기의 벽이 투영되어, 그 사이에 있는 적들에게 피해를 주고 전기 처형을 유발합니다. 플레이어가 그 벽을 통과해 발사하는 투사체는 에너지를 띠고, 명중 시 전도성 광선을 발동시킵니다.</p><ul><li>공격, 발동, 효과 범위, 번개, 지속시간, 연쇄</li></ul><h3>전도성 방어막 정보</h3><p>전도성 방어막 — Path of Exile 2의 스킬 젬입니다. 호환되는 보조: 585개 중 204개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th></tr><tr><td>1</td><td>20%</td></tr><tr><td>5</td><td>28%</td></tr><tr><td>10</td><td>38%</td></tr><tr><td>15</td><td>49%</td></tr><tr><td>20</td><td>62%</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>스킬 효과 지속시간 40% 증가</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/lightning-attunement">번개 조율</a> · <a href="/ko/skills/elemental-armament-i">원소 병기 I</a> · <a href="/ko/skills/expanse">광장</a> · <a href="/ko/skills/ambrosia-i">암브로시아 I</a> · <a href="/ko/skills/rising-tempest">밀려오는 폭풍</a> · <a href="/ko/skills/surprise-attack">기습 공격</a> · <a href="/ko/skills/deliberation">신중</a> · <a href="/ko/skills/fortress-ii">요새 II</a> · <a href="/ko/skills/longshot-ii">원거리 사격 II</a> · <a href="/ko/skills/stun-ii">기절 II</a> · <a href="/ko/skills/elemental-confluence">원소 합일</a> · <a href="/ko/skills/culling-strike-ii">마무리 타격 II</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/conductive-runes">전도성 룬</a> · <a href="/ko/skills/fragments-of-the-past">과거의 조각</a> · <a href="/ko/skills/rain-of-blades">칼날의 비</a> · <a href="/ko/skills/repulsion">반발</a> · <a href="/ko/skills/bitter-dead">원통한 망자</a> · <a href="/ko/skills/grim-pillars">으스스한 기둥</a> · <a href="/ko/skills/hollow-shell">공허의 껍데기</a> · <a href="/ko/skills/skyfall">하늘 붕괴</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/voltaic-barrier">English</a> · <a href="/ru/skills/voltaic-barrier">Русский</a> · <a href="/de/skills/voltaic-barrier">Deutsch</a> · <a href="/fr/skills/voltaic-barrier">Français</a> · <a href="/es/skills/voltaic-barrier">Español</a> · <a href="/pt/skills/voltaic-barrier">Português</a> · <a href="/ja/skills/voltaic-barrier">日本語</a> · <a href="/tw/skills/voltaic-barrier">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>전도성 방어막</h1><p>룬 수호를 소모하여 앞에 전기를 띤 탑 두 개를 세웁니다. 탑 사이에 전기의 벽이 투영되어, 그 사이에 있는 적들에게 피해를 주고 전기 처형을 유발합니다. 플레이어가 그 벽을 통과해 발사하는 투사체는 에너지를 띠고, 명중 시 전도성 광선을 발동시킵니다.</p><ul><li>공격, 발동, 효과 범위, 번개, 지속시간, 연쇄</li></ul><h3>전도성 방어막 정보</h3><p>전도성 방어막 — Path of Exile 2의 스킬 젬입니다. 호환되는 보조: 585개 중 204개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th></tr><tr><td>1</td><td>20%</td></tr><tr><td>5</td><td>28%</td></tr><tr><td>10</td><td>38%</td></tr><tr><td>15</td><td>49%</td></tr><tr><td>20</td><td>62%</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>스킬 효과 지속시간 40% 증가</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/lightning-attunement">번개 조율</a> · <a href="/ko/skills/elemental-armament-i">원소 병기 I</a> · <a href="/ko/skills/expanse">광장</a> · <a href="/ko/skills/ambrosia-i">암브로시아 I</a> · <a href="/ko/skills/rising-tempest">밀려오는 폭풍</a> · <a href="/ko/skills/surprise-attack">기습 공격</a> · <a href="/ko/skills/deliberation">신중</a> · <a href="/ko/skills/fortress-ii">요새 II</a> · <a href="/ko/skills/longshot-ii">원거리 사격 II</a> · <a href="/ko/skills/stun-ii">기절 II</a> · <a href="/ko/skills/elemental-confluence">원소 합일</a> · <a href="/ko/skills/culling-strike-ii">마무리 타격 II</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/conductive-runes">전도성 룬</a> · <a href="/ko/skills/fragments-of-the-past">과거의 조각</a> · <a href="/ko/skills/rain-of-blades">칼날의 비</a> · <a href="/ko/skills/repulsion">반발</a> · <a href="/ko/skills/bitter-dead">원통한 망자</a> · <a href="/ko/skills/grim-pillars">으스스한 기둥</a> · <a href="/ko/skills/hollow-shell">공허의 껍데기</a> · <a href="/ko/skills/skyfall">하늘 붕괴</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/voltaic-barrier">English</a> · <a href="/ru/skills/voltaic-barrier">Русский</a> · <a href="/de/skills/voltaic-barrier">Deutsch</a> · <a href="/fr/skills/voltaic-barrier">Français</a> · <a href="/es/skills/voltaic-barrier">Español</a> · <a href="/pt/skills/voltaic-barrier">Português</a> · <a href="/tr/skills/voltaic-barrier">Türkçe</a> · <a href="/ja/skills/voltaic-barrier">日本語</a> · <a href="/tw/skills/voltaic-barrier">繁體中文</a> · <a href="/th/skills/voltaic-barrier">ไทย</a></p></main></div>
   </body>
 </html>

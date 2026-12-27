@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/wardbound-minions" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/wardbound-minions" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/wardbound-minions" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/wardbound-minions" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/wardbound-minions" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/wardbound-minions" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/wardbound-minions" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/wardbound-minions" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/wardbound-minions" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Wardbound Minions","item":"https://poe2lab.net/skills/wardbound-minions"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Wardbound Minions</h1><p>Spend all your Runic Ward to summon Temporary Wardbound Casters. These Minions target nearby enemies with damaging Cold Spells.</p><ul><li>Spell, Minion, Cold, Duration</li></ul><h3>About Wardbound Minions</h3><p>Wardbound Minions is a skill gem in Path of Exile 2. Compatible supports: 46 of 585.</p><h3>Effect of 20% quality</h3><ul><li>+2 Spell casts before dispersing</li></ul><h3>Recommended supports</h3><p><a href="/skills/concentrated-area">Concentrated Area</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/minion-instability">Minion Instability</a> · <a href="/skills/infernal-legion-i">Infernal Legion I</a> · <a href="/skills/feeding-frenzy-i">Feeding Frenzy I</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/skills/cold-exposure">Cold Exposure</a> · <a href="/skills/feeding-frenzy-ii">Feeding Frenzy II</a> · <a href="/skills/cold-mastery">Cold Mastery</a> · <a href="/skills/cold-attunement">Cold Attunement</a></p><h3>Similar skills</h3><p><a href="/skills/skyfall">Skyfall</a> · <a href="/skills/bitter-dead">Bitter Dead</a> · <a href="/skills/grim-pillars">Grim Pillars</a> · <a href="/skills/eternal-march">Eternal March</a> · <a href="/skills/fragments-of-the-past">Fragments Of The Past</a> · <a href="/skills/frostflame-nova">Frostflame Nova</a> · <a href="/skills/hollow-shell">Hollow Shell</a> · <a href="/skills/refutation">Refutation</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/wardbound-minions">Русский</a> · <a href="/de/skills/wardbound-minions">Deutsch</a> · <a href="/fr/skills/wardbound-minions">Français</a> · <a href="/es/skills/wardbound-minions">Español</a> · <a href="/pt/skills/wardbound-minions">Português</a> · <a href="/ko/skills/wardbound-minions">한국어</a> · <a href="/ja/skills/wardbound-minions">日本語</a> · <a href="/tw/skills/wardbound-minions">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Wardbound Minions</h1><p>Spend all your Runic Ward to summon Temporary Wardbound Casters. These Minions target nearby enemies with damaging Cold Spells.</p><ul><li>Spell, Minion, Cold, Duration</li></ul><h3>About Wardbound Minions</h3><p>Wardbound Minions is a skill gem in Path of Exile 2. Compatible supports: 46 of 585.</p><h3>Effect of 20% quality</h3><ul><li>+2 Spell casts before dispersing</li></ul><h3>Recommended supports</h3><p><a href="/skills/concentrated-area">Concentrated Area</a> · <a href="/skills/prolonged-duration-i">Prolonged Duration I</a> · <a href="/skills/minion-instability">Minion Instability</a> · <a href="/skills/infernal-legion-i">Infernal Legion I</a> · <a href="/skills/feeding-frenzy-i">Feeding Frenzy I</a> · <a href="/skills/prolonged-duration-ii">Prolonged Duration II</a> · <a href="/skills/cold-exposure">Cold Exposure</a> · <a href="/skills/feeding-frenzy-ii">Feeding Frenzy II</a> · <a href="/skills/cold-mastery">Cold Mastery</a> · <a href="/skills/cold-attunement">Cold Attunement</a></p><h3>Similar skills</h3><p><a href="/skills/skyfall">Skyfall</a> · <a href="/skills/bitter-dead">Bitter Dead</a> · <a href="/skills/grim-pillars">Grim Pillars</a> · <a href="/skills/eternal-march">Eternal March</a> · <a href="/skills/fragments-of-the-past">Fragments Of The Past</a> · <a href="/skills/frostflame-nova">Frostflame Nova</a> · <a href="/skills/hollow-shell">Hollow Shell</a> · <a href="/skills/refutation">Refutation</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/wardbound-minions">Русский</a> · <a href="/de/skills/wardbound-minions">Deutsch</a> · <a href="/fr/skills/wardbound-minions">Français</a> · <a href="/es/skills/wardbound-minions">Español</a> · <a href="/pt/skills/wardbound-minions">Português</a> · <a href="/tr/skills/wardbound-minions">Türkçe</a> · <a href="/ko/skills/wardbound-minions">한국어</a> · <a href="/ja/skills/wardbound-minions">日本語</a> · <a href="/tw/skills/wardbound-minions">繁體中文</a> · <a href="/th/skills/wardbound-minions">ไทย</a></p></main></div>
   </body>
 </html>

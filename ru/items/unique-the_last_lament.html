@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Последняя песнь</h1><p>Самострел опустошения · Арбалет</p><ul><li>Физический урон: 112–452</li><li>Шанс критического удара: 5%</li><li>Атак в секунду: 1.86</li><li>Требования: уровень 75, сила 89, ловкость 89</li></ul><ul><li>(15-25)% повышение скорости перезарядки умений</li><li>(250-300)% увеличение физического урона</li><li>(10-20)% повышение скорости атаки</li><li>(40-60)% снижение скорости перезарядки</li><li>(5-10)% физического урона от атак похищается в виде здоровья</li><li>(10-20)% шанс загрузить болт во все умения самострела при убийстве</li><li>Жертвует 300 здоровья, чтобы не потратить последний болт во время стрельбы</li><li>Даёт умение: Сочинение реквиема</li></ul><h3>О предмете: Последняя песнь</h3><p>Последняя песнь — уникальный предмет в Path of Exile 2 на базе «Самострел опустошения», тип: Арбалет. Требуется: уровень 75, сила 89, ловкость 89.</p><h3>Даёт умение: Сочинение реквиема</h3><p>Ваше оружие пассивно накапливает муки запертых в нём страдающих душ. После полной зарядки используйте это умение, чтобы сочинить Реквием, преобразуя выстрел из самострела в поток мучений на короткое заданное время. Не использует боеприпас.</p><h3>База предмета</h3><p><a href="/ru/items/FourCrossbow8Endgame">Самострел опустошения</a></p><h3>Другие уникальные: Арбалет</h3><p><a href="/ru/items/unique-penance">Наказание</a> · <a href="/ru/items/unique-redemption">Искупление</a> · <a href="/ru/items/unique-ancestral_arbalest">Арбалет предков</a> · <a href="/ru/items/unique-double_vision">Двойное видение</a> · <a href="/ru/items/unique-rampart_raptor">Хищник бастиона</a> · <a href="/ru/items/unique-mist_whisper">Шёпот в тумане</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-the_last_lament">English</a></p></main></div>

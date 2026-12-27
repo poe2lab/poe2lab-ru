@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/surprise-attack" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/surprise-attack" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/surprise-attack" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/surprise-attack" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/surprise-attack" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/surprise-attack" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/surprise-attack" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/surprise-attack" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/surprise-attack" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Ataque-surpresa (Surprise Attack)","item":"https://poe2lab.net/pt/skills/surprise-attack"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Ataque-surpresa</h1><p>Reforça qualquer habilidade capaz de atingir, causando cegueira ao atingir alvos em vida cheia.</p><ul><li>Habilidades reforçadas cegam inimigos com vida cheia ao atingir</li></ul><h3>Sobre Ataque-surpresa</h3><p>Ataque-surpresa é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 2. Serve para 186 de 314 habilidades.</p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/cross-slash">Talho Cruzado</a> · <a href="/pt/skills/hand-of-chayula">Mão de Chayula</a> · <a href="/pt/skills/resonating-shield">Escudo Ressonante</a> · <a href="/pt/skills/spearfield">Mar de Lanças</a> · <a href="/pt/skills/toxic-domain">Domínio Tóxico</a> · <a href="/pt/skills/voltaic-barrier">Barreira Voltaica</a> · <a href="/pt/skills/wing-blast">Lufada de Asas</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/surprise-attack">English</a> · <a href="/ru/skills/surprise-attack">Русский</a> · <a href="/de/skills/surprise-attack">Deutsch</a> · <a href="/fr/skills/surprise-attack">Français</a> · <a href="/es/skills/surprise-attack">Español</a> · <a href="/ko/skills/surprise-attack">한국어</a> · <a href="/ja/skills/surprise-attack">日本語</a> · <a href="/tw/skills/surprise-attack">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Ataque-surpresa</h1><p>Reforça qualquer habilidade capaz de atingir, causando cegueira ao atingir alvos em vida cheia.</p><ul><li>Habilidades reforçadas cegam inimigos com vida cheia ao atingir</li></ul><h3>Sobre Ataque-surpresa</h3><p>Ataque-surpresa é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 2. Serve para 186 de 314 habilidades.</p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/cross-slash">Talho Cruzado</a> · <a href="/pt/skills/hand-of-chayula">Mão de Chayula</a> · <a href="/pt/skills/resonating-shield">Escudo Ressonante</a> · <a href="/pt/skills/spearfield">Mar de Lanças</a> · <a href="/pt/skills/toxic-domain">Domínio Tóxico</a> · <a href="/pt/skills/voltaic-barrier">Barreira Voltaica</a> · <a href="/pt/skills/wing-blast">Lufada de Asas</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/surprise-attack">English</a> · <a href="/ru/skills/surprise-attack">Русский</a> · <a href="/de/skills/surprise-attack">Deutsch</a> · <a href="/fr/skills/surprise-attack">Français</a> · <a href="/es/skills/surprise-attack">Español</a> · <a href="/tr/skills/surprise-attack">Türkçe</a> · <a href="/ko/skills/surprise-attack">한국어</a> · <a href="/ja/skills/surprise-attack">日本語</a> · <a href="/tw/skills/surprise-attack">繁體中文</a> · <a href="/th/skills/surprise-attack">ไทย</a></p></main></div>
   </body>
 </html>

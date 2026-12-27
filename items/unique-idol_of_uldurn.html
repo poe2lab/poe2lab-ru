@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Idol of Uldurn</h1><p>Crimson Amulet · Amulet</p><ul><li>Requires: level 24</li></ul><ul><li>(2-4) Life Regeneration per second</li><li>+(60-80) to maximum Life</li><li>+(10-20) to Dexterity</li><li>(20-40)% reduced Presence Area of Effect</li><li>(10-15)% increased Spirit</li><li>Skills have +1 to Limit</li></ul><h3>About Idol of Uldurn</h3><p>Idol of Uldurn is a unique item in Path of Exile 2 based on Crimson Amulet, type: Amulet. Requires: level 24.</p><h3>Item base</h3><p><a href="/items/FourAmulet1">Crimson Amulet</a></p><h3>Other uniques: Amulet</h3><p><a href="/items/unique-astramentis">Astramentis</a> · <a href="/items/unique-fixation_of_yix">Fixation of Yix</a> · <a href="/items/unique-ungil_s_harmony">Ungil's Harmony</a> · <a href="/items/unique-beacon_of_azis">Beacon of Azis</a> · <a href="/items/unique-immaculate_adherence">Immaculate Adherence</a> · <a href="/items/unique-the_anvil">The Anvil</a> · <a href="/items/unique-yoke_of_suffering">Yoke of Suffering</a> · <a href="/items/unique-rondel_of_fragility">Rondel of Fragility</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-idol_of_uldurn">Русский</a></p></main></div>

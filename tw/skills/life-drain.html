@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/life-drain" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/life-drain" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/life-drain" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/life-drain" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/life-drain" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/life-drain" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/life-drain" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/life-drain" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/life-drain" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"生命吸取 (Life Drain)","item":"https://poe2lab.net/tw/skills/life-drain"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>生命吸取</h1><p>輔助任何會擊中的技能，在撲殺目標時恢復生命。</p><ul><li>當被輔助的技能撲殺一名敵人時，在4秒內恢復12%生命</li></ul><h3>關於生命吸取</h3><p>生命吸取是 Path of Exile 2 的輔助寶石。 輔助寶石等級：1。 適用於 314 個技能中的 186 個。</p><h3>推薦用於技能</h3><p><a href="/tw/skills/killing-palm">摧命之掌</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/life-drain">English</a> · <a href="/ru/skills/life-drain">Русский</a> · <a href="/de/skills/life-drain">Deutsch</a> · <a href="/fr/skills/life-drain">Français</a> · <a href="/es/skills/life-drain">Español</a> · <a href="/pt/skills/life-drain">Português</a> · <a href="/ko/skills/life-drain">한국어</a> · <a href="/ja/skills/life-drain">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>生命吸取</h1><p>輔助任何會擊中的技能，在撲殺目標時恢復生命。</p><ul><li>當被輔助的技能撲殺一名敵人時，在4秒內恢復12%生命</li></ul><h3>關於生命吸取</h3><p>生命吸取是 Path of Exile 2 的輔助寶石。 輔助寶石等級：1。 適用於 314 個技能中的 186 個。</p><h3>推薦用於技能</h3><p><a href="/tw/skills/killing-palm">摧命之掌</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/life-drain">English</a> · <a href="/ru/skills/life-drain">Русский</a> · <a href="/de/skills/life-drain">Deutsch</a> · <a href="/fr/skills/life-drain">Français</a> · <a href="/es/skills/life-drain">Español</a> · <a href="/pt/skills/life-drain">Português</a> · <a href="/tr/skills/life-drain">Türkçe</a> · <a href="/ko/skills/life-drain">한국어</a> · <a href="/ja/skills/life-drain">日本語</a> · <a href="/th/skills/life-drain">ไทย</a></p></main></div>
   </body>
 </html>

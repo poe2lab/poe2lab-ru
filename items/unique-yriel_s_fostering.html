@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Yriel's Fostering</h1><p>Strider Vest · Body Armour</p><ul><li>Evasion Rating: 948</li><li>Requires: level 54, Dexterity 86</li></ul><ul><li>(15-20)% increased Effect of your Mark Skills</li><li>(100-150)% increased Evasion Rating</li><li>+(80-120) to maximum Life</li><li>+(10-30) to Spirit</li><li>(40-60)% reduced Duration of Bleeding on You</li><li>(40-60)% reduced Poison Duration on you</li><li>You can have two Companions of different types</li></ul><h3>About Yriel's Fostering</h3><p>Yriel's Fostering is a unique item in Path of Exile 2 based on Strider Vest, type: Body Armour. Requires: level 54, Dexterity 86. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourBodyDex11">Strider Vest</a></p><h3>Other uniques: Body Armour</h3><p><a href="/items/unique-couture_of_crimson">Couture of Crimson</a> · <a href="/items/unique-the_fallen_formation">The Fallen Formation</a> · <a href="/items/unique-queen_of_the_forest">Queen of the Forest</a> · <a href="/items/unique-sorrowshroud">Sorrowshroud</a> · <a href="/items/unique-waveshaper">Waveshaper</a> · <a href="/items/unique-daresso_s_defiance">Daresso's Defiance</a> · <a href="/items/unique-lightning_coil">Lightning Coil</a> · <a href="/items/unique-the_brass_dome">The Brass Dome</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-yriel_s_fostering">Русский</a></p></main></div>

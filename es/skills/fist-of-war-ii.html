@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/fist-of-war-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/fist-of-war-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/fist-of-war-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Puño de guerra II (Fist of War II)","item":"https://poe2lab.net/es/skills/fist-of-war-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Puño de guerra II</h1><p>Asiste embates que usas tú mismo para otorgarles una potenciación ancestral poderosa cada pocos segundos.</p><ul><li>Los ataques de las habilidades asistidas están fortalecidos ancestralmente, con un máximo de una vez cada 4 segundos</li></ul><h3>Sobre Puño de guerra II</h3><p>Puño de guerra II es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 3. Sirve para 19 de 314 habilidades.</p><h3>Otros grados de esta asistencia</h3><p><a href="/es/skills/fist-of-war-i">Puño de guerra I</a> · <a href="/es/skills/fist-of-war-iii">Puño de guerra III</a></p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/earthquake">Terremoto</a> · <a href="/es/skills/falling-thunder">Rayo atronador</a> · <a href="/es/skills/forge-hammer">Martillo de la forja</a> · <a href="/es/skills/furious-slam">Embate furioso</a> · <a href="/es/skills/hammer-of-the-gods">Martillo de los dioses</a> · <a href="/es/skills/leap-slam">Salto con impacto</a> · <a href="/es/skills/pounce">Acometida</a> · <a href="/es/skills/rolling-slam">Embate rodante</a> · <a href="/es/skills/stampede">Estampida</a> · <a href="/es/skills/supercharged-slam">Embate sobrecargado</a> · <a href="/es/skills/thunderous-leap">Salto atronador</a> · <a href="/es/skills/vaulting-impact">Embate impetuoso</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/fist-of-war-ii">English</a> · <a href="/ru/skills/fist-of-war-ii">Русский</a> · <a href="/de/skills/fist-of-war-ii">Deutsch</a> · <a href="/fr/skills/fist-of-war-ii">Français</a> · <a href="/pt/skills/fist-of-war-ii">Português</a> · <a href="/ko/skills/fist-of-war-ii">한국어</a> · <a href="/ja/skills/fist-of-war-ii">日本語</a> · <a href="/tw/skills/fist-of-war-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Puño de guerra II</h1><p>Asiste embates que usas tú mismo para otorgarles una potenciación ancestral poderosa cada pocos segundos.</p><ul><li>Los ataques de las habilidades asistidas están fortalecidos ancestralmente, con un máximo de una vez cada 4 segundos</li></ul><h3>Sobre Puño de guerra II</h3><p>Puño de guerra II es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 3. Sirve para 19 de 314 habilidades.</p><h3>Otros grados de esta asistencia</h3><p><a href="/es/skills/fist-of-war-i">Puño de guerra I</a> · <a href="/es/skills/fist-of-war-iii">Puño de guerra III</a></p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/earthquake">Terremoto</a> · <a href="/es/skills/falling-thunder">Rayo atronador</a> · <a href="/es/skills/forge-hammer">Martillo de la forja</a> · <a href="/es/skills/furious-slam">Embate furioso</a> · <a href="/es/skills/hammer-of-the-gods">Martillo de los dioses</a> · <a href="/es/skills/leap-slam">Salto con impacto</a> · <a href="/es/skills/pounce">Acometida</a> · <a href="/es/skills/rolling-slam">Embate rodante</a> · <a href="/es/skills/stampede">Estampida</a> · <a href="/es/skills/supercharged-slam">Embate sobrecargado</a> · <a href="/es/skills/thunderous-leap">Salto atronador</a> · <a href="/es/skills/vaulting-impact">Embate impetuoso</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/fist-of-war-ii">English</a> · <a href="/ru/skills/fist-of-war-ii">Русский</a> · <a href="/de/skills/fist-of-war-ii">Deutsch</a> · <a href="/fr/skills/fist-of-war-ii">Français</a> · <a href="/pt/skills/fist-of-war-ii">Português</a> · <a href="/tr/skills/fist-of-war-ii">Türkçe</a> · <a href="/ko/skills/fist-of-war-ii">한국어</a> · <a href="/ja/skills/fist-of-war-ii">日本語</a> · <a href="/tw/skills/fist-of-war-ii">繁體中文</a> · <a href="/th/skills/fist-of-war-ii">ไทย</a></p></main></div>
   </body>
 </html>

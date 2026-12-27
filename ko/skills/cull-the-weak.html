@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/cull-the-weak" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/cull-the-weak" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/cull-the-weak" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/cull-the-weak" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/cull-the-weak" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/cull-the-weak" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/cull-the-weak" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/cull-the-weak" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/cull-the-weak" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"약자 솎아내기 (Cull The Weak)","item":"https://poe2lab.net/ko/skills/cull-the-weak"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>약자 솎아내기</h1><p>적에게 질주하여 통과하면서, 적의 생명력이 낮을 경우 마무리 타격을 가합니다. 대상의 마무리 타격에 성공하면, 범위 내에 있는 다른 마무리 타격이 가능한 대상에게 추가로 질주하여 타격합니다. 이 타격으로 처치한 적의 수에 따라 격분 충전을 얻습니다. 이때 희귀도가 높은 몬스터는 추가 충전을 부여합니다. 주변에서 마무리 타격을 가할 수 있는 적들은 강조 표시됩니다.</p><ul><li>공격, 근접, 타격, 효과 범위</li><li>20레벨 소모량: 마나 42</li></ul><h3>약자 솎아내기 정보</h3><p>약자 솎아내기 — Path of Exile 2의 스킬 젬입니다. 3레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 245개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>마나</th></tr><tr><td>1</td><td>90%</td><td>6</td></tr><tr><td>5</td><td>128%</td><td>10</td></tr><tr><td>10</td><td>172%</td><td>17</td></tr><tr><td>15</td><td>220%</td><td>28</td></tr><tr><td>20</td><td>281%</td><td>42</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>20%의 확률로 충전 1개 추가 획득</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/charge-profusion-i">넘치는 충전 I</a> · <a href="/ko/skills/rapid-attacks-i">빠른 공격 I</a> · <a href="/ko/skills/behead-i">참수 I</a> · <a href="/ko/skills/lunar-bombardment">달의 포격</a> · <a href="/ko/skills/bounty">하사품</a> · <a href="/ko/skills/tear">찢기</a> · <a href="/ko/skills/behead-ii">참수 II</a> · <a href="/ko/skills/ancestral-call-i">선대의 부름 I</a> · <a href="/ko/skills/ancestral-call-ii">선대의 부름 II</a> · <a href="/ko/skills/charge-profusion-ii">넘치는 충전 II</a> · <a href="/ko/skills/rage-iii">격노 III</a> · <a href="/ko/skills/thrill-of-the-kill-i">살인의 전율 I</a> · <a href="/ko/skills/thrill-of-the-kill-ii">살인의 전율 II</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a> · <a href="/ko/skills/hit-and-run">치고 빠지기</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/blood-hunt">피의 사냥</a> · <a href="/ko/skills/disengage">철수</a> · <a href="/ko/skills/fangs-of-frost">서리의 송곳니</a> · <a href="/ko/skills/primal-strikes">원시 타격</a> · <a href="/ko/skills/rake">갈퀴질</a> · <a href="/ko/skills/rapid-assault">신속한 공격</a> · <a href="/ko/skills/whirling-slash">소용돌이 베기</a> · <a href="/ko/skills/elemental-sundering">원소 작렬</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/cull-the-weak">English</a> · <a href="/ru/skills/cull-the-weak">Русский</a> · <a href="/de/skills/cull-the-weak">Deutsch</a> · <a href="/fr/skills/cull-the-weak">Français</a> · <a href="/es/skills/cull-the-weak">Español</a> · <a href="/pt/skills/cull-the-weak">Português</a> · <a href="/ja/skills/cull-the-weak">日本語</a> · <a href="/tw/skills/cull-the-weak">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>약자 솎아내기</h1><p>적에게 질주하여 통과하면서, 적의 생명력이 낮을 경우 마무리 타격을 가합니다. 대상의 마무리 타격에 성공하면, 범위 내에 있는 다른 마무리 타격이 가능한 대상에게 추가로 질주하여 타격합니다. 이 타격으로 처치한 적의 수에 따라 격분 충전을 얻습니다. 이때 희귀도가 높은 몬스터는 추가 충전을 부여합니다. 주변에서 마무리 타격을 가할 수 있는 적들은 강조 표시됩니다.</p><ul><li>공격, 근접, 타격, 효과 범위</li><li>20레벨 소모량: 마나 42</li></ul><h3>약자 솎아내기 정보</h3><p>약자 솎아내기 — Path of Exile 2의 스킬 젬입니다. 3레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 245개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>마나</th></tr><tr><td>1</td><td>90%</td><td>6</td></tr><tr><td>5</td><td>128%</td><td>10</td></tr><tr><td>10</td><td>172%</td><td>17</td></tr><tr><td>15</td><td>220%</td><td>28</td></tr><tr><td>20</td><td>281%</td><td>42</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>20%의 확률로 충전 1개 추가 획득</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/charge-profusion-i">넘치는 충전 I</a> · <a href="/ko/skills/rapid-attacks-i">빠른 공격 I</a> · <a href="/ko/skills/behead-i">참수 I</a> · <a href="/ko/skills/lunar-bombardment">달의 포격</a> · <a href="/ko/skills/bounty">하사품</a> · <a href="/ko/skills/tear">찢기</a> · <a href="/ko/skills/behead-ii">참수 II</a> · <a href="/ko/skills/ancestral-call-i">선대의 부름 I</a> · <a href="/ko/skills/ancestral-call-ii">선대의 부름 II</a> · <a href="/ko/skills/charge-profusion-ii">넘치는 충전 II</a> · <a href="/ko/skills/rage-iii">격노 III</a> · <a href="/ko/skills/thrill-of-the-kill-i">살인의 전율 I</a> · <a href="/ko/skills/thrill-of-the-kill-ii">살인의 전율 II</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a> · <a href="/ko/skills/hit-and-run">치고 빠지기</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/blood-hunt">피의 사냥</a> · <a href="/ko/skills/disengage">철수</a> · <a href="/ko/skills/fangs-of-frost">서리의 송곳니</a> · <a href="/ko/skills/primal-strikes">원시 타격</a> · <a href="/ko/skills/rake">갈퀴질</a> · <a href="/ko/skills/rapid-assault">신속한 공격</a> · <a href="/ko/skills/whirling-slash">소용돌이 베기</a> · <a href="/ko/skills/elemental-sundering">원소 작렬</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/cull-the-weak">English</a> · <a href="/ru/skills/cull-the-weak">Русский</a> · <a href="/de/skills/cull-the-weak">Deutsch</a> · <a href="/fr/skills/cull-the-weak">Français</a> · <a href="/es/skills/cull-the-weak">Español</a> · <a href="/pt/skills/cull-the-weak">Português</a> · <a href="/tr/skills/cull-the-weak">Türkçe</a> · <a href="/ja/skills/cull-the-weak">日本語</a> · <a href="/tw/skills/cull-the-weak">繁體中文</a> · <a href="/th/skills/cull-the-weak">ไทย</a></p></main></div>
   </body>
 </html>

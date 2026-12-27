@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/lifetap" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/lifetap" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/lifetap" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/lifetap" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/lifetap" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/lifetap" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/lifetap" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/lifetap" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/lifetap" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Ponction vitale (Lifetap)","item":"https://poe2lab.net/fr/skills/lifetap"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Ponction vitale</h1><p>Modifie n'importe quelle Aptitude, tranformant son coût en Mana en coût en Vie. Ne peut pas modifier les Aptitudes qui réservent de l'Esprit. </p><ul><li>Le Coût en Mana des Aptitudes modifiées est Converti en Coût en Vie</li></ul><h3>À propos : Ponction vitale</h3><p>Ponction vitale est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 2. Convient à 243 aptitudes sur 314.</p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/barrage">Tir de barrage</a> · <a href="/fr/skills/blood-hunt">Traque sanguinaire</a> · <a href="/fr/skills/bloodhounds-mark">Marque du limier</a> · <a href="/fr/skills/contingency-plan">Plan de secours</a> · <a href="/fr/skills/cross-slash">Taillade croisée</a> · <a href="/fr/skills/echoing-strikes">Frappes résonnantes</a> · <a href="/fr/skills/eclipse">Éclipse</a> · <a href="/fr/skills/electrocuting-arrow">Flèche foudroyante</a> · <a href="/fr/skills/emergency-reload">Rechargement d'urgence</a> · <a href="/fr/skills/ferocious-roar">Rugissement féroce</a> · <a href="/fr/skills/hand-of-chayula">Main de Chayula</a> · <a href="/fr/skills/infernal-cry">Cri infernal</a> · <a href="/fr/skills/intimidate">Intimidation</a> · <a href="/fr/skills/mantra-of-destruction">Mantra de destruction</a> · <a href="/fr/skills/seismic-cry">Cri sismique</a> · <a href="/fr/skills/snipers-mark">Marque du tireur d'élite</a> · <a href="/fr/skills/soul-offering">Offrande de l'âme</a> · <a href="/fr/skills/tornado">Tornade</a> · <a href="/fr/skills/whispers-of-the-damned">Murmures des damnés</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/lifetap">English</a> · <a href="/ru/skills/lifetap">Русский</a> · <a href="/de/skills/lifetap">Deutsch</a> · <a href="/es/skills/lifetap">Español</a> · <a href="/pt/skills/lifetap">Português</a> · <a href="/ko/skills/lifetap">한국어</a> · <a href="/ja/skills/lifetap">日本語</a> · <a href="/tw/skills/lifetap">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Ponction vitale</h1><p>Modifie n'importe quelle Aptitude, tranformant son coût en Mana en coût en Vie. Ne peut pas modifier les Aptitudes qui réservent de l'Esprit. </p><ul><li>Le Coût en Mana des Aptitudes modifiées est Converti en Coût en Vie</li></ul><h3>À propos : Ponction vitale</h3><p>Ponction vitale est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 2. Convient à 243 aptitudes sur 314.</p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/barrage">Tir de barrage</a> · <a href="/fr/skills/blood-hunt">Traque sanguinaire</a> · <a href="/fr/skills/bloodhounds-mark">Marque du limier</a> · <a href="/fr/skills/contingency-plan">Plan de secours</a> · <a href="/fr/skills/cross-slash">Taillade croisée</a> · <a href="/fr/skills/echoing-strikes">Frappes résonnantes</a> · <a href="/fr/skills/eclipse">Éclipse</a> · <a href="/fr/skills/electrocuting-arrow">Flèche foudroyante</a> · <a href="/fr/skills/emergency-reload">Rechargement d'urgence</a> · <a href="/fr/skills/ferocious-roar">Rugissement féroce</a> · <a href="/fr/skills/hand-of-chayula">Main de Chayula</a> · <a href="/fr/skills/infernal-cry">Cri infernal</a> · <a href="/fr/skills/intimidate">Intimidation</a> · <a href="/fr/skills/mantra-of-destruction">Mantra de destruction</a> · <a href="/fr/skills/seismic-cry">Cri sismique</a> · <a href="/fr/skills/snipers-mark">Marque du tireur d'élite</a> · <a href="/fr/skills/soul-offering">Offrande de l'âme</a> · <a href="/fr/skills/tornado">Tornade</a> · <a href="/fr/skills/whispers-of-the-damned">Murmures des damnés</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/lifetap">English</a> · <a href="/ru/skills/lifetap">Русский</a> · <a href="/de/skills/lifetap">Deutsch</a> · <a href="/es/skills/lifetap">Español</a> · <a href="/pt/skills/lifetap">Português</a> · <a href="/tr/skills/lifetap">Türkçe</a> · <a href="/ko/skills/lifetap">한국어</a> · <a href="/ja/skills/lifetap">日本語</a> · <a href="/tw/skills/lifetap">繁體中文</a> · <a href="/th/skills/lifetap">ไทย</a></p></main></div>
   </body>
 </html>

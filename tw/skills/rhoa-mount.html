@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/rhoa-mount" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/rhoa-mount" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/rhoa-mount" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/rhoa-mount" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/rhoa-mount" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/rhoa-mount" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/rhoa-mount" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/rhoa-mount" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/rhoa-mount" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"恐喙鳥坐騎 (Rhoa Mount)","item":"https://poe2lab.net/tw/skills/rhoa-mount"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>恐喙鳥坐騎</h1><p>使用弓或長矛時，駕馭一隻可騎乘的恐喙鳥盟友。騎乘時，你可以使用弓、投擲長矛和印記技能，且使用技能時的減速程度降低，但你遭擊中時會累積沉重暈眩。未騎乘時，恐喙鳥會用其嘴喙來攻擊敵人，但能夠受到傷害。</p><ul><li>召喚物, 增益效果, 盟友, 持續</li><li>保留： 100 精魂</li></ul><h3>關於恐喙鳥坐騎</h3><p>恐喙鳥坐騎是 Path of Exile 2 的精魂寶石：保留精魂的永久效果。 可由 14 級以上的未切割寶石切割而成。 相容輔助：55 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>精魂</th></tr><tr><td>1</td><td>100</td></tr><tr><td>5</td><td>100</td></tr><tr><td>10</td><td>100</td></tr><tr><td>15</td><td>100</td></tr><tr><td>20</td><td>100</td></tr></table><h3>20% 品質的效果</h3><ul><li>召喚物有20%更多最大生命</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/elemental-army">元素軍隊</a> · <a href="/tw/skills/meat-shield-i">肉盾 I</a> · <a href="/tw/skills/last-gasp">臨終恐息</a> · <a href="/tw/skills/maim">癱瘓</a> · <a href="/tw/skills/surprise-attack">奇襲</a> · <a href="/tw/skills/minion-mastery">召喚物專精</a> · <a href="/tw/skills/hulking-minions">巨大召喚物</a> · <a href="/tw/skills/loyalty">忠誠</a> · <a href="/tw/skills/warm-blooded">滿腔熱血</a> · <a href="/tw/skills/meat-shield-ii">肉盾 II</a> · <a href="/tw/skills/culling-strike-i">撲殺 I</a></p><h3>相似技能</h3><p><a href="/tw/skills/tame-beast">馴獸</a> · <a href="/tw/skills/alchemists-boon">煉金師恩惠</a> · <a href="/tw/skills/combat-frenzy">戰鬥狂怒</a> · <a href="/tw/skills/herald-of-blood">鮮血之捷</a> · <a href="/tw/skills/herald-of-ice">冰霜之捷</a> · <a href="/tw/skills/herald-of-plague">瘟疫之捷</a> · <a href="/tw/skills/herald-of-thunder">閃電之捷</a> · <a href="/tw/skills/plague-bearer">病疫之難</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/rhoa-mount">English</a> · <a href="/ru/skills/rhoa-mount">Русский</a> · <a href="/de/skills/rhoa-mount">Deutsch</a> · <a href="/fr/skills/rhoa-mount">Français</a> · <a href="/es/skills/rhoa-mount">Español</a> · <a href="/pt/skills/rhoa-mount">Português</a> · <a href="/ko/skills/rhoa-mount">한국어</a> · <a href="/ja/skills/rhoa-mount">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>恐喙鳥坐騎</h1><p>使用弓或長矛時，駕馭一隻可騎乘的恐喙鳥盟友。騎乘時，你可以使用弓、投擲長矛和印記技能，且使用技能時的減速程度降低，但你遭擊中時會累積沉重暈眩。未騎乘時，恐喙鳥會用其嘴喙來攻擊敵人，但能夠受到傷害。</p><ul><li>召喚物, 增益效果, 盟友, 持續</li><li>保留： 100 精魂</li></ul><h3>關於恐喙鳥坐騎</h3><p>恐喙鳥坐騎是 Path of Exile 2 的精魂寶石：保留精魂的永久效果。 可由 14 級以上的未切割寶石切割而成。 相容輔助：55 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>精魂</th></tr><tr><td>1</td><td>100</td></tr><tr><td>5</td><td>100</td></tr><tr><td>10</td><td>100</td></tr><tr><td>15</td><td>100</td></tr><tr><td>20</td><td>100</td></tr></table><h3>20% 品質的效果</h3><ul><li>召喚物有20%更多最大生命</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/elemental-army">元素軍隊</a> · <a href="/tw/skills/meat-shield-i">肉盾 I</a> · <a href="/tw/skills/last-gasp">臨終恐息</a> · <a href="/tw/skills/maim">癱瘓</a> · <a href="/tw/skills/surprise-attack">奇襲</a> · <a href="/tw/skills/minion-mastery">召喚物專精</a> · <a href="/tw/skills/hulking-minions">巨大召喚物</a> · <a href="/tw/skills/loyalty">忠誠</a> · <a href="/tw/skills/warm-blooded">滿腔熱血</a> · <a href="/tw/skills/meat-shield-ii">肉盾 II</a> · <a href="/tw/skills/culling-strike-i">撲殺 I</a></p><h3>相似技能</h3><p><a href="/tw/skills/tame-beast">馴獸</a> · <a href="/tw/skills/alchemists-boon">煉金師恩惠</a> · <a href="/tw/skills/combat-frenzy">戰鬥狂怒</a> · <a href="/tw/skills/herald-of-blood">鮮血之捷</a> · <a href="/tw/skills/herald-of-ice">冰霜之捷</a> · <a href="/tw/skills/herald-of-plague">瘟疫之捷</a> · <a href="/tw/skills/herald-of-thunder">閃電之捷</a> · <a href="/tw/skills/plague-bearer">病疫之難</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/rhoa-mount">English</a> · <a href="/ru/skills/rhoa-mount">Русский</a> · <a href="/de/skills/rhoa-mount">Deutsch</a> · <a href="/fr/skills/rhoa-mount">Français</a> · <a href="/es/skills/rhoa-mount">Español</a> · <a href="/pt/skills/rhoa-mount">Português</a> · <a href="/tr/skills/rhoa-mount">Türkçe</a> · <a href="/ko/skills/rhoa-mount">한국어</a> · <a href="/ja/skills/rhoa-mount">日本語</a> · <a href="/th/skills/rhoa-mount">ไทย</a></p></main></div>
   </body>
 </html>

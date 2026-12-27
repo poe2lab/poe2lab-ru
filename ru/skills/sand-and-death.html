@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/sand-and-death" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/sand-and-death" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/sand-and-death" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/sand-and-death" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/sand-and-death" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/sand-and-death" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/sand-and-death" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/sand-and-death" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/sand-and-death" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Песок и смерть (Sand and Death)","item":"https://poe2lab.net/ru/skills/sand-and-death"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Песок и смерть</h1><p>Усиливает умения ближнего боя, наносящие удары по врагам. Дарует Испещрённость песком при убийстве ослеплённого врага ударом усиленного умения.</p><ul><li>Усиленные умения даруют испещренность песком, когда их удары убивают ослепленные цели</li><li>Усиленные умения не могут накладывать Ослепление</li></ul><h3>О камне: Песок и смерть</h3><p>Песок и смерть — камень поддержки в Path of Exile 2. Уровень камня поддержки: 4. Подходит к умениям: 77 из 314.</p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/sand-and-death">English</a> · <a href="/de/skills/sand-and-death">Deutsch</a> · <a href="/fr/skills/sand-and-death">Français</a> · <a href="/es/skills/sand-and-death">Español</a> · <a href="/pt/skills/sand-and-death">Português</a> · <a href="/ko/skills/sand-and-death">한국어</a> · <a href="/ja/skills/sand-and-death">日本語</a> · <a href="/tw/skills/sand-and-death">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Песок и смерть</h1><p>Усиливает умения ближнего боя, наносящие удары по врагам. Дарует Испещрённость песком при убийстве ослеплённого врага ударом усиленного умения.</p><ul><li>Усиленные умения даруют испещренность песком, когда их удары убивают ослепленные цели</li><li>Усиленные умения не могут накладывать Ослепление</li></ul><h3>О камне: Песок и смерть</h3><p>Песок и смерть — камень поддержки в Path of Exile 2. Уровень камня поддержки: 4. Подходит к умениям: 77 из 314.</p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/sand-and-death">English</a> · <a href="/de/skills/sand-and-death">Deutsch</a> · <a href="/fr/skills/sand-and-death">Français</a> · <a href="/es/skills/sand-and-death">Español</a> · <a href="/pt/skills/sand-and-death">Português</a> · <a href="/tr/skills/sand-and-death">Türkçe</a> · <a href="/ko/skills/sand-and-death">한국어</a> · <a href="/ja/skills/sand-and-death">日本語</a> · <a href="/tw/skills/sand-and-death">繁體中文</a> · <a href="/th/skills/sand-and-death">ไทย</a></p></main></div>
   </body>
 </html>

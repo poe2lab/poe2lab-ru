@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/impending-doom" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/impending-doom" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/impending-doom" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/impending-doom" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/impending-doom" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/impending-doom" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/impending-doom" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/impending-doom" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/impending-doom" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Destruição Iminente (Impending Doom)","item":"https://poe2lab.net/pt/skills/impending-doom"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Destruição Iminente</h1><p>Reforça habilidades de maldição conjuradas por você, ativando Explosão Destruidora quando alvos amaldiçoados morrem.</p><ul><li>Ativa Explosão Destruidora quando alvos amaldiçoados por habilidades reforçadas são mortos</li></ul><h3>Sobre Destruição Iminente</h3><p>Destruição Iminente é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 1. Serve para 6 de 314 habilidades.</p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/despair">Desespero</a> · <a href="/pt/skills/elemental-weakness">Fraqueza Elemental</a> · <a href="/pt/skills/enfeeble">Enfraquecimento</a> · <a href="/pt/skills/repulsion">Repulsão</a> · <a href="/pt/skills/temporal-chains">Grilhões Temporais</a> · <a href="/pt/skills/vulnerability">Vulnerabilidade</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/impending-doom">English</a> · <a href="/ru/skills/impending-doom">Русский</a> · <a href="/de/skills/impending-doom">Deutsch</a> · <a href="/fr/skills/impending-doom">Français</a> · <a href="/es/skills/impending-doom">Español</a> · <a href="/ko/skills/impending-doom">한국어</a> · <a href="/ja/skills/impending-doom">日本語</a> · <a href="/tw/skills/impending-doom">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Destruição Iminente</h1><p>Reforça habilidades de maldição conjuradas por você, ativando Explosão Destruidora quando alvos amaldiçoados morrem.</p><ul><li>Ativa Explosão Destruidora quando alvos amaldiçoados por habilidades reforçadas são mortos</li></ul><h3>Sobre Destruição Iminente</h3><p>Destruição Iminente é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 1. Serve para 6 de 314 habilidades.</p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/despair">Desespero</a> · <a href="/pt/skills/elemental-weakness">Fraqueza Elemental</a> · <a href="/pt/skills/enfeeble">Enfraquecimento</a> · <a href="/pt/skills/repulsion">Repulsão</a> · <a href="/pt/skills/temporal-chains">Grilhões Temporais</a> · <a href="/pt/skills/vulnerability">Vulnerabilidade</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/impending-doom">English</a> · <a href="/ru/skills/impending-doom">Русский</a> · <a href="/de/skills/impending-doom">Deutsch</a> · <a href="/fr/skills/impending-doom">Français</a> · <a href="/es/skills/impending-doom">Español</a> · <a href="/tr/skills/impending-doom">Türkçe</a> · <a href="/ko/skills/impending-doom">한국어</a> · <a href="/ja/skills/impending-doom">日本語</a> · <a href="/tw/skills/impending-doom">繁體中文</a> · <a href="/th/skills/impending-doom">ไทย</a></p></main></div>
   </body>
 </html>

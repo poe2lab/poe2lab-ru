@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Mızrak Sahası (Spearfield) — yetenek — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Mızrak Sahası (Spearfield) — yetenek | Path of Exile 2. Yeri saplayarak önündeki büyük bir alanda çok sayıda mızrağın fışkırmasına sebep olur. Mızraklar bir…" />
+    <link rel="canonical" href="https://poe2lab.net/tr/skills/spearfield" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/spearfield" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/spearfield" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/spearfield" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/spearfield" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/spearfield" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/spearfield" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/spearfield" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/spearfield" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/spearfield" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/spearfield" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/spearfield" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/spearfield" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tr"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Yetenek Taşları","item":"https://poe2lab.net/tr/skills"},{"@type":"ListItem","position":3,"name":"Mızrak Sahası (Spearfield)","item":"https://poe2lab.net/tr/skills/spearfield"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/tr/skills/spearfield" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:title" content="Mızrak Sahası (Spearfield) — yetenek — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Mızrak Sahası (Spearfield) — yetenek | Path of Exile 2. Yeri saplayarak önündeki büyük bir alanda çok sayıda mızrağın fışkırmasına sebep olur. Mızraklar bir…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Mızrak Sahası</h1><p>Yeri saplayarak önündeki büyük bir alanda çok sayıda mızrağın fışkırmasına sebep olur. Mızraklar bir süre yerde kalır veya düşmanlar onlara dokunduğunda patlayarak hasar verir ve onları sakatlar.</p><ul><li>Saldırı, Yakın Dövüş, Alan Etkisi, Devamlı, Süre, Tehlike</li><li>20. seviyede bedel: 39 mana</li></ul><h3>Mızrak Sahası hakkında</h3><p>Mızrak Sahası, Path of Exile 2'de bir yetenek taşıdır. 5. seviye veya üstü işlenmemiş taştan yapılır. Uyumlu destekler: 228 / 585.</p><h3>Taş seviyesine göre değerler</h3><table><tr><th>Seviye</th><th>Silah hasarı</th><th>Mana</th></tr><tr><td>1</td><td>50%</td><td>5</td></tr><tr><td>5</td><td>73%</td><td>9</td></tr><tr><td>10</td><td>103%</td><td>16</td></tr><tr><td>15</td><td>142%</td><td>26</td></tr><tr><td>20</td><td>204%</td><td>39</td></tr></table><h3>%20 kalitenin etkisi</h3><ul><li>Bu yetenekle oluşan tehlikeler yeniden kurulmak için %10 aşan şansa sahiptir</li></ul><h3>Önerilen destekler</h3><p><a href="/tr/skills/slow-potency">Yavaşlatma Gücü</a> · <a href="/tr/skills/rage-i">Hiddet I</a> · <a href="/tr/skills/surprise-attack">Ani Saldırı</a> · <a href="/tr/skills/brutality-ii">Gaddarlık II</a> · <a href="/tr/skills/prolonged-duration-ii">Uzatılmış Süre II</a> · <a href="/tr/skills/delayed-reaction">Gecikmiş Tepki</a> · <a href="/tr/skills/rage-ii">Hiddet II</a> · <a href="/tr/skills/controlled-hazard">Kontrollü Tehlike</a> · <a href="/tr/skills/rearm-ii">Yeniden Kurulum II</a> · <a href="/tr/skills/rage-iii">Hiddet III</a> · <a href="/tr/skills/rearm-i">Yeniden Kurulum I</a> · <a href="/tr/skills/mana-leech">Mana Sömürüsü</a> · <a href="/tr/skills/close-combat-i">Yakın Dövüş I</a> · <a href="/tr/skills/magnified-area-ii">Büyütülmüş Alan II</a> · <a href="/tr/skills/pursuit-iii">Takip III</a></p><h3>Benzer yetenekler</h3><p><a href="/tr/skills/fangs-of-frost">Ayaz Dişleri</a> · <a href="/tr/skills/rapid-assault">Ani Taarruz</a> · <a href="/tr/skills/storm-lance">Fırtına Mızrağı</a> · <a href="/tr/skills/wind-serpents-fury">Rüzgâr Yılanının Öfkesi</a> · <a href="/tr/skills/blood-hunt">Kan Avı</a> · <a href="/tr/skills/bloodhounds-mark">Tazının İşareti</a> · <a href="/tr/skills/cull-the-weak">Zayıfı Ayıkla</a> · <a href="/tr/skills/disengage">Geri Çekil</a></p><p><a href="/tr">Kuşanma odası</a> · <a href="/tr/tree">Pasif ağacı</a> · <a href="/tr/items">Eşyalar</a> · <a href="/tr/runes">Rünler</a> · <a href="/tr/skills">Yetenekler</a> · <a href="/tr/library">Oyuncu yapıları</a> · <a href="/tr/atlas">Atlas</a> · <a href="/tr/about">Hakkında</a> · <a href="/tr/privacy">Gizlilik</a> · <a href="/skills/spearfield">English</a> · <a href="/ru/skills/spearfield">Русский</a> · <a href="/de/skills/spearfield">Deutsch</a> · <a href="/fr/skills/spearfield">Français</a> · <a href="/es/skills/spearfield">Español</a> · <a href="/pt/skills/spearfield">Português</a> · <a href="/ko/skills/spearfield">한국어</a> · <a href="/ja/skills/spearfield">日本語</a> · <a href="/tw/skills/spearfield">繁體中文</a> · <a href="/th/skills/spearfield">ไทย</a></p></main></div>
+  </body>
+</html>

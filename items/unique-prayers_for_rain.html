@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Prayers for Rain</h1><p>Keth Raiment · Body Armour</p><ul><li>Energy Shield: 148</li><li>Requires: level 28, Intelligence 47</li></ul><ul><li>(60-100)% increased Energy Shield</li><li>+(10-15) to Intelligence</li><li>+(10-20)% to Lightning Resistance</li><li>30% slower start of Energy Shield Recharge</li><li>Energy Shield Recharge is not interrupted by Damage if Recharge began Recently</li></ul><h3>About Prayers for Rain</h3><p>Prayers for Rain is a unique item in Path of Exile 2 based on Keth Raiment, type: Body Armour. Requires: level 28, Intelligence 47. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourBodyInt6">Keth Raiment</a></p><h3>Other uniques: Body Armour</h3><p><a href="/items/unique-reverie">Reverie</a> · <a href="/items/unique-vow_of_naoma">Vow of Naoma</a> · <a href="/items/unique-wandering_reliquary">Wandering Reliquary</a> · <a href="/items/unique-dustbloom">Dustbloom</a> · <a href="/items/unique-pariah_s_embrace">Pariah's Embrace</a> · <a href="/items/unique-belly_of_the_beast">Belly of the Beast</a> · <a href="/items/unique-redflare_conduit">Redflare Conduit</a> · <a href="/items/unique-tetzlapokal_s_desire">Tetzlapokal's Desire</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-prayers_for_rain">Русский</a></p></main></div>

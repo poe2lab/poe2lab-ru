@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>The Burden of Shadows</h1><p>Chiming Staff · Staff</p><ul><li>Requires: level 56, Intelligence 46</li></ul><ul><li>Skills Gain 1% of Damage as Chaos Damage per 3 Life Cost</li><li>(20-30)% increased Cast Speed</li><li>Skill Mana Costs Converted to Life Costs</li><li>Grants Skill: Sigil of Power</li></ul><h3>About The Burden of Shadows</h3><p>The Burden of Shadows is a unique item in Path of Exile 2 based on Chiming Staff, type: Staff. Requires: level 56, Intelligence 46.</p><h3>Grants skill: Sigil of Power</h3><p>Place a Sigil on the ground, providing a powerful Spell Damage Buff to you and Allies while standing in it. The Buff becomes more powerful the more mana you spend while standing in the Sigil.</p><h3>Item base</h3><p><a href="/items/FourStaff6">Chiming Staff</a></p><h3>Other uniques: Staff</h3><p><a href="/items/unique-screamcatcher">Screamcatcher</a> · <a href="/items/unique-the_raven_s_flock">The Raven's Flock</a> · <a href="/items/unique-the_unborn_lich">The Unborn Lich</a> · <a href="/items/unique-the_watcher_in_the_dark">The Watcher in the Dark</a> · <a href="/items/unique-atziri_s_rule">Atziri's Rule</a> · <a href="/items/unique-the_whispering_ice">The Whispering Ice</a> · <a href="/items/unique-sire_of_shards">Sire of Shards</a> · <a href="/items/unique-the_searing_touch">The Searing Touch</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-the_burden_of_shadows">Русский</a></p></main></div>

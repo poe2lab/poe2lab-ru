@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Золотое кольцо</h1><p>Кольцо</p><ul><li>Требования: уровень 40</li></ul><ul><li>(6-15)% повышение редкости найденных предметов</li></ul><h3>О предмете: Золотое кольцо</h3><p>Золотое кольцо — база предмета в Path of Exile 2, тип: Кольцо. Требуется: уровень 40. Возможные обычные свойства: префиксов — 13, суффиксов — 18.</p><h3>Лучшие префиксы (T1)</h3><ul><li>Добавляет от (21-24) до (32-37) урона от холода к атакам (предмет 75 ур.)</li><li>(35-40)% увеличение урона от холода (предмет 75 ур.)</li><li>Добавляет от (25-29) до (37-45) урона от огня к атакам (предмет 75 ур.)</li><li>(35-40)% увеличение урона от огня (предмет 75 ур.)</li><li>+(347-450) к меткости (предмет 67 ур.)</li><li>(35-40)% увеличение урона хаосом (предмет 75 ур.)</li><li>+(203-233) к уклонению (предмет 70 ур.)</li><li>+(120-139) к максимуму здоровья (предмет 54 ур.)</li><li>+(165-179) к максимуму маны (предмет 75 ур.)</li><li>(16-19)% повышение редкости найденных предметов (предмет 47 ур.)</li><li>Добавляет от (1-4) до (60-71) урона от молнии к атакам (предмет 75 ур.)</li><li>(35-40)% увеличение урона от молнии (предмет 75 ур.)</li><li>Добавляет от (12-19) до (22-32) физического урона к атакам (предмет 75 ур.)</li></ul><h3>Лучшие суффиксы (T1)</h3><ul><li>+(11-13) ко всем характеристикам (предмет 33 ур.)</li><li>+(15-16)% к сопротивлению всем стихиям (предмет 68 ур.)</li><li>+(24-27)% к сопротивлению хаосу (предмет 81 ур.)</li><li>+(41-45)% к сопротивлению холоду (предмет 82 ур.)</li><li>+(31-33) к ловкости (предмет 74 ур.)</li><li>+(41-45)% к сопротивлению огню (предмет 82 ур.)</li><li>(19-20)% повышение скорости сотворения чар (предмет 60 ур.)</li><li>+(31-33) к интеллекту (предмет 74 ур.)</li><li>(15-18)% повышение редкости найденных предметов (предмет 40 ур.)</li><li>Дарует (41-53) здоровья за каждого убитого врага (предмет 55 ур.)</li><li>(7-7.9)% физического урона от атак похищается в виде здоровья (предмет 38 ур.)</li><li>Регенерация (13.1-18) здоровья в секунду (предмет 47 ур.)</li><li>+(41-45)% к сопротивлению молнии (предмет 82 ур.)</li><li>15% увеличение радиуса обзора / (18-22)% повышение скорости регенерации маны (предмет 30 ур.)</li><li>Дарует (21-27) маны за каждого убитого врага (предмет 56 ур.)</li><li>(6-6.9)% физического урона от атак похищается в виде маны (предмет 38 ур.)</li><li>(60-69)% повышение скорости регенерации маны (предмет 79 ур.)</li><li>+(31-33) к силе (предмет 74 ур.)</li></ul><h3>Уникальные на этой базе</h3><p><a href="/ru/items/unique-andvarius">Андвариус</a> · <a href="/ru/items/unique-perandus_seal">Печатка Перандусов</a> · <a href="/ru/items/unique-ventor_s_gamble">Игра Вентора</a></p><h3>Похожие базы: Кольцо</h3><p><a href="/ru/items/FourRing12">Печатка Бездны</a> · <a href="/ru/items/FourRingBreach">Кольцо Разлома</a> · <a href="/ru/items/FourRingB6">Цепкое кольцо</a> · <a href="/ru/items/FourRingB4">Кинетическое кольцо</a> · <a href="/ru/items/FourRingB3">Мнемоническое кольцо</a> · <a href="/ru/items/FourRingBreach2">Очищенное кольцо Разлома</a> · <a href="/ru/items/FourRingB2">Жизнестойкое кольцо</a> · <a href="/ru/items/FourRing11">Кольцо без камня</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/FourRing10">English</a></p></main></div>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Хватка зимы</h1><p>Плотные наручи · Перчатки</p><ul><li>Уклонение: 47</li><li>Требования: уровень 11, ловкость 16</li></ul><ul><li>(30-50)% увеличение уклонения</li><li>Добавляет от (3-5) до (6-8) урона от холода к атакам</li><li>+(20-30)% к сопротивлению холоду</li><li>(40-50)% повышение скорости накопления шкалы заморозки</li><li>(20-30)% увеличение силы накладываемого вами охлаждения</li></ul><h3>О предмете: Хватка зимы</h3><p>Хватка зимы — уникальный предмет в Path of Exile 2 на базе «Плотные наручи», тип: Перчатки. Требуется: уровень 11, ловкость 16. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourGlovesDex2">Плотные наручи</a></p><h3>Другие уникальные: Перчатки</h3><p><a href="/ru/items/unique-treefingers">Древохваты</a> · <a href="/ru/items/unique-candlemaker">Свечеделы</a> · <a href="/ru/items/unique-aurseize">Златохваты</a> · <a href="/ru/items/unique-doedre_s_tenure">Власть Доэдре</a> · <a href="/ru/items/unique-jarngreipr">Ярнгрейпр</a> · <a href="/ru/items/unique-lochtonial_caress">Ласка Локтона</a> · <a href="/ru/items/unique-shackles_of_the_wretched">Оковы убогих</a> · <a href="/ru/items/unique-gravebind">Могильные узы</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-grip_of_winter">English</a></p></main></div>

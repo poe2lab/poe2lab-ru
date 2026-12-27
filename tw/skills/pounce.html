@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/pounce" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/pounce" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/pounce" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/pounce" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/pounce" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/pounce" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/pounce" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/pounce" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/pounce" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"猛撲 (Pounce)","item":"https://poe2lab.net/tw/skills/pounce"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>猛撲</h1><p>變形成 狼人型態 並跳躍至目標地點，對著地範圍內的敵人造成傷害。被擊中稀有度最高的敵人會觸發掠食者印記，或是觸發任何此技能插槽中的印記技能。使用此技能會使你的任何惡狼召喚物立即跳躍。</p><ul><li>攻擊, 召喚物, 變形, 狼人, 觸發, 近戰, 重擊, 範圍效果, 印記, 持續時間, 快行, 主要</li><li>20 級消耗：102 魔力</li></ul><h3>關於猛撲</h3><p>猛撲是 Path of Exile 2 的技能寶石。 可由 3 級以上的未切割寶石切割而成。 相容輔助：238 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>武器傷害</th><th>魔力</th></tr><tr><td>1</td><td>100%</td><td>15</td></tr><tr><td>5</td><td>142%</td><td>25</td></tr><tr><td>10</td><td>191%</td><td>43</td></tr><tr><td>15</td><td>244%</td><td>68</td></tr><tr><td>20</td><td>312%</td><td>102</td></tr></table><h3>推薦的輔助</h3><p><a href="/tw/skills/fist-of-war-i">拳霸 I</a> · <a href="/tw/skills/opening-move">先聲奪人</a> · <a href="/tw/skills/mark-of-siphoning-i">汲取印記 I</a> · <a href="/tw/skills/mark-for-death-i">死亡標記 I</a> · <a href="/tw/skills/momentum">氣勢</a> · <a href="/tw/skills/crater">隕石坑</a> · <a href="/tw/skills/fist-of-war-ii">拳霸 II</a> · <a href="/tw/skills/close-combat-i">近身戰 I</a> · <a href="/tw/skills/heavy-swing">沉重揮擊</a> · <a href="/tw/skills/fist-of-war-iii">拳霸 III</a> · <a href="/tw/skills/holy-descent">神聖降臨</a> · <a href="/tw/skills/close-combat-ii">近身戰 II</a> · <a href="/tw/skills/mark-for-death-ii">死亡標記 II</a> · <a href="/tw/skills/mark-of-siphoning-ii">汲取印記 II</a> · <a href="/tw/skills/eternal-mark">永恆印記</a> · <a href="/tw/skills/overabundance-i">過剩 I</a> · <a href="/tw/skills/overabundance-ii">過剩 II</a></p><h3>相似技能</h3><p><a href="/tw/skills/furious-slam">狂暴重擊</a> · <a href="/tw/skills/fury-of-the-mountain">山嶺之怒</a> · <a href="/tw/skills/lunar-blessing">月光賜福</a> · <a href="/tw/skills/rampage">暴怒</a> · <a href="/tw/skills/cross-slash">縱橫劈斬</a> · <a href="/tw/skills/devour">吞噬</a> · <a href="/tw/skills/lunar-assault">月光突襲</a> · <a href="/tw/skills/walking-calamity">行走災厄</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/pounce">English</a> · <a href="/ru/skills/pounce">Русский</a> · <a href="/de/skills/pounce">Deutsch</a> · <a href="/fr/skills/pounce">Français</a> · <a href="/es/skills/pounce">Español</a> · <a href="/pt/skills/pounce">Português</a> · <a href="/ko/skills/pounce">한국어</a> · <a href="/ja/skills/pounce">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>猛撲</h1><p>變形成 狼人型態 並跳躍至目標地點，對著地範圍內的敵人造成傷害。被擊中稀有度最高的敵人會觸發掠食者印記，或是觸發任何此技能插槽中的印記技能。使用此技能會使你的任何惡狼召喚物立即跳躍。</p><ul><li>攻擊, 召喚物, 變形, 狼人, 觸發, 近戰, 重擊, 範圍效果, 印記, 持續時間, 快行, 主要</li><li>20 級消耗：102 魔力</li></ul><h3>關於猛撲</h3><p>猛撲是 Path of Exile 2 的技能寶石。 可由 3 級以上的未切割寶石切割而成。 相容輔助：238 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>武器傷害</th><th>魔力</th></tr><tr><td>1</td><td>100%</td><td>15</td></tr><tr><td>5</td><td>142%</td><td>25</td></tr><tr><td>10</td><td>191%</td><td>43</td></tr><tr><td>15</td><td>244%</td><td>68</td></tr><tr><td>20</td><td>312%</td><td>102</td></tr></table><h3>推薦的輔助</h3><p><a href="/tw/skills/fist-of-war-i">拳霸 I</a> · <a href="/tw/skills/opening-move">先聲奪人</a> · <a href="/tw/skills/mark-of-siphoning-i">汲取印記 I</a> · <a href="/tw/skills/mark-for-death-i">死亡標記 I</a> · <a href="/tw/skills/momentum">氣勢</a> · <a href="/tw/skills/crater">隕石坑</a> · <a href="/tw/skills/fist-of-war-ii">拳霸 II</a> · <a href="/tw/skills/close-combat-i">近身戰 I</a> · <a href="/tw/skills/heavy-swing">沉重揮擊</a> · <a href="/tw/skills/fist-of-war-iii">拳霸 III</a> · <a href="/tw/skills/holy-descent">神聖降臨</a> · <a href="/tw/skills/close-combat-ii">近身戰 II</a> · <a href="/tw/skills/mark-for-death-ii">死亡標記 II</a> · <a href="/tw/skills/mark-of-siphoning-ii">汲取印記 II</a> · <a href="/tw/skills/eternal-mark">永恆印記</a> · <a href="/tw/skills/overabundance-i">過剩 I</a> · <a href="/tw/skills/overabundance-ii">過剩 II</a></p><h3>相似技能</h3><p><a href="/tw/skills/furious-slam">狂暴重擊</a> · <a href="/tw/skills/fury-of-the-mountain">山嶺之怒</a> · <a href="/tw/skills/lunar-blessing">月光賜福</a> · <a href="/tw/skills/rampage">暴怒</a> · <a href="/tw/skills/cross-slash">縱橫劈斬</a> · <a href="/tw/skills/devour">吞噬</a> · <a href="/tw/skills/lunar-assault">月光突襲</a> · <a href="/tw/skills/walking-calamity">行走災厄</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/pounce">English</a> · <a href="/ru/skills/pounce">Русский</a> · <a href="/de/skills/pounce">Deutsch</a> · <a href="/fr/skills/pounce">Français</a> · <a href="/es/skills/pounce">Español</a> · <a href="/pt/skills/pounce">Português</a> · <a href="/tr/skills/pounce">Türkçe</a> · <a href="/ko/skills/pounce">한국어</a> · <a href="/ja/skills/pounce">日本語</a> · <a href="/th/skills/pounce">ไทย</a></p></main></div>
   </body>
 </html>

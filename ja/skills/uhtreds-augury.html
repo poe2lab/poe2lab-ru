@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/uhtreds-augury" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/uhtreds-augury" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/uhtreds-augury" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/uhtreds-augury" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/uhtreds-augury" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/uhtreds-augury" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/uhtreds-augury" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/uhtreds-augury" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/uhtreds-augury" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"ウートレドの予兆 (Uhtred's Augury)","item":"https://poe2lab.net/ja/skills/uhtreds-augury"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>ウートレドの予兆</h1><p>レベルを持つスキルをサポートし、サポートされたスキルに他のサポートが2個だけ使用されていれば、多数の追加のレベルを付与する。</p><ul><li>サポートされたスキルを変更しているサポートが2個だけの場合サポートされたスキルのレベル +2</li></ul><h3>ウートレドの予兆について</h3><p>ウートレドの予兆は Path of Exile 2 のリネージュサポートです。同じものは1ビルドに1つだけです。 314個中314個のスキルに対応します。</p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/uhtreds-augury">English</a> · <a href="/ru/skills/uhtreds-augury">Русский</a> · <a href="/de/skills/uhtreds-augury">Deutsch</a> · <a href="/fr/skills/uhtreds-augury">Français</a> · <a href="/es/skills/uhtreds-augury">Español</a> · <a href="/pt/skills/uhtreds-augury">Português</a> · <a href="/ko/skills/uhtreds-augury">한국어</a> · <a href="/tw/skills/uhtreds-augury">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>ウートレドの予兆</h1><p>レベルを持つスキルをサポートし、サポートされたスキルに他のサポートが2個だけ使用されていれば、多数の追加のレベルを付与する。</p><ul><li>サポートされたスキルを変更しているサポートが2個だけの場合サポートされたスキルのレベル +2</li></ul><h3>ウートレドの予兆について</h3><p>ウートレドの予兆は Path of Exile 2 のリネージュサポートです。同じものは1ビルドに1つだけです。 314個中314個のスキルに対応します。</p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/uhtreds-augury">English</a> · <a href="/ru/skills/uhtreds-augury">Русский</a> · <a href="/de/skills/uhtreds-augury">Deutsch</a> · <a href="/fr/skills/uhtreds-augury">Français</a> · <a href="/es/skills/uhtreds-augury">Español</a> · <a href="/pt/skills/uhtreds-augury">Português</a> · <a href="/tr/skills/uhtreds-augury">Türkçe</a> · <a href="/ko/skills/uhtreds-augury">한국어</a> · <a href="/tw/skills/uhtreds-augury">繁體中文</a> · <a href="/th/skills/uhtreds-augury">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/amanamus-tithe" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/amanamus-tithe" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/amanamus-tithe" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/amanamus-tithe" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/amanamus-tithe" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/amanamus-tithe" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/amanamus-tithe" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/amanamus-tithe" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/amanamus-tithe" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Десятина Аманаму (Amanamu's Tithe)","item":"https://poe2lab.net/ru/skills/amanamus-tithe"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Десятина Аманаму</h1><p>Усиливает любое умение, наносящее удары, и дарует свойство монстров Бездны при добивании врага этим умением.</p><ul><li>Дарует свойство монстра Бездны на 20 секунд при добивании врага усиленными умениями / Таким образом можно получить максимум 1 свойство монстра Бездны</li></ul><h3>О камне: Десятина Аманаму</h3><p>Десятина Аманаму — родословная поддержка в Path of Exile 2: в билде может быть только одна такая. Подходит к умениям: 186 из 314.</p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/amanamus-tithe">English</a> · <a href="/de/skills/amanamus-tithe">Deutsch</a> · <a href="/fr/skills/amanamus-tithe">Français</a> · <a href="/es/skills/amanamus-tithe">Español</a> · <a href="/pt/skills/amanamus-tithe">Português</a> · <a href="/ko/skills/amanamus-tithe">한국어</a> · <a href="/ja/skills/amanamus-tithe">日本語</a> · <a href="/tw/skills/amanamus-tithe">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Десятина Аманаму</h1><p>Усиливает любое умение, наносящее удары, и дарует свойство монстров Бездны при добивании врага этим умением.</p><ul><li>Дарует свойство монстра Бездны на 20 секунд при добивании врага усиленными умениями / Таким образом можно получить максимум 1 свойство монстра Бездны</li></ul><h3>О камне: Десятина Аманаму</h3><p>Десятина Аманаму — родословная поддержка в Path of Exile 2: в билде может быть только одна такая. Подходит к умениям: 186 из 314.</p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/amanamus-tithe">English</a> · <a href="/de/skills/amanamus-tithe">Deutsch</a> · <a href="/fr/skills/amanamus-tithe">Français</a> · <a href="/es/skills/amanamus-tithe">Español</a> · <a href="/pt/skills/amanamus-tithe">Português</a> · <a href="/tr/skills/amanamus-tithe">Türkçe</a> · <a href="/ko/skills/amanamus-tithe">한국어</a> · <a href="/ja/skills/amanamus-tithe">日本語</a> · <a href="/tw/skills/amanamus-tithe">繁體中文</a> · <a href="/th/skills/amanamus-tithe">ไทย</a></p></main></div>
   </body>
 </html>

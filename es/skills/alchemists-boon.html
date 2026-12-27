@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/alchemists-boon" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/alchemists-boon" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/alchemists-boon" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/alchemists-boon" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/alchemists-boon" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/alchemists-boon" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/alchemists-boon" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/alchemists-boon" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/alchemists-boon" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Bendición del alquimista (Alchemist's Boon)","item":"https://poe2lab.net/es/skills/alchemists-boon"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Bendición del alquimista</h1><p>Mientras está activa, te otorga cargas de frascos de forma pasiva y hace que la recuperación de vida y maná de tus frascos también se aplique a los aliados que están en tu presencia.</p><ul><li>Efecto beneficioso, Persistente, Aura</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Bendición del alquimista</h3><p>Bendición del alquimista es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 4 o superior. Asistencias compatibles: 33 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Te otorga 0,1 cargas de frasco por segundo</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/precision-i">Exactitud I</a> · <a href="/es/skills/clarity-i">Claridad I</a> · <a href="/es/skills/herbalism-i">Herbología I</a> · <a href="/es/skills/direstrike-i">Golpe desesperado I</a> · <a href="/es/skills/warm-blooded">Sangre caliente</a> · <a href="/es/skills/cannibalism-i">Canibalismo I</a> · <a href="/es/skills/herbalism-ii">Herbología II</a> · <a href="/es/skills/clarity-ii">Claridad II</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/combat-frenzy">Frenesí de combate</a> · <a href="/es/skills/herald-of-blood">Heraldo de sangre</a> · <a href="/es/skills/herald-of-ice">Heraldo de hielo</a> · <a href="/es/skills/herald-of-plague">Heraldo de plaga</a> · <a href="/es/skills/herald-of-thunder">Heraldo de trueno</a> · <a href="/es/skills/plague-bearer">Portador de plaga</a> · <a href="/es/skills/projected-mirage">Ilusión proyectada</a> · <a href="/es/skills/rhoa-mount">Montura de rhoa</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/alchemists-boon">English</a> · <a href="/ru/skills/alchemists-boon">Русский</a> · <a href="/de/skills/alchemists-boon">Deutsch</a> · <a href="/fr/skills/alchemists-boon">Français</a> · <a href="/pt/skills/alchemists-boon">Português</a> · <a href="/ko/skills/alchemists-boon">한국어</a> · <a href="/ja/skills/alchemists-boon">日本語</a> · <a href="/tw/skills/alchemists-boon">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Bendición del alquimista</h1><p>Mientras está activa, te otorga cargas de frascos de forma pasiva y hace que la recuperación de vida y maná de tus frascos también se aplique a los aliados que están en tu presencia.</p><ul><li>Efecto beneficioso, Persistente, Aura</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Bendición del alquimista</h3><p>Bendición del alquimista es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 4 o superior. Asistencias compatibles: 33 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Te otorga 0,1 cargas de frasco por segundo</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/precision-i">Exactitud I</a> · <a href="/es/skills/clarity-i">Claridad I</a> · <a href="/es/skills/herbalism-i">Herbología I</a> · <a href="/es/skills/direstrike-i">Golpe desesperado I</a> · <a href="/es/skills/warm-blooded">Sangre caliente</a> · <a href="/es/skills/cannibalism-i">Canibalismo I</a> · <a href="/es/skills/herbalism-ii">Herbología II</a> · <a href="/es/skills/clarity-ii">Claridad II</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/combat-frenzy">Frenesí de combate</a> · <a href="/es/skills/herald-of-blood">Heraldo de sangre</a> · <a href="/es/skills/herald-of-ice">Heraldo de hielo</a> · <a href="/es/skills/herald-of-plague">Heraldo de plaga</a> · <a href="/es/skills/herald-of-thunder">Heraldo de trueno</a> · <a href="/es/skills/plague-bearer">Portador de plaga</a> · <a href="/es/skills/projected-mirage">Ilusión proyectada</a> · <a href="/es/skills/rhoa-mount">Montura de rhoa</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/alchemists-boon">English</a> · <a href="/ru/skills/alchemists-boon">Русский</a> · <a href="/de/skills/alchemists-boon">Deutsch</a> · <a href="/fr/skills/alchemists-boon">Français</a> · <a href="/pt/skills/alchemists-boon">Português</a> · <a href="/tr/skills/alchemists-boon">Türkçe</a> · <a href="/ko/skills/alchemists-boon">한국어</a> · <a href="/ja/skills/alchemists-boon">日本語</a> · <a href="/tw/skills/alchemists-boon">繁體中文</a> · <a href="/th/skills/alchemists-boon">ไทย</a></p></main></div>
   </body>
 </html>

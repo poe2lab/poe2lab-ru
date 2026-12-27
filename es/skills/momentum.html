@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/momentum" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/momentum" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/momentum" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/momentum" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/momentum" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/momentum" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/momentum" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/momentum" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/momentum" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Impulso (Momentum)","item":"https://poe2lab.net/es/skills/momentum"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Impulso</h1><p>Asiste cualquier habilidad que inflija daño y que uses tú mismo para que inflija más daño si recorres una distancia suficiente mientras usas la habilidad. El teletransporte no cuenta para la distancia recorrida. </p><ul><li>Después de moverte al menos 2 metros durante un único uso de una habilidad asistida, el resto de ese uso inflige un 40% más de daño</li></ul><h3>Sobre Impulso</h3><p>Impulso es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 179 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/blade-of-night">Filo de la noche</a> · <a href="/es/skills/cyclone">Ciclón</a> · <a href="/es/skills/gathering-storm">Tormenta inminente</a> · <a href="/es/skills/pounce">Acometida</a> · <a href="/es/skills/rampage">Descontrol</a> · <a href="/es/skills/rending-dash">Finta desgarradora</a> · <a href="/es/skills/resonating-shield">Escudo resonante</a> · <a href="/es/skills/rolling-slam">Embate rodante</a> · <a href="/es/skills/sandblast">Explosión de arena</a> · <a href="/es/skills/shield-charge">Carga con escudo</a> · <a href="/es/skills/stampede">Estampida</a> · <a href="/es/skills/tempest-flurry">Arrebato de tempestad</a> · <a href="/es/skills/viper-strike">Golpe de víbora</a> · <a href="/es/skills/whirling-assault">Asalto giratorio</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/momentum">English</a> · <a href="/ru/skills/momentum">Русский</a> · <a href="/de/skills/momentum">Deutsch</a> · <a href="/fr/skills/momentum">Français</a> · <a href="/pt/skills/momentum">Português</a> · <a href="/ko/skills/momentum">한국어</a> · <a href="/ja/skills/momentum">日本語</a> · <a href="/tw/skills/momentum">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Impulso</h1><p>Asiste cualquier habilidad que inflija daño y que uses tú mismo para que inflija más daño si recorres una distancia suficiente mientras usas la habilidad. El teletransporte no cuenta para la distancia recorrida. </p><ul><li>Después de moverte al menos 2 metros durante un único uso de una habilidad asistida, el resto de ese uso inflige un 40% más de daño</li></ul><h3>Sobre Impulso</h3><p>Impulso es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 179 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/blade-of-night">Filo de la noche</a> · <a href="/es/skills/cyclone">Ciclón</a> · <a href="/es/skills/gathering-storm">Tormenta inminente</a> · <a href="/es/skills/pounce">Acometida</a> · <a href="/es/skills/rampage">Descontrol</a> · <a href="/es/skills/rending-dash">Finta desgarradora</a> · <a href="/es/skills/resonating-shield">Escudo resonante</a> · <a href="/es/skills/rolling-slam">Embate rodante</a> · <a href="/es/skills/sandblast">Explosión de arena</a> · <a href="/es/skills/shield-charge">Carga con escudo</a> · <a href="/es/skills/stampede">Estampida</a> · <a href="/es/skills/tempest-flurry">Arrebato de tempestad</a> · <a href="/es/skills/viper-strike">Golpe de víbora</a> · <a href="/es/skills/whirling-assault">Asalto giratorio</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/momentum">English</a> · <a href="/ru/skills/momentum">Русский</a> · <a href="/de/skills/momentum">Deutsch</a> · <a href="/fr/skills/momentum">Français</a> · <a href="/pt/skills/momentum">Português</a> · <a href="/tr/skills/momentum">Türkçe</a> · <a href="/ko/skills/momentum">한국어</a> · <a href="/ja/skills/momentum">日本語</a> · <a href="/tw/skills/momentum">繁體中文</a> · <a href="/th/skills/momentum">ไทย</a></p></main></div>
   </body>
 </html>

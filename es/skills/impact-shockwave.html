@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/impact-shockwave" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/impact-shockwave" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/impact-shockwave" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/impact-shockwave" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/impact-shockwave" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/impact-shockwave" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/impact-shockwave" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/impact-shockwave" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/impact-shockwave" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Onda expansiva impactante (Impact Shockwave)","item":"https://poe2lab.net/es/skills/impact-shockwave"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Onda expansiva impactante</h1><p>Asiste golpes cuerpo a cuerpo y ataques de viento que impactan para que creen una réplica que inflige daño cuando aturden totalmente a un objetivo.</p><ul><li>Las habilidades asistidas crean una réplica cuando aturden totalmente a un enemigo que inflige daño a otros enemigos en un radio de 1.5 metros / Las réplicas creadas de esta forma no pueden aturdir</li></ul><h3>Sobre Onda expansiva impactante</h3><p>Onda expansiva impactante es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 1. Sirve para 44 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/boneshatter">Destrozahuesos</a> · <a href="/es/skills/disengage">Retroceso</a> · <a href="/es/skills/sand-scour">Erosión por arena</a> · <a href="/es/skills/staggering-palm">Palma desestabilizadora</a> · <a href="/es/skills/wing-blast">Explosión alada</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/impact-shockwave">English</a> · <a href="/ru/skills/impact-shockwave">Русский</a> · <a href="/de/skills/impact-shockwave">Deutsch</a> · <a href="/fr/skills/impact-shockwave">Français</a> · <a href="/pt/skills/impact-shockwave">Português</a> · <a href="/ko/skills/impact-shockwave">한국어</a> · <a href="/ja/skills/impact-shockwave">日本語</a> · <a href="/tw/skills/impact-shockwave">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Onda expansiva impactante</h1><p>Asiste golpes cuerpo a cuerpo y ataques de viento que impactan para que creen una réplica que inflige daño cuando aturden totalmente a un objetivo.</p><ul><li>Las habilidades asistidas crean una réplica cuando aturden totalmente a un enemigo que inflige daño a otros enemigos en un radio de 1.5 metros / Las réplicas creadas de esta forma no pueden aturdir</li></ul><h3>Sobre Onda expansiva impactante</h3><p>Onda expansiva impactante es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 1. Sirve para 44 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/boneshatter">Destrozahuesos</a> · <a href="/es/skills/disengage">Retroceso</a> · <a href="/es/skills/sand-scour">Erosión por arena</a> · <a href="/es/skills/staggering-palm">Palma desestabilizadora</a> · <a href="/es/skills/wing-blast">Explosión alada</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/impact-shockwave">English</a> · <a href="/ru/skills/impact-shockwave">Русский</a> · <a href="/de/skills/impact-shockwave">Deutsch</a> · <a href="/fr/skills/impact-shockwave">Français</a> · <a href="/pt/skills/impact-shockwave">Português</a> · <a href="/tr/skills/impact-shockwave">Türkçe</a> · <a href="/ko/skills/impact-shockwave">한국어</a> · <a href="/ja/skills/impact-shockwave">日本語</a> · <a href="/tw/skills/impact-shockwave">繁體中文</a> · <a href="/th/skills/impact-shockwave">ไทย</a></p></main></div>
   </body>
 </html>

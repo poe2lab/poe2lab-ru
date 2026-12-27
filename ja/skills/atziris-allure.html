@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/atziris-allure" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/atziris-allure" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/atziris-allure" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/atziris-allure" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/atziris-allure" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/atziris-allure" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/atziris-allure" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/atziris-allure" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/atziris-allure" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"アッツィリの魅惑 (Atziri's Allure)","item":"https://poe2lab.net/ja/skills/atziris-allure"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>アッツィリの魅惑</h1><p>プレイヤー自らがキャストする呪いスペルをサポートし、その呪いが通常の呪いの上限を無視するようにするが、その呪いが付与した時にプレイヤーに反射されるようになってしまう。</p><ul><li>サポートされたスキルにより付与された呪いは呪いの上限を無視する</li><li>呪いは自らに反射する</li></ul><h3>アッツィリの魅惑について</h3><p>アッツィリの魅惑は Path of Exile 2 のリネージュサポートです。同じものは1ビルドに1つだけです。 314個中6個のスキルに対応します。</p><h3>対応するスキル</h3><p><a href="/ja/skills/despair">ディスペア</a> · <a href="/ja/skills/elemental-weakness">エレメンタルウィークネス</a> · <a href="/ja/skills/enfeeble">エンフィーブル</a> · <a href="/ja/skills/repulsion">リパルジョン</a> · <a href="/ja/skills/temporal-chains">テンポラルチェーン</a> · <a href="/ja/skills/vulnerability">ヴァルネラビリティ</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/atziris-allure">English</a> · <a href="/ru/skills/atziris-allure">Русский</a> · <a href="/de/skills/atziris-allure">Deutsch</a> · <a href="/fr/skills/atziris-allure">Français</a> · <a href="/es/skills/atziris-allure">Español</a> · <a href="/pt/skills/atziris-allure">Português</a> · <a href="/ko/skills/atziris-allure">한국어</a> · <a href="/tw/skills/atziris-allure">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>アッツィリの魅惑</h1><p>プレイヤー自らがキャストする呪いスペルをサポートし、その呪いが通常の呪いの上限を無視するようにするが、その呪いが付与した時にプレイヤーに反射されるようになってしまう。</p><ul><li>サポートされたスキルにより付与された呪いは呪いの上限を無視する</li><li>呪いは自らに反射する</li></ul><h3>アッツィリの魅惑について</h3><p>アッツィリの魅惑は Path of Exile 2 のリネージュサポートです。同じものは1ビルドに1つだけです。 314個中6個のスキルに対応します。</p><h3>対応するスキル</h3><p><a href="/ja/skills/despair">ディスペア</a> · <a href="/ja/skills/elemental-weakness">エレメンタルウィークネス</a> · <a href="/ja/skills/enfeeble">エンフィーブル</a> · <a href="/ja/skills/repulsion">リパルジョン</a> · <a href="/ja/skills/temporal-chains">テンポラルチェーン</a> · <a href="/ja/skills/vulnerability">ヴァルネラビリティ</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/atziris-allure">English</a> · <a href="/ru/skills/atziris-allure">Русский</a> · <a href="/de/skills/atziris-allure">Deutsch</a> · <a href="/fr/skills/atziris-allure">Français</a> · <a href="/es/skills/atziris-allure">Español</a> · <a href="/pt/skills/atziris-allure">Português</a> · <a href="/tr/skills/atziris-allure">Türkçe</a> · <a href="/ko/skills/atziris-allure">한국어</a> · <a href="/tw/skills/atziris-allure">繁體中文</a> · <a href="/th/skills/atziris-allure">ไทย</a></p></main></div>
   </body>
 </html>

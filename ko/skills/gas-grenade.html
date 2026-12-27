@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/gas-grenade" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/gas-grenade" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/gas-grenade" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/gas-grenade" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/gas-grenade" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/gas-grenade" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/gas-grenade" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/gas-grenade" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/gas-grenade" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"가스 유탄 (Gas Grenade)","item":"https://poe2lab.net/ko/skills/gas-grenade"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>가스 유탄</h1><p>튕기는 유탄을 발사하고 퓨즈 지속시간이 만료되면 중독 가스를 방출하여 적들에게 피해를 주고 점차 커지는 가스 구름을 남깁니다. 가스 구름은 안에 있는 적들에게 괴사성 중독을 유발합니다. 점화 지대 효과 또는 기폭 스킬이 구름을 폭발시켜 화염 폭발을 일으킵니다.</p><ul><li>공격, 투사체, 효과 범위, 유탄, 화염, 카오스, 지속시간</li><li>20레벨 소모량: 마나 86</li></ul><h3>가스 유탄 정보</h3><p>가스 유탄 — Path of Exile 2의 스킬 젬입니다. 5레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 245개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>마나</th></tr><tr><td>1</td><td>40%</td><td>12</td></tr><tr><td>5</td><td>58%</td><td>21</td></tr><tr><td>10</td><td>82%</td><td>36</td></tr><tr><td>15</td><td>114%</td><td>57</td></tr><tr><td>20</td><td>163%</td><td>86</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>재사용 대기시간 회복 속도 20% 증가</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/corrosion">부식</a> · <a href="/ko/skills/cooldown-recovery-i">재사용 대기시간 회복 I</a> · <a href="/ko/skills/persistent-ground-ii">유지되는 대지 II</a> · <a href="/ko/skills/cooldown-recovery-ii">재사용 대기시간 회복 II</a> · <a href="/ko/skills/prolonged-duration-i">지속시간 연장 I</a> · <a href="/ko/skills/fire-mastery">화염 숙련</a> · <a href="/ko/skills/planned-fuse">설계된 퓨즈</a> · <a href="/ko/skills/persistent-ground-i">유지되는 대지 I</a> · <a href="/ko/skills/cloud-of-vipers">독사 구름</a> · <a href="/ko/skills/fire-attunement">화염 조율</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/short-fuse-i">짧은 퓨즈 I</a> · <a href="/ko/skills/toxic-residue">맹독성 찌꺼기</a> · <a href="/ko/skills/short-fuse-ii">짧은 퓨즈 II</a> · <a href="/ko/skills/deadly-poison-ii">치명적인 중독 II</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/oil-grenade">기름 유탄</a> · <a href="/ko/skills/cluster-grenade">집속 유탄</a> · <a href="/ko/skills/explosive-grenade">폭발 유탄</a> · <a href="/ko/skills/siege-ballista">공성 쇠뇌</a> · <a href="/ko/skills/voltaic-grenade">전도성 유탄</a> · <a href="/ko/skills/artillery-ballista">포대 쇠뇌</a> · <a href="/ko/skills/explosive-shot">폭발성 사격</a> · <a href="/ko/skills/flash-grenade">섬광 유탄</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/gas-grenade">English</a> · <a href="/ru/skills/gas-grenade">Русский</a> · <a href="/de/skills/gas-grenade">Deutsch</a> · <a href="/fr/skills/gas-grenade">Français</a> · <a href="/es/skills/gas-grenade">Español</a> · <a href="/pt/skills/gas-grenade">Português</a> · <a href="/ja/skills/gas-grenade">日本語</a> · <a href="/tw/skills/gas-grenade">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>가스 유탄</h1><p>튕기는 유탄을 발사하고 퓨즈 지속시간이 만료되면 중독 가스를 방출하여 적들에게 피해를 주고 점차 커지는 가스 구름을 남깁니다. 가스 구름은 안에 있는 적들에게 괴사성 중독을 유발합니다. 점화 지대 효과 또는 기폭 스킬이 구름을 폭발시켜 화염 폭발을 일으킵니다.</p><ul><li>공격, 투사체, 효과 범위, 유탄, 화염, 카오스, 지속시간</li><li>20레벨 소모량: 마나 86</li></ul><h3>가스 유탄 정보</h3><p>가스 유탄 — Path of Exile 2의 스킬 젬입니다. 5레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 245개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>마나</th></tr><tr><td>1</td><td>40%</td><td>12</td></tr><tr><td>5</td><td>58%</td><td>21</td></tr><tr><td>10</td><td>82%</td><td>36</td></tr><tr><td>15</td><td>114%</td><td>57</td></tr><tr><td>20</td><td>163%</td><td>86</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>재사용 대기시간 회복 속도 20% 증가</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/corrosion">부식</a> · <a href="/ko/skills/cooldown-recovery-i">재사용 대기시간 회복 I</a> · <a href="/ko/skills/persistent-ground-ii">유지되는 대지 II</a> · <a href="/ko/skills/cooldown-recovery-ii">재사용 대기시간 회복 II</a> · <a href="/ko/skills/prolonged-duration-i">지속시간 연장 I</a> · <a href="/ko/skills/fire-mastery">화염 숙련</a> · <a href="/ko/skills/planned-fuse">설계된 퓨즈</a> · <a href="/ko/skills/persistent-ground-i">유지되는 대지 I</a> · <a href="/ko/skills/cloud-of-vipers">독사 구름</a> · <a href="/ko/skills/fire-attunement">화염 조율</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/short-fuse-i">짧은 퓨즈 I</a> · <a href="/ko/skills/toxic-residue">맹독성 찌꺼기</a> · <a href="/ko/skills/short-fuse-ii">짧은 퓨즈 II</a> · <a href="/ko/skills/deadly-poison-ii">치명적인 중독 II</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/oil-grenade">기름 유탄</a> · <a href="/ko/skills/cluster-grenade">집속 유탄</a> · <a href="/ko/skills/explosive-grenade">폭발 유탄</a> · <a href="/ko/skills/siege-ballista">공성 쇠뇌</a> · <a href="/ko/skills/voltaic-grenade">전도성 유탄</a> · <a href="/ko/skills/artillery-ballista">포대 쇠뇌</a> · <a href="/ko/skills/explosive-shot">폭발성 사격</a> · <a href="/ko/skills/flash-grenade">섬광 유탄</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/gas-grenade">English</a> · <a href="/ru/skills/gas-grenade">Русский</a> · <a href="/de/skills/gas-grenade">Deutsch</a> · <a href="/fr/skills/gas-grenade">Français</a> · <a href="/es/skills/gas-grenade">Español</a> · <a href="/pt/skills/gas-grenade">Português</a> · <a href="/tr/skills/gas-grenade">Türkçe</a> · <a href="/ja/skills/gas-grenade">日本語</a> · <a href="/tw/skills/gas-grenade">繁體中文</a> · <a href="/th/skills/gas-grenade">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/streamlined-rounds" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/streamlined-rounds" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/streamlined-rounds" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/streamlined-rounds" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/streamlined-rounds" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/streamlined-rounds" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/streamlined-rounds" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/streamlined-rounds" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/streamlined-rounds" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"効率化弾薬 (Streamlined Rounds)","item":"https://poe2lab.net/ja/skills/streamlined-rounds"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>効率化弾薬</h1><p>クロスボウ弾薬スキルをサポートする。サポートされたスキルはアタックスピードが大幅に速くなり、ボルト容量が大幅に多くなるが、ダメージが低下し、リロードにより長い時間がかかるようになる。</p><ul><li>サポートされたスキルのアタックスピードが50%上昇する</li><li>サポートされたスキルのダメージが50%低下する</li><li>サポートされたスキルのリロードスピードが30%低下する</li><li>サポートされたスキルはボルトを追加で5本装填する</li></ul><h3>効率化弾薬について</h3><p>効率化弾薬は Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中15個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/explosive-shot">エクスプローシブショット</a> · <a href="/ja/skills/shockburst-shards">ショックバーストシャード</a> · <a href="/ja/skills/siege-cascade">シージカスケード</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/streamlined-rounds">English</a> · <a href="/ru/skills/streamlined-rounds">Русский</a> · <a href="/de/skills/streamlined-rounds">Deutsch</a> · <a href="/fr/skills/streamlined-rounds">Français</a> · <a href="/es/skills/streamlined-rounds">Español</a> · <a href="/pt/skills/streamlined-rounds">Português</a> · <a href="/ko/skills/streamlined-rounds">한국어</a> · <a href="/tw/skills/streamlined-rounds">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>効率化弾薬</h1><p>クロスボウ弾薬スキルをサポートする。サポートされたスキルはアタックスピードが大幅に速くなり、ボルト容量が大幅に多くなるが、ダメージが低下し、リロードにより長い時間がかかるようになる。</p><ul><li>サポートされたスキルのアタックスピードが50%上昇する</li><li>サポートされたスキルのダメージが50%低下する</li><li>サポートされたスキルのリロードスピードが30%低下する</li><li>サポートされたスキルはボルトを追加で5本装填する</li></ul><h3>効率化弾薬について</h3><p>効率化弾薬は Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中15個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/explosive-shot">エクスプローシブショット</a> · <a href="/ja/skills/shockburst-shards">ショックバーストシャード</a> · <a href="/ja/skills/siege-cascade">シージカスケード</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/streamlined-rounds">English</a> · <a href="/ru/skills/streamlined-rounds">Русский</a> · <a href="/de/skills/streamlined-rounds">Deutsch</a> · <a href="/fr/skills/streamlined-rounds">Français</a> · <a href="/es/skills/streamlined-rounds">Español</a> · <a href="/pt/skills/streamlined-rounds">Português</a> · <a href="/tr/skills/streamlined-rounds">Türkçe</a> · <a href="/ko/skills/streamlined-rounds">한국어</a> · <a href="/tw/skills/streamlined-rounds">繁體中文</a> · <a href="/th/skills/streamlined-rounds">ไทย</a></p></main></div>
   </body>
 </html>

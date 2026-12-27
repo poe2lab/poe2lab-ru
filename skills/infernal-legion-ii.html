@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/infernal-legion-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/infernal-legion-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/infernal-legion-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/infernal-legion-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/infernal-legion-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/infernal-legion-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/infernal-legion-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/infernal-legion-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/infernal-legion-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Infernal Legion II","item":"https://poe2lab.net/skills/infernal-legion-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Infernal Legion II</h1><p>Supports Skills which create damageable Minions, causing them and targets near them to Ignite. The damage of the Ignite is based on the Life of the Supported Minion.</p><ul><li>Minions from Supported Skills take 10% of their maximum Life as Fire Damage per second</li><li>Minions from Supported Skills have +20% to Fire Resistance</li><li>Minions from Supported Skills Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to 10% of Minion's Maximum Life</li></ul><h3>About Infernal Legion II</h3><p>Infernal Legion II is a support gem in Path of Exile 2. Support gem level: 5. Fits 19 of 314 skills.</p><h3>Other tiers of this support</h3><p><a href="/skills/infernal-legion-i">Infernal Legion I</a></p><h3>Recommended for skills</h3><p><a href="/skills/raging-spirits">Raging Spirits</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/infernal-legion-ii">Русский</a> · <a href="/de/skills/infernal-legion-ii">Deutsch</a> · <a href="/fr/skills/infernal-legion-ii">Français</a> · <a href="/es/skills/infernal-legion-ii">Español</a> · <a href="/pt/skills/infernal-legion-ii">Português</a> · <a href="/ko/skills/infernal-legion-ii">한국어</a> · <a href="/ja/skills/infernal-legion-ii">日本語</a> · <a href="/tw/skills/infernal-legion-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Infernal Legion II</h1><p>Supports Skills which create damageable Minions, causing them and targets near them to Ignite. The damage of the Ignite is based on the Life of the Supported Minion.</p><ul><li>Minions from Supported Skills take 10% of their maximum Life as Fire Damage per second</li><li>Minions from Supported Skills have +20% to Fire Resistance</li><li>Minions from Supported Skills Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to 10% of Minion's Maximum Life</li></ul><h3>About Infernal Legion II</h3><p>Infernal Legion II is a support gem in Path of Exile 2. Support gem level: 5. Fits 19 of 314 skills.</p><h3>Other tiers of this support</h3><p><a href="/skills/infernal-legion-i">Infernal Legion I</a></p><h3>Recommended for skills</h3><p><a href="/skills/raging-spirits">Raging Spirits</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/infernal-legion-ii">Русский</a> · <a href="/de/skills/infernal-legion-ii">Deutsch</a> · <a href="/fr/skills/infernal-legion-ii">Français</a> · <a href="/es/skills/infernal-legion-ii">Español</a> · <a href="/pt/skills/infernal-legion-ii">Português</a> · <a href="/tr/skills/infernal-legion-ii">Türkçe</a> · <a href="/ko/skills/infernal-legion-ii">한국어</a> · <a href="/ja/skills/infernal-legion-ii">日本語</a> · <a href="/tw/skills/infernal-legion-ii">繁體中文</a> · <a href="/th/skills/infernal-legion-ii">ไทย</a></p></main></div>
   </body>
 </html>

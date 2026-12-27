@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/wolf-pack" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/wolf-pack" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/wolf-pack" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/wolf-pack" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/wolf-pack" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/wolf-pack" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/wolf-pack" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/wolf-pack" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/wolf-pack" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Manada de lobos (Wolf Pack)","item":"https://poe2lab.net/es/skills/wolf-pack"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Manada de lobos</h1><p>Actívala para invocar a una manada de compañeros lobo.</p><ul><li>Esbirro, Compañero, Persistente, Físico, Grupo</li><li>Reserva: 60 Espíritu</li></ul><h3>Sobre Manada de lobos</h3><p>Manada de lobos es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 8 o superior. Asistencias compatibles: 31 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>60</td></tr><tr><td>5</td><td>60</td></tr><tr><td>10</td><td>60</td></tr><tr><td>15</td><td>60</td></tr><tr><td>20</td><td>60</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Invoca 1 lobo</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/rapid-attacks-i">Ataques rápidos I</a> · <a href="/es/skills/last-gasp">Último aliento</a> · <a href="/es/skills/elemental-army">Ejército elemental</a> · <a href="/es/skills/minion-instability">Inestabilidad de esbirros</a> · <a href="/es/skills/deathmarch">Marcha mortal</a> · <a href="/es/skills/loyalty">Lealtad</a> · <a href="/es/skills/feeding-frenzy-i">Frenesí voraz I</a> · <a href="/es/skills/essence-harvest">Extracción de esencia</a> · <a href="/es/skills/rapid-attacks-ii">Ataques rápidos II</a> · <a href="/es/skills/feeding-frenzy-ii">Frenesí voraz II</a> · <a href="/es/skills/heavy-swing">Giro pesado</a> · <a href="/es/skills/minion-mastery">Maestría de esbirros</a> · <a href="/es/skills/heft">Peso</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/briarpatch">Zona espinosa</a> · <a href="/es/skills/barkskin">Piel de corteza</a> · <a href="/es/skills/feral-invocation">Conjuración salvaje</a> · <a href="/es/skills/savage-fury">Furia salvaje</a> · <a href="/es/skills/time-of-need">Momento de necesidad</a> · <a href="/es/skills/eternal-rage">Furia eterna</a> · <a href="/es/skills/herald-of-ash">Heraldo de ceniza</a> · <a href="/es/skills/herald-of-ice">Heraldo de hielo</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/wolf-pack">English</a> · <a href="/ru/skills/wolf-pack">Русский</a> · <a href="/de/skills/wolf-pack">Deutsch</a> · <a href="/fr/skills/wolf-pack">Français</a> · <a href="/pt/skills/wolf-pack">Português</a> · <a href="/ko/skills/wolf-pack">한국어</a> · <a href="/ja/skills/wolf-pack">日本語</a> · <a href="/tw/skills/wolf-pack">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Manada de lobos</h1><p>Actívala para invocar a una manada de compañeros lobo.</p><ul><li>Esbirro, Compañero, Persistente, Físico, Grupo</li><li>Reserva: 60 Espíritu</li></ul><h3>Sobre Manada de lobos</h3><p>Manada de lobos es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 8 o superior. Asistencias compatibles: 31 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>60</td></tr><tr><td>5</td><td>60</td></tr><tr><td>10</td><td>60</td></tr><tr><td>15</td><td>60</td></tr><tr><td>20</td><td>60</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Invoca 1 lobo</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/rapid-attacks-i">Ataques rápidos I</a> · <a href="/es/skills/last-gasp">Último aliento</a> · <a href="/es/skills/elemental-army">Ejército elemental</a> · <a href="/es/skills/minion-instability">Inestabilidad de esbirros</a> · <a href="/es/skills/deathmarch">Marcha mortal</a> · <a href="/es/skills/loyalty">Lealtad</a> · <a href="/es/skills/feeding-frenzy-i">Frenesí voraz I</a> · <a href="/es/skills/essence-harvest">Extracción de esencia</a> · <a href="/es/skills/rapid-attacks-ii">Ataques rápidos II</a> · <a href="/es/skills/feeding-frenzy-ii">Frenesí voraz II</a> · <a href="/es/skills/heavy-swing">Giro pesado</a> · <a href="/es/skills/minion-mastery">Maestría de esbirros</a> · <a href="/es/skills/heft">Peso</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/briarpatch">Zona espinosa</a> · <a href="/es/skills/barkskin">Piel de corteza</a> · <a href="/es/skills/feral-invocation">Conjuración salvaje</a> · <a href="/es/skills/savage-fury">Furia salvaje</a> · <a href="/es/skills/time-of-need">Momento de necesidad</a> · <a href="/es/skills/eternal-rage">Furia eterna</a> · <a href="/es/skills/herald-of-ash">Heraldo de ceniza</a> · <a href="/es/skills/herald-of-ice">Heraldo de hielo</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/wolf-pack">English</a> · <a href="/ru/skills/wolf-pack">Русский</a> · <a href="/de/skills/wolf-pack">Deutsch</a> · <a href="/fr/skills/wolf-pack">Français</a> · <a href="/pt/skills/wolf-pack">Português</a> · <a href="/tr/skills/wolf-pack">Türkçe</a> · <a href="/ko/skills/wolf-pack">한국어</a> · <a href="/ja/skills/wolf-pack">日本語</a> · <a href="/tw/skills/wolf-pack">繁體中文</a> · <a href="/th/skills/wolf-pack">ไทย</a></p></main></div>
   </body>
 </html>

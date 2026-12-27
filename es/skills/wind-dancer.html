@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/wind-dancer" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/wind-dancer" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/wind-dancer" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/wind-dancer" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/wind-dancer" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/wind-dancer" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/wind-dancer" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/wind-dancer" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/wind-dancer" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Bailarín del viento (Wind Dancer)","item":"https://poe2lab.net/es/skills/wind-dancer"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Bailarín del viento</h1><p>Mientras está activa, te otorga periódicamente fases de un efecto beneficioso que te da más evasión por cada fase. Si te impacta un enemigo mientras tienes este efecto, se consumirán todas las fases para activar Vendaval, infligir daño y empujar a los enemigos que están a tu alrededor.</p><ul><li>Efecto beneficioso, Ataque, Persistente, Activación, AdE, Fases</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Bailarín del viento</h3><p>Bailarín del viento es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 4 o superior. Asistencias compatibles: 33 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Asistencias recomendadas</h3><p><a href="/es/skills/pin">Retención</a> · <a href="/es/skills/cannibalism-i">Canibalismo I</a> · <a href="/es/skills/surprise-attack">Ataque sorpresa</a> · <a href="/es/skills/maim">Lisiar</a> · <a href="/es/skills/cannibalism-ii">Canibalismo I</a> · <a href="/es/skills/blinding-potency">Potencia cegadora</a> · <a href="/es/skills/life-leech-iii">Absorción de vida III</a> · <a href="/es/skills/impale">Empalar</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/trail-of-caltrops">Rastro de abrojos</a> · <a href="/es/skills/herald-of-blood">Heraldo de sangre</a> · <a href="/es/skills/herald-of-ice">Heraldo de hielo</a> · <a href="/es/skills/herald-of-thunder">Heraldo de trueno</a> · <a href="/es/skills/plague-bearer">Portador de plaga</a> · <a href="/es/skills/projected-mirage">Ilusión proyectada</a> · <a href="/es/skills/alchemists-boon">Bendición del alquimista</a> · <a href="/es/skills/combat-frenzy">Frenesí de combate</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/wind-dancer">English</a> · <a href="/ru/skills/wind-dancer">Русский</a> · <a href="/de/skills/wind-dancer">Deutsch</a> · <a href="/fr/skills/wind-dancer">Français</a> · <a href="/pt/skills/wind-dancer">Português</a> · <a href="/ko/skills/wind-dancer">한국어</a> · <a href="/ja/skills/wind-dancer">日本語</a> · <a href="/tw/skills/wind-dancer">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Bailarín del viento</h1><p>Mientras está activa, te otorga periódicamente fases de un efecto beneficioso que te da más evasión por cada fase. Si te impacta un enemigo mientras tienes este efecto, se consumirán todas las fases para activar Vendaval, infligir daño y empujar a los enemigos que están a tu alrededor.</p><ul><li>Efecto beneficioso, Ataque, Persistente, Activación, AdE, Fases</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Bailarín del viento</h3><p>Bailarín del viento es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 4 o superior. Asistencias compatibles: 33 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Asistencias recomendadas</h3><p><a href="/es/skills/pin">Retención</a> · <a href="/es/skills/cannibalism-i">Canibalismo I</a> · <a href="/es/skills/surprise-attack">Ataque sorpresa</a> · <a href="/es/skills/maim">Lisiar</a> · <a href="/es/skills/cannibalism-ii">Canibalismo I</a> · <a href="/es/skills/blinding-potency">Potencia cegadora</a> · <a href="/es/skills/life-leech-iii">Absorción de vida III</a> · <a href="/es/skills/impale">Empalar</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/trail-of-caltrops">Rastro de abrojos</a> · <a href="/es/skills/herald-of-blood">Heraldo de sangre</a> · <a href="/es/skills/herald-of-ice">Heraldo de hielo</a> · <a href="/es/skills/herald-of-thunder">Heraldo de trueno</a> · <a href="/es/skills/plague-bearer">Portador de plaga</a> · <a href="/es/skills/projected-mirage">Ilusión proyectada</a> · <a href="/es/skills/alchemists-boon">Bendición del alquimista</a> · <a href="/es/skills/combat-frenzy">Frenesí de combate</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/wind-dancer">English</a> · <a href="/ru/skills/wind-dancer">Русский</a> · <a href="/de/skills/wind-dancer">Deutsch</a> · <a href="/fr/skills/wind-dancer">Français</a> · <a href="/pt/skills/wind-dancer">Português</a> · <a href="/tr/skills/wind-dancer">Türkçe</a> · <a href="/ko/skills/wind-dancer">한국어</a> · <a href="/ja/skills/wind-dancer">日本語</a> · <a href="/tw/skills/wind-dancer">繁體中文</a> · <a href="/th/skills/wind-dancer">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>The Honoured Dead</h1><p>Closed Helm · Helmet</p><ul><li>Armour: 308</li><li>Evasion Rating: 277</li><li>Requires: level 45, Strength 36, Dexterity 36</li></ul><ul><li>10% increased Movement Speed</li><li>(100-150)% increased Armour and Evasion</li><li>+(115-155) to maximum Life</li><li>+(11-17)% to Chaos Resistance</li><li>Targets you Fully Armour Break count as on Full Life</li><li>Critical Hits Break (500-750) Armour</li></ul><h3>About The Honoured Dead</h3><p>The Honoured Dead is a unique item in Path of Exile 2 based on Closed Helm, type: Helmet. Requires: level 45, Strength 36, Dexterity 36. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourHelmetStrDex6">Closed Helm</a></p><h3>Other uniques: Helmet</h3><p><a href="/items/unique-assailum">Assailum</a> · <a href="/items/unique-crown_of_eyes">Crown of Eyes</a> · <a href="/items/unique-the_black_insignia">The Black Insignia</a> · <a href="/items/unique-the_deepest_tower">The Deepest Tower</a> · <a href="/items/unique-the_three_dragons">The Three Dragons</a> · <a href="/items/unique-atziri_s_disdain">Atziri's Disdain</a> · <a href="/items/unique-scold_s_bridle">Scold's Bridle</a> · <a href="/items/unique-starkonja_s_head">Starkonja's Head</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-the_honoured_dead">Русский</a></p></main></div>

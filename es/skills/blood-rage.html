@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/blood-rage" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/blood-rage" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/blood-rage" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/blood-rage" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/blood-rage" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/blood-rage" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/blood-rage" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/blood-rage" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/blood-rage" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Furia de sangre (Blood Rage)","item":"https://poe2lab.net/es/skills/blood-rage"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Furia de sangre</h1><p>Supera la ira de la batalla para consumir toda tu furia actual y ganar cargas de frenesí.</p><ul><li>Efecto beneficioso, Condicional</li></ul><h3>Sobre Furia de sangre</h3><p>Furia de sangre es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 7 o superior. Asistencias compatibles: 30 de 585.</p><h3>Efecto de un 20% de calidad</h3><ul><li>Daño aumentado un 20% si has consumido una carga de frenesí recientemente</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/cooldown-recovery-i">Recuperación de enfriamiento I</a> · <a href="/es/skills/cooldown-recovery-ii">Recuperación de enfriamiento II</a> · <a href="/es/skills/charge-profusion-i">Profusión de cargas I</a> · <a href="/es/skills/charge-profusion-ii">Profusión de cargas II</a> · <a href="/es/skills/second-wind-i">Segundo aliento I</a> · <a href="/es/skills/second-wind-iii">Segundo aliento III</a> · <a href="/es/skills/second-wind-ii">Segundo aliento II</a> · <a href="/es/skills/lunar-bombardment">Bombardeo lunar</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/barrage">Aluvión</a> · <a href="/es/skills/spear-of-solaris">Lanza de Solaris</a> · <a href="/es/skills/wind-serpents-fury">Furia de la serpiente del viento</a> · <a href="/es/skills/blood-hunt">Cacería de sangre</a> · <a href="/es/skills/bloodhounds-mark">Señal del sabueso</a> · <a href="/es/skills/cull-the-weak">Acabar con el débil</a> · <a href="/es/skills/disengage">Retroceso</a> · <a href="/es/skills/elemental-sundering">Pulso elemental</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/blood-rage">English</a> · <a href="/ru/skills/blood-rage">Русский</a> · <a href="/de/skills/blood-rage">Deutsch</a> · <a href="/fr/skills/blood-rage">Français</a> · <a href="/pt/skills/blood-rage">Português</a> · <a href="/ko/skills/blood-rage">한국어</a> · <a href="/ja/skills/blood-rage">日本語</a> · <a href="/tw/skills/blood-rage">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Furia de sangre</h1><p>Supera la ira de la batalla para consumir toda tu furia actual y ganar cargas de frenesí.</p><ul><li>Efecto beneficioso, Condicional</li></ul><h3>Sobre Furia de sangre</h3><p>Furia de sangre es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 7 o superior. Asistencias compatibles: 30 de 585.</p><h3>Efecto de un 20% de calidad</h3><ul><li>Daño aumentado un 20% si has consumido una carga de frenesí recientemente</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/cooldown-recovery-i">Recuperación de enfriamiento I</a> · <a href="/es/skills/cooldown-recovery-ii">Recuperación de enfriamiento II</a> · <a href="/es/skills/charge-profusion-i">Profusión de cargas I</a> · <a href="/es/skills/charge-profusion-ii">Profusión de cargas II</a> · <a href="/es/skills/second-wind-i">Segundo aliento I</a> · <a href="/es/skills/second-wind-iii">Segundo aliento III</a> · <a href="/es/skills/second-wind-ii">Segundo aliento II</a> · <a href="/es/skills/lunar-bombardment">Bombardeo lunar</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/barrage">Aluvión</a> · <a href="/es/skills/spear-of-solaris">Lanza de Solaris</a> · <a href="/es/skills/wind-serpents-fury">Furia de la serpiente del viento</a> · <a href="/es/skills/blood-hunt">Cacería de sangre</a> · <a href="/es/skills/bloodhounds-mark">Señal del sabueso</a> · <a href="/es/skills/cull-the-weak">Acabar con el débil</a> · <a href="/es/skills/disengage">Retroceso</a> · <a href="/es/skills/elemental-sundering">Pulso elemental</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/blood-rage">English</a> · <a href="/ru/skills/blood-rage">Русский</a> · <a href="/de/skills/blood-rage">Deutsch</a> · <a href="/fr/skills/blood-rage">Français</a> · <a href="/pt/skills/blood-rage">Português</a> · <a href="/tr/skills/blood-rage">Türkçe</a> · <a href="/ko/skills/blood-rage">한국어</a> · <a href="/ja/skills/blood-rage">日本語</a> · <a href="/tw/skills/blood-rage">繁體中文</a> · <a href="/th/skills/blood-rage">ไทย</a></p></main></div>
   </body>
 </html>

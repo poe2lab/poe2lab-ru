@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Effigy of Cruelty</h1><p>Antler Focus · Focus</p><ul><li>Energy Shield: 48</li><li>Requires: level 10, Intelligence 17</li></ul><ul><li>+(20-30) to maximum Energy Shield</li><li>(13-18)% more Spell Damage</li><li>+10 to Intelligence</li><li>+(7-13)% to Chaos Resistance</li><li>Critical Hits with Spells apply (1-3) Stack of Critical Weakness</li></ul><h3>About Effigy of Cruelty</h3><p>Effigy of Cruelty is a unique item in Path of Exile 2 based on Antler Focus, type: Focus. Requires: level 10, Intelligence 17. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourFocus3">Antler Focus</a></p><h3>Other uniques: Focus</h3><p><a href="/items/unique-threaded_light">Threaded Light</a> · <a href="/items/unique-carrion_call">Carrion Call</a> · <a href="/items/unique-deathrattle">Deathrattle</a> · <a href="/items/unique-serpent_s_lesson">Serpent's Lesson</a> · <a href="/items/unique-the_eternal_spark">The Eternal Spark</a> · <a href="/items/unique-apep_s_supremacy">Apep's Supremacy</a> · <a href="/items/unique-rathpith_globe">Rathpith Globe</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-effigy_of_cruelty">Русский</a></p></main></div>

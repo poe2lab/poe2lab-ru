@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Маска труппы хитрецов</h1><p>Маска с капюшоном · Шлем</p><ul><li>Уклонение: 46</li><li>Энергетический щит: 19</li><li>Требования: уровень 16, ловкость 15, интеллект 15</li></ul><ul><li>+(30-50) к максимуму здоровья</li><li>+(30-50) к максимуму маны</li><li>Союзники в вашем присутствии наносят увеличенный на 50% урон</li><li>+(10-20) к ловкости</li><li>25% уменьшение урона</li></ul><h3>О предмете: Маска труппы хитрецов</h3><p>Маска труппы хитрецов — уникальный предмет в Path of Exile 2 на базе «Маска с капюшоном», тип: Шлем. Требуется: уровень 16, ловкость 15, интеллект 15. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourHelmetDexInt3">Маска с капюшоном</a></p><h3>Другие уникальные: Шлем</h3><p><a href="/ru/items/unique-black_sun_crest">Гребень чёрного солнца</a> · <a href="/ru/items/unique-crown_of_the_pale_king">Корона Бледного царя</a> · <a href="/ru/items/unique-ironride">Железный наездник</a> · <a href="/ru/items/unique-radiant_grief">Светлая скорбь</a> · <a href="/ru/items/unique-visage_of_ayah">Лик Айи</a> · <a href="/ru/items/unique-ezomyte_peak">Триумф эзомита</a> · <a href="/ru/items/unique-erian_s_cobble">Шишак Эриана</a> · <a href="/ru/items/unique-bronzebeard">Бронзовая борода</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-leer_cast">English</a></p></main></div>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/high-velocity-rounds" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/high-velocity-rounds" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/high-velocity-rounds" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/high-velocity-rounds" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/high-velocity-rounds" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/high-velocity-rounds" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/high-velocity-rounds" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/high-velocity-rounds" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/high-velocity-rounds" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Высокоскоростные снаряды (High Velocity Rounds)","item":"https://poe2lab.net/ru/skills/high-velocity-rounds"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Высокоскоростные снаряды</h1><p>Заряжает самострел пронзающими болтами, которые расщепляют броню врагов с полностью разрушенной броней, заставляя любые удары по этим врагам наносить дополнительный урон.</p><ul><li>Атака, Боеприпас, Снаряд, Физический, Длится, Расплата</li></ul><h3>О камне: Высокоскоростные снаряды</h3><p>Высокоскоростные снаряды — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 198 из 585.</p><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/double-barrel-i">Два ствола I</a> · <a href="/ru/skills/brutality-i">Жестокость I</a> · <a href="/ru/skills/double-barrel-ii">Два ствола II</a> · <a href="/ru/skills/stoicism-i">Стоицизм I</a> · <a href="/ru/skills/longshot-ii">Дальний выстрел II</a> · <a href="/ru/skills/execute-ii">Казнь II</a> · <a href="/ru/skills/pure-brutality">Чистая жестокость</a> · <a href="/ru/skills/stoicism-ii">Стоицизм II</a> · <a href="/ru/skills/hourglass">Песочные часы</a> · <a href="/ru/skills/brutality-ii">Жестокость II</a> · <a href="/ru/skills/longshot-i">Дальний выстрел I</a> · <a href="/ru/skills/supercritical">Сверхкритический удар</a> · <a href="/ru/skills/impale">Прокол</a> · <a href="/ru/skills/hit-and-run">Удар с разбега</a> · <a href="/ru/skills/heft">Тяжесть</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/armour-piercing-rounds">Бронебойные снаряды</a> · <a href="/ru/skills/fragmentation-rounds">Осколочные снаряды</a> · <a href="/ru/skills/glacial-bolt">Леденящий болт</a> · <a href="/ru/skills/ice-shards">Ледяные осколки</a> · <a href="/ru/skills/shockburst-shards">Электровспышечные осколки</a> · <a href="/ru/skills/stormblast-bolts">Штормовой болт</a> · <a href="/ru/skills/artillery-ballista">Артиллерийская баллиста</a> · <a href="/ru/skills/explosive-shot">Взрывной выстрел</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/high-velocity-rounds">English</a> · <a href="/de/skills/high-velocity-rounds">Deutsch</a> · <a href="/fr/skills/high-velocity-rounds">Français</a> · <a href="/es/skills/high-velocity-rounds">Español</a> · <a href="/pt/skills/high-velocity-rounds">Português</a> · <a href="/ko/skills/high-velocity-rounds">한국어</a> · <a href="/ja/skills/high-velocity-rounds">日本語</a> · <a href="/tw/skills/high-velocity-rounds">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Высокоскоростные снаряды</h1><p>Заряжает самострел пронзающими болтами, которые расщепляют броню врагов с полностью разрушенной броней, заставляя любые удары по этим врагам наносить дополнительный урон.</p><ul><li>Атака, Боеприпас, Снаряд, Физический, Длится, Расплата</li></ul><h3>О камне: Высокоскоростные снаряды</h3><p>Высокоскоростные снаряды — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 198 из 585.</p><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/double-barrel-i">Два ствола I</a> · <a href="/ru/skills/brutality-i">Жестокость I</a> · <a href="/ru/skills/double-barrel-ii">Два ствола II</a> · <a href="/ru/skills/stoicism-i">Стоицизм I</a> · <a href="/ru/skills/longshot-ii">Дальний выстрел II</a> · <a href="/ru/skills/execute-ii">Казнь II</a> · <a href="/ru/skills/pure-brutality">Чистая жестокость</a> · <a href="/ru/skills/stoicism-ii">Стоицизм II</a> · <a href="/ru/skills/hourglass">Песочные часы</a> · <a href="/ru/skills/brutality-ii">Жестокость II</a> · <a href="/ru/skills/longshot-i">Дальний выстрел I</a> · <a href="/ru/skills/supercritical">Сверхкритический удар</a> · <a href="/ru/skills/impale">Прокол</a> · <a href="/ru/skills/hit-and-run">Удар с разбега</a> · <a href="/ru/skills/heft">Тяжесть</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/armour-piercing-rounds">Бронебойные снаряды</a> · <a href="/ru/skills/fragmentation-rounds">Осколочные снаряды</a> · <a href="/ru/skills/glacial-bolt">Леденящий болт</a> · <a href="/ru/skills/ice-shards">Ледяные осколки</a> · <a href="/ru/skills/shockburst-shards">Электровспышечные осколки</a> · <a href="/ru/skills/stormblast-bolts">Штормовой болт</a> · <a href="/ru/skills/artillery-ballista">Артиллерийская баллиста</a> · <a href="/ru/skills/explosive-shot">Взрывной выстрел</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/high-velocity-rounds">English</a> · <a href="/de/skills/high-velocity-rounds">Deutsch</a> · <a href="/fr/skills/high-velocity-rounds">Français</a> · <a href="/es/skills/high-velocity-rounds">Español</a> · <a href="/pt/skills/high-velocity-rounds">Português</a> · <a href="/tr/skills/high-velocity-rounds">Türkçe</a> · <a href="/ko/skills/high-velocity-rounds">한국어</a> · <a href="/ja/skills/high-velocity-rounds">日本語</a> · <a href="/tw/skills/high-velocity-rounds">繁體中文</a> · <a href="/th/skills/high-velocity-rounds">ไทย</a></p></main></div>
   </body>
 </html>

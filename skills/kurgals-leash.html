@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/kurgals-leash" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/kurgals-leash" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/kurgals-leash" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/kurgals-leash" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/kurgals-leash" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/kurgals-leash" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/kurgals-leash" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/kurgals-leash" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/kurgals-leash" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Kurgal's Leash","item":"https://poe2lab.net/skills/kurgals-leash"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Kurgal's Leash</h1><p>Supports Commandable Minions, causing you and the Supported Minion to gain Unholy Might when you Command them.</p><ul><li>Gain Unholy Might for 15 seconds on Commanding Minions from Supported Skills</li><li>Minions from Supported Skills gain Unholy Might for 15 seconds when Commanded</li></ul><h3>About Kurgal's Leash</h3><p>Kurgal's Leash is a lineage support in Path of Exile 2: a build can have only one of each. Fits 6 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/skeletal-arsonist">Skeletal Arsonist</a> · <a href="/skills/skeletal-brute">Skeletal Brute</a> · <a href="/skills/skeletal-frost-mage">Skeletal Frost Mage</a> · <a href="/skills/skeletal-reaver">Skeletal Reaver</a> · <a href="/skills/skeletal-sniper">Skeletal Sniper</a> · <a href="/skills/skeletal-storm-mage">Skeletal Storm Mage</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/kurgals-leash">Русский</a> · <a href="/de/skills/kurgals-leash">Deutsch</a> · <a href="/fr/skills/kurgals-leash">Français</a> · <a href="/es/skills/kurgals-leash">Español</a> · <a href="/pt/skills/kurgals-leash">Português</a> · <a href="/ko/skills/kurgals-leash">한국어</a> · <a href="/ja/skills/kurgals-leash">日本語</a> · <a href="/tw/skills/kurgals-leash">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Kurgal's Leash</h1><p>Supports Commandable Minions, causing you and the Supported Minion to gain Unholy Might when you Command them.</p><ul><li>Gain Unholy Might for 15 seconds on Commanding Minions from Supported Skills</li><li>Minions from Supported Skills gain Unholy Might for 15 seconds when Commanded</li></ul><h3>About Kurgal's Leash</h3><p>Kurgal's Leash is a lineage support in Path of Exile 2: a build can have only one of each. Fits 6 of 314 skills.</p><h3>Fits skills</h3><p><a href="/skills/skeletal-arsonist">Skeletal Arsonist</a> · <a href="/skills/skeletal-brute">Skeletal Brute</a> · <a href="/skills/skeletal-frost-mage">Skeletal Frost Mage</a> · <a href="/skills/skeletal-reaver">Skeletal Reaver</a> · <a href="/skills/skeletal-sniper">Skeletal Sniper</a> · <a href="/skills/skeletal-storm-mage">Skeletal Storm Mage</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/kurgals-leash">Русский</a> · <a href="/de/skills/kurgals-leash">Deutsch</a> · <a href="/fr/skills/kurgals-leash">Français</a> · <a href="/es/skills/kurgals-leash">Español</a> · <a href="/pt/skills/kurgals-leash">Português</a> · <a href="/tr/skills/kurgals-leash">Türkçe</a> · <a href="/ko/skills/kurgals-leash">한국어</a> · <a href="/ja/skills/kurgals-leash">日本語</a> · <a href="/tw/skills/kurgals-leash">繁體中文</a> · <a href="/th/skills/kurgals-leash">ไทย</a></p></main></div>
   </body>
 </html>

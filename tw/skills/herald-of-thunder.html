@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/herald-of-thunder" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/herald-of-thunder" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/herald-of-thunder" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/herald-of-thunder" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/herald-of-thunder" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/herald-of-thunder" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/herald-of-thunder" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/herald-of-thunder" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/herald-of-thunder" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"閃電之捷 (Herald of Thunder)","item":"https://poe2lab.net/tw/skills/herald-of-thunder"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>閃電之捷</h1><p>啟動時，以非捷光環攻擊擊中並擊殺感電敵人會使後續的攻擊擊中釋放雷擊，對周圍所有敵人造成攻擊傷害。</p><ul><li>增益效果, 攻擊, 持續, 範圍效果, 閃電, 捷光環, 遣散</li><li>保留： 30 精魂</li></ul><h3>關於閃電之捷</h3><p>閃電之捷是 Path of Exile 2 的精魂寶石：保留精魂的永久效果。 可由 4 級以上的未切割寶石切割而成。 相容輔助：173 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>武器傷害</th><th>精魂</th></tr><tr><td>1</td><td>30%</td><td>30</td></tr><tr><td>5</td><td>44%</td><td>30</td></tr><tr><td>10</td><td>62%</td><td>30</td></tr><tr><td>15</td><td>85%</td><td>30</td></tr><tr><td>20</td><td>122%</td><td>30</td></tr></table><h3>20% 品質的效果</h3><ul><li>Lightning Bolts strike the targets of your next 2 Attack Hits after killing a Shocked enemy with Attack damage</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/precision-i">精準 I</a> · <a href="/tw/skills/elemental-armament-i">元素武裝 I</a> · <a href="/tw/skills/lightning-attunement">閃電同調</a> · <a href="/tw/skills/elemental-armament-ii">元素武裝 II</a> · <a href="/tw/skills/electrocute">電刑</a> · <a href="/tw/skills/living-lightning-i">活體閃電 I</a> · <a href="/tw/skills/deadly-herald">致命先驅</a> · <a href="/tw/skills/elemental-focus">元素專注</a> · <a href="/tw/skills/strong-hearted">不屈之心</a> · <a href="/tw/skills/living-lightning-ii">活體閃電 II</a> · <a href="/tw/skills/precision-ii">精準 II</a> · <a href="/tw/skills/culling-strike-i">撲殺 I</a> · <a href="/tw/skills/lightning-mastery">閃電專精</a> · <a href="/tw/skills/elemental-confluence">元素匯流</a></p><h3>相似技能</h3><p><a href="/tw/skills/herald-of-blood">鮮血之捷</a> · <a href="/tw/skills/herald-of-ice">冰霜之捷</a> · <a href="/tw/skills/trail-of-caltrops">蒺藜之徑</a> · <a href="/tw/skills/wind-dancer">風魔舞者</a> · <a href="/tw/skills/defiance-banner">反抗之旗</a> · <a href="/tw/skills/dread-banner">恐懼之旗</a> · <a href="/tw/skills/elemental-invocation">元素祈願</a> · <a href="/tw/skills/herald-of-plague">瘟疫之捷</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/herald-of-thunder">English</a> · <a href="/ru/skills/herald-of-thunder">Русский</a> · <a href="/de/skills/herald-of-thunder">Deutsch</a> · <a href="/fr/skills/herald-of-thunder">Français</a> · <a href="/es/skills/herald-of-thunder">Español</a> · <a href="/pt/skills/herald-of-thunder">Português</a> · <a href="/ko/skills/herald-of-thunder">한국어</a> · <a href="/ja/skills/herald-of-thunder">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>閃電之捷</h1><p>啟動時，以非捷光環攻擊擊中並擊殺感電敵人會使後續的攻擊擊中釋放雷擊，對周圍所有敵人造成攻擊傷害。</p><ul><li>增益效果, 攻擊, 持續, 範圍效果, 閃電, 捷光環, 遣散</li><li>保留： 30 精魂</li></ul><h3>關於閃電之捷</h3><p>閃電之捷是 Path of Exile 2 的精魂寶石：保留精魂的永久效果。 可由 4 級以上的未切割寶石切割而成。 相容輔助：173 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>武器傷害</th><th>精魂</th></tr><tr><td>1</td><td>30%</td><td>30</td></tr><tr><td>5</td><td>44%</td><td>30</td></tr><tr><td>10</td><td>62%</td><td>30</td></tr><tr><td>15</td><td>85%</td><td>30</td></tr><tr><td>20</td><td>122%</td><td>30</td></tr></table><h3>20% 品質的效果</h3><ul><li>Lightning Bolts strike the targets of your next 2 Attack Hits after killing a Shocked enemy with Attack damage</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/precision-i">精準 I</a> · <a href="/tw/skills/elemental-armament-i">元素武裝 I</a> · <a href="/tw/skills/lightning-attunement">閃電同調</a> · <a href="/tw/skills/elemental-armament-ii">元素武裝 II</a> · <a href="/tw/skills/electrocute">電刑</a> · <a href="/tw/skills/living-lightning-i">活體閃電 I</a> · <a href="/tw/skills/deadly-herald">致命先驅</a> · <a href="/tw/skills/elemental-focus">元素專注</a> · <a href="/tw/skills/strong-hearted">不屈之心</a> · <a href="/tw/skills/living-lightning-ii">活體閃電 II</a> · <a href="/tw/skills/precision-ii">精準 II</a> · <a href="/tw/skills/culling-strike-i">撲殺 I</a> · <a href="/tw/skills/lightning-mastery">閃電專精</a> · <a href="/tw/skills/elemental-confluence">元素匯流</a></p><h3>相似技能</h3><p><a href="/tw/skills/herald-of-blood">鮮血之捷</a> · <a href="/tw/skills/herald-of-ice">冰霜之捷</a> · <a href="/tw/skills/trail-of-caltrops">蒺藜之徑</a> · <a href="/tw/skills/wind-dancer">風魔舞者</a> · <a href="/tw/skills/defiance-banner">反抗之旗</a> · <a href="/tw/skills/dread-banner">恐懼之旗</a> · <a href="/tw/skills/elemental-invocation">元素祈願</a> · <a href="/tw/skills/herald-of-plague">瘟疫之捷</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/herald-of-thunder">English</a> · <a href="/ru/skills/herald-of-thunder">Русский</a> · <a href="/de/skills/herald-of-thunder">Deutsch</a> · <a href="/fr/skills/herald-of-thunder">Français</a> · <a href="/es/skills/herald-of-thunder">Español</a> · <a href="/pt/skills/herald-of-thunder">Português</a> · <a href="/tr/skills/herald-of-thunder">Türkçe</a> · <a href="/ko/skills/herald-of-thunder">한국어</a> · <a href="/ja/skills/herald-of-thunder">日本語</a> · <a href="/th/skills/herald-of-thunder">ไทย</a></p></main></div>
   </body>
 </html>

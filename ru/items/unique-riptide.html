@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Быстрина</h1><p>Копьё из морского стекла · Копьё</p><ul><li>Физический урон: 26–49</li><li>Шанс критического удара: 13.01%</li><li>Атак в секунду: 1.55</li><li>Требования: уровень 51, сила 29, ловкость 71, интеллект 50</li></ul><ul><li>Подпитывает предками умения ударов, но не чаще одного раза каждые 6 секунд(-ы)</li><li>Добавляет от (118-138) до (212-242) урона от холода</li><li>Наносит (15-25)% от урона в виде дополнительного урона от холода по замороженным врагам</li><li>+(5-7)% к шансу критического удара</li><li>+(20-30) к ловкости</li><li>(200-300)% увеличение накопления шкалы заморозки, накладываемой на парированные цели</li><li>Даёт умение: Бросок копья</li><li>Даёт умение: Раж Тасалио</li></ul><h3>О предмете: Быстрина</h3><p>Быстрина — уникальный предмет в Path of Exile 2 на базе «Копьё из морского стекла», тип: Копьё. Требуется: уровень 51, сила 29, ловкость 71, интеллект 50.</p><h3>Даёт умение: Бросок копья</h3><p>Герой с силой метает копьё. Поглощает заряд ярости при его наличии, чтобы копьё взорвалось в конце полёта.</p><h3>Даёт умение: Раж Тасалио</h3><p>Герой совершает выпад к врагу и наносит ему колющий удар. Попадание по замороженному противнику поглощает заморозку и вызывает направленный вовнутрь взрыв, притягивающий врагов поблизости, за которым следует второй взрыв с уроном от холода. Это умение нельзя подпитать предками.</p><h3>База предмета</h3><p><a href="/ru/items/FourSpear10">Копьё из морского стекла</a></p><h3>Другие уникальные: Копьё</h3><p><a href="/ru/items/unique-spire_of_ire">Виток гнева</a> · <a href="/ru/items/unique-saitha_s_spear">Копьё Саитхи</a> · <a href="/ru/items/unique-atziri_s_contempt">Пренебрежение Атзири</a> · <a href="/ru/items/unique-tangletongue">Плетёный язык</a> · <a href="/ru/items/unique-the_ordained">Рукоположенные</a> · <a href="/ru/items/unique-daevata_s_wind">Ветер Дэваты</a> · <a href="/ru/items/unique-skysliver">Небесный осколок</a> · <a href="/ru/items/unique-chainsting">Цепное жало</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-riptide">English</a></p></main></div>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/combat-frenzy" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/combat-frenzy" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/combat-frenzy" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/combat-frenzy" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/combat-frenzy" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/combat-frenzy" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/combat-frenzy" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/combat-frenzy" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/combat-frenzy" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Frénésie du combat (Combat Frenzy)","item":"https://poe2lab.net/fr/skills/combat-frenzy"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Frénésie du combat</h1><p>Tant qu'elle est active, cette aptitude vous octroie une Charge de frénésie lorsque vous Gelez, Foudroyez ou Verrouillez un ennemi. Cela ne peut se produire qu'une fois toutes les quelques secondes.</p><ul><li>Effet bénéfique, Persistant</li><li>Réservation : 30 Esprit</li></ul><h3>À propos : Frénésie du combat</h3><p>Frénésie du combat est une gemme d'esprit de Path of Exile 2 : un effet permanent qui réserve de l'Esprit. Se taille dans une gemme brute de niveau 8 ou plus. Soutiens compatibles : 39 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Esprit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>10% de chances de gagner une Charge supplémentaire</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/charge-profusion-i">Charges abondantes I</a> · <a href="/fr/skills/vitality-i">Vitalité I</a> · <a href="/fr/skills/strong-hearted">Cœur résilient</a> · <a href="/fr/skills/direstrike-i">Frappe déséspérée I</a> · <a href="/fr/skills/herbalism-i">Phytothérapie I</a> · <a href="/fr/skills/warm-blooded">Sang chaud</a> · <a href="/fr/skills/charge-profusion-ii">Charges abondantes II</a> · <a href="/fr/skills/vitality-ii">Vitalité II</a> · <a href="/fr/skills/precision-ii">Justesse II</a> · <a href="/fr/skills/lunar-bombardment">Bombardement lunaire</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/alchemists-boon">Faveur de l'alchimiste</a> · <a href="/fr/skills/arcane-parry">Parade arcanique</a> · <a href="/fr/skills/defiance-banner">Étendard de défi</a> · <a href="/fr/skills/dread-banner">Étendard de terreur</a> · <a href="/fr/skills/herald-of-blood">Héraut du sang</a> · <a href="/fr/skills/herald-of-ice">Héraut de la glace</a> · <a href="/fr/skills/herald-of-plague">Héraut de la peste</a> · <a href="/fr/skills/herald-of-thunder">Héraut du tonnerre</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/combat-frenzy">English</a> · <a href="/ru/skills/combat-frenzy">Русский</a> · <a href="/de/skills/combat-frenzy">Deutsch</a> · <a href="/es/skills/combat-frenzy">Español</a> · <a href="/pt/skills/combat-frenzy">Português</a> · <a href="/ko/skills/combat-frenzy">한국어</a> · <a href="/ja/skills/combat-frenzy">日本語</a> · <a href="/tw/skills/combat-frenzy">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Frénésie du combat</h1><p>Tant qu'elle est active, cette aptitude vous octroie une Charge de frénésie lorsque vous Gelez, Foudroyez ou Verrouillez un ennemi. Cela ne peut se produire qu'une fois toutes les quelques secondes.</p><ul><li>Effet bénéfique, Persistant</li><li>Réservation : 30 Esprit</li></ul><h3>À propos : Frénésie du combat</h3><p>Frénésie du combat est une gemme d'esprit de Path of Exile 2 : un effet permanent qui réserve de l'Esprit. Se taille dans une gemme brute de niveau 8 ou plus. Soutiens compatibles : 39 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Esprit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>10% de chances de gagner une Charge supplémentaire</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/charge-profusion-i">Charges abondantes I</a> · <a href="/fr/skills/vitality-i">Vitalité I</a> · <a href="/fr/skills/strong-hearted">Cœur résilient</a> · <a href="/fr/skills/direstrike-i">Frappe déséspérée I</a> · <a href="/fr/skills/herbalism-i">Phytothérapie I</a> · <a href="/fr/skills/warm-blooded">Sang chaud</a> · <a href="/fr/skills/charge-profusion-ii">Charges abondantes II</a> · <a href="/fr/skills/vitality-ii">Vitalité II</a> · <a href="/fr/skills/precision-ii">Justesse II</a> · <a href="/fr/skills/lunar-bombardment">Bombardement lunaire</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/alchemists-boon">Faveur de l'alchimiste</a> · <a href="/fr/skills/arcane-parry">Parade arcanique</a> · <a href="/fr/skills/defiance-banner">Étendard de défi</a> · <a href="/fr/skills/dread-banner">Étendard de terreur</a> · <a href="/fr/skills/herald-of-blood">Héraut du sang</a> · <a href="/fr/skills/herald-of-ice">Héraut de la glace</a> · <a href="/fr/skills/herald-of-plague">Héraut de la peste</a> · <a href="/fr/skills/herald-of-thunder">Héraut du tonnerre</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/combat-frenzy">English</a> · <a href="/ru/skills/combat-frenzy">Русский</a> · <a href="/de/skills/combat-frenzy">Deutsch</a> · <a href="/es/skills/combat-frenzy">Español</a> · <a href="/pt/skills/combat-frenzy">Português</a> · <a href="/tr/skills/combat-frenzy">Türkçe</a> · <a href="/ko/skills/combat-frenzy">한국어</a> · <a href="/ja/skills/combat-frenzy">日本語</a> · <a href="/tw/skills/combat-frenzy">繁體中文</a> · <a href="/th/skills/combat-frenzy">ไทย</a></p></main></div>
   </body>
 </html>

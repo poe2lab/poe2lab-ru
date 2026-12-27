@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/hand-of-chayula" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/hand-of-chayula" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/hand-of-chayula" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/hand-of-chayula" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/hand-of-chayula" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/hand-of-chayula" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/hand-of-chayula" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/hand-of-chayula" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/hand-of-chayula" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Main de Chayula (Hand of Chayula)","item":"https://poe2lab.net/fr/skills/hand-of-chayula"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Main de Chayula</h1><p>Précipite votre personnage vers un ennemi et le Frappe, déclenchant les Marques enchâssées avec une augmentation d'effet et appliquant les Malédictions enchâssées avec augmentation de durée.</p><ul><li>Attaque, Mêlée, Frappe, Zone d'effet, Chaos, Méta</li><li>Coût au niveau 20 : 79 Mana</li></ul><h3>À propos : Main de Chayula</h3><p>Main de Chayula est une gemme d'aptitude de Path of Exile 2. Se taille dans une gemme brute de niveau 9 ou plus. Soutiens compatibles : 240 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Dégâts de l'arme</th><th>Mana</th></tr><tr><td>1</td><td>67%</td><td>11</td></tr><tr><td>5</td><td>95%</td><td>19</td></tr><tr><td>10</td><td>128%</td><td>33</td></tr><tr><td>15</td><td>164%</td><td>52</td></tr><tr><td>20</td><td>209%</td><td>79</td></tr></table><h3>Soutiens recommandés</h3><p><a href="/fr/skills/rage-i">Rage I</a> · <a href="/fr/skills/rapid-attacks-i">Attaques rapides I</a> · <a href="/fr/skills/surprise-attack">Attaque surprise</a> · <a href="/fr/skills/lifetap">Ponction vitale</a> · <a href="/fr/skills/chaos-attunement">Harmonie avec le chaos</a> · <a href="/fr/skills/ancestral-call-i">Appel ancestral I</a> · <a href="/fr/skills/rapid-attacks-ii">Attaques rapides II</a> · <a href="/fr/skills/rage-ii">Rage II</a> · <a href="/fr/skills/rage-iii">Rage III</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/flicker-strike">Frappe fulgurante</a> · <a href="/fr/skills/ice-strike">Frappe de glace</a> · <a href="/fr/skills/killing-palm">Paume meurtrière</a> · <a href="/fr/skills/shattering-palm">Paume fracassante</a> · <a href="/fr/skills/siphoning-strike">Frappe siphonnante</a> · <a href="/fr/skills/staggering-palm">Paume stupéfiante</a> · <a href="/fr/skills/tempest-flurry">Déluge céraunien</a> · <a href="/fr/skills/whirling-assault">Assaut tourbillonnant</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/hand-of-chayula">English</a> · <a href="/ru/skills/hand-of-chayula">Русский</a> · <a href="/de/skills/hand-of-chayula">Deutsch</a> · <a href="/es/skills/hand-of-chayula">Español</a> · <a href="/pt/skills/hand-of-chayula">Português</a> · <a href="/ko/skills/hand-of-chayula">한국어</a> · <a href="/ja/skills/hand-of-chayula">日本語</a> · <a href="/tw/skills/hand-of-chayula">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Main de Chayula</h1><p>Précipite votre personnage vers un ennemi et le Frappe, déclenchant les Marques enchâssées avec une augmentation d'effet et appliquant les Malédictions enchâssées avec augmentation de durée.</p><ul><li>Attaque, Mêlée, Frappe, Zone d'effet, Chaos, Méta</li><li>Coût au niveau 20 : 79 Mana</li></ul><h3>À propos : Main de Chayula</h3><p>Main de Chayula est une gemme d'aptitude de Path of Exile 2. Se taille dans une gemme brute de niveau 9 ou plus. Soutiens compatibles : 240 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Dégâts de l'arme</th><th>Mana</th></tr><tr><td>1</td><td>67%</td><td>11</td></tr><tr><td>5</td><td>95%</td><td>19</td></tr><tr><td>10</td><td>128%</td><td>33</td></tr><tr><td>15</td><td>164%</td><td>52</td></tr><tr><td>20</td><td>209%</td><td>79</td></tr></table><h3>Soutiens recommandés</h3><p><a href="/fr/skills/rage-i">Rage I</a> · <a href="/fr/skills/rapid-attacks-i">Attaques rapides I</a> · <a href="/fr/skills/surprise-attack">Attaque surprise</a> · <a href="/fr/skills/lifetap">Ponction vitale</a> · <a href="/fr/skills/chaos-attunement">Harmonie avec le chaos</a> · <a href="/fr/skills/ancestral-call-i">Appel ancestral I</a> · <a href="/fr/skills/rapid-attacks-ii">Attaques rapides II</a> · <a href="/fr/skills/rage-ii">Rage II</a> · <a href="/fr/skills/rage-iii">Rage III</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/flicker-strike">Frappe fulgurante</a> · <a href="/fr/skills/ice-strike">Frappe de glace</a> · <a href="/fr/skills/killing-palm">Paume meurtrière</a> · <a href="/fr/skills/shattering-palm">Paume fracassante</a> · <a href="/fr/skills/siphoning-strike">Frappe siphonnante</a> · <a href="/fr/skills/staggering-palm">Paume stupéfiante</a> · <a href="/fr/skills/tempest-flurry">Déluge céraunien</a> · <a href="/fr/skills/whirling-assault">Assaut tourbillonnant</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/hand-of-chayula">English</a> · <a href="/ru/skills/hand-of-chayula">Русский</a> · <a href="/de/skills/hand-of-chayula">Deutsch</a> · <a href="/es/skills/hand-of-chayula">Español</a> · <a href="/pt/skills/hand-of-chayula">Português</a> · <a href="/tr/skills/hand-of-chayula">Türkçe</a> · <a href="/ko/skills/hand-of-chayula">한국어</a> · <a href="/ja/skills/hand-of-chayula">日本語</a> · <a href="/tw/skills/hand-of-chayula">繁體中文</a> · <a href="/th/skills/hand-of-chayula">ไทย</a></p></main></div>
   </body>
 </html>

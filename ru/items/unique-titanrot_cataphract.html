@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Ржавый катафракт</h1><p>Маракетская кираса · Нательный доспех</p><ul><li>Броня: 1068</li><li>Требования: уровень 20, сила 34</li></ul><ul><li>(400-500)% повышение брони</li><li>(15-30)% повышение силы</li><li>10% снижение ловкости</li><li>10% снижение интеллекта</li><li>Вы не имеете регенерации здоровья</li><li>Не может получить лёгкое оглушение</li><li>Даёт умение: Каменный барьер</li></ul><h3>О предмете: Ржавый катафракт</h3><p>Ржавый катафракт — уникальный предмет в Path of Exile 2 на базе «Маракетская кираса», тип: Нательный доспех. Требуется: уровень 20, сила 34. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourBodyStr5">Маракетская кираса</a></p><h3>Другие уникальные: Нательный доспех</h3><p><a href="/ru/items/unique-briskwrap">Ремни проворства</a> · <a href="/ru/items/unique-cloak_of_flame">Накидка пламени</a> · <a href="/ru/items/unique-icetomb">Ледяной склеп</a> · <a href="/ru/items/unique-necromantle">Некромантия</a> · <a href="/ru/items/unique-sands_of_silk">Шёлковые пески</a> · <a href="/ru/items/unique-sierran_inheritance">Наследие Сиерры</a> · <a href="/ru/items/unique-the_road_warrior">Воин дорог</a> · <a href="/ru/items/unique-dustbloom">Хрупкое цветение</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-titanrot_cataphract">English</a></p></main></div>

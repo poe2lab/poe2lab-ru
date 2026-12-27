@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"poe2lab","url":"https://poe2lab.net/es","description":"Planificador de builds gratuito y no oficial para Path of Exile 2: estadísticas del personaje, fabricación, árbol de pasivas, daño e importación.","applicationCategory":"GameApplication","operatingSystem":"Any","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Planificador de builds de Path of Exile 2</h1><p>Planificador de builds gratuito y no oficial para Path of Exile 2: estadísticas del personaje, fabricación, árbol de pasivas, daño e importación.</p><h3>Cómo crear una build</h3><p>Elige clase, ascendencia y nivel, equipa objetos y añade habilidades con asistencias. La hoja del personaje muestra al momento vida, escudo de energía, armadura, evasión, bloqueo y resistencias, y el panel de habilidades, el daño por segundo. Pasa el cursor por un número para ver de qué objetos y pasivas sale.</p><h3>Fabricar y probar objetos</h3><p>Monta un objeto raro con prefijos y sufijos reales por grados y añade runas, esencias, corrupción y calidad. Los objetos únicos se ajustan con deslizadores dentro de sus rangos. Para traer un objeto del juego, pulsa Ctrl+C en el juego y Ctrl+V en la ventana del objeto.</p><h3>Importar de Path of Building y poe.ninja</h3><p>Una build ya hecha se importa con su código: pégalo en la ventana de importación y el sitio indica qué se ha reconocido del todo y qué no. Comparte tu build con un enlace, guárdala en tu cuenta o expórtala como archivo para el planificador del juego.</p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/">English</a> · <a href="/ru">Русский</a> · <a href="/de">Deutsch</a> · <a href="/fr">Français</a> · <a href="/pt">Português</a> · <a href="/ko">한국어</a> · <a href="/ja">日本語</a> · <a href="/tw">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Planificador de builds de Path of Exile 2</h1><p>Planificador de builds gratuito y no oficial para Path of Exile 2: estadísticas del personaje, fabricación, árbol de pasivas, daño e importación.</p><h3>Cómo crear una build</h3><p>Elige clase, ascendencia y nivel, equipa objetos y añade habilidades con asistencias. La hoja del personaje muestra al momento vida, escudo de energía, armadura, evasión, bloqueo y resistencias, y el panel de habilidades, el daño por segundo. Pasa el cursor por un número para ver de qué objetos y pasivas sale.</p><h3>Fabricar y probar objetos</h3><p>Monta un objeto raro con prefijos y sufijos reales por grados y añade runas, esencias, corrupción y calidad. Los objetos únicos se ajustan con deslizadores dentro de sus rangos. Para traer un objeto del juego, pulsa Ctrl+C en el juego y Ctrl+V en la ventana del objeto.</p><h3>Importar de Path of Building y poe.ninja</h3><p>Una build ya hecha se importa con su código: pégalo en la ventana de importación y el sitio indica qué se ha reconocido del todo y qué no. Comparte tu build con un enlace, guárdala en tu cuenta o expórtala como archivo para el planificador del juego.</p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/">English</a> · <a href="/ru">Русский</a> · <a href="/de">Deutsch</a> · <a href="/fr">Français</a> · <a href="/pt">Português</a> · <a href="/tr">Türkçe</a> · <a href="/ko">한국어</a> · <a href="/ja">日本語</a> · <a href="/tw">繁體中文</a> · <a href="/th">ไทย</a></p></main></div>
   </body>
 </html>

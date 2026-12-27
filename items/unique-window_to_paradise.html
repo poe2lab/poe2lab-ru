@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Window to Paradise</h1><p>Barricade Tower Shield · Shield</p><ul><li>Armour: 136</li><li>Block chance: 26%</li><li>Requires: level 16, Strength 25</li></ul><ul><li>(60-120)% increased Armour</li><li>+(60-100) to maximum Mana</li><li>+(10-15)% to all Elemental Resistances</li><li>Inflict Elemental Exposure to enemies 3 metres in front of you / for 4 seconds, every 0.25 seconds while Raised</li><li>Grants Skill: Raise Shield</li></ul><h3>About Window to Paradise</h3><p>Window to Paradise is a unique item in Path of Exile 2 based on Barricade Tower Shield, type: Shield. Requires: level 16, Strength 25. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Raise Shield</h3><p>Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.</p><h3>Item base</h3><p><a href="/items/FourShieldStr4">Barricade Tower Shield</a></p><h3>Other uniques: Shield</h3><p><a href="/items/unique-saffell_s_frame">Saffell's Frame</a> · <a href="/items/unique-doomgate">Doomgate</a> · <a href="/items/unique-the_wailing_wall">The Wailing Wall</a> · <a href="/items/unique-merit_of_service">Merit of Service</a> · <a href="/items/unique-oaksworn">Oaksworn</a> · <a href="/items/unique-feathered_fortress">Feathered Fortress</a> · <a href="/items/unique-wulfsbane">Wulfsbane</a> · <a href="/items/unique-crest_of_ardura">Crest of Ardura</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-window_to_paradise">Русский</a></p></main></div>

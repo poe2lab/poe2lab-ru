@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/contingency-plan" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/contingency-plan" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/contingency-plan" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/contingency-plan" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/contingency-plan" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/contingency-plan" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/contingency-plan" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/contingency-plan" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/contingency-plan" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Plan de secours (Contingency Plan)","item":"https://poe2lab.net/fr/skills/contingency-plan"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Plan de secours</h1><p>Puisez dans vos réserves de secours pour obtenir un Effet bénéfique temporaire qui vous permet de jeter davantage de Pièges.</p><ul><li>Effet bénéfique, Piège, Durée</li><li>Coût au niveau 20 : 102 Mana</li></ul><h3>À propos : Plan de secours</h3><p>Plan de secours est une gemme d'aptitude de Path of Exile 2. Se taille dans une gemme brute de niveau 11 ou plus. Soutiens compatibles : 25 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Mana</th></tr><tr><td>1</td><td>15</td></tr><tr><td>5</td><td>25</td></tr><tr><td>10</td><td>43</td></tr><tr><td>15</td><td>68</td></tr><tr><td>20</td><td>102</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>20% d'Augmentation de la Vitesse de recharge</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/efficiency-i">Efficacité I</a> · <a href="/fr/skills/lifetap">Ponction vitale</a> · <a href="/fr/skills/second-wind-i">Second souffle I</a> · <a href="/fr/skills/cooldown-recovery-i">Vitesse de recharge I</a> · <a href="/fr/skills/reprieve">Répit</a> · <a href="/fr/skills/cooldown-recovery-ii">Vitesse de recharge II</a> · <a href="/fr/skills/efficiency-ii">Efficacité II</a> · <a href="/fr/skills/second-wind-iii">Second souffle III</a> · <a href="/fr/skills/prolonged-duration-i">Durée prolongée I</a> · <a href="/fr/skills/prolonged-duration-ii">Durée prolongée II</a> · <a href="/fr/skills/second-wind-ii">Second souffle II</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/concussive-trap">Piège percutant</a> · <a href="/fr/skills/null-trap">Piège du néant</a> · <a href="/fr/skills/poison-trap">Piège de poison</a> · <a href="/fr/skills/blade-of-night">Lame de la nuit</a> · <a href="/fr/skills/blade-vortex">Vortex de lames</a> · <a href="/fr/skills/cluster-trap">Piège à dispersion</a> · <a href="/fr/skills/detonate">Détonation</a> · <a href="/fr/skills/duplicity">Duplicité</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/contingency-plan">English</a> · <a href="/ru/skills/contingency-plan">Русский</a> · <a href="/de/skills/contingency-plan">Deutsch</a> · <a href="/es/skills/contingency-plan">Español</a> · <a href="/pt/skills/contingency-plan">Português</a> · <a href="/ko/skills/contingency-plan">한국어</a> · <a href="/ja/skills/contingency-plan">日本語</a> · <a href="/tw/skills/contingency-plan">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Plan de secours</h1><p>Puisez dans vos réserves de secours pour obtenir un Effet bénéfique temporaire qui vous permet de jeter davantage de Pièges.</p><ul><li>Effet bénéfique, Piège, Durée</li><li>Coût au niveau 20 : 102 Mana</li></ul><h3>À propos : Plan de secours</h3><p>Plan de secours est une gemme d'aptitude de Path of Exile 2. Se taille dans une gemme brute de niveau 11 ou plus. Soutiens compatibles : 25 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Mana</th></tr><tr><td>1</td><td>15</td></tr><tr><td>5</td><td>25</td></tr><tr><td>10</td><td>43</td></tr><tr><td>15</td><td>68</td></tr><tr><td>20</td><td>102</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>20% d'Augmentation de la Vitesse de recharge</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/efficiency-i">Efficacité I</a> · <a href="/fr/skills/lifetap">Ponction vitale</a> · <a href="/fr/skills/second-wind-i">Second souffle I</a> · <a href="/fr/skills/cooldown-recovery-i">Vitesse de recharge I</a> · <a href="/fr/skills/reprieve">Répit</a> · <a href="/fr/skills/cooldown-recovery-ii">Vitesse de recharge II</a> · <a href="/fr/skills/efficiency-ii">Efficacité II</a> · <a href="/fr/skills/second-wind-iii">Second souffle III</a> · <a href="/fr/skills/prolonged-duration-i">Durée prolongée I</a> · <a href="/fr/skills/prolonged-duration-ii">Durée prolongée II</a> · <a href="/fr/skills/second-wind-ii">Second souffle II</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/concussive-trap">Piège percutant</a> · <a href="/fr/skills/null-trap">Piège du néant</a> · <a href="/fr/skills/poison-trap">Piège de poison</a> · <a href="/fr/skills/blade-of-night">Lame de la nuit</a> · <a href="/fr/skills/blade-vortex">Vortex de lames</a> · <a href="/fr/skills/cluster-trap">Piège à dispersion</a> · <a href="/fr/skills/detonate">Détonation</a> · <a href="/fr/skills/duplicity">Duplicité</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/contingency-plan">English</a> · <a href="/ru/skills/contingency-plan">Русский</a> · <a href="/de/skills/contingency-plan">Deutsch</a> · <a href="/es/skills/contingency-plan">Español</a> · <a href="/pt/skills/contingency-plan">Português</a> · <a href="/tr/skills/contingency-plan">Türkçe</a> · <a href="/ko/skills/contingency-plan">한국어</a> · <a href="/ja/skills/contingency-plan">日本語</a> · <a href="/tw/skills/contingency-plan">繁體中文</a> · <a href="/th/skills/contingency-plan">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Sine Aequo</h1><p>Grand Manchettes · Gloves</p><ul><li>Armour: 180</li><li>Evasion Rating: 162</li><li>Energy Shield: 51</li><li>Requires: level 65, Strength 32, Dexterity 32, Intelligence 32</li></ul><ul><li>(10-15)% increased Skill Speed</li><li>(150-200)% increased Armour, Evasion and Energy Shield</li><li>Immobilise enemies at 50% buildup instead of 100%</li><li>(30-50)% increased Damage against Immobilised Enemies</li></ul><h3>About Sine Aequo</h3><p>Sine Aequo is a unique item in Path of Exile 2 based on Grand Manchettes, type: Gloves. Requires: level 65, Strength 32, Dexterity 32, Intelligence 32. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourGlovesStrDexInt1">Grand Manchettes</a></p><h3>Other uniques: Gloves</h3><p><a href="/items/unique-horror_s_flight">Horror's Flight</a> · <a href="/items/unique-the_master_s_reach">The Master's Reach</a> · <a href="/items/unique-death_articulated">Death Articulated</a> · <a href="/items/unique-the_celestial_brace">The Celestial Brace</a> · <a href="/items/unique-thunderfist">Thunderfist</a> · <a href="/items/unique-hateforge">Hateforge</a> · <a href="/items/unique-blessed_bonds">Blessed Bonds</a> · <a href="/items/unique-dreamer_s_benediction">Dreamer's Benediction</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-sine_aequo">Русский</a></p></main></div>

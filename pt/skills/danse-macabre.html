@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/danse-macabre" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/danse-macabre" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/danse-macabre" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/danse-macabre" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/danse-macabre" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/danse-macabre" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/danse-macabre" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/danse-macabre" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/danse-macabre" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Dança Macabra (Danse Macabre)","item":"https://poe2lab.net/pt/skills/danse-macabre"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Dança Macabra</h1><p>Reforça habilidades de oferenda. Essas habilidades têm o efeito de bônus aumentado e causam mais dano, mas alvejarão um Descarnado lacaio adicional durante a conjuração. Se esse Descarnado lacaio adicional não existir, nenhum dano ou efeito de bônus será concedido.</p><ul><li>Habilidades de oferenda reforçadas têm o efeito de bônus aumentado em 30%</li><li>Habilidades de oferenda reforçadas afetam um lacaio descarnado adicional / Efeitos de reforço são aplicados apenas se um lacaio descarnado adicional for afetado</li><li>Habilidades de oferenda reforçadas causam +30% de dano</li></ul><h3>Sobre Dança Macabra</h3><p>Dança Macabra é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 2. Serve para 3 de 314 habilidades.</p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/bone-offering">Oferenda Óssea</a> · <a href="/pt/skills/pain-offering">Oferenda Dolorosa</a> · <a href="/pt/skills/soul-offering">Oferenda Anímica</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/danse-macabre">English</a> · <a href="/ru/skills/danse-macabre">Русский</a> · <a href="/de/skills/danse-macabre">Deutsch</a> · <a href="/fr/skills/danse-macabre">Français</a> · <a href="/es/skills/danse-macabre">Español</a> · <a href="/ko/skills/danse-macabre">한국어</a> · <a href="/ja/skills/danse-macabre">日本語</a> · <a href="/tw/skills/danse-macabre">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Dança Macabra</h1><p>Reforça habilidades de oferenda. Essas habilidades têm o efeito de bônus aumentado e causam mais dano, mas alvejarão um Descarnado lacaio adicional durante a conjuração. Se esse Descarnado lacaio adicional não existir, nenhum dano ou efeito de bônus será concedido.</p><ul><li>Habilidades de oferenda reforçadas têm o efeito de bônus aumentado em 30%</li><li>Habilidades de oferenda reforçadas afetam um lacaio descarnado adicional / Efeitos de reforço são aplicados apenas se um lacaio descarnado adicional for afetado</li><li>Habilidades de oferenda reforçadas causam +30% de dano</li></ul><h3>Sobre Dança Macabra</h3><p>Dança Macabra é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 2. Serve para 3 de 314 habilidades.</p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/bone-offering">Oferenda Óssea</a> · <a href="/pt/skills/pain-offering">Oferenda Dolorosa</a> · <a href="/pt/skills/soul-offering">Oferenda Anímica</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/danse-macabre">English</a> · <a href="/ru/skills/danse-macabre">Русский</a> · <a href="/de/skills/danse-macabre">Deutsch</a> · <a href="/fr/skills/danse-macabre">Français</a> · <a href="/es/skills/danse-macabre">Español</a> · <a href="/tr/skills/danse-macabre">Türkçe</a> · <a href="/ko/skills/danse-macabre">한국어</a> · <a href="/ja/skills/danse-macabre">日本語</a> · <a href="/tw/skills/danse-macabre">繁體中文</a> · <a href="/th/skills/danse-macabre">ไทย</a></p></main></div>
   </body>
 </html>

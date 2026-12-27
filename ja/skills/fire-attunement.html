@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/fire-attunement" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/fire-attunement" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/fire-attunement" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/fire-attunement" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/fire-attunement" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/fire-attunement" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/fire-attunement" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/fire-attunement" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/fire-attunement" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"ファイヤーアチューンメント (Fire Attunement)","item":"https://poe2lab.net/ja/skills/fire-attunement"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>ファイヤーアチューンメント</h1><p>ヒットを与えるスキルをサポートし、火ダメージを獲得するようにするが、冷気ダメージと雷ダメージを低下させる。</p><ul><li>サポートされたスキルはダメージの25%を火ダメージとして獲得する</li><li>サポートされたスキルは冷気および雷ダメージが50%低下する</li></ul><h3>ファイヤーアチューンメントについて</h3><p>ファイヤーアチューンメントは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：1。 314個中186個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/cluster-grenade">クラスターグレネード</a> · <a href="/ja/skills/detonating-arrow">デトネーティングアロー</a> · <a href="/ja/skills/explosive-grenade">エクスプローシブグレネード</a> · <a href="/ja/skills/explosive-shot">エクスプローシブショット</a> · <a href="/ja/skills/explosive-spear">エクスプローシブスピア</a> · <a href="/ja/skills/fireball">ファイヤーボール</a> · <a href="/ja/skills/flame-breath">フレイムブレス</a> · <a href="/ja/skills/forge-hammer">フォージハンマー</a> · <a href="/ja/skills/fury-of-the-mountain">フューリーオブザマウンテン</a> · <a href="/ja/skills/gas-arrow">ガスアロー</a> · <a href="/ja/skills/gas-grenade">ガスグレネード</a> · <a href="/ja/skills/herald-of-ash">ヘラルドオブアッシュ</a> · <a href="/ja/skills/incendiary-shot">インセンディアリーショット</a> · <a href="/ja/skills/molten-blast">モルテンブラスト</a> · <a href="/ja/skills/molten-forge">モルテンフォージ</a> · <a href="/ja/skills/oil-grenade">オイルグレネード</a> · <a href="/ja/skills/perfect-strike">パーフェクトストライク</a> · <a href="/ja/skills/rapid-shot">ラピッドショット</a> · <a href="/ja/skills/spear-of-solaris">スピアオブソラリス</a> · <a href="/ja/skills/volcanic-fissure">ヴォルカニックフィッシャー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/fire-attunement">English</a> · <a href="/ru/skills/fire-attunement">Русский</a> · <a href="/de/skills/fire-attunement">Deutsch</a> · <a href="/fr/skills/fire-attunement">Français</a> · <a href="/es/skills/fire-attunement">Español</a> · <a href="/pt/skills/fire-attunement">Português</a> · <a href="/ko/skills/fire-attunement">한국어</a> · <a href="/tw/skills/fire-attunement">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>ファイヤーアチューンメント</h1><p>ヒットを与えるスキルをサポートし、火ダメージを獲得するようにするが、冷気ダメージと雷ダメージを低下させる。</p><ul><li>サポートされたスキルはダメージの25%を火ダメージとして獲得する</li><li>サポートされたスキルは冷気および雷ダメージが50%低下する</li></ul><h3>ファイヤーアチューンメントについて</h3><p>ファイヤーアチューンメントは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：1。 314個中186個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/cluster-grenade">クラスターグレネード</a> · <a href="/ja/skills/detonating-arrow">デトネーティングアロー</a> · <a href="/ja/skills/explosive-grenade">エクスプローシブグレネード</a> · <a href="/ja/skills/explosive-shot">エクスプローシブショット</a> · <a href="/ja/skills/explosive-spear">エクスプローシブスピア</a> · <a href="/ja/skills/fireball">ファイヤーボール</a> · <a href="/ja/skills/flame-breath">フレイムブレス</a> · <a href="/ja/skills/forge-hammer">フォージハンマー</a> · <a href="/ja/skills/fury-of-the-mountain">フューリーオブザマウンテン</a> · <a href="/ja/skills/gas-arrow">ガスアロー</a> · <a href="/ja/skills/gas-grenade">ガスグレネード</a> · <a href="/ja/skills/herald-of-ash">ヘラルドオブアッシュ</a> · <a href="/ja/skills/incendiary-shot">インセンディアリーショット</a> · <a href="/ja/skills/molten-blast">モルテンブラスト</a> · <a href="/ja/skills/molten-forge">モルテンフォージ</a> · <a href="/ja/skills/oil-grenade">オイルグレネード</a> · <a href="/ja/skills/perfect-strike">パーフェクトストライク</a> · <a href="/ja/skills/rapid-shot">ラピッドショット</a> · <a href="/ja/skills/spear-of-solaris">スピアオブソラリス</a> · <a href="/ja/skills/volcanic-fissure">ヴォルカニックフィッシャー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/fire-attunement">English</a> · <a href="/ru/skills/fire-attunement">Русский</a> · <a href="/de/skills/fire-attunement">Deutsch</a> · <a href="/fr/skills/fire-attunement">Français</a> · <a href="/es/skills/fire-attunement">Español</a> · <a href="/pt/skills/fire-attunement">Português</a> · <a href="/tr/skills/fire-attunement">Türkçe</a> · <a href="/ko/skills/fire-attunement">한국어</a> · <a href="/tw/skills/fire-attunement">繁體中文</a> · <a href="/th/skills/fire-attunement">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/precision-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/precision-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/precision-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/precision-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/precision-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/precision-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/precision-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/precision-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/precision-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Justesse I (Precision I)","item":"https://poe2lab.net/fr/skills/precision-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Justesse I</h1><p>Modifie les Aptitudes à Effet bénéfique Persistant, vous permettant de bénéficier d'une augmentation de Précision tant que l'Aptitude est active.</p><ul><li>30% d'Augmentation du Score de Précision tant qu'une Aptitude modifiée est active</li></ul><h3>À propos : Justesse I</h3><p>Justesse I est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 1. Convient à 63 aptitudes sur 314. Ajoute 10 à la réservation d'Esprit.</p><h3>Autres paliers de ce soutien</h3><p><a href="/fr/skills/precision-ii">Justesse II</a></p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/alchemists-boon">Faveur de l'alchimiste</a> · <a href="/fr/skills/attrition">Attrition</a> · <a href="/fr/skills/berserk">Berserk</a> · <a href="/fr/skills/briarpatch">Roncier</a> · <a href="/fr/skills/charge-regulation">Régulation des charges</a> · <a href="/fr/skills/cloak-of-darkness">Voile des ténèbres</a> · <a href="/fr/skills/eternal-rage">Rage éternelle</a> · <a href="/fr/skills/feral-invocation">Évocation féroce</a> · <a href="/fr/skills/ghost-dance">Danse fantomatique</a> · <a href="/fr/skills/grim-bargain">Marché sinistre</a> · <a href="/fr/skills/herald-of-ash">Héraut de la cendre</a> · <a href="/fr/skills/herald-of-ice">Héraut de la glace</a> · <a href="/fr/skills/herald-of-plague">Héraut de la peste</a> · <a href="/fr/skills/herald-of-thunder">Héraut du tonnerre</a> · <a href="/fr/skills/jagged-edge">Tranchant dentelé</a> · <a href="/fr/skills/overwhelming-presence">Présence accablante</a> · <a href="/fr/skills/projected-mirage">Mirage projeté</a> · <a href="/fr/skills/remnants-of-kalguur">Reliquats de Kalguur</a> · <a href="/fr/skills/scrap-collector">Collecteur de débris</a> · <a href="/fr/skills/shard-scavenger">Rechargement opportun</a> · <a href="/fr/skills/trail-of-caltrops">Traînée de Chausse-trappes</a> · <a href="/fr/skills/trinity">Trinité</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/precision-i">English</a> · <a href="/ru/skills/precision-i">Русский</a> · <a href="/de/skills/precision-i">Deutsch</a> · <a href="/es/skills/precision-i">Español</a> · <a href="/pt/skills/precision-i">Português</a> · <a href="/ko/skills/precision-i">한국어</a> · <a href="/ja/skills/precision-i">日本語</a> · <a href="/tw/skills/precision-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Justesse I</h1><p>Modifie les Aptitudes à Effet bénéfique Persistant, vous permettant de bénéficier d'une augmentation de Précision tant que l'Aptitude est active.</p><ul><li>30% d'Augmentation du Score de Précision tant qu'une Aptitude modifiée est active</li></ul><h3>À propos : Justesse I</h3><p>Justesse I est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 1. Convient à 63 aptitudes sur 314. Ajoute 10 à la réservation d'Esprit.</p><h3>Autres paliers de ce soutien</h3><p><a href="/fr/skills/precision-ii">Justesse II</a></p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/alchemists-boon">Faveur de l'alchimiste</a> · <a href="/fr/skills/attrition">Attrition</a> · <a href="/fr/skills/berserk">Berserk</a> · <a href="/fr/skills/briarpatch">Roncier</a> · <a href="/fr/skills/charge-regulation">Régulation des charges</a> · <a href="/fr/skills/cloak-of-darkness">Voile des ténèbres</a> · <a href="/fr/skills/eternal-rage">Rage éternelle</a> · <a href="/fr/skills/feral-invocation">Évocation féroce</a> · <a href="/fr/skills/ghost-dance">Danse fantomatique</a> · <a href="/fr/skills/grim-bargain">Marché sinistre</a> · <a href="/fr/skills/herald-of-ash">Héraut de la cendre</a> · <a href="/fr/skills/herald-of-ice">Héraut de la glace</a> · <a href="/fr/skills/herald-of-plague">Héraut de la peste</a> · <a href="/fr/skills/herald-of-thunder">Héraut du tonnerre</a> · <a href="/fr/skills/jagged-edge">Tranchant dentelé</a> · <a href="/fr/skills/overwhelming-presence">Présence accablante</a> · <a href="/fr/skills/projected-mirage">Mirage projeté</a> · <a href="/fr/skills/remnants-of-kalguur">Reliquats de Kalguur</a> · <a href="/fr/skills/scrap-collector">Collecteur de débris</a> · <a href="/fr/skills/shard-scavenger">Rechargement opportun</a> · <a href="/fr/skills/trail-of-caltrops">Traînée de Chausse-trappes</a> · <a href="/fr/skills/trinity">Trinité</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/precision-i">English</a> · <a href="/ru/skills/precision-i">Русский</a> · <a href="/de/skills/precision-i">Deutsch</a> · <a href="/es/skills/precision-i">Español</a> · <a href="/pt/skills/precision-i">Português</a> · <a href="/tr/skills/precision-i">Türkçe</a> · <a href="/ko/skills/precision-i">한국어</a> · <a href="/ja/skills/precision-i">日本語</a> · <a href="/tw/skills/precision-i">繁體中文</a> · <a href="/th/skills/precision-i">ไทย</a></p></main></div>
   </body>
 </html>

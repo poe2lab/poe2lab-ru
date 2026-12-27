@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/shadow-extraction" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/shadow-extraction" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/shadow-extraction" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/shadow-extraction" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/shadow-extraction" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/shadow-extraction" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/shadow-extraction" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/shadow-extraction" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/shadow-extraction" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"シャドウエクストラクション (Shadow Extraction)","item":"https://poe2lab.net/ja/skills/shadow-extraction"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>シャドウエクストラクション</h1><p>回転し、周囲の対象に2回ヒットを与える。闇の覆い状態の敵にヒットを与えるとそのデバフを消費し、敵をバックスタブするシェードを出現させる。</p><ul><li>アタック, 近接, ストライク, 範囲効果, 持続時間</li><li>レベル20のコスト：マナ 82</li></ul><h3>シャドウエクストラクションについて</h3><p>シャドウエクストラクションは Path of Exile 2 のスキルジェムです。 レベル7以上のジェムの原石からカットできます。 対応サポート：585個中248個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>武器ダメージ</th><th>マナ</th></tr><tr><td>1</td><td>60%</td><td>12</td></tr><tr><td>5</td><td>85%</td><td>20</td></tr><tr><td>10</td><td>115%</td><td>35</td></tr><tr><td>15</td><td>147%</td><td>55</td></tr><tr><td>20</td><td>187%</td><td>82</td></tr></table><h3>品質20%の効果</h3><ul><li>近接ストライク距離 0.4m</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/brutality-i">ブルータリティ I</a> · <a href="/ja/skills/rapid-attacks-i">アタックスピード増加 I</a> · <a href="/ja/skills/volatile-shades">ボラタイルシェード</a> · <a href="/ja/skills/brutality-ii">ブルータリティ II</a> · <a href="/ja/skills/behead-i">首狩り I</a> · <a href="/ja/skills/close-combat-i">近距離戦闘 I</a> · <a href="/ja/skills/culmination-i">究極の一撃 I</a> · <a href="/ja/skills/execute-ii">処刑 II</a> · <a href="/ja/skills/heavy-swing">ヘビースイング</a> · <a href="/ja/skills/pure-brutality">純粋なブルータリティ</a> · <a href="/ja/skills/heft">重撃</a> · <a href="/ja/skills/excision">切除</a> · <a href="/ja/skills/resilient-shades-i">強靭なシェード I</a> · <a href="/ja/skills/resilient-shades-ii">強靭なシェード II</a> · <a href="/ja/skills/overabundance-ii">上限超過 II</a></p><h3>似たスキル</h3><p><a href="/ja/skills/blade-of-night">ブレードオブナイト</a> · <a href="/ja/skills/nightmare">ナイトメア</a> · <a href="/ja/skills/shadow-assault">シャドウアサルト</a> · <a href="/ja/skills/duplicity">デュプリシティ</a> · <a href="/ja/skills/shroud">シュラウド</a> · <a href="/ja/skills/viper-strike">ヴァイパーストライク</a> · <a href="/ja/skills/vipers-bite">ヴァイパーズバイト</a> · <a href="/ja/skills/blade-vortex">ブレードヴォーテックス</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/shadow-extraction">English</a> · <a href="/ru/skills/shadow-extraction">Русский</a> · <a href="/de/skills/shadow-extraction">Deutsch</a> · <a href="/fr/skills/shadow-extraction">Français</a> · <a href="/es/skills/shadow-extraction">Español</a> · <a href="/pt/skills/shadow-extraction">Português</a> · <a href="/ko/skills/shadow-extraction">한국어</a> · <a href="/tw/skills/shadow-extraction">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>シャドウエクストラクション</h1><p>回転し、周囲の対象に2回ヒットを与える。闇の覆い状態の敵にヒットを与えるとそのデバフを消費し、敵をバックスタブするシェードを出現させる。</p><ul><li>アタック, 近接, ストライク, 範囲効果, 持続時間</li><li>レベル20のコスト：マナ 82</li></ul><h3>シャドウエクストラクションについて</h3><p>シャドウエクストラクションは Path of Exile 2 のスキルジェムです。 レベル7以上のジェムの原石からカットできます。 対応サポート：585個中248個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>武器ダメージ</th><th>マナ</th></tr><tr><td>1</td><td>60%</td><td>12</td></tr><tr><td>5</td><td>85%</td><td>20</td></tr><tr><td>10</td><td>115%</td><td>35</td></tr><tr><td>15</td><td>147%</td><td>55</td></tr><tr><td>20</td><td>187%</td><td>82</td></tr></table><h3>品質20%の効果</h3><ul><li>近接ストライク距離 0.4m</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/brutality-i">ブルータリティ I</a> · <a href="/ja/skills/rapid-attacks-i">アタックスピード増加 I</a> · <a href="/ja/skills/volatile-shades">ボラタイルシェード</a> · <a href="/ja/skills/brutality-ii">ブルータリティ II</a> · <a href="/ja/skills/behead-i">首狩り I</a> · <a href="/ja/skills/close-combat-i">近距離戦闘 I</a> · <a href="/ja/skills/culmination-i">究極の一撃 I</a> · <a href="/ja/skills/execute-ii">処刑 II</a> · <a href="/ja/skills/heavy-swing">ヘビースイング</a> · <a href="/ja/skills/pure-brutality">純粋なブルータリティ</a> · <a href="/ja/skills/heft">重撃</a> · <a href="/ja/skills/excision">切除</a> · <a href="/ja/skills/resilient-shades-i">強靭なシェード I</a> · <a href="/ja/skills/resilient-shades-ii">強靭なシェード II</a> · <a href="/ja/skills/overabundance-ii">上限超過 II</a></p><h3>似たスキル</h3><p><a href="/ja/skills/blade-of-night">ブレードオブナイト</a> · <a href="/ja/skills/nightmare">ナイトメア</a> · <a href="/ja/skills/shadow-assault">シャドウアサルト</a> · <a href="/ja/skills/duplicity">デュプリシティ</a> · <a href="/ja/skills/shroud">シュラウド</a> · <a href="/ja/skills/viper-strike">ヴァイパーストライク</a> · <a href="/ja/skills/vipers-bite">ヴァイパーズバイト</a> · <a href="/ja/skills/blade-vortex">ブレードヴォーテックス</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/shadow-extraction">English</a> · <a href="/ru/skills/shadow-extraction">Русский</a> · <a href="/de/skills/shadow-extraction">Deutsch</a> · <a href="/fr/skills/shadow-extraction">Français</a> · <a href="/es/skills/shadow-extraction">Español</a> · <a href="/pt/skills/shadow-extraction">Português</a> · <a href="/tr/skills/shadow-extraction">Türkçe</a> · <a href="/ko/skills/shadow-extraction">한국어</a> · <a href="/tw/skills/shadow-extraction">繁體中文</a> · <a href="/th/skills/shadow-extraction">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/siege-cascade" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/siege-cascade" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/siege-cascade" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/siege-cascade" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/siege-cascade" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/siege-cascade" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/siege-cascade" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/siege-cascade" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/siege-cascade" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"공성 폭포 (Siege Cascade)","item":"https://poe2lab.net/ko/skills/siege-cascade"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>공성 폭포</h1><p>적을 추적하는 탄두를 석궁에 장전하고 공중으로 발사하여 대상 지역 내 모든 적 근처에 볼트를 떨어뜨립니다. 이 볼트는 지면에 박히고 잠시 후 폭발합니다.</p><ul><li>공격, 탄약, 투사체, 효과 범위, 지속형</li></ul><h3>공성 폭포 정보</h3><p>공성 폭포 — Path of Exile 2의 스킬 젬입니다. 13레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 202개.</p><h3>추천 보조</h3><p><a href="/ko/skills/double-barrel-i">더블배럴 I</a> · <a href="/ko/skills/double-barrel-ii">더블배럴 II</a> · <a href="/ko/skills/ammo-conservation-i">탄약 보존 I</a> · <a href="/ko/skills/deliberation">신중</a> · <a href="/ko/skills/impale">꿰뚫기</a> · <a href="/ko/skills/pure-brutality">순수한 잔인성</a> · <a href="/ko/skills/double-barrel-iii">더블배럴 III</a> · <a href="/ko/skills/brutality-i">포악함 I</a> · <a href="/ko/skills/concentrated-area">범위 집중</a> · <a href="/ko/skills/brutality-ii">포악함 II</a> · <a href="/ko/skills/streamlined-rounds">유선형 탄환</a> · <a href="/ko/skills/heavy-projectiles-ii">무거운 투사체 II</a> · <a href="/ko/skills/ammo-conservation-ii">탄약 보존 II</a> · <a href="/ko/skills/nimble-reload">가뿐한 재장전</a> · <a href="/ko/skills/stoicism-ii">극기 II</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/hailstorm-rounds">우박폭풍 탄환</a> · <a href="/ko/skills/ice-shards">얼음 파편</a> · <a href="/ko/skills/artillery-ballista">포대 쇠뇌</a> · <a href="/ko/skills/explosive-shot">폭발성 사격</a> · <a href="/ko/skills/fragmentation-rounds">파편 탄환</a> · <a href="/ko/skills/galvanic-rounds">충격 탄환</a> · <a href="/ko/skills/glacial-bolt">빙하 볼트</a> · <a href="/ko/skills/incendiary-shot">소이 사격</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/siege-cascade">English</a> · <a href="/ru/skills/siege-cascade">Русский</a> · <a href="/de/skills/siege-cascade">Deutsch</a> · <a href="/fr/skills/siege-cascade">Français</a> · <a href="/es/skills/siege-cascade">Español</a> · <a href="/pt/skills/siege-cascade">Português</a> · <a href="/ja/skills/siege-cascade">日本語</a> · <a href="/tw/skills/siege-cascade">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>공성 폭포</h1><p>적을 추적하는 탄두를 석궁에 장전하고 공중으로 발사하여 대상 지역 내 모든 적 근처에 볼트를 떨어뜨립니다. 이 볼트는 지면에 박히고 잠시 후 폭발합니다.</p><ul><li>공격, 탄약, 투사체, 효과 범위, 지속형</li></ul><h3>공성 폭포 정보</h3><p>공성 폭포 — Path of Exile 2의 스킬 젬입니다. 13레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 202개.</p><h3>추천 보조</h3><p><a href="/ko/skills/double-barrel-i">더블배럴 I</a> · <a href="/ko/skills/double-barrel-ii">더블배럴 II</a> · <a href="/ko/skills/ammo-conservation-i">탄약 보존 I</a> · <a href="/ko/skills/deliberation">신중</a> · <a href="/ko/skills/impale">꿰뚫기</a> · <a href="/ko/skills/pure-brutality">순수한 잔인성</a> · <a href="/ko/skills/double-barrel-iii">더블배럴 III</a> · <a href="/ko/skills/brutality-i">포악함 I</a> · <a href="/ko/skills/concentrated-area">범위 집중</a> · <a href="/ko/skills/brutality-ii">포악함 II</a> · <a href="/ko/skills/streamlined-rounds">유선형 탄환</a> · <a href="/ko/skills/heavy-projectiles-ii">무거운 투사체 II</a> · <a href="/ko/skills/ammo-conservation-ii">탄약 보존 II</a> · <a href="/ko/skills/nimble-reload">가뿐한 재장전</a> · <a href="/ko/skills/stoicism-ii">극기 II</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/hailstorm-rounds">우박폭풍 탄환</a> · <a href="/ko/skills/ice-shards">얼음 파편</a> · <a href="/ko/skills/artillery-ballista">포대 쇠뇌</a> · <a href="/ko/skills/explosive-shot">폭발성 사격</a> · <a href="/ko/skills/fragmentation-rounds">파편 탄환</a> · <a href="/ko/skills/galvanic-rounds">충격 탄환</a> · <a href="/ko/skills/glacial-bolt">빙하 볼트</a> · <a href="/ko/skills/incendiary-shot">소이 사격</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/siege-cascade">English</a> · <a href="/ru/skills/siege-cascade">Русский</a> · <a href="/de/skills/siege-cascade">Deutsch</a> · <a href="/fr/skills/siege-cascade">Français</a> · <a href="/es/skills/siege-cascade">Español</a> · <a href="/pt/skills/siege-cascade">Português</a> · <a href="/tr/skills/siege-cascade">Türkçe</a> · <a href="/ja/skills/siege-cascade">日本語</a> · <a href="/tw/skills/siege-cascade">繁體中文</a> · <a href="/th/skills/siege-cascade">ไทย</a></p></main></div>
   </body>
 </html>

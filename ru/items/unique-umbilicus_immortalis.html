@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Умбиликус Имморталис</h1><p>Ремень из сыромятной кожи · Пояс</p><ul><li>Требования: уровень 24</li></ul><ul><li>Имеет (1-2) ячейку для оберегов</li><li>(30-40)% увеличение восстановления здоровья от флаконов</li><li>+(20-30) к интеллекту</li><li>Приспешники имеют (20-30)% увеличение максимума здоровья</li><li>Ваш флакон здоровья также применяется к вашим приспешникам</li><li>Флаконы здоровья получают зарядов в секунду: 0.5</li><li>Приспешников-нежить нельзя убить</li><li>Приспешники-нежить наносят на 5% меньше урона за каждые 5% недостающего у них максимума здоровья</li></ul><h3>О предмете: Умбиликус Имморталис</h3><p>Умбиликус Имморталис — уникальный предмет в Path of Exile 2 на базе «Ремень из сыромятной кожи», тип: Пояс. Требуется: уровень 24.</p><h3>База предмета</h3><p><a href="/ru/items/FourBelt1">Ремень из сыромятной кожи</a></p><h3>Другие уникальные: Пояс</h3><p><a href="/ru/items/unique-goregirdle">Кровавый кушак</a> · <a href="/ru/items/unique-molten_tenet">Литой догмат</a> · <a href="/ru/items/unique-soul_tether">Оковы души</a> · <a href="/ru/items/unique-ryslatha_s_coil">Моток Рюслаты</a> · <a href="/ru/items/unique-birthright_buckle">Пряжка первородства</a> · <a href="/ru/items/unique-byrnabas">Барнабас</a> · <a href="/ru/items/unique-coward_s_legacy">Наследие труса</a> · <a href="/ru/items/unique-meginord_s_girdle">Ремень Мегинорда</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-umbilicus_immortalis">English</a></p></main></div>

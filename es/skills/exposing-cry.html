@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/exposing-cry" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/exposing-cry" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/exposing-cry" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/exposing-cry" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/exposing-cry" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/exposing-cry" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/exposing-cry" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/exposing-cry" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/exposing-cry" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Grito de exposición (Exposing Cry)","item":"https://poe2lab.net/es/skills/exposing-cry"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Grito de exposición</h1><p>Asiste gritos de guerra para que apliquen exposición al impactar.</p><ul><li>Las habilidades asistidas aplican exposición al impactar durante 5 segundos</li></ul><h3>Sobre Grito de exposición</h3><p>Grito de exposición es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 4. Sirve para 9 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/ferocious-roar">Rugido feroz</a> · <a href="/es/skills/lunar-blessing">Bendición lunar</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/exposing-cry">English</a> · <a href="/ru/skills/exposing-cry">Русский</a> · <a href="/de/skills/exposing-cry">Deutsch</a> · <a href="/fr/skills/exposing-cry">Français</a> · <a href="/pt/skills/exposing-cry">Português</a> · <a href="/ko/skills/exposing-cry">한국어</a> · <a href="/ja/skills/exposing-cry">日本語</a> · <a href="/tw/skills/exposing-cry">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Grito de exposición</h1><p>Asiste gritos de guerra para que apliquen exposición al impactar.</p><ul><li>Las habilidades asistidas aplican exposición al impactar durante 5 segundos</li></ul><h3>Sobre Grito de exposición</h3><p>Grito de exposición es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 4. Sirve para 9 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/ferocious-roar">Rugido feroz</a> · <a href="/es/skills/lunar-blessing">Bendición lunar</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/exposing-cry">English</a> · <a href="/ru/skills/exposing-cry">Русский</a> · <a href="/de/skills/exposing-cry">Deutsch</a> · <a href="/fr/skills/exposing-cry">Français</a> · <a href="/pt/skills/exposing-cry">Português</a> · <a href="/tr/skills/exposing-cry">Türkçe</a> · <a href="/ko/skills/exposing-cry">한국어</a> · <a href="/ja/skills/exposing-cry">日本語</a> · <a href="/tw/skills/exposing-cry">繁體中文</a> · <a href="/th/skills/exposing-cry">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/incendiary-shot" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/incendiary-shot" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/incendiary-shot" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/incendiary-shot" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/incendiary-shot" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/incendiary-shot" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/incendiary-shot" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/incendiary-shot" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/incendiary-shot" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Поджигающий выстрел (Incendiary Shot)","item":"https://poe2lab.net/ru/skills/incendiary-shot"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Поджигающий выстрел</h1><p>Заряжает самострел пылающими болтами, которые рассыпаются в полёте, наносят урон и поджигают врагов при попадании, в том числе в небольшом конусе за конечной целью. Эти фрагменты могут сливаться.</p><ul><li>Атака, Боеприпас, Снаряд, Область, Огонь, Слияние</li></ul><h3>О камне: Поджигающий выстрел</h3><p>Поджигающий выстрел — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 202 из 585.</p><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/fire-attunement">Власть огня</a> · <a href="/ru/skills/double-barrel-ii">Два ствола II</a> · <a href="/ru/skills/fiery-death">Пламенная смерть</a> · <a href="/ru/skills/close-combat-i">Бой вплотную I</a> · <a href="/ru/skills/fire-exposure">Восприимчивость к огню</a> · <a href="/ru/skills/nimble-reload">Ловкая перезарядка</a> · <a href="/ru/skills/ignite-iii">Поджог III</a> · <a href="/ru/skills/close-combat-ii">Бой вплотную II</a> · <a href="/ru/skills/elemental-armament-i">Стихийное оружие I</a> · <a href="/ru/skills/ignite-i">Поджог I</a> · <a href="/ru/skills/ignite-ii">Поджог II</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/combustion">Сжигание</a> · <a href="/ru/skills/searing-flame-iii">Обжигающее пламя III</a> · <a href="/ru/skills/pierce-iii">Пронзание III</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/explosive-shot">Взрывной выстрел</a> · <a href="/ru/skills/fragmentation-rounds">Осколочные снаряды</a> · <a href="/ru/skills/permafrost-bolts">Болты вечной мерзлоты</a> · <a href="/ru/skills/cluster-grenade">Кластерная граната</a> · <a href="/ru/skills/explosive-grenade">Взрывная граната</a> · <a href="/ru/skills/galvanic-rounds">Электризующие снаряды</a> · <a href="/ru/skills/gas-grenade">Газовая граната</a> · <a href="/ru/skills/glacial-bolt">Леденящий болт</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/incendiary-shot">English</a> · <a href="/de/skills/incendiary-shot">Deutsch</a> · <a href="/fr/skills/incendiary-shot">Français</a> · <a href="/es/skills/incendiary-shot">Español</a> · <a href="/pt/skills/incendiary-shot">Português</a> · <a href="/ko/skills/incendiary-shot">한국어</a> · <a href="/ja/skills/incendiary-shot">日本語</a> · <a href="/tw/skills/incendiary-shot">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Поджигающий выстрел</h1><p>Заряжает самострел пылающими болтами, которые рассыпаются в полёте, наносят урон и поджигают врагов при попадании, в том числе в небольшом конусе за конечной целью. Эти фрагменты могут сливаться.</p><ul><li>Атака, Боеприпас, Снаряд, Область, Огонь, Слияние</li></ul><h3>О камне: Поджигающий выстрел</h3><p>Поджигающий выстрел — камень умения в Path of Exile 2. Вырезается из необработанного камня, начиная с уровня 3. Подходит поддержек: 202 из 585.</p><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/fire-attunement">Власть огня</a> · <a href="/ru/skills/double-barrel-ii">Два ствола II</a> · <a href="/ru/skills/fiery-death">Пламенная смерть</a> · <a href="/ru/skills/close-combat-i">Бой вплотную I</a> · <a href="/ru/skills/fire-exposure">Восприимчивость к огню</a> · <a href="/ru/skills/nimble-reload">Ловкая перезарядка</a> · <a href="/ru/skills/ignite-iii">Поджог III</a> · <a href="/ru/skills/close-combat-ii">Бой вплотную II</a> · <a href="/ru/skills/elemental-armament-i">Стихийное оружие I</a> · <a href="/ru/skills/ignite-i">Поджог I</a> · <a href="/ru/skills/ignite-ii">Поджог II</a> · <a href="/ru/skills/elemental-armament-ii">Стихийное оружие II</a> · <a href="/ru/skills/combustion">Сжигание</a> · <a href="/ru/skills/searing-flame-iii">Обжигающее пламя III</a> · <a href="/ru/skills/pierce-iii">Пронзание III</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/explosive-shot">Взрывной выстрел</a> · <a href="/ru/skills/fragmentation-rounds">Осколочные снаряды</a> · <a href="/ru/skills/permafrost-bolts">Болты вечной мерзлоты</a> · <a href="/ru/skills/cluster-grenade">Кластерная граната</a> · <a href="/ru/skills/explosive-grenade">Взрывная граната</a> · <a href="/ru/skills/galvanic-rounds">Электризующие снаряды</a> · <a href="/ru/skills/gas-grenade">Газовая граната</a> · <a href="/ru/skills/glacial-bolt">Леденящий болт</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/incendiary-shot">English</a> · <a href="/de/skills/incendiary-shot">Deutsch</a> · <a href="/fr/skills/incendiary-shot">Français</a> · <a href="/es/skills/incendiary-shot">Español</a> · <a href="/pt/skills/incendiary-shot">Português</a> · <a href="/tr/skills/incendiary-shot">Türkçe</a> · <a href="/ko/skills/incendiary-shot">한국어</a> · <a href="/ja/skills/incendiary-shot">日本語</a> · <a href="/tw/skills/incendiary-shot">繁體中文</a> · <a href="/th/skills/incendiary-shot">ไทย</a></p></main></div>
   </body>
 </html>

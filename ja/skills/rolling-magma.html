@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/rolling-magma" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/rolling-magma" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/rolling-magma" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/rolling-magma" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/rolling-magma" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/rolling-magma" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/rolling-magma" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/rolling-magma" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/rolling-magma" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"ローリングマグマ (Rolling Magma)","item":"https://poe2lab.net/ja/skills/rolling-magma"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>ローリングマグマ</h1><p>ワイバーンにシェープシフトし、マグマの玉を放ち、地面に当たった時に範囲ダメージを与える。スキルは連鎖し、前方へ跳ねながら複数回ダメージを与える。マグマの亀裂またはボルケーノの上に当たるとそれらをスラムを行ったかのようにアクティベートする。</p><ul><li>アタック, シェープシフト, ワイバーン, 投射物, 範囲効果, 火, 起爆</li><li>レベル20のコスト：マナ 83</li></ul><h3>ローリングマグマについて</h3><p>ローリングマグマは Path of Exile 2 のスキルジェムです。 レベル3以上のジェムの原石からカットできます。 対応サポート：585個中224個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>武器ダメージ</th><th>マナ</th></tr><tr><td>1</td><td>70%</td><td>8</td></tr><tr><td>5</td><td>100%</td><td>15</td></tr><tr><td>10</td><td>134%</td><td>28</td></tr><tr><td>15</td><td>171%</td><td>50</td></tr><tr><td>20</td><td>218%</td><td>83</td></tr></table><h3>品質20%の効果</h3><ul><li>連鎖回数1回ごとにダメージが10%上昇する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/multishot-i">マルチショット I</a> · <a href="/ja/skills/heavy-projectiles-i">重量投射物 I</a> · <a href="/ja/skills/elemental-armament-ii">元素武装 II</a> · <a href="/ja/skills/multishot-ii">マルチショット II</a> · <a href="/ja/skills/chain-ii">連鎖 II</a> · <a href="/ja/skills/heavy-projectiles-ii">重量投射物 I</a> · <a href="/ja/skills/rapid-attacks-ii">アタックスピード増加 II</a> · <a href="/ja/skills/fire-exposure">火の曝露</a> · <a href="/ja/skills/chain-iii">連鎖 III</a> · <a href="/ja/skills/ignite-iii">発火 III</a> · <a href="/ja/skills/blazing-critical">灼熱のクリティカル</a></p><h3>似たスキル</h3><p><a href="/ja/skills/flame-breath">フレイムブレス</a> · <a href="/ja/skills/oil-barrage">オイルバラージ</a> · <a href="/ja/skills/devour">デバウアー</a> · <a href="/ja/skills/fury-of-the-mountain">フューリーオブザマウンテン</a> · <a href="/ja/skills/walking-calamity">ウォーキングカラミティ</a> · <a href="/ja/skills/wing-blast">ウィングブラスト</a> · <a href="/ja/skills/cross-slash">クロススラッシュ</a> · <a href="/ja/skills/furious-slam">フューリアススラム</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/rolling-magma">English</a> · <a href="/ru/skills/rolling-magma">Русский</a> · <a href="/de/skills/rolling-magma">Deutsch</a> · <a href="/fr/skills/rolling-magma">Français</a> · <a href="/es/skills/rolling-magma">Español</a> · <a href="/pt/skills/rolling-magma">Português</a> · <a href="/ko/skills/rolling-magma">한국어</a> · <a href="/tw/skills/rolling-magma">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>ローリングマグマ</h1><p>ワイバーンにシェープシフトし、マグマの玉を放ち、地面に当たった時に範囲ダメージを与える。スキルは連鎖し、前方へ跳ねながら複数回ダメージを与える。マグマの亀裂またはボルケーノの上に当たるとそれらをスラムを行ったかのようにアクティベートする。</p><ul><li>アタック, シェープシフト, ワイバーン, 投射物, 範囲効果, 火, 起爆</li><li>レベル20のコスト：マナ 83</li></ul><h3>ローリングマグマについて</h3><p>ローリングマグマは Path of Exile 2 のスキルジェムです。 レベル3以上のジェムの原石からカットできます。 対応サポート：585個中224個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>武器ダメージ</th><th>マナ</th></tr><tr><td>1</td><td>70%</td><td>8</td></tr><tr><td>5</td><td>100%</td><td>15</td></tr><tr><td>10</td><td>134%</td><td>28</td></tr><tr><td>15</td><td>171%</td><td>50</td></tr><tr><td>20</td><td>218%</td><td>83</td></tr></table><h3>品質20%の効果</h3><ul><li>連鎖回数1回ごとにダメージが10%上昇する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/multishot-i">マルチショット I</a> · <a href="/ja/skills/heavy-projectiles-i">重量投射物 I</a> · <a href="/ja/skills/elemental-armament-ii">元素武装 II</a> · <a href="/ja/skills/multishot-ii">マルチショット II</a> · <a href="/ja/skills/chain-ii">連鎖 II</a> · <a href="/ja/skills/heavy-projectiles-ii">重量投射物 I</a> · <a href="/ja/skills/rapid-attacks-ii">アタックスピード増加 II</a> · <a href="/ja/skills/fire-exposure">火の曝露</a> · <a href="/ja/skills/chain-iii">連鎖 III</a> · <a href="/ja/skills/ignite-iii">発火 III</a> · <a href="/ja/skills/blazing-critical">灼熱のクリティカル</a></p><h3>似たスキル</h3><p><a href="/ja/skills/flame-breath">フレイムブレス</a> · <a href="/ja/skills/oil-barrage">オイルバラージ</a> · <a href="/ja/skills/devour">デバウアー</a> · <a href="/ja/skills/fury-of-the-mountain">フューリーオブザマウンテン</a> · <a href="/ja/skills/walking-calamity">ウォーキングカラミティ</a> · <a href="/ja/skills/wing-blast">ウィングブラスト</a> · <a href="/ja/skills/cross-slash">クロススラッシュ</a> · <a href="/ja/skills/furious-slam">フューリアススラム</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/rolling-magma">English</a> · <a href="/ru/skills/rolling-magma">Русский</a> · <a href="/de/skills/rolling-magma">Deutsch</a> · <a href="/fr/skills/rolling-magma">Français</a> · <a href="/es/skills/rolling-magma">Español</a> · <a href="/pt/skills/rolling-magma">Português</a> · <a href="/tr/skills/rolling-magma">Türkçe</a> · <a href="/ko/skills/rolling-magma">한국어</a> · <a href="/tw/skills/rolling-magma">繁體中文</a> · <a href="/th/skills/rolling-magma">ไทย</a></p></main></div>
   </body>
 </html>

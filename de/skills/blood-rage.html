@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/blood-rage" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/blood-rage" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/blood-rage" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/blood-rage" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/blood-rage" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/blood-rage" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/blood-rage" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/blood-rage" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/blood-rage" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Blutrausch (Blood Rage)","item":"https://poe2lab.net/de/skills/blood-rage"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Blutrausch</h1><p>Überwindet die Wut des Kampfes, um Euren gesamten aktuellen Rausch zu verbrauchen und Raserei-Ladungen zu erhalten.</p><ul><li>Stärkung, Bedingung</li></ul><h3>Über Blutrausch</h3><p>Blutrausch ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 7 geschliffen. Passende Unterstützungen: 30 von 585.</p><h3>Effekt von 20% Qualität</h3><ul><li>20% erhöhter Schaden, wenn Ihr eine kürzlich eine Raserei-Ladung verbraucht habt</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/cooldown-recovery-i">Abklingzeit I</a> · <a href="/de/skills/cooldown-recovery-ii">Abklingzeit II</a> · <a href="/de/skills/charge-profusion-i">Ladungsfülle I</a> · <a href="/de/skills/charge-profusion-ii">Ladungsfülle II</a> · <a href="/de/skills/second-wind-i">Zweite Luft I</a> · <a href="/de/skills/second-wind-iii">Zweite Luft III</a> · <a href="/de/skills/second-wind-ii">Zweite Luft II</a> · <a href="/de/skills/lunar-bombardment">Mondfeuer</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/barrage">Sperrfeuer</a> · <a href="/de/skills/spear-of-solaris">Speer von Solaris</a> · <a href="/de/skills/wind-serpents-fury">Zorn der Windschlange</a> · <a href="/de/skills/blood-hunt">Blutjagd</a> · <a href="/de/skills/bloodhounds-mark">Mal des Bluthunds</a> · <a href="/de/skills/cull-the-weak">Die Schwachen ausmerzen</a> · <a href="/de/skills/disengage">Rückzug</a> · <a href="/de/skills/elemental-sundering">Elementare Entzweiung</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/blood-rage">English</a> · <a href="/ru/skills/blood-rage">Русский</a> · <a href="/fr/skills/blood-rage">Français</a> · <a href="/es/skills/blood-rage">Español</a> · <a href="/pt/skills/blood-rage">Português</a> · <a href="/ko/skills/blood-rage">한국어</a> · <a href="/ja/skills/blood-rage">日本語</a> · <a href="/tw/skills/blood-rage">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Blutrausch</h1><p>Überwindet die Wut des Kampfes, um Euren gesamten aktuellen Rausch zu verbrauchen und Raserei-Ladungen zu erhalten.</p><ul><li>Stärkung, Bedingung</li></ul><h3>Über Blutrausch</h3><p>Blutrausch ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 7 geschliffen. Passende Unterstützungen: 30 von 585.</p><h3>Effekt von 20% Qualität</h3><ul><li>20% erhöhter Schaden, wenn Ihr eine kürzlich eine Raserei-Ladung verbraucht habt</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/cooldown-recovery-i">Abklingzeit I</a> · <a href="/de/skills/cooldown-recovery-ii">Abklingzeit II</a> · <a href="/de/skills/charge-profusion-i">Ladungsfülle I</a> · <a href="/de/skills/charge-profusion-ii">Ladungsfülle II</a> · <a href="/de/skills/second-wind-i">Zweite Luft I</a> · <a href="/de/skills/second-wind-iii">Zweite Luft III</a> · <a href="/de/skills/second-wind-ii">Zweite Luft II</a> · <a href="/de/skills/lunar-bombardment">Mondfeuer</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/barrage">Sperrfeuer</a> · <a href="/de/skills/spear-of-solaris">Speer von Solaris</a> · <a href="/de/skills/wind-serpents-fury">Zorn der Windschlange</a> · <a href="/de/skills/blood-hunt">Blutjagd</a> · <a href="/de/skills/bloodhounds-mark">Mal des Bluthunds</a> · <a href="/de/skills/cull-the-weak">Die Schwachen ausmerzen</a> · <a href="/de/skills/disengage">Rückzug</a> · <a href="/de/skills/elemental-sundering">Elementare Entzweiung</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/blood-rage">English</a> · <a href="/ru/skills/blood-rage">Русский</a> · <a href="/fr/skills/blood-rage">Français</a> · <a href="/es/skills/blood-rage">Español</a> · <a href="/pt/skills/blood-rage">Português</a> · <a href="/tr/skills/blood-rage">Türkçe</a> · <a href="/ko/skills/blood-rage">한국어</a> · <a href="/ja/skills/blood-rage">日本語</a> · <a href="/tw/skills/blood-rage">繁體中文</a> · <a href="/th/skills/blood-rage">ไทย</a></p></main></div>
   </body>
 </html>

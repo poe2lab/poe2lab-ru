@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/stun-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/stun-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/stun-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/stun-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/stun-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/stun-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/stun-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/stun-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/stun-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Оглушение I (Stun I)","item":"https://poe2lab.net/ru/skills/stun-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Оглушение I</h1><p>Усиливает любое умение, наносящее удары. Усиленное умение накапливает оглушение быстрее.</p><ul><li>Удары усиленными умениями накапливают на 50% больше шкалы оглушения</li></ul><h3>О камне: Оглушение I</h3><p>Оглушение I — камень поддержки в Path of Exile 2. Уровень камня поддержки: 2. Подходит к умениям: 186 из 314.</p><h3>Другие ступени этой поддержки</h3><p><a href="/ru/skills/stun-ii">Оглушение II</a></p><h3>Рекомендуется для умений</h3><p><a href="/ru/skills/blade-plunge">Прокол земли</a> · <a href="/ru/skills/detonate-living">Взрывная агония</a> · <a href="/ru/skills/engage">Наступление</a> · <a href="/ru/skills/flash-grenade">Ослепляющая граната</a> · <a href="/ru/skills/gladiators-prowess">Отвага гладиатора</a> · <a href="/ru/skills/herald-of-blood">Вестник крови</a> · <a href="/ru/skills/leap-slam">Наскок</a> · <a href="/ru/skills/rolling-slam">Крутящий удар</a> · <a href="/ru/skills/sand-scour">Песчаное очищение</a> · <a href="/ru/skills/seismic-cry">Сейсмический клич</a> · <a href="/ru/skills/shield-charge">Удар щитом</a> · <a href="/ru/skills/supercharged-slam">Сверхмощный удар</a> · <a href="/ru/skills/vaulting-impact">Удар в прыжке</a> · <a href="/ru/skills/wind-blast">Порыв ветра</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/stun-i">English</a> · <a href="/de/skills/stun-i">Deutsch</a> · <a href="/fr/skills/stun-i">Français</a> · <a href="/es/skills/stun-i">Español</a> · <a href="/pt/skills/stun-i">Português</a> · <a href="/ko/skills/stun-i">한국어</a> · <a href="/ja/skills/stun-i">日本語</a> · <a href="/tw/skills/stun-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Оглушение I</h1><p>Усиливает любое умение, наносящее удары. Усиленное умение накапливает оглушение быстрее.</p><ul><li>Удары усиленными умениями накапливают на 50% больше шкалы оглушения</li></ul><h3>О камне: Оглушение I</h3><p>Оглушение I — камень поддержки в Path of Exile 2. Уровень камня поддержки: 2. Подходит к умениям: 186 из 314.</p><h3>Другие ступени этой поддержки</h3><p><a href="/ru/skills/stun-ii">Оглушение II</a></p><h3>Рекомендуется для умений</h3><p><a href="/ru/skills/blade-plunge">Прокол земли</a> · <a href="/ru/skills/detonate-living">Взрывная агония</a> · <a href="/ru/skills/engage">Наступление</a> · <a href="/ru/skills/flash-grenade">Ослепляющая граната</a> · <a href="/ru/skills/gladiators-prowess">Отвага гладиатора</a> · <a href="/ru/skills/herald-of-blood">Вестник крови</a> · <a href="/ru/skills/leap-slam">Наскок</a> · <a href="/ru/skills/rolling-slam">Крутящий удар</a> · <a href="/ru/skills/sand-scour">Песчаное очищение</a> · <a href="/ru/skills/seismic-cry">Сейсмический клич</a> · <a href="/ru/skills/shield-charge">Удар щитом</a> · <a href="/ru/skills/supercharged-slam">Сверхмощный удар</a> · <a href="/ru/skills/vaulting-impact">Удар в прыжке</a> · <a href="/ru/skills/wind-blast">Порыв ветра</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/stun-i">English</a> · <a href="/de/skills/stun-i">Deutsch</a> · <a href="/fr/skills/stun-i">Français</a> · <a href="/es/skills/stun-i">Español</a> · <a href="/pt/skills/stun-i">Português</a> · <a href="/tr/skills/stun-i">Türkçe</a> · <a href="/ko/skills/stun-i">한국어</a> · <a href="/ja/skills/stun-i">日本語</a> · <a href="/tw/skills/stun-i">繁體中文</a> · <a href="/th/skills/stun-i">ไทย</a></p></main></div>
   </body>
 </html>

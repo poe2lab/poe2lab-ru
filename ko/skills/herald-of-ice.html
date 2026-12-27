@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/herald-of-ice" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/herald-of-ice" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/herald-of-ice" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/herald-of-ice" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/herald-of-ice" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/herald-of-ice" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/herald-of-ice" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/herald-of-ice" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/herald-of-ice" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"얼음의 전령 (Herald of Ice)","item":"https://poe2lab.net/ko/skills/herald-of-ice"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>얼음의 전령</h1><p>활성화된 동안 비-전령 공격 명중으로 적을 산산이 조각내면 얼음 폭발을 일으켜 주변 적들에게 공격 피해를 줍니다.</p><ul><li>버프, 공격, 유지형, 효과 범위, 냉기, 전령, 청산</li><li>점유: 30 정신력</li></ul><h3>얼음의 전령 정보</h3><p>얼음의 전령 — Path of Exile 2의 정신력 젬입니다. 정신력을 점유하는 지속 효과입니다. 4레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 172개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>정신력</th></tr><tr><td>1</td><td>70%</td><td>30</td></tr><tr><td>5</td><td>102%</td><td>30</td></tr><tr><td>10</td><td>144%</td><td>30</td></tr><tr><td>15</td><td>199%</td><td>30</td></tr><tr><td>20</td><td>286%</td><td>30</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>폭발 반경 0.4미터</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/elemental-armament-i">원소 병기 I</a> · <a href="/ko/skills/magnified-area-i">범위 확대 I</a> · <a href="/ko/skills/precision-i">정밀함 I</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/embitter">혹독</a> · <a href="/ko/skills/elemental-penetration">원소 관통</a> · <a href="/ko/skills/elemental-focus">원소 집중</a> · <a href="/ko/skills/deadly-herald">치명적인 전령</a> · <a href="/ko/skills/magnified-area-ii">범위 확대 II</a> · <a href="/ko/skills/precision-ii">정밀함 II</a> · <a href="/ko/skills/culling-strike-i">마무리 타격 I</a> · <a href="/ko/skills/cold-mastery">냉기 숙련</a> · <a href="/ko/skills/elemental-confluence">원소 합일</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/herald-of-thunder">천둥의 전령</a> · <a href="/ko/skills/elemental-invocation">원소 기원</a> · <a href="/ko/skills/herald-of-ash">재의 전령</a> · <a href="/ko/skills/trinity">삼위일체</a> · <a href="/ko/skills/wind-dancer">바람의 무희</a> · <a href="/ko/skills/barrier-invocation">방어 기원</a> · <a href="/ko/skills/briarpatch">가시밭</a> · <a href="/ko/skills/cast-on-dodge">회피 구르기 시 시전</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/herald-of-ice">English</a> · <a href="/ru/skills/herald-of-ice">Русский</a> · <a href="/de/skills/herald-of-ice">Deutsch</a> · <a href="/fr/skills/herald-of-ice">Français</a> · <a href="/es/skills/herald-of-ice">Español</a> · <a href="/pt/skills/herald-of-ice">Português</a> · <a href="/ja/skills/herald-of-ice">日本語</a> · <a href="/tw/skills/herald-of-ice">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>얼음의 전령</h1><p>활성화된 동안 비-전령 공격 명중으로 적을 산산이 조각내면 얼음 폭발을 일으켜 주변 적들에게 공격 피해를 줍니다.</p><ul><li>버프, 공격, 유지형, 효과 범위, 냉기, 전령, 청산</li><li>점유: 30 정신력</li></ul><h3>얼음의 전령 정보</h3><p>얼음의 전령 — Path of Exile 2의 정신력 젬입니다. 정신력을 점유하는 지속 효과입니다. 4레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 172개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>정신력</th></tr><tr><td>1</td><td>70%</td><td>30</td></tr><tr><td>5</td><td>102%</td><td>30</td></tr><tr><td>10</td><td>144%</td><td>30</td></tr><tr><td>15</td><td>199%</td><td>30</td></tr><tr><td>20</td><td>286%</td><td>30</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>폭발 반경 0.4미터</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/elemental-armament-i">원소 병기 I</a> · <a href="/ko/skills/magnified-area-i">범위 확대 I</a> · <a href="/ko/skills/precision-i">정밀함 I</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/embitter">혹독</a> · <a href="/ko/skills/elemental-penetration">원소 관통</a> · <a href="/ko/skills/elemental-focus">원소 집중</a> · <a href="/ko/skills/deadly-herald">치명적인 전령</a> · <a href="/ko/skills/magnified-area-ii">범위 확대 II</a> · <a href="/ko/skills/precision-ii">정밀함 II</a> · <a href="/ko/skills/culling-strike-i">마무리 타격 I</a> · <a href="/ko/skills/cold-mastery">냉기 숙련</a> · <a href="/ko/skills/elemental-confluence">원소 합일</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/herald-of-thunder">천둥의 전령</a> · <a href="/ko/skills/elemental-invocation">원소 기원</a> · <a href="/ko/skills/herald-of-ash">재의 전령</a> · <a href="/ko/skills/trinity">삼위일체</a> · <a href="/ko/skills/wind-dancer">바람의 무희</a> · <a href="/ko/skills/barrier-invocation">방어 기원</a> · <a href="/ko/skills/briarpatch">가시밭</a> · <a href="/ko/skills/cast-on-dodge">회피 구르기 시 시전</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/herald-of-ice">English</a> · <a href="/ru/skills/herald-of-ice">Русский</a> · <a href="/de/skills/herald-of-ice">Deutsch</a> · <a href="/fr/skills/herald-of-ice">Français</a> · <a href="/es/skills/herald-of-ice">Español</a> · <a href="/pt/skills/herald-of-ice">Português</a> · <a href="/tr/skills/herald-of-ice">Türkçe</a> · <a href="/ja/skills/herald-of-ice">日本語</a> · <a href="/tw/skills/herald-of-ice">繁體中文</a> · <a href="/th/skills/herald-of-ice">ไทย</a></p></main></div>
   </body>
 </html>

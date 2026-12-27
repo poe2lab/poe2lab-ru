@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/chaotic-freeze" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/chaotic-freeze" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/chaotic-freeze" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/chaotic-freeze" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/chaotic-freeze" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/chaotic-freeze" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/chaotic-freeze" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/chaotic-freeze" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/chaotic-freeze" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"混沌凍結 (Chaotic Freeze)","item":"https://poe2lab.net/ja/skills/chaotic-freeze"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>混沌凍結</h1><p>状態異常以外の混沌継続ダメージを与えるスペルをサポートする。サポートされたスキルによるデバフから継続ダメージを受けている敵はあらゆる種類のソースのヒットから受ける混沌ダメージから凍結蓄積を受ける。ミニオンによって使用されるスキルはサポートできない。</p><ul><li>サポートされたスキルによる継続ダメージを受けている対象に対するヒットに含まれる混沌ダメージが凍結蓄積に寄与するようになる</li></ul><h3>混沌凍結について</h3><p>混沌凍結は Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中4個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/soul-extraction">ソウルエクストラクション</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/chaotic-freeze">English</a> · <a href="/ru/skills/chaotic-freeze">Русский</a> · <a href="/de/skills/chaotic-freeze">Deutsch</a> · <a href="/fr/skills/chaotic-freeze">Français</a> · <a href="/es/skills/chaotic-freeze">Español</a> · <a href="/pt/skills/chaotic-freeze">Português</a> · <a href="/ko/skills/chaotic-freeze">한국어</a> · <a href="/tw/skills/chaotic-freeze">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>混沌凍結</h1><p>状態異常以外の混沌継続ダメージを与えるスペルをサポートする。サポートされたスキルによるデバフから継続ダメージを受けている敵はあらゆる種類のソースのヒットから受ける混沌ダメージから凍結蓄積を受ける。ミニオンによって使用されるスキルはサポートできない。</p><ul><li>サポートされたスキルによる継続ダメージを受けている対象に対するヒットに含まれる混沌ダメージが凍結蓄積に寄与するようになる</li></ul><h3>混沌凍結について</h3><p>混沌凍結は Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中4個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/soul-extraction">ソウルエクストラクション</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/chaotic-freeze">English</a> · <a href="/ru/skills/chaotic-freeze">Русский</a> · <a href="/de/skills/chaotic-freeze">Deutsch</a> · <a href="/fr/skills/chaotic-freeze">Français</a> · <a href="/es/skills/chaotic-freeze">Español</a> · <a href="/pt/skills/chaotic-freeze">Português</a> · <a href="/tr/skills/chaotic-freeze">Türkçe</a> · <a href="/ko/skills/chaotic-freeze">한국어</a> · <a href="/tw/skills/chaotic-freeze">繁體中文</a> · <a href="/th/skills/chaotic-freeze">ไทย</a></p></main></div>
   </body>
 </html>

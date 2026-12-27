@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/rapid-attacks-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/rapid-attacks-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/rapid-attacks-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/rapid-attacks-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/rapid-attacks-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/rapid-attacks-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/rapid-attacks-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/rapid-attacks-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/rapid-attacks-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"アタックスピード増加 I (Rapid Attacks I)","item":"https://poe2lab.net/ja/skills/rapid-attacks-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>アタックスピード増加 I</h1><p>アタックをサポートし、アタックスピードをより速くする。</p><ul><li>サポートされたスキルのアタックスピードが15%増加する</li></ul><h3>アタックスピード増加 Iについて</h3><p>アタックスピード増加 Iは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：1。 314個中148個のスキルに対応します。</p><h3>このサポートの他のティア</h3><p><a href="/ja/skills/rapid-attacks-ii">アタックスピード増加 II</a></p><h3>おすすめのスキル</h3><p><a href="/ja/skills/armour-breaker">アーマーブレイカー</a> · <a href="/ja/skills/blade-vortex">ブレードヴォーテックス</a> · <a href="/ja/skills/blood-hunt">ブラッドハント</a> · <a href="/ja/skills/bloodied-blade">ブラッディドブレード</a> · <a href="/ja/skills/cull-the-weak">カルザウィーク</a> · <a href="/ja/skills/devour">デバウアー</a> · <a href="/ja/skills/disengage">ディスエンゲージ</a> · <a href="/ja/skills/earthrend">アースレンド</a> · <a href="/ja/skills/electrocuting-arrow">エレクトロカッティングアロー</a> · <a href="/ja/skills/engage">エンゲージ</a> · <a href="/ja/skills/fragmentation-rounds">フラグメンテーションラウンド</a> · <a href="/ja/skills/galvanic-rounds">ガルヴァニックラウンド</a> · <a href="/ja/skills/gladiators-prowess">グラディエイターズプロウェス</a> · <a href="/ja/skills/haemorrhage">ヘモレージ</a> · <a href="/ja/skills/hand-of-chayula">チャユラの手</a> · <a href="/ja/skills/lunar-assault">ルナーアサルト</a> · <a href="/ja/skills/null-trap">ナルトラップ</a> · <a href="/ja/skills/oil-barrage">オイルバラージ</a> · <a href="/ja/skills/pestilent-volley">ぺシティレントボレー</a> · <a href="/ja/skills/primal-strikes">プライマルストライク</a> · <a href="/ja/skills/rapid-assault">ラピッドアサルト</a> · <a href="/ja/skills/rapid-shot">ラピッドショット</a> · <a href="/ja/skills/shadow-extraction">シャドウエクストラクション</a> · <a href="/ja/skills/shockburst-shards">ショックバーストシャード</a> · <a href="/ja/skills/skewer">スキュワー</a> · <a href="/ja/skills/whirling-assault">ワーリングアサルト</a> · <a href="/ja/skills/whirling-blades">ワーリングブレード</a> · <a href="/ja/skills/whirling-slash">ワーリングスラッシュ</a> · <a href="/ja/skills/wind-blast">ウィンドブラスト</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/rapid-attacks-i">English</a> · <a href="/ru/skills/rapid-attacks-i">Русский</a> · <a href="/de/skills/rapid-attacks-i">Deutsch</a> · <a href="/fr/skills/rapid-attacks-i">Français</a> · <a href="/es/skills/rapid-attacks-i">Español</a> · <a href="/pt/skills/rapid-attacks-i">Português</a> · <a href="/ko/skills/rapid-attacks-i">한국어</a> · <a href="/tw/skills/rapid-attacks-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>アタックスピード増加 I</h1><p>アタックをサポートし、アタックスピードをより速くする。</p><ul><li>サポートされたスキルのアタックスピードが15%増加する</li></ul><h3>アタックスピード増加 Iについて</h3><p>アタックスピード増加 Iは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：1。 314個中148個のスキルに対応します。</p><h3>このサポートの他のティア</h3><p><a href="/ja/skills/rapid-attacks-ii">アタックスピード増加 II</a></p><h3>おすすめのスキル</h3><p><a href="/ja/skills/armour-breaker">アーマーブレイカー</a> · <a href="/ja/skills/blade-vortex">ブレードヴォーテックス</a> · <a href="/ja/skills/blood-hunt">ブラッドハント</a> · <a href="/ja/skills/bloodied-blade">ブラッディドブレード</a> · <a href="/ja/skills/cull-the-weak">カルザウィーク</a> · <a href="/ja/skills/devour">デバウアー</a> · <a href="/ja/skills/disengage">ディスエンゲージ</a> · <a href="/ja/skills/earthrend">アースレンド</a> · <a href="/ja/skills/electrocuting-arrow">エレクトロカッティングアロー</a> · <a href="/ja/skills/engage">エンゲージ</a> · <a href="/ja/skills/fragmentation-rounds">フラグメンテーションラウンド</a> · <a href="/ja/skills/galvanic-rounds">ガルヴァニックラウンド</a> · <a href="/ja/skills/gladiators-prowess">グラディエイターズプロウェス</a> · <a href="/ja/skills/haemorrhage">ヘモレージ</a> · <a href="/ja/skills/hand-of-chayula">チャユラの手</a> · <a href="/ja/skills/lunar-assault">ルナーアサルト</a> · <a href="/ja/skills/null-trap">ナルトラップ</a> · <a href="/ja/skills/oil-barrage">オイルバラージ</a> · <a href="/ja/skills/pestilent-volley">ぺシティレントボレー</a> · <a href="/ja/skills/primal-strikes">プライマルストライク</a> · <a href="/ja/skills/rapid-assault">ラピッドアサルト</a> · <a href="/ja/skills/rapid-shot">ラピッドショット</a> · <a href="/ja/skills/shadow-extraction">シャドウエクストラクション</a> · <a href="/ja/skills/shockburst-shards">ショックバーストシャード</a> · <a href="/ja/skills/skewer">スキュワー</a> · <a href="/ja/skills/whirling-assault">ワーリングアサルト</a> · <a href="/ja/skills/whirling-blades">ワーリングブレード</a> · <a href="/ja/skills/whirling-slash">ワーリングスラッシュ</a> · <a href="/ja/skills/wind-blast">ウィンドブラスト</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/rapid-attacks-i">English</a> · <a href="/ru/skills/rapid-attacks-i">Русский</a> · <a href="/de/skills/rapid-attacks-i">Deutsch</a> · <a href="/fr/skills/rapid-attacks-i">Français</a> · <a href="/es/skills/rapid-attacks-i">Español</a> · <a href="/pt/skills/rapid-attacks-i">Português</a> · <a href="/tr/skills/rapid-attacks-i">Türkçe</a> · <a href="/ko/skills/rapid-attacks-i">한국어</a> · <a href="/tw/skills/rapid-attacks-i">繁體中文</a> · <a href="/th/skills/rapid-attacks-i">ไทย</a></p></main></div>
   </body>
 </html>

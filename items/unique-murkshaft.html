@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Murkshaft</h1><p>Toxic Quiver · Quiver</p><ul><li>Requires: level 39</li></ul><ul><li>(15-25)% increased Magnitude of Poison you inflict</li><li>Adds (6-10) to (13-17) Physical Damage to Attacks</li><li>Gain (10-15) Mana per enemy killed</li><li>(10-20)% increased Poison Duration</li><li>(20-30)% chance to Poison on Hit with Attacks</li><li>Blind Targets when you Poison them</li><li>Grants Skill: Bursting Fen Toad</li></ul><h3>About Murkshaft</h3><p>Murkshaft is a unique item in Path of Exile 2 based on Toxic Quiver, type: Quiver. Requires: level 39.</p><h3>Grants skill: Bursting Fen Toad</h3><p>This skill creates a toad that jumps around briefly, the toad then explodes, dealing Attack damage in an area and inflicting Poison. Damage you deal with this skill is not based on your Weapon.</p><h3>Item base</h3><p><a href="/items/FourQuiver6">Toxic Quiver</a></p><h3>Other uniques: Quiver</h3><p><a href="/items/unique-rearguard">Rearguard</a> · <a href="/items/unique-drillneck">Drillneck</a> · <a href="/items/unique-spinehail">Spinehail</a> · <a href="/items/unique-the_thaumic_draw">The Thaumic Draw</a> · <a href="/items/unique-beyond_reach">Beyond Reach</a> · <a href="/items/unique-the_lethal_draw">The Lethal Draw</a> · <a href="/items/unique-cadiro_s_gambit">Cadiro's Gambit</a> · <a href="/items/unique-blackgleam">Blackgleam</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-murkshaft">Русский</a></p></main></div>

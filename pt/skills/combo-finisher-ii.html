@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/combo-finisher-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/combo-finisher-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/combo-finisher-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/combo-finisher-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/combo-finisher-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/combo-finisher-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/combo-finisher-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/combo-finisher-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/combo-finisher-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Finalizador de Combo II (Combo Finisher II)","item":"https://poe2lab.net/pt/skills/combo-finisher-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Finalizador de Combo II</h1><p>Reforça habilidades de ataque corpo a corpo usadas por você. Essas habilidades não podem ser usadas até que combo suficiente tenha sido acumulado, mas causam muito mais dano. Não funciona com habilidades que já utilizem combo.</p><ul><li>Habilidades reforçadas causam +50% de dano</li><li>Habilidades reforçadas requerem 8 combo(s) para serem usadas</li></ul><h3>Sobre Finalizador de Combo II</h3><p>Finalizador de Combo II é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 3. Serve para 66 de 314 habilidades.</p><h3>Outros níveis deste reforço</h3><p><a href="/pt/skills/combo-finisher-i">Finalizador de Combo I</a></p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/elemental-sundering">Devastação Elemental</a> · <a href="/pt/skills/falling-thunder">Pancada Trovejante</a> · <a href="/pt/skills/fangs-of-frost">Presas Gélidas</a> · <a href="/pt/skills/flicker-strike">Golpe Súbito</a> · <a href="/pt/skills/vaulting-impact">Impacto Ornamental</a> · <a href="/pt/skills/worldcutter">Cortador de Mundos</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/combo-finisher-ii">English</a> · <a href="/ru/skills/combo-finisher-ii">Русский</a> · <a href="/de/skills/combo-finisher-ii">Deutsch</a> · <a href="/fr/skills/combo-finisher-ii">Français</a> · <a href="/es/skills/combo-finisher-ii">Español</a> · <a href="/ko/skills/combo-finisher-ii">한국어</a> · <a href="/ja/skills/combo-finisher-ii">日本語</a> · <a href="/tw/skills/combo-finisher-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Finalizador de Combo II</h1><p>Reforça habilidades de ataque corpo a corpo usadas por você. Essas habilidades não podem ser usadas até que combo suficiente tenha sido acumulado, mas causam muito mais dano. Não funciona com habilidades que já utilizem combo.</p><ul><li>Habilidades reforçadas causam +50% de dano</li><li>Habilidades reforçadas requerem 8 combo(s) para serem usadas</li></ul><h3>Sobre Finalizador de Combo II</h3><p>Finalizador de Combo II é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 3. Serve para 66 de 314 habilidades.</p><h3>Outros níveis deste reforço</h3><p><a href="/pt/skills/combo-finisher-i">Finalizador de Combo I</a></p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/elemental-sundering">Devastação Elemental</a> · <a href="/pt/skills/falling-thunder">Pancada Trovejante</a> · <a href="/pt/skills/fangs-of-frost">Presas Gélidas</a> · <a href="/pt/skills/flicker-strike">Golpe Súbito</a> · <a href="/pt/skills/vaulting-impact">Impacto Ornamental</a> · <a href="/pt/skills/worldcutter">Cortador de Mundos</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/combo-finisher-ii">English</a> · <a href="/ru/skills/combo-finisher-ii">Русский</a> · <a href="/de/skills/combo-finisher-ii">Deutsch</a> · <a href="/fr/skills/combo-finisher-ii">Français</a> · <a href="/es/skills/combo-finisher-ii">Español</a> · <a href="/tr/skills/combo-finisher-ii">Türkçe</a> · <a href="/ko/skills/combo-finisher-ii">한국어</a> · <a href="/ja/skills/combo-finisher-ii">日本語</a> · <a href="/tw/skills/combo-finisher-ii">繁體中文</a> · <a href="/th/skills/combo-finisher-ii">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/zarokhs-refrain" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/zarokhs-refrain" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/zarokhs-refrain" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/zarokhs-refrain" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/zarokhs-refrain" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/zarokhs-refrain" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/zarokhs-refrain" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/zarokhs-refrain" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/zarokhs-refrain" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Zarokhs Refrain (Zarokh's Refrain)","item":"https://poe2lab.net/de/skills/zarokhs-refrain"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Zarokhs Refrain</h1><p>Unterstützt kaskadierbare Zauber, die Ihr selbt wirkt. Unterstützte Zauber echoen dreimal, erhalten jedoch eine Abklingzeit. Kann keine Fertigkeiten unterstützen, die bereits eine Abklingzeit haben.</p><ul><li>Unterstützte Zauber echoen 3 Mal</li><li>Echos von unterstützten Zaubern haben 40% vergrößerten Wirkungsbereich</li></ul><h3>Über Zarokhs Refrain</h3><p>Zarokhs Refrain ist eine Abstammungs-Unterstützung in Path of Exile 2: Ein Build kann jede nur einmal haben. Passt zu 24 von 314 Fertigkeiten.</p><h3>Passt zu Fertigkeiten</h3><p><a href="/de/skills/bitter-dead">Bitterer Tod</a> · <a href="/de/skills/bone-cage">Knochenkäfig</a> · <a href="/de/skills/comet">Komet</a> · <a href="/de/skills/despair">Verzweiflung</a> · <a href="/de/skills/detonate-dead">Leichenexplosion</a> · <a href="/de/skills/detonate-living">Lebendenexplosion</a> · <a href="/de/skills/elemental-weakness">Elementarempfindlichkeit</a> · <a href="/de/skills/enfeeble">Schwächen</a> · <a href="/de/skills/firestorm">Feuerregen</a> · <a href="/de/skills/flame-wall">Feuermauer</a> · <a href="/de/skills/frostflame-nova">Frostflammen-Nova</a> · <a href="/de/skills/grim-pillars">Düstere Säulen</a> · <a href="/de/skills/hexblast">Explodierende Verhexung</a> · <a href="/de/skills/hollow-shell">Leere Schale</a> · <a href="/de/skills/ice-nova">Eisnova</a> · <a href="/de/skills/living-bomb">Lebende Bombe</a> · <a href="/de/skills/profane-ritual">Profanes Ritual</a> · <a href="/de/skills/repulsion">Abstoßung</a> · <a href="/de/skills/skyfall">Himmelssturz</a> · <a href="/de/skills/snap">Zerschlagen</a> · <a href="/de/skills/temporal-chains">Fesseln der Zeit</a> · <a href="/de/skills/thrashing-vines">Peitschende Ranken</a> · <a href="/de/skills/thunderstorm">Gewittersturm</a> · <a href="/de/skills/vulnerability">Verwundbarkeit</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/zarokhs-refrain">English</a> · <a href="/ru/skills/zarokhs-refrain">Русский</a> · <a href="/fr/skills/zarokhs-refrain">Français</a> · <a href="/es/skills/zarokhs-refrain">Español</a> · <a href="/pt/skills/zarokhs-refrain">Português</a> · <a href="/ko/skills/zarokhs-refrain">한국어</a> · <a href="/ja/skills/zarokhs-refrain">日本語</a> · <a href="/tw/skills/zarokhs-refrain">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Zarokhs Refrain</h1><p>Unterstützt kaskadierbare Zauber, die Ihr selbt wirkt. Unterstützte Zauber echoen dreimal, erhalten jedoch eine Abklingzeit. Kann keine Fertigkeiten unterstützen, die bereits eine Abklingzeit haben.</p><ul><li>Unterstützte Zauber echoen 3 Mal</li><li>Echos von unterstützten Zaubern haben 40% vergrößerten Wirkungsbereich</li></ul><h3>Über Zarokhs Refrain</h3><p>Zarokhs Refrain ist eine Abstammungs-Unterstützung in Path of Exile 2: Ein Build kann jede nur einmal haben. Passt zu 24 von 314 Fertigkeiten.</p><h3>Passt zu Fertigkeiten</h3><p><a href="/de/skills/bitter-dead">Bitterer Tod</a> · <a href="/de/skills/bone-cage">Knochenkäfig</a> · <a href="/de/skills/comet">Komet</a> · <a href="/de/skills/despair">Verzweiflung</a> · <a href="/de/skills/detonate-dead">Leichenexplosion</a> · <a href="/de/skills/detonate-living">Lebendenexplosion</a> · <a href="/de/skills/elemental-weakness">Elementarempfindlichkeit</a> · <a href="/de/skills/enfeeble">Schwächen</a> · <a href="/de/skills/firestorm">Feuerregen</a> · <a href="/de/skills/flame-wall">Feuermauer</a> · <a href="/de/skills/frostflame-nova">Frostflammen-Nova</a> · <a href="/de/skills/grim-pillars">Düstere Säulen</a> · <a href="/de/skills/hexblast">Explodierende Verhexung</a> · <a href="/de/skills/hollow-shell">Leere Schale</a> · <a href="/de/skills/ice-nova">Eisnova</a> · <a href="/de/skills/living-bomb">Lebende Bombe</a> · <a href="/de/skills/profane-ritual">Profanes Ritual</a> · <a href="/de/skills/repulsion">Abstoßung</a> · <a href="/de/skills/skyfall">Himmelssturz</a> · <a href="/de/skills/snap">Zerschlagen</a> · <a href="/de/skills/temporal-chains">Fesseln der Zeit</a> · <a href="/de/skills/thrashing-vines">Peitschende Ranken</a> · <a href="/de/skills/thunderstorm">Gewittersturm</a> · <a href="/de/skills/vulnerability">Verwundbarkeit</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/zarokhs-refrain">English</a> · <a href="/ru/skills/zarokhs-refrain">Русский</a> · <a href="/fr/skills/zarokhs-refrain">Français</a> · <a href="/es/skills/zarokhs-refrain">Español</a> · <a href="/pt/skills/zarokhs-refrain">Português</a> · <a href="/tr/skills/zarokhs-refrain">Türkçe</a> · <a href="/ko/skills/zarokhs-refrain">한국어</a> · <a href="/ja/skills/zarokhs-refrain">日本語</a> · <a href="/tw/skills/zarokhs-refrain">繁體中文</a> · <a href="/th/skills/zarokhs-refrain">ไทย</a></p></main></div>
   </body>
 </html>

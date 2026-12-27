@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/arbiters-ignition" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/arbiters-ignition" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/arbiters-ignition" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/arbiters-ignition" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/arbiters-ignition" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/arbiters-ignition" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/arbiters-ignition" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/arbiters-ignition" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/arbiters-ignition" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"중재자의 점화 (Arbiter's Ignition)","item":"https://poe2lab.net/ko/skills/arbiters-ignition"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>중재자의 점화</h1><p>화염 주문에 적용됩니다. 보조 대상 주문으로 적을 점화할 때 원소 집정관을 획득합니다.</p><h3>중재자의 점화 정보</h3><p>중재자의 점화 — Path of Exile 2의 혈통 보조입니다. 빌드에 종류별로 하나만 사용할 수 있습니다. 스킬 314개 중 38개와 호환됩니다.</p><h3>호환되는 스킬</h3><p><a href="/ko/skills/arc">연쇄 번개</a> · <a href="/ko/skills/arctic-armour">한기의 방어구</a> · <a href="/ko/skills/ball-lightning">구형 번개</a> · <a href="/ko/skills/bitter-dead">원통한 망자</a> · <a href="/ko/skills/bone-cage">뼈 창살</a> · <a href="/ko/skills/bonestorm">뼈 폭풍</a> · <a href="/ko/skills/briarpatch">가시밭</a> · <a href="/ko/skills/comet">혜성</a> · <a href="/ko/skills/detonate-dead">시체 폭발</a> · <a href="/ko/skills/detonate-living">생체 폭발</a> · <a href="/ko/skills/ember-fusillade">불씨 일제 사격</a> · <a href="/ko/skills/entangle">얽어매기</a> · <a href="/ko/skills/essence-drain">정수 흡수</a> · <a href="/ko/skills/eye-of-winter">겨울의 눈</a> · <a href="/ko/skills/fireball">화염구</a> · <a href="/ko/skills/firestorm">화염 폭풍</a> · <a href="/ko/skills/flame-wall">화염 벽</a> · <a href="/ko/skills/flameblast">화염파</a> · <a href="/ko/skills/frost-bomb">서리 폭탄</a> · <a href="/ko/skills/frost-darts">서리 화살침</a> · <a href="/ko/skills/frost-wall">서리 방벽</a> · <a href="/ko/skills/frostbolt">서리 구체</a> · <a href="/ko/skills/frostflame-nova">서리불꽃 폭발</a> · <a href="/ko/skills/grim-pillars">으스스한 기둥</a> · <a href="/ko/skills/hexblast">사술 폭발</a> · <a href="/ko/skills/ice-nova">얼음 폭발</a> · <a href="/ko/skills/incinerate">소각</a> · <a href="/ko/skills/lightning-conduit">번개 도관</a> · <a href="/ko/skills/lightning-warp">번개 차원 이동</a> · <a href="/ko/skills/living-bomb">살아있는 폭탄</a> · <a href="/ko/skills/orb-of-storms">폭풍 보주</a> · <a href="/ko/skills/skyfall">하늘 붕괴</a> · <a href="/ko/skills/snap">돌발</a> · <a href="/ko/skills/spark">전기불꽃</a> · <a href="/ko/skills/thrashing-vines">몸부림치는 덩굴</a> · <a href="/ko/skills/thunderstorm">뇌우</a> · <a href="/ko/skills/unearth">발굴</a> · <a href="/ko/skills/volcano">화산</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/arbiters-ignition">English</a> · <a href="/ru/skills/arbiters-ignition">Русский</a> · <a href="/de/skills/arbiters-ignition">Deutsch</a> · <a href="/fr/skills/arbiters-ignition">Français</a> · <a href="/es/skills/arbiters-ignition">Español</a> · <a href="/pt/skills/arbiters-ignition">Português</a> · <a href="/ja/skills/arbiters-ignition">日本語</a> · <a href="/tw/skills/arbiters-ignition">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>중재자의 점화</h1><p>화염 주문에 적용됩니다. 보조 대상 주문으로 적을 점화할 때 원소 집정관을 획득합니다.</p><h3>중재자의 점화 정보</h3><p>중재자의 점화 — Path of Exile 2의 혈통 보조입니다. 빌드에 종류별로 하나만 사용할 수 있습니다. 스킬 314개 중 38개와 호환됩니다.</p><h3>호환되는 스킬</h3><p><a href="/ko/skills/arc">연쇄 번개</a> · <a href="/ko/skills/arctic-armour">한기의 방어구</a> · <a href="/ko/skills/ball-lightning">구형 번개</a> · <a href="/ko/skills/bitter-dead">원통한 망자</a> · <a href="/ko/skills/bone-cage">뼈 창살</a> · <a href="/ko/skills/bonestorm">뼈 폭풍</a> · <a href="/ko/skills/briarpatch">가시밭</a> · <a href="/ko/skills/comet">혜성</a> · <a href="/ko/skills/detonate-dead">시체 폭발</a> · <a href="/ko/skills/detonate-living">생체 폭발</a> · <a href="/ko/skills/ember-fusillade">불씨 일제 사격</a> · <a href="/ko/skills/entangle">얽어매기</a> · <a href="/ko/skills/essence-drain">정수 흡수</a> · <a href="/ko/skills/eye-of-winter">겨울의 눈</a> · <a href="/ko/skills/fireball">화염구</a> · <a href="/ko/skills/firestorm">화염 폭풍</a> · <a href="/ko/skills/flame-wall">화염 벽</a> · <a href="/ko/skills/flameblast">화염파</a> · <a href="/ko/skills/frost-bomb">서리 폭탄</a> · <a href="/ko/skills/frost-darts">서리 화살침</a> · <a href="/ko/skills/frost-wall">서리 방벽</a> · <a href="/ko/skills/frostbolt">서리 구체</a> · <a href="/ko/skills/frostflame-nova">서리불꽃 폭발</a> · <a href="/ko/skills/grim-pillars">으스스한 기둥</a> · <a href="/ko/skills/hexblast">사술 폭발</a> · <a href="/ko/skills/ice-nova">얼음 폭발</a> · <a href="/ko/skills/incinerate">소각</a> · <a href="/ko/skills/lightning-conduit">번개 도관</a> · <a href="/ko/skills/lightning-warp">번개 차원 이동</a> · <a href="/ko/skills/living-bomb">살아있는 폭탄</a> · <a href="/ko/skills/orb-of-storms">폭풍 보주</a> · <a href="/ko/skills/skyfall">하늘 붕괴</a> · <a href="/ko/skills/snap">돌발</a> · <a href="/ko/skills/spark">전기불꽃</a> · <a href="/ko/skills/thrashing-vines">몸부림치는 덩굴</a> · <a href="/ko/skills/thunderstorm">뇌우</a> · <a href="/ko/skills/unearth">발굴</a> · <a href="/ko/skills/volcano">화산</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/arbiters-ignition">English</a> · <a href="/ru/skills/arbiters-ignition">Русский</a> · <a href="/de/skills/arbiters-ignition">Deutsch</a> · <a href="/fr/skills/arbiters-ignition">Français</a> · <a href="/es/skills/arbiters-ignition">Español</a> · <a href="/pt/skills/arbiters-ignition">Português</a> · <a href="/tr/skills/arbiters-ignition">Türkçe</a> · <a href="/ja/skills/arbiters-ignition">日本語</a> · <a href="/tw/skills/arbiters-ignition">繁體中文</a> · <a href="/th/skills/arbiters-ignition">ไทย</a></p></main></div>
   </body>
 </html>

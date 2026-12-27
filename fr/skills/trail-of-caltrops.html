@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/trail-of-caltrops" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/trail-of-caltrops" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/trail-of-caltrops" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/trail-of-caltrops" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/trail-of-caltrops" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/trail-of-caltrops" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/trail-of-caltrops" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/trail-of-caltrops" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/trail-of-caltrops" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Traînée de Chausse-trappes (Trail of Caltrops)","item":"https://poe2lab.net/fr/skills/trail-of-caltrops"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Traînée de Chausse-trappes</h1><p>Tant que cette aptitude est active, disperse des chausse-trappes dans votre sillage lorsque vous effectuez une roulade ou utilisez une Aptitude de Trajet.</p><ul><li>Attaque, Effet bénéfique, Persistant, Déclenchement, Projectile, Zone d'effet, Physique, Durée, Péril</li><li>Réservation : 30 Esprit</li></ul><h3>À propos : Traînée de Chausse-trappes</h3><p>Traînée de Chausse-trappes est une gemme d'esprit de Path of Exile 2 : un effet permanent qui réserve de l'Esprit. Se taille dans une gemme brute de niveau 8 ou plus. Soutiens compatibles : 38 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Esprit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Soutiens recommandés</h3><p><a href="/fr/skills/multishot-i">Tir multiple I</a> · <a href="/fr/skills/precision-i">Justesse I</a> · <a href="/fr/skills/rearm-i">Réarmement I</a> · <a href="/fr/skills/thornskin-i">Peau épineuse I</a> · <a href="/fr/skills/delayed-reaction">Réaction retardée</a> · <a href="/fr/skills/physical-mastery">Maîtrise physique</a> · <a href="/fr/skills/brutality-ii">Brutalité II</a> · <a href="/fr/skills/life-leech-ii">Drain de vie II</a> · <a href="/fr/skills/nova-projectiles">Nova de projectiles</a> · <a href="/fr/skills/retreat-iii">Repli III</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/herald-of-blood">Héraut du sang</a> · <a href="/fr/skills/wind-dancer">Danseur du vent</a> · <a href="/fr/skills/herald-of-thunder">Héraut du tonnerre</a> · <a href="/fr/skills/plague-bearer">Porte-peste</a> · <a href="/fr/skills/projected-mirage">Mirage projeté</a> · <a href="/fr/skills/jagged-edge">Tranchant dentelé</a> · <a href="/fr/skills/alchemists-boon">Faveur de l'alchimiste</a> · <a href="/fr/skills/cloak-of-darkness">Voile des ténèbres</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/trail-of-caltrops">English</a> · <a href="/ru/skills/trail-of-caltrops">Русский</a> · <a href="/de/skills/trail-of-caltrops">Deutsch</a> · <a href="/es/skills/trail-of-caltrops">Español</a> · <a href="/pt/skills/trail-of-caltrops">Português</a> · <a href="/ko/skills/trail-of-caltrops">한국어</a> · <a href="/ja/skills/trail-of-caltrops">日本語</a> · <a href="/tw/skills/trail-of-caltrops">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Traînée de Chausse-trappes</h1><p>Tant que cette aptitude est active, disperse des chausse-trappes dans votre sillage lorsque vous effectuez une roulade ou utilisez une Aptitude de Trajet.</p><ul><li>Attaque, Effet bénéfique, Persistant, Déclenchement, Projectile, Zone d'effet, Physique, Durée, Péril</li><li>Réservation : 30 Esprit</li></ul><h3>À propos : Traînée de Chausse-trappes</h3><p>Traînée de Chausse-trappes est une gemme d'esprit de Path of Exile 2 : un effet permanent qui réserve de l'Esprit. Se taille dans une gemme brute de niveau 8 ou plus. Soutiens compatibles : 38 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Esprit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Soutiens recommandés</h3><p><a href="/fr/skills/multishot-i">Tir multiple I</a> · <a href="/fr/skills/precision-i">Justesse I</a> · <a href="/fr/skills/rearm-i">Réarmement I</a> · <a href="/fr/skills/thornskin-i">Peau épineuse I</a> · <a href="/fr/skills/delayed-reaction">Réaction retardée</a> · <a href="/fr/skills/physical-mastery">Maîtrise physique</a> · <a href="/fr/skills/brutality-ii">Brutalité II</a> · <a href="/fr/skills/life-leech-ii">Drain de vie II</a> · <a href="/fr/skills/nova-projectiles">Nova de projectiles</a> · <a href="/fr/skills/retreat-iii">Repli III</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/herald-of-blood">Héraut du sang</a> · <a href="/fr/skills/wind-dancer">Danseur du vent</a> · <a href="/fr/skills/herald-of-thunder">Héraut du tonnerre</a> · <a href="/fr/skills/plague-bearer">Porte-peste</a> · <a href="/fr/skills/projected-mirage">Mirage projeté</a> · <a href="/fr/skills/jagged-edge">Tranchant dentelé</a> · <a href="/fr/skills/alchemists-boon">Faveur de l'alchimiste</a> · <a href="/fr/skills/cloak-of-darkness">Voile des ténèbres</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/trail-of-caltrops">English</a> · <a href="/ru/skills/trail-of-caltrops">Русский</a> · <a href="/de/skills/trail-of-caltrops">Deutsch</a> · <a href="/es/skills/trail-of-caltrops">Español</a> · <a href="/pt/skills/trail-of-caltrops">Português</a> · <a href="/tr/skills/trail-of-caltrops">Türkçe</a> · <a href="/ko/skills/trail-of-caltrops">한국어</a> · <a href="/ja/skills/trail-of-caltrops">日本語</a> · <a href="/tw/skills/trail-of-caltrops">繁體中文</a> · <a href="/th/skills/trail-of-caltrops">ไทย</a></p></main></div>
   </body>
 </html>

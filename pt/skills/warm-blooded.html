@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/warm-blooded" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/warm-blooded" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/warm-blooded" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/warm-blooded" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/warm-blooded" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/warm-blooded" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/warm-blooded" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/warm-blooded" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/warm-blooded" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Sangue Quente (Warm Blooded)","item":"https://poe2lab.net/pt/skills/warm-blooded"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Sangue Quente</h1><p>Reforça habilidades de bônus recorrentes, fazendo com que congelamentos aplicados a você durem menos durante o efeito da habilidade reforçada.</p><ul><li>-50% de duração de congelamentos em você enquanto uma habilidade reforçada está ativa</li></ul><h3>Sobre Sangue Quente</h3><p>Sangue Quente é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 3. Serve para 63 de 314 habilidades. Adiciona 15 à reserva de Espírito.</p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/alchemists-boon">Dádiva do Alquimista</a> · <a href="/pt/skills/archmage">Arquimago</a> · <a href="/pt/skills/arctic-armour">Armadura Ártica</a> · <a href="/pt/skills/berserk">Loucura Furiosa</a> · <a href="/pt/skills/cloak-of-darkness">Manto de Trevas</a> · <a href="/pt/skills/combat-frenzy">Frenesi de Combate</a> · <a href="/pt/skills/ghost-dance">Dança Fantasma</a> · <a href="/pt/skills/grim-bargain">Barganha Sombria</a> · <a href="/pt/skills/herald-of-plague">Arauto Pestilento</a> · <a href="/pt/skills/jagged-edge">Lâmina Serrilhada</a> · <a href="/pt/skills/leylines">Fluxos Energéticos</a> · <a href="/pt/skills/overwhelming-presence">Presença Sobrepujante</a> · <a href="/pt/skills/projected-mirage">Miragem Projetada</a> · <a href="/pt/skills/rhoa-mount">Montaria Rhoa</a> · <a href="/pt/skills/sacrifice">Sacrifício</a> · <a href="/pt/skills/scrap-collector">Coletor de Sucata</a> · <a href="/pt/skills/shard-scavenger">Reciclagem de Fragmentos</a> · <a href="/pt/skills/time-of-need">Momento de Necessidade</a> · <a href="/pt/skills/trinity">Tríade</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/warm-blooded">English</a> · <a href="/ru/skills/warm-blooded">Русский</a> · <a href="/de/skills/warm-blooded">Deutsch</a> · <a href="/fr/skills/warm-blooded">Français</a> · <a href="/es/skills/warm-blooded">Español</a> · <a href="/ko/skills/warm-blooded">한국어</a> · <a href="/ja/skills/warm-blooded">日本語</a> · <a href="/tw/skills/warm-blooded">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Sangue Quente</h1><p>Reforça habilidades de bônus recorrentes, fazendo com que congelamentos aplicados a você durem menos durante o efeito da habilidade reforçada.</p><ul><li>-50% de duração de congelamentos em você enquanto uma habilidade reforçada está ativa</li></ul><h3>Sobre Sangue Quente</h3><p>Sangue Quente é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 3. Serve para 63 de 314 habilidades. Adiciona 15 à reserva de Espírito.</p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/alchemists-boon">Dádiva do Alquimista</a> · <a href="/pt/skills/archmage">Arquimago</a> · <a href="/pt/skills/arctic-armour">Armadura Ártica</a> · <a href="/pt/skills/berserk">Loucura Furiosa</a> · <a href="/pt/skills/cloak-of-darkness">Manto de Trevas</a> · <a href="/pt/skills/combat-frenzy">Frenesi de Combate</a> · <a href="/pt/skills/ghost-dance">Dança Fantasma</a> · <a href="/pt/skills/grim-bargain">Barganha Sombria</a> · <a href="/pt/skills/herald-of-plague">Arauto Pestilento</a> · <a href="/pt/skills/jagged-edge">Lâmina Serrilhada</a> · <a href="/pt/skills/leylines">Fluxos Energéticos</a> · <a href="/pt/skills/overwhelming-presence">Presença Sobrepujante</a> · <a href="/pt/skills/projected-mirage">Miragem Projetada</a> · <a href="/pt/skills/rhoa-mount">Montaria Rhoa</a> · <a href="/pt/skills/sacrifice">Sacrifício</a> · <a href="/pt/skills/scrap-collector">Coletor de Sucata</a> · <a href="/pt/skills/shard-scavenger">Reciclagem de Fragmentos</a> · <a href="/pt/skills/time-of-need">Momento de Necessidade</a> · <a href="/pt/skills/trinity">Tríade</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/warm-blooded">English</a> · <a href="/ru/skills/warm-blooded">Русский</a> · <a href="/de/skills/warm-blooded">Deutsch</a> · <a href="/fr/skills/warm-blooded">Français</a> · <a href="/es/skills/warm-blooded">Español</a> · <a href="/tr/skills/warm-blooded">Türkçe</a> · <a href="/ko/skills/warm-blooded">한국어</a> · <a href="/ja/skills/warm-blooded">日本語</a> · <a href="/tw/skills/warm-blooded">繁體中文</a> · <a href="/th/skills/warm-blooded">ไทย</a></p></main></div>
   </body>
 </html>

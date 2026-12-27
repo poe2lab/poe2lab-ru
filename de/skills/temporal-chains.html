@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/temporal-chains" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/temporal-chains" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/temporal-chains" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/temporal-chains" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/temporal-chains" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/temporal-chains" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/temporal-chains" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/temporal-chains" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/temporal-chains" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Fesseln der Zeit (Temporal Chains)","item":"https://poe2lab.net/de/skills/temporal-chains"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Fesseln der Zeit</h1><p>Verflucht alle Ziele in einem Bereich, verlangsamt diese und bewirkt, dass Effekte auf ihnen langsamer abklingen.</p><ul><li>Zauber, Wirkungsbereich, Dauer, Fluch, Wiederholbar</li><li>Kosten auf Stufe 20: 178 Mana</li></ul><h3>Über Fesseln der Zeit</h3><p>Fesseln der Zeit ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 7 geschliffen. Passende Unterstützungen: 55 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Mana</th></tr><tr><td>1</td><td>41</td></tr><tr><td>5</td><td>63</td></tr><tr><td>10</td><td>96</td></tr><tr><td>15</td><td>134</td></tr><tr><td>20</td><td>178</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>10% erhöhte Fluch-Magnituden</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/impending-doom">Drohendes Unheil</a> · <a href="/de/skills/imminent-doom">Nahendes Unheil</a> · <a href="/de/skills/slow-potency">Langsame Wirkung</a> · <a href="/de/skills/focused-curse">Fokussierter Fluch</a> · <a href="/de/skills/hex-bloom">Verhexte Blüte</a> · <a href="/de/skills/abiding-hex">Verweilender Fluch</a> · <a href="/de/skills/ritualistic-curse">Ritueller Fluch</a> · <a href="/de/skills/cursed-ground">Verfluchter Boden</a> · <a href="/de/skills/wasting-hex">Verschwenderischer Fluch</a> · <a href="/de/skills/efficiency-ii">Effizienz II</a> · <a href="/de/skills/burning-inscription">Brennende Inschrift</a> · <a href="/de/skills/heightened-curse">Fluchmaximierer</a> · <a href="/de/skills/expand">Expandieren</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/elemental-weakness">Elementarempfindlichkeit</a> · <a href="/de/skills/ball-lightning">Kugelblitz</a> · <a href="/de/skills/ember-fusillade">Glühende Salve</a> · <a href="/de/skills/firestorm">Feuerregen</a> · <a href="/de/skills/flame-wall">Feuermauer</a> · <a href="/de/skills/ice-nova">Eisnova</a> · <a href="/de/skills/lightning-warp">Blitzteleportation</a> · <a href="/de/skills/orb-of-storms">Gewittersphäre</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/temporal-chains">English</a> · <a href="/ru/skills/temporal-chains">Русский</a> · <a href="/fr/skills/temporal-chains">Français</a> · <a href="/es/skills/temporal-chains">Español</a> · <a href="/pt/skills/temporal-chains">Português</a> · <a href="/ko/skills/temporal-chains">한국어</a> · <a href="/ja/skills/temporal-chains">日本語</a> · <a href="/tw/skills/temporal-chains">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Fesseln der Zeit</h1><p>Verflucht alle Ziele in einem Bereich, verlangsamt diese und bewirkt, dass Effekte auf ihnen langsamer abklingen.</p><ul><li>Zauber, Wirkungsbereich, Dauer, Fluch, Wiederholbar</li><li>Kosten auf Stufe 20: 178 Mana</li></ul><h3>Über Fesseln der Zeit</h3><p>Fesseln der Zeit ist eine Fertigkeitengemme in Path of Exile 2. Wird aus einer ungeschliffenen Gemme ab Stufe 7 geschliffen. Passende Unterstützungen: 55 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Mana</th></tr><tr><td>1</td><td>41</td></tr><tr><td>5</td><td>63</td></tr><tr><td>10</td><td>96</td></tr><tr><td>15</td><td>134</td></tr><tr><td>20</td><td>178</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>10% erhöhte Fluch-Magnituden</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/impending-doom">Drohendes Unheil</a> · <a href="/de/skills/imminent-doom">Nahendes Unheil</a> · <a href="/de/skills/slow-potency">Langsame Wirkung</a> · <a href="/de/skills/focused-curse">Fokussierter Fluch</a> · <a href="/de/skills/hex-bloom">Verhexte Blüte</a> · <a href="/de/skills/abiding-hex">Verweilender Fluch</a> · <a href="/de/skills/ritualistic-curse">Ritueller Fluch</a> · <a href="/de/skills/cursed-ground">Verfluchter Boden</a> · <a href="/de/skills/wasting-hex">Verschwenderischer Fluch</a> · <a href="/de/skills/efficiency-ii">Effizienz II</a> · <a href="/de/skills/burning-inscription">Brennende Inschrift</a> · <a href="/de/skills/heightened-curse">Fluchmaximierer</a> · <a href="/de/skills/expand">Expandieren</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/elemental-weakness">Elementarempfindlichkeit</a> · <a href="/de/skills/ball-lightning">Kugelblitz</a> · <a href="/de/skills/ember-fusillade">Glühende Salve</a> · <a href="/de/skills/firestorm">Feuerregen</a> · <a href="/de/skills/flame-wall">Feuermauer</a> · <a href="/de/skills/ice-nova">Eisnova</a> · <a href="/de/skills/lightning-warp">Blitzteleportation</a> · <a href="/de/skills/orb-of-storms">Gewittersphäre</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/temporal-chains">English</a> · <a href="/ru/skills/temporal-chains">Русский</a> · <a href="/fr/skills/temporal-chains">Français</a> · <a href="/es/skills/temporal-chains">Español</a> · <a href="/pt/skills/temporal-chains">Português</a> · <a href="/tr/skills/temporal-chains">Türkçe</a> · <a href="/ko/skills/temporal-chains">한국어</a> · <a href="/ja/skills/temporal-chains">日本語</a> · <a href="/tw/skills/temporal-chains">繁體中文</a> · <a href="/th/skills/temporal-chains">ไทย</a></p></main></div>
   </body>
 </html>

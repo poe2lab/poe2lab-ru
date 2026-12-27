@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/frostflame-nova" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/frostflame-nova" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/frostflame-nova" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/frostflame-nova" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/frostflame-nova" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/frostflame-nova" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/frostflame-nova" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/frostflame-nova" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/frostflame-nova" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"フロストフレイムノヴァ (Frostflame Nova)","item":"https://poe2lab.net/ja/skills/frostflame-nova"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>フロストフレイムノヴァ</h1><p>ルーンワードを使用し、炎を糧とする不安定な氷の波動を解き放つ。その波動自体はダメージを与えないが、発火状態の敵に氷がまとわりつき、アクティブな発火の持続時間を更新し、その敵を瞬時に凍結させる。だが、その敵の発火の効果が切れるまで他の発火を付与できなくなる。</p><ul><li>スペル, 範囲効果, 冷気, 火, ノヴァ, 繰り返し可能</li></ul><h3>フロストフレイムノヴァについて</h3><p>フロストフレイムノヴァは Path of Exile 2 のスキルジェムです。 対応サポート：585個中172個。</p><h3>品質20%の効果</h3><ul><li>ウェーブの半径 1m</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/deep-freeze">凍結持続</a> · <a href="/ja/skills/hourglass">砂時計</a> · <a href="/ja/skills/zenith-i">ゼニス I</a> · <a href="/ja/skills/considered-casting">熟考詠唱</a> · <a href="/ja/skills/frost-nexus">フロストネクサス</a> · <a href="/ja/skills/embitter">冷気獲得</a> · <a href="/ja/skills/brittle-armour">脆弱なアーマー</a> · <a href="/ja/skills/zenith-ii">ゼニス II</a> · <a href="/ja/skills/efficiency-ii">コスト軽減 II</a> · <a href="/ja/skills/inferno">インフェルノ</a> · <a href="/ja/skills/minion-pact-ii">ミニオンパクト II</a> · <a href="/ja/skills/cold-mastery">冷気マスタリー</a> · <a href="/ja/skills/expand">拡張</a> · <a href="/ja/skills/execute-iii">処刑 III</a></p><h3>似たスキル</h3><p><a href="/ja/skills/bitter-dead">ビターデッド</a> · <a href="/ja/skills/grim-pillars">グリムピラー</a> · <a href="/ja/skills/skyfall">スカイフォール</a> · <a href="/ja/skills/detonate-living">デトネートリビング</a> · <a href="/ja/skills/hollow-shell">ホロウシェル</a> · <a href="/ja/skills/repulsion">リパルジョン</a> · <a href="/ja/skills/fragments-of-the-past">フラグメントオブパスト</a> · <a href="/ja/skills/powered-by-verisium">パワードバイヴェリシウム</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/frostflame-nova">English</a> · <a href="/ru/skills/frostflame-nova">Русский</a> · <a href="/de/skills/frostflame-nova">Deutsch</a> · <a href="/fr/skills/frostflame-nova">Français</a> · <a href="/es/skills/frostflame-nova">Español</a> · <a href="/pt/skills/frostflame-nova">Português</a> · <a href="/ko/skills/frostflame-nova">한국어</a> · <a href="/tw/skills/frostflame-nova">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>フロストフレイムノヴァ</h1><p>ルーンワードを使用し、炎を糧とする不安定な氷の波動を解き放つ。その波動自体はダメージを与えないが、発火状態の敵に氷がまとわりつき、アクティブな発火の持続時間を更新し、その敵を瞬時に凍結させる。だが、その敵の発火の効果が切れるまで他の発火を付与できなくなる。</p><ul><li>スペル, 範囲効果, 冷気, 火, ノヴァ, 繰り返し可能</li></ul><h3>フロストフレイムノヴァについて</h3><p>フロストフレイムノヴァは Path of Exile 2 のスキルジェムです。 対応サポート：585個中172個。</p><h3>品質20%の効果</h3><ul><li>ウェーブの半径 1m</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/deep-freeze">凍結持続</a> · <a href="/ja/skills/hourglass">砂時計</a> · <a href="/ja/skills/zenith-i">ゼニス I</a> · <a href="/ja/skills/considered-casting">熟考詠唱</a> · <a href="/ja/skills/frost-nexus">フロストネクサス</a> · <a href="/ja/skills/embitter">冷気獲得</a> · <a href="/ja/skills/brittle-armour">脆弱なアーマー</a> · <a href="/ja/skills/zenith-ii">ゼニス II</a> · <a href="/ja/skills/efficiency-ii">コスト軽減 II</a> · <a href="/ja/skills/inferno">インフェルノ</a> · <a href="/ja/skills/minion-pact-ii">ミニオンパクト II</a> · <a href="/ja/skills/cold-mastery">冷気マスタリー</a> · <a href="/ja/skills/expand">拡張</a> · <a href="/ja/skills/execute-iii">処刑 III</a></p><h3>似たスキル</h3><p><a href="/ja/skills/bitter-dead">ビターデッド</a> · <a href="/ja/skills/grim-pillars">グリムピラー</a> · <a href="/ja/skills/skyfall">スカイフォール</a> · <a href="/ja/skills/detonate-living">デトネートリビング</a> · <a href="/ja/skills/hollow-shell">ホロウシェル</a> · <a href="/ja/skills/repulsion">リパルジョン</a> · <a href="/ja/skills/fragments-of-the-past">フラグメントオブパスト</a> · <a href="/ja/skills/powered-by-verisium">パワードバイヴェリシウム</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/frostflame-nova">English</a> · <a href="/ru/skills/frostflame-nova">Русский</a> · <a href="/de/skills/frostflame-nova">Deutsch</a> · <a href="/fr/skills/frostflame-nova">Français</a> · <a href="/es/skills/frostflame-nova">Español</a> · <a href="/pt/skills/frostflame-nova">Português</a> · <a href="/tr/skills/frostflame-nova">Türkçe</a> · <a href="/ko/skills/frostflame-nova">한국어</a> · <a href="/tw/skills/frostflame-nova">繁體中文</a> · <a href="/th/skills/frostflame-nova">ไทย</a></p></main></div>
   </body>
 </html>

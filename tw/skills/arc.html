@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/arc" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/arc" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/arc" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/arc" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/arc" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/arc" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/arc" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/arc" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/arc" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"電弧 (Arc)","item":"https://poe2lab.net/tw/skills/arc"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>電弧</h1><p>從施放者向目標敵人延伸出一道閃電之弧，並對其他附近敵人連鎖。情況許可時，會消耗閃電灌注來造成更多傷害並進一步連鎖。</p><ul><li>法術, 投射物, 閃電, 連鎖, 可重複</li><li>20 級消耗：81 魔力</li><li>施放時間： 1.10 秒</li><li>暴擊率: 9.00%</li></ul><h3>關於電弧</h3><p>電弧是 Path of Exile 2 的技能寶石。 可由 5 級以上的未切割寶石切割而成。 相容輔助：192 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>閃電傷害傷害</th><th>魔力</th></tr><tr><td>1</td><td>1–20</td><td>8</td></tr><tr><td>5</td><td>3–59</td><td>14</td></tr><tr><td>10</td><td>8–146</td><td>28</td></tr><tr><td>15</td><td>16–302</td><td>49</td></tr><tr><td>20</td><td>31–585</td><td>81</td></tr></table><h3>20% 品質的效果</h3><ul><li>2連鎖次數</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/arcane-surge">秘能波動</a> · <a href="/tw/skills/innervate">亢奮</a> · <a href="/tw/skills/controlled-destruction">精準破壞</a> · <a href="/tw/skills/elemental-penetration">元素穿透</a> · <a href="/tw/skills/living-lightning-i">活體閃電 I</a> · <a href="/tw/skills/shock-conduction-i">感電傳導 I</a> · <a href="/tw/skills/static-shocks">靜電震盪</a> · <a href="/tw/skills/wildshards-i">野性碎片 I</a> · <a href="/tw/skills/deliberation">審慎</a> · <a href="/tw/skills/efficiency-ii">效率 II</a> · <a href="/tw/skills/living-lightning-ii">活體閃電 II</a> · <a href="/tw/skills/rapid-casting-ii">疾速施法 II</a> · <a href="/tw/skills/lightning-mastery">閃電專精</a> · <a href="/tw/skills/shifting-rapid-casting">變形疾速施法</a> · <a href="/tw/skills/wildshards-ii">野性碎片 II</a></p><h3>相似技能</h3><p><a href="/tw/skills/ball-lightning">天雷之珠</a> · <a href="/tw/skills/orb-of-storms">風暴漩渦</a> · <a href="/tw/skills/spark">電球</a> · <a href="/tw/skills/elemental-weakness">元素要害</a> · <a href="/tw/skills/ember-fusillade">餘燼齊射</a> · <a href="/tw/skills/fireball">火球</a> · <a href="/tw/skills/frost-darts">寒霜之鏢</a> · <a href="/tw/skills/frostbolt">寒冰彈</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/arc">English</a> · <a href="/ru/skills/arc">Русский</a> · <a href="/de/skills/arc">Deutsch</a> · <a href="/fr/skills/arc">Français</a> · <a href="/es/skills/arc">Español</a> · <a href="/pt/skills/arc">Português</a> · <a href="/ko/skills/arc">한국어</a> · <a href="/ja/skills/arc">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>電弧</h1><p>從施放者向目標敵人延伸出一道閃電之弧，並對其他附近敵人連鎖。情況許可時，會消耗閃電灌注來造成更多傷害並進一步連鎖。</p><ul><li>法術, 投射物, 閃電, 連鎖, 可重複</li><li>20 級消耗：81 魔力</li><li>施放時間： 1.10 秒</li><li>暴擊率: 9.00%</li></ul><h3>關於電弧</h3><p>電弧是 Path of Exile 2 的技能寶石。 可由 5 級以上的未切割寶石切割而成。 相容輔助：192 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>閃電傷害傷害</th><th>魔力</th></tr><tr><td>1</td><td>1–20</td><td>8</td></tr><tr><td>5</td><td>3–59</td><td>14</td></tr><tr><td>10</td><td>8–146</td><td>28</td></tr><tr><td>15</td><td>16–302</td><td>49</td></tr><tr><td>20</td><td>31–585</td><td>81</td></tr></table><h3>20% 品質的效果</h3><ul><li>2連鎖次數</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/arcane-surge">秘能波動</a> · <a href="/tw/skills/innervate">亢奮</a> · <a href="/tw/skills/controlled-destruction">精準破壞</a> · <a href="/tw/skills/elemental-penetration">元素穿透</a> · <a href="/tw/skills/living-lightning-i">活體閃電 I</a> · <a href="/tw/skills/shock-conduction-i">感電傳導 I</a> · <a href="/tw/skills/static-shocks">靜電震盪</a> · <a href="/tw/skills/wildshards-i">野性碎片 I</a> · <a href="/tw/skills/deliberation">審慎</a> · <a href="/tw/skills/efficiency-ii">效率 II</a> · <a href="/tw/skills/living-lightning-ii">活體閃電 II</a> · <a href="/tw/skills/rapid-casting-ii">疾速施法 II</a> · <a href="/tw/skills/lightning-mastery">閃電專精</a> · <a href="/tw/skills/shifting-rapid-casting">變形疾速施法</a> · <a href="/tw/skills/wildshards-ii">野性碎片 II</a></p><h3>相似技能</h3><p><a href="/tw/skills/ball-lightning">天雷之珠</a> · <a href="/tw/skills/orb-of-storms">風暴漩渦</a> · <a href="/tw/skills/spark">電球</a> · <a href="/tw/skills/elemental-weakness">元素要害</a> · <a href="/tw/skills/ember-fusillade">餘燼齊射</a> · <a href="/tw/skills/fireball">火球</a> · <a href="/tw/skills/frost-darts">寒霜之鏢</a> · <a href="/tw/skills/frostbolt">寒冰彈</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/arc">English</a> · <a href="/ru/skills/arc">Русский</a> · <a href="/de/skills/arc">Deutsch</a> · <a href="/fr/skills/arc">Français</a> · <a href="/es/skills/arc">Español</a> · <a href="/pt/skills/arc">Português</a> · <a href="/tr/skills/arc">Türkçe</a> · <a href="/ko/skills/arc">한국어</a> · <a href="/ja/skills/arc">日本語</a> · <a href="/th/skills/arc">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Gloomform</h1><p>Waxed Jacket · Body Armour</p><ul><li>Evasion Rating: 133</li><li>Energy Shield: 63</li><li>Requires: level 11, Dexterity 13, Intelligence 13</li></ul><ul><li>(100-150)% increased Evasion and Energy Shield</li><li>+(10-20) to Dexterity</li><li>+(10-20)% to Fire Resistance</li><li>20% reduced Light Radius</li><li>Evasion Rating is doubled while Sprinting</li><li>Enemies in your Presence are Blinded</li><li>Grants Skill: Shadow Illusion</li></ul><h3>About Gloomform</h3><p>Gloomform is a unique item in Path of Exile 2 based on Waxed Jacket, type: Body Armour. Requires: level 11, Dexterity 13, Intelligence 13. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Shadow Illusion</h3><p>While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit. The same explosion is also Triggered if you are Hit while Sprinting.</p><h3>Item base</h3><p><a href="/items/FourBodyDexInt2">Waxed Jacket</a></p><h3>Other uniques: Body Armour</h3><p><a href="/items/unique-ashrend">Ashrend</a> · <a href="/items/unique-edyrn_s_tusks">Edyrn's Tusks</a> · <a href="/items/unique-the_barrow_dweller">The Barrow Dweller</a> · <a href="/items/unique-the_black_doubt">The Black Doubt</a> · <a href="/items/unique-icetomb">Icetomb</a> · <a href="/items/unique-necromantle">Necromantle</a> · <a href="/items/unique-sands_of_silk">Sands of Silk</a> · <a href="/items/unique-sierran_inheritance">Sierran Inheritance</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-gloomform">Русский</a></p></main></div>

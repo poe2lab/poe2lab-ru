@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/primal-strikes" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/primal-strikes" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/primal-strikes" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/primal-strikes" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/primal-strikes" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/primal-strikes" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/primal-strikes" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/primal-strikes" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/primal-strikes" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"원시 타격 (Primal Strikes)","item":"https://poe2lab.net/ko/skills/primal-strikes"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>원시 타격</h1><p>번개를 띤 찌르기 공격을 가합니다. 이 공격은 최대 3회 연쇄시킬 수 있습니다. 첫 2회의 공격은 감전된 적에게 명중하면 야생림 혼백을 불러내고 감전 지속시간을 초기화합니다. 3번째 공격은 큰 베기 공격으로, 원소 노출을 유발하고 감전을 소모하여 혼백 떼를 불러낼 수 있습니다.</p><ul><li>공격, 근접, 타격, 효과 범위, 번개, 청산</li><li>20레벨 소모량: 마나 38</li></ul><h3>원시 타격 정보</h3><p>원시 타격 — Path of Exile 2의 스킬 젬입니다. 9레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 244개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>마나</th></tr><tr><td>1</td><td>80%</td><td>5</td></tr><tr><td>5</td><td>114%</td><td>9</td></tr><tr><td>10</td><td>153%</td><td>16</td></tr><tr><td>15</td><td>196%</td><td>26</td></tr><tr><td>20</td><td>250%</td><td>38</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>공격 속도 20% 증가</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/crescendo-i">크레센도 I</a> · <a href="/ko/skills/lightning-attunement">번개 조율</a> · <a href="/ko/skills/rapid-attacks-i">빠른 공격 I</a> · <a href="/ko/skills/cadence">운율</a> · <a href="/ko/skills/potent-exposure">효력 있는 노출</a> · <a href="/ko/skills/stoicism-i">극기 I</a> · <a href="/ko/skills/close-combat-i">근접 전투 I</a> · <a href="/ko/skills/ancestral-call-i">선대의 부름 I</a> · <a href="/ko/skills/crescendo-ii">크레센도 II</a> · <a href="/ko/skills/ancestral-call-ii">선대의 부름 II</a> · <a href="/ko/skills/ancestral-crescendo">선대의 크레센도</a> · <a href="/ko/skills/close-combat-ii">근접 전투 II</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/magnified-area-ii">범위 확대 II</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/blood-hunt">피의 사냥</a> · <a href="/ko/skills/elemental-sundering">원소 작렬</a> · <a href="/ko/skills/cull-the-weak">약자 솎아내기</a> · <a href="/ko/skills/disengage">철수</a> · <a href="/ko/skills/fangs-of-frost">서리의 송곳니</a> · <a href="/ko/skills/rake">갈퀴질</a> · <a href="/ko/skills/rapid-assault">신속한 공격</a> · <a href="/ko/skills/thunderous-leap">천둥 같은 도약</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/primal-strikes">English</a> · <a href="/ru/skills/primal-strikes">Русский</a> · <a href="/de/skills/primal-strikes">Deutsch</a> · <a href="/fr/skills/primal-strikes">Français</a> · <a href="/es/skills/primal-strikes">Español</a> · <a href="/pt/skills/primal-strikes">Português</a> · <a href="/ja/skills/primal-strikes">日本語</a> · <a href="/tw/skills/primal-strikes">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>원시 타격</h1><p>번개를 띤 찌르기 공격을 가합니다. 이 공격은 최대 3회 연쇄시킬 수 있습니다. 첫 2회의 공격은 감전된 적에게 명중하면 야생림 혼백을 불러내고 감전 지속시간을 초기화합니다. 3번째 공격은 큰 베기 공격으로, 원소 노출을 유발하고 감전을 소모하여 혼백 떼를 불러낼 수 있습니다.</p><ul><li>공격, 근접, 타격, 효과 범위, 번개, 청산</li><li>20레벨 소모량: 마나 38</li></ul><h3>원시 타격 정보</h3><p>원시 타격 — Path of Exile 2의 스킬 젬입니다. 9레벨 이상의 미가공 젬으로 세공합니다. 호환되는 보조: 585개 중 244개.</p><h3>젬 레벨별 수치</h3><table><tr><th>레벨</th><th>무기 피해</th><th>마나</th></tr><tr><td>1</td><td>80%</td><td>5</td></tr><tr><td>5</td><td>114%</td><td>9</td></tr><tr><td>10</td><td>153%</td><td>16</td></tr><tr><td>15</td><td>196%</td><td>26</td></tr><tr><td>20</td><td>250%</td><td>38</td></tr></table><h3>퀄리티 20% 효과</h3><ul><li>공격 속도 20% 증가</li></ul><h3>추천 보조</h3><p><a href="/ko/skills/crescendo-i">크레센도 I</a> · <a href="/ko/skills/lightning-attunement">번개 조율</a> · <a href="/ko/skills/rapid-attacks-i">빠른 공격 I</a> · <a href="/ko/skills/cadence">운율</a> · <a href="/ko/skills/potent-exposure">효력 있는 노출</a> · <a href="/ko/skills/stoicism-i">극기 I</a> · <a href="/ko/skills/close-combat-i">근접 전투 I</a> · <a href="/ko/skills/ancestral-call-i">선대의 부름 I</a> · <a href="/ko/skills/crescendo-ii">크레센도 II</a> · <a href="/ko/skills/ancestral-call-ii">선대의 부름 II</a> · <a href="/ko/skills/ancestral-crescendo">선대의 크레센도</a> · <a href="/ko/skills/close-combat-ii">근접 전투 II</a> · <a href="/ko/skills/elemental-armament-ii">원소 병기 II</a> · <a href="/ko/skills/magnified-area-ii">범위 확대 II</a> · <a href="/ko/skills/rapid-attacks-ii">빠른 공격 II</a></p><h3>비슷한 스킬</h3><p><a href="/ko/skills/blood-hunt">피의 사냥</a> · <a href="/ko/skills/elemental-sundering">원소 작렬</a> · <a href="/ko/skills/cull-the-weak">약자 솎아내기</a> · <a href="/ko/skills/disengage">철수</a> · <a href="/ko/skills/fangs-of-frost">서리의 송곳니</a> · <a href="/ko/skills/rake">갈퀴질</a> · <a href="/ko/skills/rapid-assault">신속한 공격</a> · <a href="/ko/skills/thunderous-leap">천둥 같은 도약</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/primal-strikes">English</a> · <a href="/ru/skills/primal-strikes">Русский</a> · <a href="/de/skills/primal-strikes">Deutsch</a> · <a href="/fr/skills/primal-strikes">Français</a> · <a href="/es/skills/primal-strikes">Español</a> · <a href="/pt/skills/primal-strikes">Português</a> · <a href="/tr/skills/primal-strikes">Türkçe</a> · <a href="/ja/skills/primal-strikes">日本語</a> · <a href="/tw/skills/primal-strikes">繁體中文</a> · <a href="/th/skills/primal-strikes">ไทย</a></p></main></div>
   </body>
 </html>

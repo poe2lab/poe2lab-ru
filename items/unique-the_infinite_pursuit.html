@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>The Infinite Pursuit</h1><p>Bronze Greaves · Boots</p><ul><li>Armour: 185</li><li>Requires: level 16, Strength 23</li></ul><ul><li>15% increased Movement Speed</li><li>(100-150)% increased Armour</li><li>+(80-100) to maximum Life</li><li>(10-20)% increased Hazard Critical Hit Chance</li><li>50% increased Hazard Critical Damage Bonus</li><li>Grants Skill: Bonespear Field</li></ul><h3>About The Infinite Pursuit</h3><p>The Infinite Pursuit is a unique item in Path of Exile 2 based on Bronze Greaves, type: Boots. Requires: level 16, Strength 23. Can be reforged on the Verisium Anvil.</p><h3>Grants skill: Bonespear Field</h3><p>Stomp the ground causing a field of bone spears to burst out of the ground in front of you. The spears remain for a duration, or explode when enemies touch them, damaging, Maiming and Impaling them.</p><h3>Item base</h3><p><a href="/items/FourBootsStr3">Bronze Greaves</a></p><h3>Other uniques: Boots</h3><p><a href="/items/unique-beetlebite">Beetlebite</a> · <a href="/items/unique-bones_of_ullr">Bones of Ullr</a> · <a href="/items/unique-darkray_vectors">Darkray Vectors</a> · <a href="/items/unique-gamblesprint">Gamblesprint</a> · <a href="/items/unique-ghostmarch">Ghostmarch</a> · <a href="/items/unique-wake_of_destruction">Wake of Destruction</a> · <a href="/items/unique-briarpatch">Briarpatch</a> · <a href="/items/unique-corpsewade">Corpsewade</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-the_infinite_pursuit">Русский</a></p></main></div>

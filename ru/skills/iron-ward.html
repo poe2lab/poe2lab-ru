@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/iron-ward" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/iron-ward" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/iron-ward" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/iron-ward" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/iron-ward" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/iron-ward" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/iron-ward" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/iron-ward" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/iron-ward" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Железный барьер (Iron Ward)","item":"https://poe2lab.net/ru/skills/iron-ward"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Железный барьер</h1><p>Пока умение активно, запасает часть физического урона, предотвращённого бронёй или другими источниками ослабления урона. Использование этого умения выпускает запасённый урон в виде кольца шипов.</p><ul><li>Полож. эффект, Постоянное, Область, Физический, Кольцо</li><li>Резерв: 30 духа</li></ul><h3>О камне: Железный барьер</h3><p>Железный барьер — камень духа в Path of Exile 2: постоянный эффект, который резервирует дух. Вырезается из необработанного камня, начиная с уровня 4. Подходит поддержек: 33 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Дух</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/vitality-i">Живучесть I</a> · <a href="/ru/skills/thornskin-i">Шипастая кожа I</a> · <a href="/ru/skills/herbalism-i">Травничество I</a> · <a href="/ru/skills/astral-projection">Астральная проекция</a> · <a href="/ru/skills/cool-headed">Хладнокровие</a> · <a href="/ru/skills/thornskin-ii">Шипастая кожа II</a> · <a href="/ru/skills/herbalism-ii">Травничество II</a> · <a href="/ru/skills/physical-mastery">Мастерство физического урона</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/dread-banner">Знамя страха</a> · <a href="/ru/skills/herald-of-ash">Вестник пепла</a> · <a href="/ru/skills/magma-barrier">Магматический барьер</a> · <a href="/ru/skills/scavenged-plating">Переработанная броня</a> · <a href="/ru/skills/berserk">Берсерк</a> · <a href="/ru/skills/overwhelming-presence">Подавляющее присутствие</a> · <a href="/ru/skills/time-of-need">Час нужды</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/iron-ward">English</a> · <a href="/de/skills/iron-ward">Deutsch</a> · <a href="/fr/skills/iron-ward">Français</a> · <a href="/es/skills/iron-ward">Español</a> · <a href="/pt/skills/iron-ward">Português</a> · <a href="/ko/skills/iron-ward">한국어</a> · <a href="/ja/skills/iron-ward">日本語</a> · <a href="/tw/skills/iron-ward">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Железный барьер</h1><p>Пока умение активно, запасает часть физического урона, предотвращённого бронёй или другими источниками ослабления урона. Использование этого умения выпускает запасённый урон в виде кольца шипов.</p><ul><li>Полож. эффект, Постоянное, Область, Физический, Кольцо</li><li>Резерв: 30 духа</li></ul><h3>О камне: Железный барьер</h3><p>Железный барьер — камень духа в Path of Exile 2: постоянный эффект, который резервирует дух. Вырезается из необработанного камня, начиная с уровня 4. Подходит поддержек: 33 из 585.</p><h3>Значения по уровням камня</h3><table><tr><th>Уровень</th><th>Дух</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Рекомендуемые поддержки</h3><p><a href="/ru/skills/vitality-i">Живучесть I</a> · <a href="/ru/skills/thornskin-i">Шипастая кожа I</a> · <a href="/ru/skills/herbalism-i">Травничество I</a> · <a href="/ru/skills/astral-projection">Астральная проекция</a> · <a href="/ru/skills/cool-headed">Хладнокровие</a> · <a href="/ru/skills/thornskin-ii">Шипастая кожа II</a> · <a href="/ru/skills/herbalism-ii">Травничество II</a> · <a href="/ru/skills/physical-mastery">Мастерство физического урона</a></p><h3>Похожие умения</h3><p><a href="/ru/skills/dread-banner">Знамя страха</a> · <a href="/ru/skills/herald-of-ash">Вестник пепла</a> · <a href="/ru/skills/magma-barrier">Магматический барьер</a> · <a href="/ru/skills/scavenged-plating">Переработанная броня</a> · <a href="/ru/skills/berserk">Берсерк</a> · <a href="/ru/skills/overwhelming-presence">Подавляющее присутствие</a> · <a href="/ru/skills/time-of-need">Час нужды</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/iron-ward">English</a> · <a href="/de/skills/iron-ward">Deutsch</a> · <a href="/fr/skills/iron-ward">Français</a> · <a href="/es/skills/iron-ward">Español</a> · <a href="/pt/skills/iron-ward">Português</a> · <a href="/tr/skills/iron-ward">Türkçe</a> · <a href="/ko/skills/iron-ward">한국어</a> · <a href="/ja/skills/iron-ward">日本語</a> · <a href="/tw/skills/iron-ward">繁體中文</a> · <a href="/th/skills/iron-ward">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/incendiary-shot" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/incendiary-shot" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/incendiary-shot" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/incendiary-shot" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/incendiary-shot" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/incendiary-shot" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/incendiary-shot" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/incendiary-shot" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/incendiary-shot" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Disparo incendiario (Incendiary Shot)","item":"https://poe2lab.net/es/skills/incendiary-shot"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Disparo incendiario</h1><p>Carga tu ballesta con saetas ardientes que se fragmentan durante el vuelo e infligen daño y queman a los enemigos al impactarlos y en un cono pequeño detrás de su objetivo final. Estos fragmentos se pueden fusionar.</p><ul><li>Ataque, Munición, Proyectil, AdE, Fuego, Fusión</li></ul><h3>Sobre Disparo incendiario</h3><p>Disparo incendiario es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 3 o superior. Asistencias compatibles: 202 de 585.</p><h3>Asistencias recomendadas</h3><p><a href="/es/skills/fire-attunement">Adaptación al fuego</a> · <a href="/es/skills/double-barrel-ii">Cañón doble II</a> · <a href="/es/skills/fiery-death">Muerte ardiente</a> · <a href="/es/skills/close-combat-i">Combate cercano I</a> · <a href="/es/skills/fire-exposure">Exposición al fuego</a> · <a href="/es/skills/nimble-reload">Recarga veloz</a> · <a href="/es/skills/ignite-iii">Quemadura III</a> · <a href="/es/skills/close-combat-ii">Combate cercano II</a> · <a href="/es/skills/elemental-armament-i">Armamento elemental I</a> · <a href="/es/skills/ignite-i">Quemadura I</a> · <a href="/es/skills/ignite-ii">Quemadura II</a> · <a href="/es/skills/elemental-armament-ii">Armamento elemental II</a> · <a href="/es/skills/combustion">Combustión</a> · <a href="/es/skills/searing-flame-iii">Llama abrasadora III</a> · <a href="/es/skills/pierce-iii">Perforar III</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/explosive-shot">Disparo explosivo</a> · <a href="/es/skills/fragmentation-rounds">Saetas de fragmentación</a> · <a href="/es/skills/permafrost-bolts">Saetas de escarcha permanente</a> · <a href="/es/skills/cluster-grenade">Granada de racimo</a> · <a href="/es/skills/explosive-grenade">Granada explosiva</a> · <a href="/es/skills/galvanic-rounds">Saetas galvánicas</a> · <a href="/es/skills/gas-grenade">Granada de gas</a> · <a href="/es/skills/glacial-bolt">Saeta glacial</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/incendiary-shot">English</a> · <a href="/ru/skills/incendiary-shot">Русский</a> · <a href="/de/skills/incendiary-shot">Deutsch</a> · <a href="/fr/skills/incendiary-shot">Français</a> · <a href="/pt/skills/incendiary-shot">Português</a> · <a href="/ko/skills/incendiary-shot">한국어</a> · <a href="/ja/skills/incendiary-shot">日本語</a> · <a href="/tw/skills/incendiary-shot">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Disparo incendiario</h1><p>Carga tu ballesta con saetas ardientes que se fragmentan durante el vuelo e infligen daño y queman a los enemigos al impactarlos y en un cono pequeño detrás de su objetivo final. Estos fragmentos se pueden fusionar.</p><ul><li>Ataque, Munición, Proyectil, AdE, Fuego, Fusión</li></ul><h3>Sobre Disparo incendiario</h3><p>Disparo incendiario es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 3 o superior. Asistencias compatibles: 202 de 585.</p><h3>Asistencias recomendadas</h3><p><a href="/es/skills/fire-attunement">Adaptación al fuego</a> · <a href="/es/skills/double-barrel-ii">Cañón doble II</a> · <a href="/es/skills/fiery-death">Muerte ardiente</a> · <a href="/es/skills/close-combat-i">Combate cercano I</a> · <a href="/es/skills/fire-exposure">Exposición al fuego</a> · <a href="/es/skills/nimble-reload">Recarga veloz</a> · <a href="/es/skills/ignite-iii">Quemadura III</a> · <a href="/es/skills/close-combat-ii">Combate cercano II</a> · <a href="/es/skills/elemental-armament-i">Armamento elemental I</a> · <a href="/es/skills/ignite-i">Quemadura I</a> · <a href="/es/skills/ignite-ii">Quemadura II</a> · <a href="/es/skills/elemental-armament-ii">Armamento elemental II</a> · <a href="/es/skills/combustion">Combustión</a> · <a href="/es/skills/searing-flame-iii">Llama abrasadora III</a> · <a href="/es/skills/pierce-iii">Perforar III</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/explosive-shot">Disparo explosivo</a> · <a href="/es/skills/fragmentation-rounds">Saetas de fragmentación</a> · <a href="/es/skills/permafrost-bolts">Saetas de escarcha permanente</a> · <a href="/es/skills/cluster-grenade">Granada de racimo</a> · <a href="/es/skills/explosive-grenade">Granada explosiva</a> · <a href="/es/skills/galvanic-rounds">Saetas galvánicas</a> · <a href="/es/skills/gas-grenade">Granada de gas</a> · <a href="/es/skills/glacial-bolt">Saeta glacial</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/incendiary-shot">English</a> · <a href="/ru/skills/incendiary-shot">Русский</a> · <a href="/de/skills/incendiary-shot">Deutsch</a> · <a href="/fr/skills/incendiary-shot">Français</a> · <a href="/pt/skills/incendiary-shot">Português</a> · <a href="/tr/skills/incendiary-shot">Türkçe</a> · <a href="/ko/skills/incendiary-shot">한국어</a> · <a href="/ja/skills/incendiary-shot">日本語</a> · <a href="/tw/skills/incendiary-shot">繁體中文</a> · <a href="/th/skills/incendiary-shot">ไทย</a></p></main></div>
   </body>
 </html>

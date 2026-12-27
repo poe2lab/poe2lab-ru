@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -64,8 +64,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Runemastered Gilded Vestments</h1><p>Body Armour</p><ul><li>Armour: 218</li><li>Energy Shield: 61</li><li>Runic Ward: 86</li><li>Requires: level 65, Strength 57, Intelligence 57</li></ul><h3>About Runemastered Gilded Vestments</h3><p>Runemastered Gilded Vestments is an item base in Path of Exile 2, type: Body Armour. Requires: level 65, Strength 57, Intelligence 57. By total defences it is number 17 of 25 among bases of this type with the same defence. Possible regular modifiers: 7 prefixes and 14 suffixes.</p><h3>Best prefixes (T1)</h3><ul><li>+(150-170) to Armour / +(43-48) to maximum Energy Shield (item level 75)</li><li>(39-42)% increased Armour and Energy Shield / +(42-52) to Armour / +(13-15) to maximum Energy Shield (item level 78)</li><li>(39-42)% increased Armour and Energy Shield / +(42-49) to maximum Life (item level 78)</li><li>+(57-61) to Spirit (item level 78)</li><li>(101-110)% increased Armour and Energy Shield (item level 75)</li><li>+(225-250) to maximum Life (item level 80)</li><li>(101-151) to (152-220) Physical Thorns damage (item level 74)</li></ul><h3>Best suffixes (T1)</h3><ul><li>+(44-50)% of Armour also applies to Elemental Damage (item level 81)</li><li>+(24-27)% to Chaos Resistance (item level 81)</li><li>+(41-45)% to Cold Resistance (item level 82)</li><li>(24-27)% increased Energy Shield Recharge Rate (item level 81)</li><li>+(41-45)% to Fire Resistance (item level 82)</li><li>+(31-33) to Intelligence (item level 74)</li><li>(33.1-36) Life Regeneration per second (item level 81)</li><li>+(41-45)% to Lightning Resistance (item level 82)</li><li>35% reduced Attribute Requirements (item level 60)</li><li>(56-60)% reduced Duration of Bleeding on You (item level 76)</li><li>(56-60)% reduced Poison Duration on you (item level 76)</li><li>(56-60)% reduced Ignite Duration on you (item level 76)</li><li>+(31-33) to Strength (item level 74)</li><li>+(254-304) to Stun Threshold (item level 72)</li></ul><h3>Similar bases: Body Armour</h3><p><a href="/items/FourBodyStrDex2Endgame">Dastard Armour</a> · <a href="/items/FourBodyStrDexInt1">Grand Regalia</a> · <a href="/items/FourBodyStrDexInt3">Grasping Mail</a> · <a href="/items/FourBodyStrDexUnique1">Maji Platemail</a> · <a href="/items/FourBodyStrDexInt2">Sacrificial Regalia</a> · <a href="/items/FourBodyDexInt2Endgame">Sleek Jacket</a> · <a href="/items/FourBodyStr3Endgame">Soldier Cuirass</a> · <a href="/items/FourBodyDex3Endgame">Swiftstalker Coat</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/FourBodyStrInt9VerisiumUnique1">Русский</a></p></main></div>

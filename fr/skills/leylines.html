@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/leylines" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/leylines" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/leylines" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/leylines" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/leylines" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/leylines" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/leylines" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/leylines" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/leylines" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Lignes telluriques (Leylines)","item":"https://poe2lab.net/fr/skills/leylines"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Lignes telluriques</h1><p>Tant que cette aptitude est active, des zones d'énergie runique intense vous sont révélées. Vous tenir au-dessus de ces zones vous octroie un puissant bonus de dégâts, mais draine votre Sauvegarde runique en continu. Si vous vous retrouvez à court de Sauvegarde runique, l'énergie se dissipe temporairement.</p><ul><li>Effet bénéfique, Persistant, Zone d'effet</li><li>Réservation : 30 Esprit</li></ul><h3>À propos : Lignes telluriques</h3><p>Lignes telluriques est une gemme d'esprit de Path of Exile 2 : un effet permanent qui réserve de l'Esprit. Soutiens compatibles : 36 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Esprit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>Vous infligez 10% Davantage de Dégâts tant que vous vous trouvez sur une Ligne tellurique</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/magnified-area-i">Zone agrandie I</a> · <a href="/fr/skills/vitality-i">Vitalité I</a> · <a href="/fr/skills/herbalism-i">Phytothérapie I</a> · <a href="/fr/skills/magnified-area-ii">Zone agrandie II</a> · <a href="/fr/skills/strong-hearted">Cœur résilient</a> · <a href="/fr/skills/warm-blooded">Sang chaud</a> · <a href="/fr/skills/clarity-ii">Clarté II</a> · <a href="/fr/skills/clarity-i">Clarté I</a> · <a href="/fr/skills/vitality-ii">Vitalité II</a> · <a href="/fr/skills/atmospheric-mana">Mana atmosphérique</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/explosive-transmutation">Transmutation explosive</a> · <a href="/fr/skills/remnants-of-kalguur">Reliquats de Kalguur</a> · <a href="/fr/skills/verisium-manifestations">Manifestations de Vérisium</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/leylines">English</a> · <a href="/ru/skills/leylines">Русский</a> · <a href="/de/skills/leylines">Deutsch</a> · <a href="/es/skills/leylines">Español</a> · <a href="/pt/skills/leylines">Português</a> · <a href="/ko/skills/leylines">한국어</a> · <a href="/ja/skills/leylines">日本語</a> · <a href="/tw/skills/leylines">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Lignes telluriques</h1><p>Tant que cette aptitude est active, des zones d'énergie runique intense vous sont révélées. Vous tenir au-dessus de ces zones vous octroie un puissant bonus de dégâts, mais draine votre Sauvegarde runique en continu. Si vous vous retrouvez à court de Sauvegarde runique, l'énergie se dissipe temporairement.</p><ul><li>Effet bénéfique, Persistant, Zone d'effet</li><li>Réservation : 30 Esprit</li></ul><h3>À propos : Lignes telluriques</h3><p>Lignes telluriques est une gemme d'esprit de Path of Exile 2 : un effet permanent qui réserve de l'Esprit. Soutiens compatibles : 36 sur 585.</p><h3>Valeurs par niveau de gemme</h3><table><tr><th>Niveau</th><th>Esprit</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effet de 20% de qualité</h3><ul><li>Vous infligez 10% Davantage de Dégâts tant que vous vous trouvez sur une Ligne tellurique</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/magnified-area-i">Zone agrandie I</a> · <a href="/fr/skills/vitality-i">Vitalité I</a> · <a href="/fr/skills/herbalism-i">Phytothérapie I</a> · <a href="/fr/skills/magnified-area-ii">Zone agrandie II</a> · <a href="/fr/skills/strong-hearted">Cœur résilient</a> · <a href="/fr/skills/warm-blooded">Sang chaud</a> · <a href="/fr/skills/clarity-ii">Clarté II</a> · <a href="/fr/skills/clarity-i">Clarté I</a> · <a href="/fr/skills/vitality-ii">Vitalité II</a> · <a href="/fr/skills/atmospheric-mana">Mana atmosphérique</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/explosive-transmutation">Transmutation explosive</a> · <a href="/fr/skills/remnants-of-kalguur">Reliquats de Kalguur</a> · <a href="/fr/skills/verisium-manifestations">Manifestations de Vérisium</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/leylines">English</a> · <a href="/ru/skills/leylines">Русский</a> · <a href="/de/skills/leylines">Deutsch</a> · <a href="/es/skills/leylines">Español</a> · <a href="/pt/skills/leylines">Português</a> · <a href="/tr/skills/leylines">Türkçe</a> · <a href="/ko/skills/leylines">한국어</a> · <a href="/ja/skills/leylines">日本語</a> · <a href="/tw/skills/leylines">繁體中文</a> · <a href="/th/skills/leylines">ไทย</a></p></main></div>
   </body>
 </html>

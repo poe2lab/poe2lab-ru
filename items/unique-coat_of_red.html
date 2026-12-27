@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Coat of Red</h1><p>Chain Mail · Body Armour</p><ul><li>Armour: 50</li><li>Evasion Rating: 32</li><li>Requires: level 1</li></ul><ul><li>(80-100)% increased Armour and Evasion</li><li>+(80-100) to maximum Life</li><li>+(75-150) to Stun Threshold</li><li>25% chance to be inflicted with Bleeding when Hit</li></ul><h3>About Coat of Red</h3><p>Coat of Red is a unique item in Path of Exile 2 based on Chain Mail, type: Body Armour. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourBodyStrDex1">Chain Mail</a></p><h3>Other uniques: Body Armour</h3><p><a href="/items/unique-apron_of_emiran">Apron of Emiran</a> · <a href="/items/unique-bramblejack">Bramblejack</a> · <a href="/items/unique-bristleboar">Bristleboar</a> · <a href="/items/unique-enfolding_dawn">Enfolding Dawn</a> · <a href="/items/unique-ghostwrithe">Ghostwrithe</a> · <a href="/items/unique-skin_of_the_loyal">Skin of the Loyal</a> · <a href="/items/unique-tabula_rasa">Tabula Rasa</a> · <a href="/items/unique-the_wanderer">The Wanderer</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-coat_of_red">Русский</a></p></main></div>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Bonemeld</h1><p>Gold Amulet · Amulet</p><ul><li>Requires: level 45</li></ul><ul><li>(12-20)% increased Rarity of Items found</li><li>+(1-2) to Level of all Minion Skills</li><li>+(10-15) to all Attributes</li><li>+1% Chance to Block per Undead Minion</li><li>Minions Revive (30-50)% slower</li><li>+50 to Armour per Undead Minion</li></ul><h3>About Bonemeld</h3><p>Bonemeld is a unique item in Path of Exile 2 based on Gold Amulet, type: Amulet. Requires: level 45.</p><h3>Item base</h3><p><a href="/items/FourAmulet10">Gold Amulet</a></p><h3>Other uniques: Amulet</h3><p><a href="/items/unique-hinekora_s_sight">Hinekora's Sight</a> · <a href="/items/unique-hinekora_s_will">Hinekora's Will</a> · <a href="/items/unique-dreadroar">Dreadroar</a> · <a href="/items/unique-fellflight">Fellflight</a> · <a href="/items/unique-nighthowl">Nighthowl</a> · <a href="/items/unique-fireflower">Fireflower</a> · <a href="/items/unique-%D0%BA%D1%80%D0%B8%D0%BA_%D0%B1%D0%BE%D1%80%D1%8C%D0%B1%D1%8B">Strugglescream</a> · <a href="/items/unique-the_pandemonius">The Pandemonius</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-bonemeld">Русский</a></p></main></div>

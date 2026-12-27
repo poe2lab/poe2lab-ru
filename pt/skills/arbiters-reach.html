@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/arbiters-reach" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/arbiters-reach" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/arbiters-reach" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/arbiters-reach" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/arbiters-reach" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/arbiters-reach" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/arbiters-reach" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/arbiters-reach" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/arbiters-reach" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Alcance do Árbitro (Arbiter's Reach)","item":"https://poe2lab.net/pt/skills/arbiters-reach"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Alcance do Árbitro</h1><p>Reforça habilidades de bônus recorrentes, fazendo com que você periodicamente conceda Guarda aos aliados em sua presença durante o efeito da habilidade.</p><ul><li>Os aliados em sua presença ganham Guarda equivalente a 10% da sua vida máxima por 6 segundos, a cada 6 segundos enquanto / a habilidade reforçada estiver ativa</li></ul><h3>Sobre Alcance do Árbitro</h3><p>Alcance do Árbitro é um Reforço de Origem de Path of Exile 2: uma build só pode ter um de cada. Serve para 63 de 314 habilidades. Adiciona 30 à reserva de Espírito.</p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/arbiters-reach">English</a> · <a href="/ru/skills/arbiters-reach">Русский</a> · <a href="/de/skills/arbiters-reach">Deutsch</a> · <a href="/fr/skills/arbiters-reach">Français</a> · <a href="/es/skills/arbiters-reach">Español</a> · <a href="/ko/skills/arbiters-reach">한국어</a> · <a href="/ja/skills/arbiters-reach">日本語</a> · <a href="/tw/skills/arbiters-reach">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Alcance do Árbitro</h1><p>Reforça habilidades de bônus recorrentes, fazendo com que você periodicamente conceda Guarda aos aliados em sua presença durante o efeito da habilidade.</p><ul><li>Os aliados em sua presença ganham Guarda equivalente a 10% da sua vida máxima por 6 segundos, a cada 6 segundos enquanto / a habilidade reforçada estiver ativa</li></ul><h3>Sobre Alcance do Árbitro</h3><p>Alcance do Árbitro é um Reforço de Origem de Path of Exile 2: uma build só pode ter um de cada. Serve para 63 de 314 habilidades. Adiciona 30 à reserva de Espírito.</p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/arbiters-reach">English</a> · <a href="/ru/skills/arbiters-reach">Русский</a> · <a href="/de/skills/arbiters-reach">Deutsch</a> · <a href="/fr/skills/arbiters-reach">Français</a> · <a href="/es/skills/arbiters-reach">Español</a> · <a href="/tr/skills/arbiters-reach">Türkçe</a> · <a href="/ko/skills/arbiters-reach">한국어</a> · <a href="/ja/skills/arbiters-reach">日本語</a> · <a href="/tw/skills/arbiters-reach">繁體中文</a> · <a href="/th/skills/arbiters-reach">ไทย</a></p></main></div>
   </body>
 </html>

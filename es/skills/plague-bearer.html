@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/plague-bearer" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/plague-bearer" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/plague-bearer" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/plague-bearer" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/plague-bearer" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/plague-bearer" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/plague-bearer" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/plague-bearer" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/plague-bearer" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Portador de plaga (Plague Bearer)","item":"https://poe2lab.net/es/skills/plague-bearer"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Portador de plaga</h1><p>Mientras está activa, almacena una parte del daño que tus venenos aplican a los objetivos. Al usar esta habilidad, se libera el veneno almacenado para infligir daño y aplicar veneno necrótico a los enemigos que están a tu alrededor.</p><ul><li>Efecto beneficioso, Persistente, AdE, Físico, Caos, Nova</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Portador de plaga</h3><p>Portador de plaga es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 4 o superior. Asistencias compatibles: 33 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Stores 2% of damage per second of Poisons, up to {plague_bearer_maximum_stored_poison_damage} Deals unscalable Physical damage equal to the stored Poison</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/vitality-i">Vitalidad I</a> · <a href="/es/skills/cannibalism-i">Canibalismo I</a> · <a href="/es/skills/astral-projection">Proyección astral</a> · <a href="/es/skills/execute-ii">Ejecutar II</a> · <a href="/es/skills/vitality-ii">Vitalidad II</a> · <a href="/es/skills/physical-mastery">Maestría física</a> · <a href="/es/skills/chaos-mastery">Maestría de caos</a> · <a href="/es/skills/bursting-plague">Plaga pustulosa</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/trail-of-caltrops">Rastro de abrojos</a> · <a href="/es/skills/herald-of-ice">Heraldo de hielo</a> · <a href="/es/skills/herald-of-plague">Heraldo de plaga</a> · <a href="/es/skills/herald-of-thunder">Heraldo de trueno</a> · <a href="/es/skills/wind-dancer">Bailarín del viento</a> · <a href="/es/skills/alchemists-boon">Bendición del alquimista</a> · <a href="/es/skills/cloak-of-darkness">Manto de oscuridad</a> · <a href="/es/skills/combat-frenzy">Frenesí de combate</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/plague-bearer">English</a> · <a href="/ru/skills/plague-bearer">Русский</a> · <a href="/de/skills/plague-bearer">Deutsch</a> · <a href="/fr/skills/plague-bearer">Français</a> · <a href="/pt/skills/plague-bearer">Português</a> · <a href="/ko/skills/plague-bearer">한국어</a> · <a href="/ja/skills/plague-bearer">日本語</a> · <a href="/tw/skills/plague-bearer">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Portador de plaga</h1><p>Mientras está activa, almacena una parte del daño que tus venenos aplican a los objetivos. Al usar esta habilidad, se libera el veneno almacenado para infligir daño y aplicar veneno necrótico a los enemigos que están a tu alrededor.</p><ul><li>Efecto beneficioso, Persistente, AdE, Físico, Caos, Nova</li><li>Reserva: 30 Espíritu</li></ul><h3>Sobre Portador de plaga</h3><p>Portador de plaga es una gema de espíritu de Path of Exile 2: un efecto permanente que reserva espíritu. Se talla a partir de una gema sin tallar de nivel 4 o superior. Asistencias compatibles: 33 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Espíritu</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>Stores 2% of damage per second of Poisons, up to {plague_bearer_maximum_stored_poison_damage} Deals unscalable Physical damage equal to the stored Poison</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/vitality-i">Vitalidad I</a> · <a href="/es/skills/cannibalism-i">Canibalismo I</a> · <a href="/es/skills/astral-projection">Proyección astral</a> · <a href="/es/skills/execute-ii">Ejecutar II</a> · <a href="/es/skills/vitality-ii">Vitalidad II</a> · <a href="/es/skills/physical-mastery">Maestría física</a> · <a href="/es/skills/chaos-mastery">Maestría de caos</a> · <a href="/es/skills/bursting-plague">Plaga pustulosa</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/trail-of-caltrops">Rastro de abrojos</a> · <a href="/es/skills/herald-of-ice">Heraldo de hielo</a> · <a href="/es/skills/herald-of-plague">Heraldo de plaga</a> · <a href="/es/skills/herald-of-thunder">Heraldo de trueno</a> · <a href="/es/skills/wind-dancer">Bailarín del viento</a> · <a href="/es/skills/alchemists-boon">Bendición del alquimista</a> · <a href="/es/skills/cloak-of-darkness">Manto de oscuridad</a> · <a href="/es/skills/combat-frenzy">Frenesí de combate</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/plague-bearer">English</a> · <a href="/ru/skills/plague-bearer">Русский</a> · <a href="/de/skills/plague-bearer">Deutsch</a> · <a href="/fr/skills/plague-bearer">Français</a> · <a href="/pt/skills/plague-bearer">Português</a> · <a href="/tr/skills/plague-bearer">Türkçe</a> · <a href="/ko/skills/plague-bearer">한국어</a> · <a href="/ja/skills/plague-bearer">日本語</a> · <a href="/tw/skills/plague-bearer">繁體中文</a> · <a href="/th/skills/plague-bearer">ไทย</a></p></main></div>
   </body>
 </html>

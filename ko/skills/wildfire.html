@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/wildfire" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/wildfire" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/wildfire" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/wildfire" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/wildfire" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/wildfire" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/wildfire" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/wildfire" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/wildfire" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"도깨비불 (Wildfire)","item":"https://poe2lab.net/ko/skills/wildfire"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>도깨비불</h1><p>명중하는 스킬에 적용되어, 보조 대상 스킬이 유발하는 점화를 잠시 후 주변의 대상들에게 퍼뜨립니다.</p><ul><li>보조 대상 스킬이 유발하는 점화가 0.5초 동안 / 1.5미터 내에 머무르는 다른 적에게 확산</li></ul><h3>도깨비불 정보</h3><p>도깨비불 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 2. 스킬 314개 중 186개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/flame-breath">화염 숨결</a> · <a href="/ko/skills/incinerate">소각</a> · <a href="/ko/skills/living-bomb">살아있는 폭탄</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/wildfire">English</a> · <a href="/ru/skills/wildfire">Русский</a> · <a href="/de/skills/wildfire">Deutsch</a> · <a href="/fr/skills/wildfire">Français</a> · <a href="/es/skills/wildfire">Español</a> · <a href="/pt/skills/wildfire">Português</a> · <a href="/ja/skills/wildfire">日本語</a> · <a href="/tw/skills/wildfire">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>도깨비불</h1><p>명중하는 스킬에 적용되어, 보조 대상 스킬이 유발하는 점화를 잠시 후 주변의 대상들에게 퍼뜨립니다.</p><ul><li>보조 대상 스킬이 유발하는 점화가 0.5초 동안 / 1.5미터 내에 머무르는 다른 적에게 확산</li></ul><h3>도깨비불 정보</h3><p>도깨비불 — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 2. 스킬 314개 중 186개와 호환됩니다.</p><h3>추천 스킬</h3><p><a href="/ko/skills/flame-breath">화염 숨결</a> · <a href="/ko/skills/incinerate">소각</a> · <a href="/ko/skills/living-bomb">살아있는 폭탄</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/wildfire">English</a> · <a href="/ru/skills/wildfire">Русский</a> · <a href="/de/skills/wildfire">Deutsch</a> · <a href="/fr/skills/wildfire">Français</a> · <a href="/es/skills/wildfire">Español</a> · <a href="/pt/skills/wildfire">Português</a> · <a href="/tr/skills/wildfire">Türkçe</a> · <a href="/ja/skills/wildfire">日本語</a> · <a href="/tw/skills/wildfire">繁體中文</a> · <a href="/th/skills/wildfire">ไทย</a></p></main></div>
   </body>
 </html>

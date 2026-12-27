@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/cloud-of-vipers" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/cloud-of-vipers" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/cloud-of-vipers" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/cloud-of-vipers" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/cloud-of-vipers" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/cloud-of-vipers" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/cloud-of-vipers" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/cloud-of-vipers" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/cloud-of-vipers" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"毒蛇の群れ (Cloud Of Vipers)","item":"https://poe2lab.net/ja/skills/cloud-of-vipers"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>毒蛇の群れ</h1><p>有毒なガスクラウドを生成するスキルをサポートし、雲に無数の毒蛇を発生させる。毒蛇は定期的に敵を噛み、ダメージを与えると共に減速を付与する。</p><ul><li>ガスクラウド生成時に毒蛇の群れをトリガーする</li></ul><h3>毒蛇の群れについて</h3><p>毒蛇の群れは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中3個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/gas-arrow">ガスアロー</a> · <a href="/ja/skills/gas-grenade">ガスグレネード</a> · <a href="/ja/skills/pestilent-volley">ぺシティレントボレー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/cloud-of-vipers">English</a> · <a href="/ru/skills/cloud-of-vipers">Русский</a> · <a href="/de/skills/cloud-of-vipers">Deutsch</a> · <a href="/fr/skills/cloud-of-vipers">Français</a> · <a href="/es/skills/cloud-of-vipers">Español</a> · <a href="/pt/skills/cloud-of-vipers">Português</a> · <a href="/ko/skills/cloud-of-vipers">한국어</a> · <a href="/tw/skills/cloud-of-vipers">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>毒蛇の群れ</h1><p>有毒なガスクラウドを生成するスキルをサポートし、雲に無数の毒蛇を発生させる。毒蛇は定期的に敵を噛み、ダメージを与えると共に減速を付与する。</p><ul><li>ガスクラウド生成時に毒蛇の群れをトリガーする</li></ul><h3>毒蛇の群れについて</h3><p>毒蛇の群れは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中3個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/gas-arrow">ガスアロー</a> · <a href="/ja/skills/gas-grenade">ガスグレネード</a> · <a href="/ja/skills/pestilent-volley">ぺシティレントボレー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/cloud-of-vipers">English</a> · <a href="/ru/skills/cloud-of-vipers">Русский</a> · <a href="/de/skills/cloud-of-vipers">Deutsch</a> · <a href="/fr/skills/cloud-of-vipers">Français</a> · <a href="/es/skills/cloud-of-vipers">Español</a> · <a href="/pt/skills/cloud-of-vipers">Português</a> · <a href="/tr/skills/cloud-of-vipers">Türkçe</a> · <a href="/ko/skills/cloud-of-vipers">한국어</a> · <a href="/tw/skills/cloud-of-vipers">繁體中文</a> · <a href="/th/skills/cloud-of-vipers">ไทย</a></p></main></div>
   </body>
 </html>

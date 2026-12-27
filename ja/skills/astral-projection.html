@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/astral-projection" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/astral-projection" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/astral-projection" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/astral-projection" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/astral-projection" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/astral-projection" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/astral-projection" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/astral-projection" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/astral-projection" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"アストラルプロジェクション (Astral Projection)","item":"https://poe2lab.net/ja/skills/astral-projection"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>アストラルプロジェクション</h1><p>ノヴァスキルをサポートし、そのスキルが、使用時にプレイヤーの周囲に発生する代わりに、対象とした地点の周囲で起きるようにする。</p><ul><li>サポートされたスキルはプレイヤーの周囲の代わりに対象とした地点にキャストされる</li></ul><h3>アストラルプロジェクションについて</h3><p>アストラルプロジェクションは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中16個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/blade-conduit">ブレードコンジット</a> · <a href="/ja/skills/bone-cage">ボーンケージ</a> · <a href="/ja/skills/elemental-sundering">エレメンタルサンダーリング</a> · <a href="/ja/skills/grim-pillars">グリムピラー</a> · <a href="/ja/skills/hollow-shell">ホロウシェル</a> · <a href="/ja/skills/ice-nova">アイスノヴァ</a> · <a href="/ja/skills/infernal-cry">インファーナルクライ</a> · <a href="/ja/skills/seismic-cry">サイズミッククライ</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/astral-projection">English</a> · <a href="/ru/skills/astral-projection">Русский</a> · <a href="/de/skills/astral-projection">Deutsch</a> · <a href="/fr/skills/astral-projection">Français</a> · <a href="/es/skills/astral-projection">Español</a> · <a href="/pt/skills/astral-projection">Português</a> · <a href="/ko/skills/astral-projection">한국어</a> · <a href="/tw/skills/astral-projection">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>アストラルプロジェクション</h1><p>ノヴァスキルをサポートし、そのスキルが、使用時にプレイヤーの周囲に発生する代わりに、対象とした地点の周囲で起きるようにする。</p><ul><li>サポートされたスキルはプレイヤーの周囲の代わりに対象とした地点にキャストされる</li></ul><h3>アストラルプロジェクションについて</h3><p>アストラルプロジェクションは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中16個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/blade-conduit">ブレードコンジット</a> · <a href="/ja/skills/bone-cage">ボーンケージ</a> · <a href="/ja/skills/elemental-sundering">エレメンタルサンダーリング</a> · <a href="/ja/skills/grim-pillars">グリムピラー</a> · <a href="/ja/skills/hollow-shell">ホロウシェル</a> · <a href="/ja/skills/ice-nova">アイスノヴァ</a> · <a href="/ja/skills/infernal-cry">インファーナルクライ</a> · <a href="/ja/skills/seismic-cry">サイズミッククライ</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/astral-projection">English</a> · <a href="/ru/skills/astral-projection">Русский</a> · <a href="/de/skills/astral-projection">Deutsch</a> · <a href="/fr/skills/astral-projection">Français</a> · <a href="/es/skills/astral-projection">Español</a> · <a href="/pt/skills/astral-projection">Português</a> · <a href="/tr/skills/astral-projection">Türkçe</a> · <a href="/ko/skills/astral-projection">한국어</a> · <a href="/tw/skills/astral-projection">繁體中文</a> · <a href="/th/skills/astral-projection">ไทย</a></p></main></div>
   </body>
 </html>

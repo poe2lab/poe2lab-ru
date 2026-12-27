@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/elemental-army" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/elemental-army" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/elemental-army" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/elemental-army" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/elemental-army" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/elemental-army" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/elemental-army" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/elemental-army" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/elemental-army" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Стихийное войско (Elemental Army)","item":"https://poe2lab.net/ru/skills/elemental-army"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Стихийное войско</h1><p>Усиливает умения, создающие приспешников, которым можно нанести урон. Повышает сопротивления стихиям этих приспешников.</p><ul><li>Приспешники усиленных умений имеют +30% к сопротивлению всем стихиям</li></ul><h3>О камне: Стихийное войско</h3><p>Стихийное войско — камень поддержки в Path of Exile 2. Уровень камня поддержки: 1. Подходит к умениям: 19 из 314.</p><h3>Рекомендуется для умений</h3><p><a href="/ru/skills/rhoa-mount">Ездовой роа</a> · <a href="/ru/skills/skeletal-cleric">Скелет-клерик</a> · <a href="/ru/skills/wolf-pack">Волчья стая</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/elemental-army">English</a> · <a href="/de/skills/elemental-army">Deutsch</a> · <a href="/fr/skills/elemental-army">Français</a> · <a href="/es/skills/elemental-army">Español</a> · <a href="/pt/skills/elemental-army">Português</a> · <a href="/ko/skills/elemental-army">한국어</a> · <a href="/ja/skills/elemental-army">日本語</a> · <a href="/tw/skills/elemental-army">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Стихийное войско</h1><p>Усиливает умения, создающие приспешников, которым можно нанести урон. Повышает сопротивления стихиям этих приспешников.</p><ul><li>Приспешники усиленных умений имеют +30% к сопротивлению всем стихиям</li></ul><h3>О камне: Стихийное войско</h3><p>Стихийное войско — камень поддержки в Path of Exile 2. Уровень камня поддержки: 1. Подходит к умениям: 19 из 314.</p><h3>Рекомендуется для умений</h3><p><a href="/ru/skills/rhoa-mount">Ездовой роа</a> · <a href="/ru/skills/skeletal-cleric">Скелет-клерик</a> · <a href="/ru/skills/wolf-pack">Волчья стая</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/elemental-army">English</a> · <a href="/de/skills/elemental-army">Deutsch</a> · <a href="/fr/skills/elemental-army">Français</a> · <a href="/es/skills/elemental-army">Español</a> · <a href="/pt/skills/elemental-army">Português</a> · <a href="/tr/skills/elemental-army">Türkçe</a> · <a href="/ko/skills/elemental-army">한국어</a> · <a href="/ja/skills/elemental-army">日本語</a> · <a href="/tw/skills/elemental-army">繁體中文</a> · <a href="/th/skills/elemental-army">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/mana-tempest" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/mana-tempest" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/mana-tempest" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/mana-tempest" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/mana-tempest" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/mana-tempest" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/mana-tempest" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/mana-tempest" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/mana-tempest" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Tempestad de maná (Mana Tempest)","item":"https://poe2lab.net/es/skills/mana-tempest"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Tempestad de maná</h1><p>Crea una tormenta de energías arcanas que potencia tus hechizos que cuestan maná mientras permanezcas dentro de ella. Mantener la tormenta va drenando tu maná constantemente, y cada hechizo que lances acelera este drenaje. La tormenta se disipa cuando sales de ella o cuando se agota tu maná.</p><ul><li>Hechizo, Efecto beneficioso, Rayo, Tormenta</li></ul><h3>Sobre Tempestad de maná</h3><p>Tempestad de maná es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 7 o superior. Asistencias compatibles: 38 de 585.</p><h3>Efecto de un 20% de calidad</h3><ul><li>Los efectos de la tempestad de maná perduran durante 2 segundos después de que salgas de la tempestad</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/arcane-surge">Sobrecarga arcana</a> · <a href="/es/skills/efficiency-i">Eficiencia I</a> · <a href="/es/skills/reprieve">Alivio</a> · <a href="/es/skills/cooldown-recovery-i">Recuperación de enfriamiento I</a> · <a href="/es/skills/cooldown-recovery-ii">Recuperación de enfriamiento II</a> · <a href="/es/skills/efficiency-ii">Eficiencia II</a> · <a href="/es/skills/lightning-mastery">Maestría de rayo</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/arc">Arco eléctrico</a> · <a href="/es/skills/ball-lightning">Bola de rayos</a> · <a href="/es/skills/elemental-weakness">Debilidad elemental</a> · <a href="/es/skills/firestorm">Tormenta de fuego</a> · <a href="/es/skills/lightning-conduit">Conducto de rayo</a> · <a href="/es/skills/lightning-warp">Teletransporte de rayo</a> · <a href="/es/skills/orb-of-storms">Orbe de tormentas</a> · <a href="/es/skills/snap">Ruptura</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/mana-tempest">English</a> · <a href="/ru/skills/mana-tempest">Русский</a> · <a href="/de/skills/mana-tempest">Deutsch</a> · <a href="/fr/skills/mana-tempest">Français</a> · <a href="/pt/skills/mana-tempest">Português</a> · <a href="/ko/skills/mana-tempest">한국어</a> · <a href="/ja/skills/mana-tempest">日本語</a> · <a href="/tw/skills/mana-tempest">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Tempestad de maná</h1><p>Crea una tormenta de energías arcanas que potencia tus hechizos que cuestan maná mientras permanezcas dentro de ella. Mantener la tormenta va drenando tu maná constantemente, y cada hechizo que lances acelera este drenaje. La tormenta se disipa cuando sales de ella o cuando se agota tu maná.</p><ul><li>Hechizo, Efecto beneficioso, Rayo, Tormenta</li></ul><h3>Sobre Tempestad de maná</h3><p>Tempestad de maná es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 7 o superior. Asistencias compatibles: 38 de 585.</p><h3>Efecto de un 20% de calidad</h3><ul><li>Los efectos de la tempestad de maná perduran durante 2 segundos después de que salgas de la tempestad</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/arcane-surge">Sobrecarga arcana</a> · <a href="/es/skills/efficiency-i">Eficiencia I</a> · <a href="/es/skills/reprieve">Alivio</a> · <a href="/es/skills/cooldown-recovery-i">Recuperación de enfriamiento I</a> · <a href="/es/skills/cooldown-recovery-ii">Recuperación de enfriamiento II</a> · <a href="/es/skills/efficiency-ii">Eficiencia II</a> · <a href="/es/skills/lightning-mastery">Maestría de rayo</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/arc">Arco eléctrico</a> · <a href="/es/skills/ball-lightning">Bola de rayos</a> · <a href="/es/skills/elemental-weakness">Debilidad elemental</a> · <a href="/es/skills/firestorm">Tormenta de fuego</a> · <a href="/es/skills/lightning-conduit">Conducto de rayo</a> · <a href="/es/skills/lightning-warp">Teletransporte de rayo</a> · <a href="/es/skills/orb-of-storms">Orbe de tormentas</a> · <a href="/es/skills/snap">Ruptura</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/mana-tempest">English</a> · <a href="/ru/skills/mana-tempest">Русский</a> · <a href="/de/skills/mana-tempest">Deutsch</a> · <a href="/fr/skills/mana-tempest">Français</a> · <a href="/pt/skills/mana-tempest">Português</a> · <a href="/tr/skills/mana-tempest">Türkçe</a> · <a href="/ko/skills/mana-tempest">한국어</a> · <a href="/ja/skills/mana-tempest">日本語</a> · <a href="/tw/skills/mana-tempest">繁體中文</a> · <a href="/th/skills/mana-tempest">ไทย</a></p></main></div>
   </body>
 </html>

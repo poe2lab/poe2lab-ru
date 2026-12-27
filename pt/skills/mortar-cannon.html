@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/mortar-cannon" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/mortar-cannon" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/mortar-cannon" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/mortar-cannon" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/mortar-cannon" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/mortar-cannon" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/mortar-cannon" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/mortar-cannon" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/mortar-cannon" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Canhão Morteiro (Mortar Cannon)","item":"https://poe2lab.net/pt/skills/mortar-cannon"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Canhão Morteiro</h1><p>Você cria um Totem Balista-Canhão que usa as habilidades de granada encaixadas, com velocidade de recarga consideravelmente maior.</p><ul><li>Totem, Granada, Duração, Meta</li><li>Custo no nível 20: 60 de Mana</li></ul><h3>Sobre Canhão Morteiro</h3><p>Canhão Morteiro é uma Gema de Habilidade de Path of Exile 2. É lapidada a partir de uma gema bruta de nível 11 ou maior. Reforços compatíveis: 39 de 585.</p><h3>Valores por nível da gema</h3><table><tr><th>Nível</th><th>Mana</th></tr><tr><td>1</td><td>9</td></tr><tr><td>5</td><td>15</td></tr><tr><td>10</td><td>25</td></tr><tr><td>15</td><td>40</td></tr><tr><td>20</td><td>60</td></tr></table><h3>Efeito de 20% de qualidade</h3><ul><li>Área de efeito de habilidades utilizadas por totens aumentada em 20%</li></ul><h3>Reforços recomendados</h3><p><a href="/pt/skills/urgent-totems-i">Totens Emergenciais I</a> · <a href="/pt/skills/urgent-totems-ii">Totens Emergenciais II</a> · <a href="/pt/skills/font-of-anger">Fonte de Raiva</a> · <a href="/pt/skills/efficiency-ii">Eficiência II</a></p><h3>Habilidades parecidas</h3><p><a href="/pt/skills/artillery-ballista">Balista de Artilharia</a> · <a href="/pt/skills/gas-grenade">Granada Gasosa</a> · <a href="/pt/skills/oil-grenade">Granada de Óleo</a> · <a href="/pt/skills/siege-ballista">Balista de Cerco</a> · <a href="/pt/skills/voltaic-grenade">Granada Voltaica</a> · <a href="/pt/skills/cluster-grenade">Salva de Granadas</a> · <a href="/pt/skills/explosive-grenade">Granada Explosiva</a> · <a href="/pt/skills/flash-grenade">Granada Ofuscante</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/mortar-cannon">English</a> · <a href="/ru/skills/mortar-cannon">Русский</a> · <a href="/de/skills/mortar-cannon">Deutsch</a> · <a href="/fr/skills/mortar-cannon">Français</a> · <a href="/es/skills/mortar-cannon">Español</a> · <a href="/ko/skills/mortar-cannon">한국어</a> · <a href="/ja/skills/mortar-cannon">日本語</a> · <a href="/tw/skills/mortar-cannon">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Canhão Morteiro</h1><p>Você cria um Totem Balista-Canhão que usa as habilidades de granada encaixadas, com velocidade de recarga consideravelmente maior.</p><ul><li>Totem, Granada, Duração, Meta</li><li>Custo no nível 20: 60 de Mana</li></ul><h3>Sobre Canhão Morteiro</h3><p>Canhão Morteiro é uma Gema de Habilidade de Path of Exile 2. É lapidada a partir de uma gema bruta de nível 11 ou maior. Reforços compatíveis: 39 de 585.</p><h3>Valores por nível da gema</h3><table><tr><th>Nível</th><th>Mana</th></tr><tr><td>1</td><td>9</td></tr><tr><td>5</td><td>15</td></tr><tr><td>10</td><td>25</td></tr><tr><td>15</td><td>40</td></tr><tr><td>20</td><td>60</td></tr></table><h3>Efeito de 20% de qualidade</h3><ul><li>Área de efeito de habilidades utilizadas por totens aumentada em 20%</li></ul><h3>Reforços recomendados</h3><p><a href="/pt/skills/urgent-totems-i">Totens Emergenciais I</a> · <a href="/pt/skills/urgent-totems-ii">Totens Emergenciais II</a> · <a href="/pt/skills/font-of-anger">Fonte de Raiva</a> · <a href="/pt/skills/efficiency-ii">Eficiência II</a></p><h3>Habilidades parecidas</h3><p><a href="/pt/skills/artillery-ballista">Balista de Artilharia</a> · <a href="/pt/skills/gas-grenade">Granada Gasosa</a> · <a href="/pt/skills/oil-grenade">Granada de Óleo</a> · <a href="/pt/skills/siege-ballista">Balista de Cerco</a> · <a href="/pt/skills/voltaic-grenade">Granada Voltaica</a> · <a href="/pt/skills/cluster-grenade">Salva de Granadas</a> · <a href="/pt/skills/explosive-grenade">Granada Explosiva</a> · <a href="/pt/skills/flash-grenade">Granada Ofuscante</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/mortar-cannon">English</a> · <a href="/ru/skills/mortar-cannon">Русский</a> · <a href="/de/skills/mortar-cannon">Deutsch</a> · <a href="/fr/skills/mortar-cannon">Français</a> · <a href="/es/skills/mortar-cannon">Español</a> · <a href="/tr/skills/mortar-cannon">Türkçe</a> · <a href="/ko/skills/mortar-cannon">한국어</a> · <a href="/ja/skills/mortar-cannon">日本語</a> · <a href="/tw/skills/mortar-cannon">繁體中文</a> · <a href="/th/skills/mortar-cannon">ไทย</a></p></main></div>
   </body>
 </html>

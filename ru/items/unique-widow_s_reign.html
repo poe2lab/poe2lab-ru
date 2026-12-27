@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Правление вдовы</h1><p>Рыцарский доспех · Нательный доспех</p><ul><li>Броня: 488</li><li>Уклонение: 440</li><li>Требования: уровень 45, сила 41, ловкость 41</li></ul><ul><li>(100-150)% повышение брони и уклонения</li><li>+(100-150) к максимуму здоровья</li><li>+(17-23)% к сопротивлению хаосу</li><li>+(200-300) к порогу состояний</li><li>Теряемое в результате получения урона здоровье вместо этого удерживается до тех пор, пока вы не перестанете получать урон здоровью в течение 3 секунд</li></ul><h3>О предмете: Правление вдовы</h3><p>Правление вдовы — уникальный предмет в Path of Exile 2 на базе «Рыцарский доспех», тип: Нательный доспех. Требуется: уровень 45, сила 41, ловкость 41. Можно перековать на Веризиевой наковальне.</p><h3>База предмета</h3><p><a href="/ru/items/FourBodyStrDex7">Рыцарский доспех</a></p><h3>Другие уникальные: Нательный доспех</h3><p><a href="/ru/items/unique-gloamgown">Сумрачный кафтан</a> · <a href="/ru/items/unique-irongrasp">Железная хватка</a> · <a href="/ru/items/unique-perfidy">Вероломство</a> · <a href="/ru/items/unique-the_mutable_star">Изменчивая звезда</a> · <a href="/ru/items/unique-the_sunken_vessel">Затонувшее судно</a> · <a href="/ru/items/unique-loreweave">Плетение преданий</a> · <a href="/ru/items/unique-lightning_coil">Электрошок</a> · <a href="/ru/items/unique-the_covenant">Договор</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-widow_s_reign">English</a></p></main></div>

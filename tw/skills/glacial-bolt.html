@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/glacial-bolt" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/glacial-bolt" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/glacial-bolt" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/glacial-bolt" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/glacial-bolt" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/glacial-bolt" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/glacial-bolt" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/glacial-bolt" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"冰川弩箭 (Glacial Bolt)","item":"https://poe2lab.net/tw/skills/glacial-bolt"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>冰川弩箭</h1><p>使用寒冰弩箭裝填你的十字弓，抵達飛行終點時會豎立起兩道冰晶之牆。</p><ul><li>攻擊, 彈藥, 投射物, 範圍效果, 冰冷, 持續時間</li></ul><h3>關於冰川弩箭</h3><p>冰川弩箭是 Path of Exile 2 的技能寶石。 可由 7 級以上的未切割寶石切割而成。 相容輔助：202 / 585。</p><h3>20% 品質的效果</h3><ul><li>+2 Bolts loaded per clip</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/fortress-i">堡壘 I</a> · <a href="/tw/skills/crystalline-shards">結晶碎片</a> · <a href="/tw/skills/fortress-ii">堡壘 II</a> · <a href="/tw/skills/hit-and-run">打帶跑</a> · <a href="/tw/skills/ammo-conservation-ii">彈藥保存 II</a> · <a href="/tw/skills/icicle">冰柱</a> · <a href="/tw/skills/nimble-reload">靈活裝填</a> · <a href="/tw/skills/measured-ammo-conservation">記量彈藥保存</a> · <a href="/tw/skills/cold-mastery">冰冷專精</a> · <a href="/tw/skills/splintering-ice">散碎冰晶</a> · <a href="/tw/skills/elemental-armament-ii">元素武裝 II</a> · <a href="/tw/skills/elemental-penetration">元素穿透</a> · <a href="/tw/skills/magnified-area-ii">增幅光環 II</a> · <a href="/tw/skills/deliberation">審慎</a> · <a href="/tw/skills/double-barrel-iii">雙管 III</a></p><h3>相似技能</h3><p><a href="/tw/skills/ice-shards">寒冰碎片</a> · <a href="/tw/skills/hailstorm-rounds">冰雹彈藥</a> · <a href="/tw/skills/permafrost-bolts">永凍弩箭</a> · <a href="/tw/skills/stormblast-bolts">雷暴彈藥</a> · <a href="/tw/skills/artillery-ballista">火砲砲塔</a> · <a href="/tw/skills/explosive-shot">爆炸箭矢</a> · <a href="/tw/skills/fragmentation-rounds">分裂彈藥</a> · <a href="/tw/skills/galvanic-rounds">電能彈藥</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/glacial-bolt">English</a> · <a href="/ru/skills/glacial-bolt">Русский</a> · <a href="/de/skills/glacial-bolt">Deutsch</a> · <a href="/fr/skills/glacial-bolt">Français</a> · <a href="/es/skills/glacial-bolt">Español</a> · <a href="/pt/skills/glacial-bolt">Português</a> · <a href="/ko/skills/glacial-bolt">한국어</a> · <a href="/ja/skills/glacial-bolt">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>冰川弩箭</h1><p>使用寒冰弩箭裝填你的十字弓，抵達飛行終點時會豎立起兩道冰晶之牆。</p><ul><li>攻擊, 彈藥, 投射物, 範圍效果, 冰冷, 持續時間</li></ul><h3>關於冰川弩箭</h3><p>冰川弩箭是 Path of Exile 2 的技能寶石。 可由 7 級以上的未切割寶石切割而成。 相容輔助：202 / 585。</p><h3>20% 品質的效果</h3><ul><li>+2 Bolts loaded per clip</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/fortress-i">堡壘 I</a> · <a href="/tw/skills/crystalline-shards">結晶碎片</a> · <a href="/tw/skills/fortress-ii">堡壘 II</a> · <a href="/tw/skills/hit-and-run">打帶跑</a> · <a href="/tw/skills/ammo-conservation-ii">彈藥保存 II</a> · <a href="/tw/skills/icicle">冰柱</a> · <a href="/tw/skills/nimble-reload">靈活裝填</a> · <a href="/tw/skills/measured-ammo-conservation">記量彈藥保存</a> · <a href="/tw/skills/cold-mastery">冰冷專精</a> · <a href="/tw/skills/splintering-ice">散碎冰晶</a> · <a href="/tw/skills/elemental-armament-ii">元素武裝 II</a> · <a href="/tw/skills/elemental-penetration">元素穿透</a> · <a href="/tw/skills/magnified-area-ii">增幅光環 II</a> · <a href="/tw/skills/deliberation">審慎</a> · <a href="/tw/skills/double-barrel-iii">雙管 III</a></p><h3>相似技能</h3><p><a href="/tw/skills/ice-shards">寒冰碎片</a> · <a href="/tw/skills/hailstorm-rounds">冰雹彈藥</a> · <a href="/tw/skills/permafrost-bolts">永凍弩箭</a> · <a href="/tw/skills/stormblast-bolts">雷暴彈藥</a> · <a href="/tw/skills/artillery-ballista">火砲砲塔</a> · <a href="/tw/skills/explosive-shot">爆炸箭矢</a> · <a href="/tw/skills/fragmentation-rounds">分裂彈藥</a> · <a href="/tw/skills/galvanic-rounds">電能彈藥</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/glacial-bolt">English</a> · <a href="/ru/skills/glacial-bolt">Русский</a> · <a href="/de/skills/glacial-bolt">Deutsch</a> · <a href="/fr/skills/glacial-bolt">Français</a> · <a href="/es/skills/glacial-bolt">Español</a> · <a href="/pt/skills/glacial-bolt">Português</a> · <a href="/tr/skills/glacial-bolt">Türkçe</a> · <a href="/ko/skills/glacial-bolt">한국어</a> · <a href="/ja/skills/glacial-bolt">日本語</a> · <a href="/th/skills/glacial-bolt">ไทย</a></p></main></div>
   </body>
 </html>

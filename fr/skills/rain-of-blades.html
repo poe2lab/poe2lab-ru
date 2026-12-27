@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/rain-of-blades" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/rain-of-blades" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/rain-of-blades" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/rain-of-blades" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/rain-of-blades" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/rain-of-blades" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/rain-of-blades" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/rain-of-blades" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/rain-of-blades" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Pluie de lames (Rain of Blades)","item":"https://poe2lab.net/fr/skills/rain-of-blades"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Pluie de lames</h1><p>Puisez dans votre Sauvegarde runique pour faire apparaître des lames. Pendant la durée de l'Effet bénéfique, ces lames s'abattent sur les ennemis Touchés par vos Attaques à Projectiles. </p><ul><li>Attaque, Effet bénéfique, Déclenchement, Zone d'effet, Durée</li></ul><h3>À propos : Pluie de lames</h3><p>Pluie de lames est une gemme d'aptitude de Path of Exile 2. Soutiens compatibles : 28 sur 585.</p><h3>Effet de 20% de qualité</h3><ul><li>20% d'Augmentation de la Vitesse de recharge</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/brutality-i">Brutalité I</a> · <a href="/fr/skills/brutality-ii">Brutalité II</a> · <a href="/fr/skills/efficiency-ii">Efficacité II</a> · <a href="/fr/skills/concentrated-area">Zone concentrée</a> · <a href="/fr/skills/longshot-i">Tir à longue distance I</a> · <a href="/fr/skills/longshot-ii">Tir à longue distance II</a> · <a href="/fr/skills/execute-ii">Exécution II</a> · <a href="/fr/skills/heft">Impact lourd</a> · <a href="/fr/skills/culling-strike-ii">Coup de grâce II</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/fragments-of-the-past">Fragments du passé</a> · <a href="/fr/skills/repulsion">Répulsion</a> · <a href="/fr/skills/voltaic-barrier">Barrière voltaïque</a> · <a href="/fr/skills/conductive-runes">Runes conductrices</a> · <a href="/fr/skills/hollow-shell">Enveloppe creuse</a> · <a href="/fr/skills/bitter-dead">Morts glaçants</a> · <a href="/fr/skills/grim-pillars">Piliers sinistres</a> · <a href="/fr/skills/refutation">Réfutation</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/rain-of-blades">English</a> · <a href="/ru/skills/rain-of-blades">Русский</a> · <a href="/de/skills/rain-of-blades">Deutsch</a> · <a href="/es/skills/rain-of-blades">Español</a> · <a href="/pt/skills/rain-of-blades">Português</a> · <a href="/ko/skills/rain-of-blades">한국어</a> · <a href="/ja/skills/rain-of-blades">日本語</a> · <a href="/tw/skills/rain-of-blades">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Pluie de lames</h1><p>Puisez dans votre Sauvegarde runique pour faire apparaître des lames. Pendant la durée de l'Effet bénéfique, ces lames s'abattent sur les ennemis Touchés par vos Attaques à Projectiles. </p><ul><li>Attaque, Effet bénéfique, Déclenchement, Zone d'effet, Durée</li></ul><h3>À propos : Pluie de lames</h3><p>Pluie de lames est une gemme d'aptitude de Path of Exile 2. Soutiens compatibles : 28 sur 585.</p><h3>Effet de 20% de qualité</h3><ul><li>20% d'Augmentation de la Vitesse de recharge</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/brutality-i">Brutalité I</a> · <a href="/fr/skills/brutality-ii">Brutalité II</a> · <a href="/fr/skills/efficiency-ii">Efficacité II</a> · <a href="/fr/skills/concentrated-area">Zone concentrée</a> · <a href="/fr/skills/longshot-i">Tir à longue distance I</a> · <a href="/fr/skills/longshot-ii">Tir à longue distance II</a> · <a href="/fr/skills/execute-ii">Exécution II</a> · <a href="/fr/skills/heft">Impact lourd</a> · <a href="/fr/skills/culling-strike-ii">Coup de grâce II</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/fragments-of-the-past">Fragments du passé</a> · <a href="/fr/skills/repulsion">Répulsion</a> · <a href="/fr/skills/voltaic-barrier">Barrière voltaïque</a> · <a href="/fr/skills/conductive-runes">Runes conductrices</a> · <a href="/fr/skills/hollow-shell">Enveloppe creuse</a> · <a href="/fr/skills/bitter-dead">Morts glaçants</a> · <a href="/fr/skills/grim-pillars">Piliers sinistres</a> · <a href="/fr/skills/refutation">Réfutation</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/rain-of-blades">English</a> · <a href="/ru/skills/rain-of-blades">Русский</a> · <a href="/de/skills/rain-of-blades">Deutsch</a> · <a href="/es/skills/rain-of-blades">Español</a> · <a href="/pt/skills/rain-of-blades">Português</a> · <a href="/tr/skills/rain-of-blades">Türkçe</a> · <a href="/ko/skills/rain-of-blades">한국어</a> · <a href="/ja/skills/rain-of-blades">日本語</a> · <a href="/tw/skills/rain-of-blades">繁體中文</a> · <a href="/th/skills/rain-of-blades">ไทย</a></p></main></div>
   </body>
 </html>

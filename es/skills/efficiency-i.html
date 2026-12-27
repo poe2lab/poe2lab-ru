@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/efficiency-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/efficiency-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/efficiency-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/efficiency-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/efficiency-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/efficiency-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/efficiency-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/efficiency-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/efficiency-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Eficiencia I (Efficiency I)","item":"https://poe2lab.net/es/skills/efficiency-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Eficiencia I</h1><p>Asiste cualquier habilidad que tenga un costo, para que cueste menos usarla. No puede asistir habilidades que reserven espíritu.</p><ul><li>Las habilidades asistidas tienen un 30% menos de costo</li></ul><h3>Sobre Eficiencia I</h3><p>Eficiencia I es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 1. Sirve para 243 de 314 habilidades.</p><h3>Otros grados de esta asistencia</h3><p><a href="/es/skills/efficiency-ii">Eficiencia II</a></p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/ancestral-warrior-totem">Tótem de guerrero ancestral</a> · <a href="/es/skills/animus-splinters">Astillas de ánima</a> · <a href="/es/skills/bone-offering">Ofrenda de hueso</a> · <a href="/es/skills/contingency-plan">Plan de contingencia</a> · <a href="/es/skills/dark-effigy">Efigie oscura</a> · <a href="/es/skills/despair">Desesperación</a> · <a href="/es/skills/echoing-strikes">Golpes resonantes</a> · <a href="/es/skills/eclipse">Eclipse</a> · <a href="/es/skills/elemental-weakness">Debilidad elemental</a> · <a href="/es/skills/emergency-reload">Recarga de emergencia</a> · <a href="/es/skills/enfeeble">Debilitar</a> · <a href="/es/skills/flame-wall">Muro de fuego</a> · <a href="/es/skills/freezing-mark">Señal congelante</a> · <a href="/es/skills/mana-tempest">Tempestad de maná</a> · <a href="/es/skills/pain-offering">Ofrenda de dolor</a> · <a href="/es/skills/powered-by-verisium">Potenciación de verisium</a> · <a href="/es/skills/refutation">Refutación</a> · <a href="/es/skills/runic-reprieve">Alivio rúnico</a> · <a href="/es/skills/snipers-mark">Señal del tirador</a> · <a href="/es/skills/soul-offering">Ofrenda de almas</a> · <a href="/es/skills/spark">Chispa</a> · <a href="/es/skills/triskelion-cascade">Cascada trisqueliana</a> · <a href="/es/skills/voltaic-mark">Señal voltaica</a> · <a href="/es/skills/vulnerability">Vulnerabilidad</a> · <a href="/es/skills/weavers-trap">Trampa del tejedor</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/efficiency-i">English</a> · <a href="/ru/skills/efficiency-i">Русский</a> · <a href="/de/skills/efficiency-i">Deutsch</a> · <a href="/fr/skills/efficiency-i">Français</a> · <a href="/pt/skills/efficiency-i">Português</a> · <a href="/ko/skills/efficiency-i">한국어</a> · <a href="/ja/skills/efficiency-i">日本語</a> · <a href="/tw/skills/efficiency-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Eficiencia I</h1><p>Asiste cualquier habilidad que tenga un costo, para que cueste menos usarla. No puede asistir habilidades que reserven espíritu.</p><ul><li>Las habilidades asistidas tienen un 30% menos de costo</li></ul><h3>Sobre Eficiencia I</h3><p>Eficiencia I es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 1. Sirve para 243 de 314 habilidades.</p><h3>Otros grados de esta asistencia</h3><p><a href="/es/skills/efficiency-ii">Eficiencia II</a></p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/ancestral-warrior-totem">Tótem de guerrero ancestral</a> · <a href="/es/skills/animus-splinters">Astillas de ánima</a> · <a href="/es/skills/bone-offering">Ofrenda de hueso</a> · <a href="/es/skills/contingency-plan">Plan de contingencia</a> · <a href="/es/skills/dark-effigy">Efigie oscura</a> · <a href="/es/skills/despair">Desesperación</a> · <a href="/es/skills/echoing-strikes">Golpes resonantes</a> · <a href="/es/skills/eclipse">Eclipse</a> · <a href="/es/skills/elemental-weakness">Debilidad elemental</a> · <a href="/es/skills/emergency-reload">Recarga de emergencia</a> · <a href="/es/skills/enfeeble">Debilitar</a> · <a href="/es/skills/flame-wall">Muro de fuego</a> · <a href="/es/skills/freezing-mark">Señal congelante</a> · <a href="/es/skills/mana-tempest">Tempestad de maná</a> · <a href="/es/skills/pain-offering">Ofrenda de dolor</a> · <a href="/es/skills/powered-by-verisium">Potenciación de verisium</a> · <a href="/es/skills/refutation">Refutación</a> · <a href="/es/skills/runic-reprieve">Alivio rúnico</a> · <a href="/es/skills/snipers-mark">Señal del tirador</a> · <a href="/es/skills/soul-offering">Ofrenda de almas</a> · <a href="/es/skills/spark">Chispa</a> · <a href="/es/skills/triskelion-cascade">Cascada trisqueliana</a> · <a href="/es/skills/voltaic-mark">Señal voltaica</a> · <a href="/es/skills/vulnerability">Vulnerabilidad</a> · <a href="/es/skills/weavers-trap">Trampa del tejedor</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/efficiency-i">English</a> · <a href="/ru/skills/efficiency-i">Русский</a> · <a href="/de/skills/efficiency-i">Deutsch</a> · <a href="/fr/skills/efficiency-i">Français</a> · <a href="/pt/skills/efficiency-i">Português</a> · <a href="/tr/skills/efficiency-i">Türkçe</a> · <a href="/ko/skills/efficiency-i">한국어</a> · <a href="/ja/skills/efficiency-i">日本語</a> · <a href="/tw/skills/efficiency-i">繁體中文</a> · <a href="/th/skills/efficiency-i">ไทย</a></p></main></div>
   </body>
 </html>

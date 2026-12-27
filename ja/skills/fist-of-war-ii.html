@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/fist-of-war-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/fist-of-war-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/fist-of-war-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/fist-of-war-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"フィストオブウォー II (Fist of War II)","item":"https://poe2lab.net/ja/skills/fist-of-war-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>フィストオブウォー II</h1><p>プレイヤー自らによって使用されるスラムをサポートし、数秒ごとに強力な先祖の加護を付与する。</p><ul><li>サポートされたスキルによるアタックは先祖の加護を受ける。4秒に一度だけ起きる</li></ul><h3>フィストオブウォー IIについて</h3><p>フィストオブウォー IIは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中19個のスキルに対応します。</p><h3>このサポートの他のティア</h3><p><a href="/ja/skills/fist-of-war-i">フィストオブウォー I</a> · <a href="/ja/skills/fist-of-war-iii">フィストオブウォー III</a></p><h3>おすすめのスキル</h3><p><a href="/ja/skills/earthquake">アースクエイク</a> · <a href="/ja/skills/falling-thunder">フォーリングサンダー</a> · <a href="/ja/skills/forge-hammer">フォージハンマー</a> · <a href="/ja/skills/furious-slam">フューリアススラム</a> · <a href="/ja/skills/hammer-of-the-gods">ハンマーオブゴッド</a> · <a href="/ja/skills/leap-slam">リープスラム</a> · <a href="/ja/skills/pounce">パウンス</a> · <a href="/ja/skills/rolling-slam">ローリングスラム</a> · <a href="/ja/skills/stampede">スタンピード</a> · <a href="/ja/skills/supercharged-slam">スーパーチャージドスラム</a> · <a href="/ja/skills/thunderous-leap">サンダラスリープ</a> · <a href="/ja/skills/vaulting-impact">ヴォルティングインパクト</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/fist-of-war-ii">English</a> · <a href="/ru/skills/fist-of-war-ii">Русский</a> · <a href="/de/skills/fist-of-war-ii">Deutsch</a> · <a href="/fr/skills/fist-of-war-ii">Français</a> · <a href="/es/skills/fist-of-war-ii">Español</a> · <a href="/pt/skills/fist-of-war-ii">Português</a> · <a href="/ko/skills/fist-of-war-ii">한국어</a> · <a href="/tw/skills/fist-of-war-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>フィストオブウォー II</h1><p>プレイヤー自らによって使用されるスラムをサポートし、数秒ごとに強力な先祖の加護を付与する。</p><ul><li>サポートされたスキルによるアタックは先祖の加護を受ける。4秒に一度だけ起きる</li></ul><h3>フィストオブウォー IIについて</h3><p>フィストオブウォー IIは Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：3。 314個中19個のスキルに対応します。</p><h3>このサポートの他のティア</h3><p><a href="/ja/skills/fist-of-war-i">フィストオブウォー I</a> · <a href="/ja/skills/fist-of-war-iii">フィストオブウォー III</a></p><h3>おすすめのスキル</h3><p><a href="/ja/skills/earthquake">アースクエイク</a> · <a href="/ja/skills/falling-thunder">フォーリングサンダー</a> · <a href="/ja/skills/forge-hammer">フォージハンマー</a> · <a href="/ja/skills/furious-slam">フューリアススラム</a> · <a href="/ja/skills/hammer-of-the-gods">ハンマーオブゴッド</a> · <a href="/ja/skills/leap-slam">リープスラム</a> · <a href="/ja/skills/pounce">パウンス</a> · <a href="/ja/skills/rolling-slam">ローリングスラム</a> · <a href="/ja/skills/stampede">スタンピード</a> · <a href="/ja/skills/supercharged-slam">スーパーチャージドスラム</a> · <a href="/ja/skills/thunderous-leap">サンダラスリープ</a> · <a href="/ja/skills/vaulting-impact">ヴォルティングインパクト</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/fist-of-war-ii">English</a> · <a href="/ru/skills/fist-of-war-ii">Русский</a> · <a href="/de/skills/fist-of-war-ii">Deutsch</a> · <a href="/fr/skills/fist-of-war-ii">Français</a> · <a href="/es/skills/fist-of-war-ii">Español</a> · <a href="/pt/skills/fist-of-war-ii">Português</a> · <a href="/tr/skills/fist-of-war-ii">Türkçe</a> · <a href="/ko/skills/fist-of-war-ii">한국어</a> · <a href="/tw/skills/fist-of-war-ii">繁體中文</a> · <a href="/th/skills/fist-of-war-ii">ไทย</a></p></main></div>
   </body>
 </html>

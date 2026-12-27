@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Doomfletch</h1><p>Composite Bow · Bow</p><ul><li>Physical Damage: 26–43</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.2</li><li>Requires: level 22, Dexterity 41</li></ul><ul><li>Adds (5-7) to (10-12) Physical Damage</li><li>+10 to Dexterity</li><li>(30-50)% increased Mana Regeneration Rate</li><li>Attacks with this Weapon Gain 100% of Physical damage as extra damage of each Element</li></ul><h3>About Doomfletch</h3><p>Doomfletch is a unique item in Path of Exile 2 based on Composite Bow, type: Bow. Requires: level 22, Dexterity 41. Can be reforged on the Verisium Anvil.</p><h3>Item base</h3><p><a href="/items/FourBow5">Composite Bow</a></p><h3>Other uniques: Bow</h3><p><a href="/items/unique-death_s_harp">Death's Harp</a> · <a href="/items/unique-splinterheart">Splinterheart</a> · <a href="/items/unique-ironbound">Ironbound</a> · <a href="/items/unique-quill_rain">Quill Rain</a> · <a href="/items/unique-slivertongue">Slivertongue</a> · <a href="/items/unique-widowhail">Widowhail</a> · <a href="/items/unique-fairgraves_curse">Fairgraves' Curse</a> · <a href="/items/unique-the_flame_of_hope">The Flame of Hope</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-doomfletch">Русский</a></p></main></div>

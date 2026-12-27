@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/splintering-ice" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/splintering-ice" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/splintering-ice" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/splintering-ice" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/splintering-ice" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/splintering-ice" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/splintering-ice" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/splintering-ice" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/splintering-ice" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Zersplitterndes Eis (Splintering Ice)","item":"https://poe2lab.net/de/skills/splintering-ice"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Zersplitterndes Eis</h1><p>Unterstützt Fertigkeiten, die Eiskristalle erzeugen, wodurch die Eiskristalle die passenden Eisfragmente auslösen, wenn sie Leben verlieren.</p><ul><li>Von unterstützten Fertigkeiten erzeugte Eiskristalle lösen für jedes 10 Leben, das sie verlieren, ein Eisfragment aus</li></ul><h3>Über Zersplitterndes Eis</h3><p>Zersplitterndes Eis ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 1. Passt zu 3 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/frost-wall">Frostmauer</a> · <a href="/de/skills/frozen-locus">Gefrorener Locus</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/splintering-ice">English</a> · <a href="/ru/skills/splintering-ice">Русский</a> · <a href="/fr/skills/splintering-ice">Français</a> · <a href="/es/skills/splintering-ice">Español</a> · <a href="/pt/skills/splintering-ice">Português</a> · <a href="/ko/skills/splintering-ice">한국어</a> · <a href="/ja/skills/splintering-ice">日本語</a> · <a href="/tw/skills/splintering-ice">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Zersplitterndes Eis</h1><p>Unterstützt Fertigkeiten, die Eiskristalle erzeugen, wodurch die Eiskristalle die passenden Eisfragmente auslösen, wenn sie Leben verlieren.</p><ul><li>Von unterstützten Fertigkeiten erzeugte Eiskristalle lösen für jedes 10 Leben, das sie verlieren, ein Eisfragment aus</li></ul><h3>Über Zersplitterndes Eis</h3><p>Zersplitterndes Eis ist eine Unterstützungsgemme in Path of Exile 2. Stufe der Unterstützungsgemme: 1. Passt zu 3 von 314 Fertigkeiten.</p><h3>Empfohlen für Fertigkeiten</h3><p><a href="/de/skills/frost-wall">Frostmauer</a> · <a href="/de/skills/frozen-locus">Gefrorener Locus</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/splintering-ice">English</a> · <a href="/ru/skills/splintering-ice">Русский</a> · <a href="/fr/skills/splintering-ice">Français</a> · <a href="/es/skills/splintering-ice">Español</a> · <a href="/pt/skills/splintering-ice">Português</a> · <a href="/tr/skills/splintering-ice">Türkçe</a> · <a href="/ko/skills/splintering-ice">한국어</a> · <a href="/ja/skills/splintering-ice">日本語</a> · <a href="/tw/skills/splintering-ice">繁體中文</a> · <a href="/th/skills/splintering-ice">ไทย</a></p></main></div>
   </body>
 </html>

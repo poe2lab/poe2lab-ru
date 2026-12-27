@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/considered-casting" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/considered-casting" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/considered-casting" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/considered-casting" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/considered-casting" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/considered-casting" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/considered-casting" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/considered-casting" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/considered-casting" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Considered Casting","item":"https://poe2lab.net/skills/considered-casting"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Considered Casting</h1><p>Supports Spell Skills that Hit and you cast yourself, boosting damage at the cost of Cast Speed.</p><ul><li>Supported Spell Skills have 15% less Cast Speed</li><li>Supported Spells deal 35% more Damage</li></ul><h3>About Considered Casting</h3><p>Considered Casting is a support gem in Path of Exile 2. Support gem level: 2. Fits 63 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/bone-cage">Bone Cage</a> · <a href="/skills/bonestorm">Bonestorm</a> · <a href="/skills/comet">Comet</a> · <a href="/skills/contagion">Contagion</a> · <a href="/skills/detonate-dead">Detonate Dead</a> · <a href="/skills/detonate-living">Detonate Living</a> · <a href="/skills/ember-fusillade">Ember Fusillade</a> · <a href="/skills/essence-drain">Essence Drain</a> · <a href="/skills/eye-of-winter">Eye of Winter</a> · <a href="/skills/firestorm">Firestorm</a> · <a href="/skills/frost-bomb">Frost Bomb</a> · <a href="/skills/frost-darts">Frost Darts</a> · <a href="/skills/frostbolt">Frostbolt</a> · <a href="/skills/frostflame-nova">Frostflame Nova</a> · <a href="/skills/hexblast">Hexblast</a> · <a href="/skills/ice-nova">Ice Nova</a> · <a href="/skills/incinerate">Incinerate</a> · <a href="/skills/lightning-conduit">Lightning Conduit</a> · <a href="/skills/living-bomb">Living Bomb</a> · <a href="/skills/orb-of-storms">Orb of Storms</a> · <a href="/skills/snap">Snap</a> · <a href="/skills/soul-extraction">Soul Extraction</a> · <a href="/skills/spark">Spark</a> · <a href="/skills/thrashing-vines">Thrashing Vines</a> · <a href="/skills/tornado">Tornado</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/considered-casting">Русский</a> · <a href="/de/skills/considered-casting">Deutsch</a> · <a href="/fr/skills/considered-casting">Français</a> · <a href="/es/skills/considered-casting">Español</a> · <a href="/pt/skills/considered-casting">Português</a> · <a href="/ko/skills/considered-casting">한국어</a> · <a href="/ja/skills/considered-casting">日本語</a> · <a href="/tw/skills/considered-casting">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Considered Casting</h1><p>Supports Spell Skills that Hit and you cast yourself, boosting damage at the cost of Cast Speed.</p><ul><li>Supported Spell Skills have 15% less Cast Speed</li><li>Supported Spells deal 35% more Damage</li></ul><h3>About Considered Casting</h3><p>Considered Casting is a support gem in Path of Exile 2. Support gem level: 2. Fits 63 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/bone-cage">Bone Cage</a> · <a href="/skills/bonestorm">Bonestorm</a> · <a href="/skills/comet">Comet</a> · <a href="/skills/contagion">Contagion</a> · <a href="/skills/detonate-dead">Detonate Dead</a> · <a href="/skills/detonate-living">Detonate Living</a> · <a href="/skills/ember-fusillade">Ember Fusillade</a> · <a href="/skills/essence-drain">Essence Drain</a> · <a href="/skills/eye-of-winter">Eye of Winter</a> · <a href="/skills/firestorm">Firestorm</a> · <a href="/skills/frost-bomb">Frost Bomb</a> · <a href="/skills/frost-darts">Frost Darts</a> · <a href="/skills/frostbolt">Frostbolt</a> · <a href="/skills/frostflame-nova">Frostflame Nova</a> · <a href="/skills/hexblast">Hexblast</a> · <a href="/skills/ice-nova">Ice Nova</a> · <a href="/skills/incinerate">Incinerate</a> · <a href="/skills/lightning-conduit">Lightning Conduit</a> · <a href="/skills/living-bomb">Living Bomb</a> · <a href="/skills/orb-of-storms">Orb of Storms</a> · <a href="/skills/snap">Snap</a> · <a href="/skills/soul-extraction">Soul Extraction</a> · <a href="/skills/spark">Spark</a> · <a href="/skills/thrashing-vines">Thrashing Vines</a> · <a href="/skills/tornado">Tornado</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/considered-casting">Русский</a> · <a href="/de/skills/considered-casting">Deutsch</a> · <a href="/fr/skills/considered-casting">Français</a> · <a href="/es/skills/considered-casting">Español</a> · <a href="/pt/skills/considered-casting">Português</a> · <a href="/tr/skills/considered-casting">Türkçe</a> · <a href="/ko/skills/considered-casting">한국어</a> · <a href="/ja/skills/considered-casting">日本語</a> · <a href="/tw/skills/considered-casting">繁體中文</a> · <a href="/th/skills/considered-casting">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/styrns-ferocity" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/styrns-ferocity" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/styrns-ferocity" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/styrns-ferocity" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/styrns-ferocity" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/styrns-ferocity" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/styrns-ferocity" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/styrns-ferocity" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/styrns-ferocity" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Ferocidad de Styrn (Styrn's Ferocity)","item":"https://poe2lab.net/es/skills/styrns-ferocity"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Ferocidad de Styrn</h1><p>Asiste habilidades de escudo que impactan para que esos impactos aplasten a sus objetivos y, además, hace que los impactos físicos infligidos a esos objetivos mientras están aplastados rompan su armadura. </p><ul><li>Las habilidades asistidas aplastan a los objetivos a los que impactan durante 8 segundos</li><li>Los impactos contra los objetivos aplastados por las habilidades asistidas rompen una cantidad de armadura equivalente al 10% del daño físico infligido</li></ul><h3>Sobre Ferocidad de Styrn</h3><p>Ferocidad de Styrn es una asistencia de linaje de Path of Exile 2: una build solo puede tener una de cada. Sirve para 4 de 314 habilidades.</p><h3>Sirve para habilidades</h3><p><a href="/es/skills/fortifying-cry">Grito fortificador</a> · <a href="/es/skills/resonating-shield">Escudo resonante</a> · <a href="/es/skills/shield-charge">Carga con escudo</a> · <a href="/es/skills/shield-wall">Muro protector</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/styrns-ferocity">English</a> · <a href="/ru/skills/styrns-ferocity">Русский</a> · <a href="/de/skills/styrns-ferocity">Deutsch</a> · <a href="/fr/skills/styrns-ferocity">Français</a> · <a href="/pt/skills/styrns-ferocity">Português</a> · <a href="/ko/skills/styrns-ferocity">한국어</a> · <a href="/ja/skills/styrns-ferocity">日本語</a> · <a href="/tw/skills/styrns-ferocity">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Ferocidad de Styrn</h1><p>Asiste habilidades de escudo que impactan para que esos impactos aplasten a sus objetivos y, además, hace que los impactos físicos infligidos a esos objetivos mientras están aplastados rompan su armadura. </p><ul><li>Las habilidades asistidas aplastan a los objetivos a los que impactan durante 8 segundos</li><li>Los impactos contra los objetivos aplastados por las habilidades asistidas rompen una cantidad de armadura equivalente al 10% del daño físico infligido</li></ul><h3>Sobre Ferocidad de Styrn</h3><p>Ferocidad de Styrn es una asistencia de linaje de Path of Exile 2: una build solo puede tener una de cada. Sirve para 4 de 314 habilidades.</p><h3>Sirve para habilidades</h3><p><a href="/es/skills/fortifying-cry">Grito fortificador</a> · <a href="/es/skills/resonating-shield">Escudo resonante</a> · <a href="/es/skills/shield-charge">Carga con escudo</a> · <a href="/es/skills/shield-wall">Muro protector</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/styrns-ferocity">English</a> · <a href="/ru/skills/styrns-ferocity">Русский</a> · <a href="/de/skills/styrns-ferocity">Deutsch</a> · <a href="/fr/skills/styrns-ferocity">Français</a> · <a href="/pt/skills/styrns-ferocity">Português</a> · <a href="/tr/skills/styrns-ferocity">Türkçe</a> · <a href="/ko/skills/styrns-ferocity">한국어</a> · <a href="/ja/skills/styrns-ferocity">日本語</a> · <a href="/tw/skills/styrns-ferocity">繁體中文</a> · <a href="/th/skills/styrns-ferocity">ไทย</a></p></main></div>
   </body>
 </html>

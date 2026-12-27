@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>ลูกศรเกล็ดน้ำแข็ง (Ice Shards) — สกิล — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="ลูกศรเกล็ดน้ำแข็ง (Ice Shards) — สกิล | Path of Exile 2. บรรจุหน้าไม้ของคุณด้วยซองลูกศรน้ำแข็งที่ยิงรัวลงพื้นเพื่อทิ้งเกล็ดน้ำแข็งไว้ที่ตำแหน่งที่กระทบ…" />
+    <link rel="canonical" href="https://poe2lab.net/th/skills/ice-shards" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/ice-shards" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/ice-shards" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/ice-shards" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/ice-shards" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/ice-shards" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/ice-shards" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/ice-shards" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/ice-shards" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/ice-shards" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/ice-shards" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/ice-shards" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/ice-shards" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/th"},{"@type":"ListItem","position":2,"name":"หินสกิล Path of Exile 2","item":"https://poe2lab.net/th/skills"},{"@type":"ListItem","position":3,"name":"ลูกศรเกล็ดน้ำแข็ง (Ice Shards)","item":"https://poe2lab.net/th/skills/ice-shards"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/th/skills/ice-shards" />
+    <meta property="og:locale" content="th_TH" />
+    <meta property="og:title" content="ลูกศรเกล็ดน้ำแข็ง (Ice Shards) — สกิล — PoE 2 | poe2lab" />
+    <meta property="og:description" content="ลูกศรเกล็ดน้ำแข็ง (Ice Shards) — สกิล | Path of Exile 2. บรรจุหน้าไม้ของคุณด้วยซองลูกศรน้ำแข็งที่ยิงรัวลงพื้นเพื่อทิ้งเกล็ดน้ำแข็งไว้ที่ตำแหน่งที่กระทบ…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>ลูกศรเกล็ดน้ำแข็ง</h1><p>บรรจุหน้าไม้ของคุณด้วยซองลูกศรน้ำแข็งที่ยิงรัวลงพื้นเพื่อทิ้งเกล็ดน้ำแข็งไว้ที่ตำแหน่งที่กระทบ ซึ่งจะติดตั้งเสร็จหลังจากระยะเวลาหนึ่ง เมื่อติดตั้งเสร็จแล้ว เกล็ดน้ำแข็งจะระเบิดเมื่อศัตรูเหยียบ โดยยิ่งติดตั้งเสร็จมานานเท่าไรก็ยิ่งสร้างความเสียหายมากขึ้นจนถึงค่าสูงสุด
+การใช้สกิลนี้อีกครั้งจะรีโหลดซองลูกศรนี้</p><ul><li>โจมตี, กระสุน, โพรเจกไทล์, พื้นที่, ทยอยปะทะ, น้ำแข็ง, ช่วงเวลา, พื้นที่อันตราย</li></ul><h3>เกี่ยวกับ ลูกศรเกล็ดน้ำแข็ง</h3><p>ลูกศรเกล็ดน้ำแข็ง เป็นหินสกิลใน Path of Exile 2 สลักจากหินหยาบเลเวล 5 ขึ้นไป หินเสริมที่ใช้ได้: 202 จาก 585</p><h3>หินเสริมแนะนำ</h3><p><a href="/th/skills/ice-bite-i">Ice Bite I</a> · <a href="/th/skills/elemental-armament-i">Elemental Armament I</a> · <a href="/th/skills/fresh-clip">Fresh Clip</a> · <a href="/th/skills/rearm-i">Rearm I</a> · <a href="/th/skills/mobility">Mobility</a> · <a href="/th/skills/cold-exposure">Cold Exposure</a> · <a href="/th/skills/controlled-hazard">Controlled Hazard</a> · <a href="/th/skills/rearm-ii">Rearm II</a> · <a href="/th/skills/cold-mastery">Cold Mastery</a> · <a href="/th/skills/rapid-attacks-ii">Rapid Attacks II</a> · <a href="/th/skills/elemental-armament-ii">Elemental Armament II</a> · <a href="/th/skills/elemental-penetration">Elemental Penetration</a> · <a href="/th/skills/ice-bite-ii">Ice Bite II</a> · <a href="/th/skills/magnified-area-ii">Magnified Area II</a> · <a href="/th/skills/measured-ammo-conservation">Measured Ammo Conservation</a></p><h3>สกิลใกล้เคียง</h3><p><a href="/th/skills/glacial-bolt">ลูกศรธารน้ำแข็ง</a> · <a href="/th/skills/hailstorm-rounds">ลูกศรพายุลูกเห็บ</a> · <a href="/th/skills/artillery-ballista">ป้อมเครื่องยิงปืนใหญ่</a> · <a href="/th/skills/permafrost-bolts">ลูกศรเยือกแข็ง</a> · <a href="/th/skills/siege-ballista">ป้อมเครื่องยิงทลายกำแพง</a> · <a href="/th/skills/siege-cascade">ลูกศรระฟ้า</a> · <a href="/th/skills/stormblast-bolts">ลูกศรอัดวายุ</a> · <a href="/th/skills/explosive-shot">ลูกศรระเบิด</a></p><p><a href="/th">ห้องลองชุด</a> · <a href="/th/tree">ตารางพาสซีฟ</a> · <a href="/th/items">ไอเทม</a> · <a href="/th/runes">อักขระ</a> · <a href="/th/skills">สกิล</a> · <a href="/th/library">บิลด์ผู้เล่น</a> · <a href="/th/atlas">แอตลาส</a> · <a href="/th/about">เกี่ยวกับ</a> · <a href="/th/privacy">ความเป็นส่วนตัว</a> · <a href="/skills/ice-shards">English</a> · <a href="/ru/skills/ice-shards">Русский</a> · <a href="/de/skills/ice-shards">Deutsch</a> · <a href="/fr/skills/ice-shards">Français</a> · <a href="/es/skills/ice-shards">Español</a> · <a href="/pt/skills/ice-shards">Português</a> · <a href="/tr/skills/ice-shards">Türkçe</a> · <a href="/ko/skills/ice-shards">한국어</a> · <a href="/ja/skills/ice-shards">日本語</a> · <a href="/tw/skills/ice-shards">繁體中文</a></p></main></div>
+  </body>
+</html>

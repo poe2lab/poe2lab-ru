@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Shavronne's Satchel</h1><p>Fine Belt · Belt</p><ul><li>Requires: level 61</li></ul><ul><li>Has (1-2) Charm Slot</li><li>Flasks gain (0.25-0.33) charges per Second</li><li>(20-30)% reduced Flask Life Recovery rate</li><li>+(20-30) to Intelligence</li><li>(20-30)% increased Flask Charges gained</li><li>Life Recovery from Flasks also applies to Energy Shield</li></ul><h3>About Shavronne's Satchel</h3><p>Shavronne's Satchel is a unique item in Path of Exile 2 based on Fine Belt, type: Belt. Requires: level 61.</p><h3>Item base</h3><p><a href="/items/FourBelt11">Fine Belt</a></p><h3>Other uniques: Belt</h3><p><a href="/items/unique-darkness_enthroned">Darkness Enthroned</a> · <a href="/items/unique-the_gnashing_sash">The Gnashing Sash</a> · <a href="/items/unique-belmund_s_bandolier">Belmund's Bandolier</a> · <a href="/items/unique-zerphi_s_genesis">Zerphi's Genesis</a> · <a href="/items/unique-cat_o_nine_tails">Cat O' Nine Tails</a> · <a href="/items/unique-ingenuity">Ingenuity</a> · <a href="/items/unique-mageblood">Mageblood</a> · <a href="/items/unique-headhunter">Headhunter</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-shavronne_s_satchel">Русский</a></p></main></div>

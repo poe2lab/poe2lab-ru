@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/mysticism-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/mysticism-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/mysticism-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/mysticism-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/mysticism-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/mysticism-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/mysticism-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/mysticism-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/mysticism-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Mysticisme I (Mysticism I)","item":"https://poe2lab.net/fr/skills/mysticism-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Mysticisme I</h1><p>Modifie les Aptitudes à Effet bénéfique Persistant, vous permettant d'infliger davantage de dégâts avec les Sorts tant que votre Bouclier d'énergie est plein et que l'Aptitude modifiée est active.</p><ul><li>Tant qu'une Aptitude modifiée est active, vous avez Mysticisme tant que votre Bouclier d'énergie est Plein</li></ul><h3>À propos : Mysticisme I</h3><p>Mysticisme I est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 2. Convient à 63 aptitudes sur 314. Ajoute 15 à la réservation d'Esprit.</p><h3>Autres paliers de ce soutien</h3><p><a href="/fr/skills/mysticism-ii">Mysticisme II</a></p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/archmage">Archimage</a> · <a href="/fr/skills/arctic-armour">Armure arctique</a> · <a href="/fr/skills/barkskin">Peau d'écorce</a> · <a href="/fr/skills/barrier-invocation">Évocation de barrière</a> · <a href="/fr/skills/blasphemy">Blasphème</a> · <a href="/fr/skills/blink">Transfert</a> · <a href="/fr/skills/briarpatch">Roncier</a> · <a href="/fr/skills/cast-on-critical">Déclenchement lors de Critiques</a> · <a href="/fr/skills/cast-on-dodge">Déclenchement lors de l'Esquive</a> · <a href="/fr/skills/cast-on-elemental-ailment">Déclenchement lors d'Altérations élémentaires</a> · <a href="/fr/skills/convalescence">Convalescence</a> · <a href="/fr/skills/elemental-conflux">Conflux élémentaire</a> · <a href="/fr/skills/elemental-invocation">Évocation élémentaire</a> · <a href="/fr/skills/eternal-rage">Rage éternelle</a> · <a href="/fr/skills/feral-invocation">Évocation féroce</a> · <a href="/fr/skills/ghost-dance">Danse fantomatique</a> · <a href="/fr/skills/mana-remnants">Reliquats de Mana</a> · <a href="/fr/skills/reapers-invocation">Évocation de Ravageur</a> · <a href="/fr/skills/sacrifice">Sacrifice</a> · <a href="/fr/skills/savage-fury">Fureur sauvage</a> · <a href="/fr/skills/withering-presence">Présence flétrissante</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/mysticism-i">English</a> · <a href="/ru/skills/mysticism-i">Русский</a> · <a href="/de/skills/mysticism-i">Deutsch</a> · <a href="/es/skills/mysticism-i">Español</a> · <a href="/pt/skills/mysticism-i">Português</a> · <a href="/ko/skills/mysticism-i">한국어</a> · <a href="/ja/skills/mysticism-i">日本語</a> · <a href="/tw/skills/mysticism-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Mysticisme I</h1><p>Modifie les Aptitudes à Effet bénéfique Persistant, vous permettant d'infliger davantage de dégâts avec les Sorts tant que votre Bouclier d'énergie est plein et que l'Aptitude modifiée est active.</p><ul><li>Tant qu'une Aptitude modifiée est active, vous avez Mysticisme tant que votre Bouclier d'énergie est Plein</li></ul><h3>À propos : Mysticisme I</h3><p>Mysticisme I est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 2. Convient à 63 aptitudes sur 314. Ajoute 15 à la réservation d'Esprit.</p><h3>Autres paliers de ce soutien</h3><p><a href="/fr/skills/mysticism-ii">Mysticisme II</a></p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/archmage">Archimage</a> · <a href="/fr/skills/arctic-armour">Armure arctique</a> · <a href="/fr/skills/barkskin">Peau d'écorce</a> · <a href="/fr/skills/barrier-invocation">Évocation de barrière</a> · <a href="/fr/skills/blasphemy">Blasphème</a> · <a href="/fr/skills/blink">Transfert</a> · <a href="/fr/skills/briarpatch">Roncier</a> · <a href="/fr/skills/cast-on-critical">Déclenchement lors de Critiques</a> · <a href="/fr/skills/cast-on-dodge">Déclenchement lors de l'Esquive</a> · <a href="/fr/skills/cast-on-elemental-ailment">Déclenchement lors d'Altérations élémentaires</a> · <a href="/fr/skills/convalescence">Convalescence</a> · <a href="/fr/skills/elemental-conflux">Conflux élémentaire</a> · <a href="/fr/skills/elemental-invocation">Évocation élémentaire</a> · <a href="/fr/skills/eternal-rage">Rage éternelle</a> · <a href="/fr/skills/feral-invocation">Évocation féroce</a> · <a href="/fr/skills/ghost-dance">Danse fantomatique</a> · <a href="/fr/skills/mana-remnants">Reliquats de Mana</a> · <a href="/fr/skills/reapers-invocation">Évocation de Ravageur</a> · <a href="/fr/skills/sacrifice">Sacrifice</a> · <a href="/fr/skills/savage-fury">Fureur sauvage</a> · <a href="/fr/skills/withering-presence">Présence flétrissante</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/mysticism-i">English</a> · <a href="/ru/skills/mysticism-i">Русский</a> · <a href="/de/skills/mysticism-i">Deutsch</a> · <a href="/es/skills/mysticism-i">Español</a> · <a href="/pt/skills/mysticism-i">Português</a> · <a href="/tr/skills/mysticism-i">Türkçe</a> · <a href="/ko/skills/mysticism-i">한국어</a> · <a href="/ja/skills/mysticism-i">日本語</a> · <a href="/tw/skills/mysticism-i">繁體中文</a> · <a href="/th/skills/mysticism-i">ไทย</a></p></main></div>
   </body>
 </html>

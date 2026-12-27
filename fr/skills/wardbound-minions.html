@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/wardbound-minions" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/wardbound-minions" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/wardbound-minions" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/wardbound-minions" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/wardbound-minions" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/wardbound-minions" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/wardbound-minions" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/wardbound-minions" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/wardbound-minions" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Créatures assauvegardées (Wardbound Minions)","item":"https://poe2lab.net/fr/skills/wardbound-minions"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Créatures assauvegardées</h1><p>Dépensez toute votre Sauvegarde runique pour invoquer des Lanceurs de sorts assauvegardés Temporaires. Ces Créatures lancent des Sorts infligeant des dégâts de Froid sur les ennemis à proximité.</p><ul><li>Sort, Créature, Froid, Durée</li></ul><h3>À propos : Créatures assauvegardées</h3><p>Créatures assauvegardées est une gemme d'aptitude de Path of Exile 2. Soutiens compatibles : 46 sur 585.</p><h3>Effet de 20% de qualité</h3><ul><li>2 lancements de Sorts avant la dispersion</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/concentrated-area">Zone concentrée</a> · <a href="/fr/skills/prolonged-duration-i">Durée prolongée I</a> · <a href="/fr/skills/minion-instability">Créatures instables</a> · <a href="/fr/skills/infernal-legion-i">Légion infernale I</a> · <a href="/fr/skills/feeding-frenzy-i">Frénésie dévorante I</a> · <a href="/fr/skills/prolonged-duration-ii">Durée prolongée II</a> · <a href="/fr/skills/cold-exposure">Exposition au froid</a> · <a href="/fr/skills/feeding-frenzy-ii">Frénésie dévorante II</a> · <a href="/fr/skills/cold-mastery">Maîtrise du froid</a> · <a href="/fr/skills/cold-attunement">Harmonie avec le froid</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/skyfall">Chute céleste</a> · <a href="/fr/skills/bitter-dead">Morts glaçants</a> · <a href="/fr/skills/grim-pillars">Piliers sinistres</a> · <a href="/fr/skills/eternal-march">Marche éternelle</a> · <a href="/fr/skills/fragments-of-the-past">Fragments du passé</a> · <a href="/fr/skills/frostflame-nova">Nova de givreflamme</a> · <a href="/fr/skills/hollow-shell">Enveloppe creuse</a> · <a href="/fr/skills/refutation">Réfutation</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/wardbound-minions">English</a> · <a href="/ru/skills/wardbound-minions">Русский</a> · <a href="/de/skills/wardbound-minions">Deutsch</a> · <a href="/es/skills/wardbound-minions">Español</a> · <a href="/pt/skills/wardbound-minions">Português</a> · <a href="/ko/skills/wardbound-minions">한국어</a> · <a href="/ja/skills/wardbound-minions">日本語</a> · <a href="/tw/skills/wardbound-minions">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Créatures assauvegardées</h1><p>Dépensez toute votre Sauvegarde runique pour invoquer des Lanceurs de sorts assauvegardés Temporaires. Ces Créatures lancent des Sorts infligeant des dégâts de Froid sur les ennemis à proximité.</p><ul><li>Sort, Créature, Froid, Durée</li></ul><h3>À propos : Créatures assauvegardées</h3><p>Créatures assauvegardées est une gemme d'aptitude de Path of Exile 2. Soutiens compatibles : 46 sur 585.</p><h3>Effet de 20% de qualité</h3><ul><li>2 lancements de Sorts avant la dispersion</li></ul><h3>Soutiens recommandés</h3><p><a href="/fr/skills/concentrated-area">Zone concentrée</a> · <a href="/fr/skills/prolonged-duration-i">Durée prolongée I</a> · <a href="/fr/skills/minion-instability">Créatures instables</a> · <a href="/fr/skills/infernal-legion-i">Légion infernale I</a> · <a href="/fr/skills/feeding-frenzy-i">Frénésie dévorante I</a> · <a href="/fr/skills/prolonged-duration-ii">Durée prolongée II</a> · <a href="/fr/skills/cold-exposure">Exposition au froid</a> · <a href="/fr/skills/feeding-frenzy-ii">Frénésie dévorante II</a> · <a href="/fr/skills/cold-mastery">Maîtrise du froid</a> · <a href="/fr/skills/cold-attunement">Harmonie avec le froid</a></p><h3>Aptitudes similaires</h3><p><a href="/fr/skills/skyfall">Chute céleste</a> · <a href="/fr/skills/bitter-dead">Morts glaçants</a> · <a href="/fr/skills/grim-pillars">Piliers sinistres</a> · <a href="/fr/skills/eternal-march">Marche éternelle</a> · <a href="/fr/skills/fragments-of-the-past">Fragments du passé</a> · <a href="/fr/skills/frostflame-nova">Nova de givreflamme</a> · <a href="/fr/skills/hollow-shell">Enveloppe creuse</a> · <a href="/fr/skills/refutation">Réfutation</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/wardbound-minions">English</a> · <a href="/ru/skills/wardbound-minions">Русский</a> · <a href="/de/skills/wardbound-minions">Deutsch</a> · <a href="/es/skills/wardbound-minions">Español</a> · <a href="/pt/skills/wardbound-minions">Português</a> · <a href="/tr/skills/wardbound-minions">Türkçe</a> · <a href="/ko/skills/wardbound-minions">한국어</a> · <a href="/ja/skills/wardbound-minions">日本語</a> · <a href="/tw/skills/wardbound-minions">繁體中文</a> · <a href="/th/skills/wardbound-minions">ไทย</a></p></main></div>
   </body>
 </html>

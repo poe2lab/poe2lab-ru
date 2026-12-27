@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/font-of-anger" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/font-of-anger" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/font-of-anger" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/font-of-anger" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/font-of-anger" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/font-of-anger" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/font-of-anger" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/font-of-anger" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/font-of-anger" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Fuente de ira (Font of Anger)","item":"https://poe2lab.net/es/skills/font-of-anger"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Fuente de ira</h1><p>Asiste habilidades que crean tótems. Los tótems creados por las habilidades asistidas generan una Fuente de ira que otorga daño de fuego extra a los aliados cercanos.</p><ul><li>Los tótems creados por las habilidades asistidas crean una Fuente de ira que tiene un radio de 4 metros / Los aliados que están en las fuentes de ira ganan el 15% del daño como daño de fuego extra con ataques</li></ul><h3>Sobre Fuente de ira</h3><p>Fuente de ira es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 1. Sirve para 7 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/artillery-ballista">Balista de artillería</a> · <a href="/es/skills/mortar-cannon">Cañón de mortero</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/font-of-anger">English</a> · <a href="/ru/skills/font-of-anger">Русский</a> · <a href="/de/skills/font-of-anger">Deutsch</a> · <a href="/fr/skills/font-of-anger">Français</a> · <a href="/pt/skills/font-of-anger">Português</a> · <a href="/ko/skills/font-of-anger">한국어</a> · <a href="/ja/skills/font-of-anger">日本語</a> · <a href="/tw/skills/font-of-anger">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Fuente de ira</h1><p>Asiste habilidades que crean tótems. Los tótems creados por las habilidades asistidas generan una Fuente de ira que otorga daño de fuego extra a los aliados cercanos.</p><ul><li>Los tótems creados por las habilidades asistidas crean una Fuente de ira que tiene un radio de 4 metros / Los aliados que están en las fuentes de ira ganan el 15% del daño como daño de fuego extra con ataques</li></ul><h3>Sobre Fuente de ira</h3><p>Fuente de ira es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 1. Sirve para 7 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/artillery-ballista">Balista de artillería</a> · <a href="/es/skills/mortar-cannon">Cañón de mortero</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/font-of-anger">English</a> · <a href="/ru/skills/font-of-anger">Русский</a> · <a href="/de/skills/font-of-anger">Deutsch</a> · <a href="/fr/skills/font-of-anger">Français</a> · <a href="/pt/skills/font-of-anger">Português</a> · <a href="/tr/skills/font-of-anger">Türkçe</a> · <a href="/ko/skills/font-of-anger">한국어</a> · <a href="/ja/skills/font-of-anger">日本語</a> · <a href="/tw/skills/font-of-anger">繁體中文</a> · <a href="/th/skills/font-of-anger">ไทย</a></p></main></div>
   </body>
 </html>

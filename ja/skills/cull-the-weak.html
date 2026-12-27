@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/cull-the-weak" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/cull-the-weak" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/cull-the-weak" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/cull-the-weak" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/cull-the-weak" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/cull-the-weak" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/cull-the-weak" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/cull-the-weak" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/cull-the-weak" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"カルザウィーク (Cull The Weak)","item":"https://poe2lab.net/ja/skills/cull-the-weak"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>カルザウィーク</h1><p>敵に向かってダッシュして突き刺し、ライフが十分に低い敵をカリングする。対象をカリングした場合、範囲内の他のカリング可能な対象に向かってダッシュし、追加のストライクを行う。このストライクで敵を倒すごとにフレンジーチャージを1個獲得し、レアリティの高いモンスターからは追加のチャージを獲得する。周囲のカリング可能な敵は強調表示される。</p><ul><li>アタック, 近接, ストライク, 範囲効果</li><li>レベル20のコスト：マナ 42</li></ul><h3>カルザウィークについて</h3><p>カルザウィークは Path of Exile 2 のスキルジェムです。 レベル3以上のジェムの原石からカットできます。 対応サポート：585個中245個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>武器ダメージ</th><th>マナ</th></tr><tr><td>1</td><td>90%</td><td>6</td></tr><tr><td>5</td><td>128%</td><td>10</td></tr><tr><td>10</td><td>172%</td><td>17</td></tr><tr><td>15</td><td>220%</td><td>28</td></tr><tr><td>20</td><td>281%</td><td>42</td></tr></table><h3>品質20%の効果</h3><ul><li>20%の確率でチャージを追加で1個獲得する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/charge-profusion-i">チャージ追加付与 I</a> · <a href="/ja/skills/rapid-attacks-i">アタックスピード増加 I</a> · <a href="/ja/skills/behead-i">首狩り I</a> · <a href="/ja/skills/lunar-bombardment">月の爆撃</a> · <a href="/ja/skills/bounty">バウンティ</a> · <a href="/ja/skills/tear">追い裂き</a> · <a href="/ja/skills/behead-ii">首狩り II</a> · <a href="/ja/skills/ancestral-call-i">アンセストラルコール I</a> · <a href="/ja/skills/ancestral-call-ii">アンセストラルコール II</a> · <a href="/ja/skills/charge-profusion-ii">チャージ追加付与 II</a> · <a href="/ja/skills/rage-iii">憤怒 III</a> · <a href="/ja/skills/thrill-of-the-kill-i">スリルオブキル I</a> · <a href="/ja/skills/thrill-of-the-kill-ii">スリルオブキル II</a> · <a href="/ja/skills/rapid-attacks-ii">アタックスピード増加 II</a> · <a href="/ja/skills/hit-and-run">ヒットエンドラン</a></p><h3>似たスキル</h3><p><a href="/ja/skills/blood-hunt">ブラッドハント</a> · <a href="/ja/skills/disengage">ディスエンゲージ</a> · <a href="/ja/skills/fangs-of-frost">ファングオブフロスト</a> · <a href="/ja/skills/primal-strikes">プライマルストライク</a> · <a href="/ja/skills/rake">レーキ</a> · <a href="/ja/skills/rapid-assault">ラピッドアサルト</a> · <a href="/ja/skills/whirling-slash">ワーリングスラッシュ</a> · <a href="/ja/skills/elemental-sundering">エレメンタルサンダーリング</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/cull-the-weak">English</a> · <a href="/ru/skills/cull-the-weak">Русский</a> · <a href="/de/skills/cull-the-weak">Deutsch</a> · <a href="/fr/skills/cull-the-weak">Français</a> · <a href="/es/skills/cull-the-weak">Español</a> · <a href="/pt/skills/cull-the-weak">Português</a> · <a href="/ko/skills/cull-the-weak">한국어</a> · <a href="/tw/skills/cull-the-weak">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>カルザウィーク</h1><p>敵に向かってダッシュして突き刺し、ライフが十分に低い敵をカリングする。対象をカリングした場合、範囲内の他のカリング可能な対象に向かってダッシュし、追加のストライクを行う。このストライクで敵を倒すごとにフレンジーチャージを1個獲得し、レアリティの高いモンスターからは追加のチャージを獲得する。周囲のカリング可能な敵は強調表示される。</p><ul><li>アタック, 近接, ストライク, 範囲効果</li><li>レベル20のコスト：マナ 42</li></ul><h3>カルザウィークについて</h3><p>カルザウィークは Path of Exile 2 のスキルジェムです。 レベル3以上のジェムの原石からカットできます。 対応サポート：585個中245個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>武器ダメージ</th><th>マナ</th></tr><tr><td>1</td><td>90%</td><td>6</td></tr><tr><td>5</td><td>128%</td><td>10</td></tr><tr><td>10</td><td>172%</td><td>17</td></tr><tr><td>15</td><td>220%</td><td>28</td></tr><tr><td>20</td><td>281%</td><td>42</td></tr></table><h3>品質20%の効果</h3><ul><li>20%の確率でチャージを追加で1個獲得する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/charge-profusion-i">チャージ追加付与 I</a> · <a href="/ja/skills/rapid-attacks-i">アタックスピード増加 I</a> · <a href="/ja/skills/behead-i">首狩り I</a> · <a href="/ja/skills/lunar-bombardment">月の爆撃</a> · <a href="/ja/skills/bounty">バウンティ</a> · <a href="/ja/skills/tear">追い裂き</a> · <a href="/ja/skills/behead-ii">首狩り II</a> · <a href="/ja/skills/ancestral-call-i">アンセストラルコール I</a> · <a href="/ja/skills/ancestral-call-ii">アンセストラルコール II</a> · <a href="/ja/skills/charge-profusion-ii">チャージ追加付与 II</a> · <a href="/ja/skills/rage-iii">憤怒 III</a> · <a href="/ja/skills/thrill-of-the-kill-i">スリルオブキル I</a> · <a href="/ja/skills/thrill-of-the-kill-ii">スリルオブキル II</a> · <a href="/ja/skills/rapid-attacks-ii">アタックスピード増加 II</a> · <a href="/ja/skills/hit-and-run">ヒットエンドラン</a></p><h3>似たスキル</h3><p><a href="/ja/skills/blood-hunt">ブラッドハント</a> · <a href="/ja/skills/disengage">ディスエンゲージ</a> · <a href="/ja/skills/fangs-of-frost">ファングオブフロスト</a> · <a href="/ja/skills/primal-strikes">プライマルストライク</a> · <a href="/ja/skills/rake">レーキ</a> · <a href="/ja/skills/rapid-assault">ラピッドアサルト</a> · <a href="/ja/skills/whirling-slash">ワーリングスラッシュ</a> · <a href="/ja/skills/elemental-sundering">エレメンタルサンダーリング</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/cull-the-weak">English</a> · <a href="/ru/skills/cull-the-weak">Русский</a> · <a href="/de/skills/cull-the-weak">Deutsch</a> · <a href="/fr/skills/cull-the-weak">Français</a> · <a href="/es/skills/cull-the-weak">Español</a> · <a href="/pt/skills/cull-the-weak">Português</a> · <a href="/tr/skills/cull-the-weak">Türkçe</a> · <a href="/ko/skills/cull-the-weak">한국어</a> · <a href="/tw/skills/cull-the-weak">繁體中文</a> · <a href="/th/skills/cull-the-weak">ไทย</a></p></main></div>
   </body>
 </html>

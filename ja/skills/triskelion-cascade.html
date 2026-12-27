@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/triskelion-cascade" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/triskelion-cascade" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/triskelion-cascade" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/triskelion-cascade" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"トリスケリオン・カスケード (Triskelion Cascade)","item":"https://poe2lab.net/ja/skills/triskelion-cascade"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>トリスケリオン・カスケード</h1><p>トリスケリオンの炎の力を取り込み、ルーンワードをコストとして、次にプレイヤーがキャストするカスケード可能スペルを強化する。強化されたスペルはプレイヤーの位置を中心にして発動し、プレイヤーの周囲6個のエリアにトリスケリオンの模様上にカスケードする。</p><ul><li>スペル, バフ</li></ul><h3>トリスケリオン・カスケードについて</h3><p>トリスケリオン・カスケードは Path of Exile 2 のスキルジェムです。 対応サポート：585個中36個。</p><h3>品質20%の効果</h3><ul><li>強化されたスキルはダメージが10%上昇する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/cooldown-recovery-i">クールダウン解消 I</a> · <a href="/ja/skills/rapid-casting-i">キャストスピード増加 I</a> · <a href="/ja/skills/second-wind-i">セカンドウィンド I</a> · <a href="/ja/skills/efficiency-i">コスト軽減 I</a> · <a href="/ja/skills/efficiency-ii">コスト軽減 II</a> · <a href="/ja/skills/rapid-casting-ii">キャストスピード増加 II</a> · <a href="/ja/skills/cooldown-recovery-ii">クールダウン解消 II</a></p><h3>似たスキル</h3><p><a href="/ja/skills/hollow-shell">ホロウシェル</a> · <a href="/ja/skills/refutation">リフュテーション</a> · <a href="/ja/skills/animus-exchange">アニムスエクスチェンジ</a> · <a href="/ja/skills/bitter-dead">ビターデッド</a> · <a href="/ja/skills/detonate-living">デトネートリビング</a> · <a href="/ja/skills/eternal-march">エターナルマーチ</a> · <a href="/ja/skills/frostflame-nova">フロストフレイムノヴァ</a> · <a href="/ja/skills/grim-pillars">グリムピラー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/triskelion-cascade">English</a> · <a href="/ru/skills/triskelion-cascade">Русский</a> · <a href="/de/skills/triskelion-cascade">Deutsch</a> · <a href="/fr/skills/triskelion-cascade">Français</a> · <a href="/es/skills/triskelion-cascade">Español</a> · <a href="/pt/skills/triskelion-cascade">Português</a> · <a href="/ko/skills/triskelion-cascade">한국어</a> · <a href="/tw/skills/triskelion-cascade">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>トリスケリオン・カスケード</h1><p>トリスケリオンの炎の力を取り込み、ルーンワードをコストとして、次にプレイヤーがキャストするカスケード可能スペルを強化する。強化されたスペルはプレイヤーの位置を中心にして発動し、プレイヤーの周囲6個のエリアにトリスケリオンの模様上にカスケードする。</p><ul><li>スペル, バフ</li></ul><h3>トリスケリオン・カスケードについて</h3><p>トリスケリオン・カスケードは Path of Exile 2 のスキルジェムです。 対応サポート：585個中36個。</p><h3>品質20%の効果</h3><ul><li>強化されたスキルはダメージが10%上昇する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/cooldown-recovery-i">クールダウン解消 I</a> · <a href="/ja/skills/rapid-casting-i">キャストスピード増加 I</a> · <a href="/ja/skills/second-wind-i">セカンドウィンド I</a> · <a href="/ja/skills/efficiency-i">コスト軽減 I</a> · <a href="/ja/skills/efficiency-ii">コスト軽減 II</a> · <a href="/ja/skills/rapid-casting-ii">キャストスピード増加 II</a> · <a href="/ja/skills/cooldown-recovery-ii">クールダウン解消 II</a></p><h3>似たスキル</h3><p><a href="/ja/skills/hollow-shell">ホロウシェル</a> · <a href="/ja/skills/refutation">リフュテーション</a> · <a href="/ja/skills/animus-exchange">アニムスエクスチェンジ</a> · <a href="/ja/skills/bitter-dead">ビターデッド</a> · <a href="/ja/skills/detonate-living">デトネートリビング</a> · <a href="/ja/skills/eternal-march">エターナルマーチ</a> · <a href="/ja/skills/frostflame-nova">フロストフレイムノヴァ</a> · <a href="/ja/skills/grim-pillars">グリムピラー</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/triskelion-cascade">English</a> · <a href="/ru/skills/triskelion-cascade">Русский</a> · <a href="/de/skills/triskelion-cascade">Deutsch</a> · <a href="/fr/skills/triskelion-cascade">Français</a> · <a href="/es/skills/triskelion-cascade">Español</a> · <a href="/pt/skills/triskelion-cascade">Português</a> · <a href="/tr/skills/triskelion-cascade">Türkçe</a> · <a href="/ko/skills/triskelion-cascade">한국어</a> · <a href="/tw/skills/triskelion-cascade">繁體中文</a> · <a href="/th/skills/triskelion-cascade">ไทย</a></p></main></div>
   </body>
 </html>

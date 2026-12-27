@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/combo-finisher-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/combo-finisher-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/combo-finisher-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/combo-finisher-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/combo-finisher-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/combo-finisher-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/combo-finisher-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/combo-finisher-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/combo-finisher-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"연계 마무리 I (Combo Finisher I)","item":"https://poe2lab.net/ko/skills/combo-finisher-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>연계 마무리 I</h1><p>직접 사용하는 근접 공격에 적용됩니다. 보조 대상 스킬은 연계가 충분히 축적될 때까지 사용할 수 없지만, 주는 피해가 증가합니다. 이미 연계되는 스킬에는 적용되지 않습니다.</p><ul><li>보조 대상 스킬로 주는 피해 40% 증폭</li><li>보조 대상 스킬을 사용하려면 연계 6 필요</li></ul><h3>연계 마무리 I 정보</h3><p>연계 마무리 I — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 1. 스킬 314개 중 66개와 호환됩니다.</p><h3>이 보조의 다른 단계</h3><p><a href="/ko/skills/combo-finisher-ii">연계 마무리 II</a></p><h3>추천 스킬</h3><p><a href="/ko/skills/falling-thunder">떨어지는 천둥</a> · <a href="/ko/skills/flicker-strike">점멸 타격</a> · <a href="/ko/skills/glacial-cascade">빙하 폭포</a> · <a href="/ko/skills/vaulting-impact">뜀틀 충격</a> · <a href="/ko/skills/worldcutter">세계절단자</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/combo-finisher-i">English</a> · <a href="/ru/skills/combo-finisher-i">Русский</a> · <a href="/de/skills/combo-finisher-i">Deutsch</a> · <a href="/fr/skills/combo-finisher-i">Français</a> · <a href="/es/skills/combo-finisher-i">Español</a> · <a href="/pt/skills/combo-finisher-i">Português</a> · <a href="/ja/skills/combo-finisher-i">日本語</a> · <a href="/tw/skills/combo-finisher-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>연계 마무리 I</h1><p>직접 사용하는 근접 공격에 적용됩니다. 보조 대상 스킬은 연계가 충분히 축적될 때까지 사용할 수 없지만, 주는 피해가 증가합니다. 이미 연계되는 스킬에는 적용되지 않습니다.</p><ul><li>보조 대상 스킬로 주는 피해 40% 증폭</li><li>보조 대상 스킬을 사용하려면 연계 6 필요</li></ul><h3>연계 마무리 I 정보</h3><p>연계 마무리 I — Path of Exile 2의 보조 젬입니다. 보조 젬 레벨: 1. 스킬 314개 중 66개와 호환됩니다.</p><h3>이 보조의 다른 단계</h3><p><a href="/ko/skills/combo-finisher-ii">연계 마무리 II</a></p><h3>추천 스킬</h3><p><a href="/ko/skills/falling-thunder">떨어지는 천둥</a> · <a href="/ko/skills/flicker-strike">점멸 타격</a> · <a href="/ko/skills/glacial-cascade">빙하 폭포</a> · <a href="/ko/skills/vaulting-impact">뜀틀 충격</a> · <a href="/ko/skills/worldcutter">세계절단자</a></p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/combo-finisher-i">English</a> · <a href="/ru/skills/combo-finisher-i">Русский</a> · <a href="/de/skills/combo-finisher-i">Deutsch</a> · <a href="/fr/skills/combo-finisher-i">Français</a> · <a href="/es/skills/combo-finisher-i">Español</a> · <a href="/pt/skills/combo-finisher-i">Português</a> · <a href="/tr/skills/combo-finisher-i">Türkçe</a> · <a href="/ja/skills/combo-finisher-i">日本語</a> · <a href="/tw/skills/combo-finisher-i">繁體中文</a> · <a href="/th/skills/combo-finisher-i">ไทย</a></p></main></div>
   </body>
 </html>

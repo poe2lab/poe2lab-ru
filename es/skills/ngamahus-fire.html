@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/ngamahus-fire" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/ngamahus-fire" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/ngamahus-fire" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/ngamahus-fire" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/ngamahus-fire" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/ngamahus-fire" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/ngamahus-fire" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/ngamahus-fire" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/ngamahus-fire" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Fuego de Ngamahu (Ngamahu's Fire)","item":"https://poe2lab.net/es/skills/ngamahus-fire"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Fuego de Ngamahu</h1><p>Asiste hechizos de fuego que usas tú mismo para que consuma una carga de aguante, si es posible, para proporcionar una potenciación ancestral poderosa.</p><ul><li>Los hechizos de fuego asistidos consumen una carga de aguante para fortalecerse ancestralmente</li></ul><h3>Sobre Fuego de Ngamahu</h3><p>Fuego de Ngamahu es una asistencia de linaje de Path of Exile 2: una build solo puede tener una de cada. Sirve para 11 de 314 habilidades.</p><h3>Sirve para habilidades</h3><p><a href="/es/skills/detonate-dead">Detonar muertos</a> · <a href="/es/skills/ember-fusillade">Ráfaga de brasas</a> · <a href="/es/skills/fireball">Bola de fuego</a> · <a href="/es/skills/firestorm">Tormenta de fuego</a> · <a href="/es/skills/flame-wall">Muro de fuego</a> · <a href="/es/skills/flameblast">Explosión de llamas</a> · <a href="/es/skills/frostflame-nova">Nova de llamas heladas</a> · <a href="/es/skills/incinerate">Incinerar</a> · <a href="/es/skills/living-bomb">Bomba viviente</a> · <a href="/es/skills/snap">Ruptura</a> · <a href="/es/skills/volcano">Volcán</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/ngamahus-fire">English</a> · <a href="/ru/skills/ngamahus-fire">Русский</a> · <a href="/de/skills/ngamahus-fire">Deutsch</a> · <a href="/fr/skills/ngamahus-fire">Français</a> · <a href="/pt/skills/ngamahus-fire">Português</a> · <a href="/ko/skills/ngamahus-fire">한국어</a> · <a href="/ja/skills/ngamahus-fire">日本語</a> · <a href="/tw/skills/ngamahus-fire">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Fuego de Ngamahu</h1><p>Asiste hechizos de fuego que usas tú mismo para que consuma una carga de aguante, si es posible, para proporcionar una potenciación ancestral poderosa.</p><ul><li>Los hechizos de fuego asistidos consumen una carga de aguante para fortalecerse ancestralmente</li></ul><h3>Sobre Fuego de Ngamahu</h3><p>Fuego de Ngamahu es una asistencia de linaje de Path of Exile 2: una build solo puede tener una de cada. Sirve para 11 de 314 habilidades.</p><h3>Sirve para habilidades</h3><p><a href="/es/skills/detonate-dead">Detonar muertos</a> · <a href="/es/skills/ember-fusillade">Ráfaga de brasas</a> · <a href="/es/skills/fireball">Bola de fuego</a> · <a href="/es/skills/firestorm">Tormenta de fuego</a> · <a href="/es/skills/flame-wall">Muro de fuego</a> · <a href="/es/skills/flameblast">Explosión de llamas</a> · <a href="/es/skills/frostflame-nova">Nova de llamas heladas</a> · <a href="/es/skills/incinerate">Incinerar</a> · <a href="/es/skills/living-bomb">Bomba viviente</a> · <a href="/es/skills/snap">Ruptura</a> · <a href="/es/skills/volcano">Volcán</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/ngamahus-fire">English</a> · <a href="/ru/skills/ngamahus-fire">Русский</a> · <a href="/de/skills/ngamahus-fire">Deutsch</a> · <a href="/fr/skills/ngamahus-fire">Français</a> · <a href="/pt/skills/ngamahus-fire">Português</a> · <a href="/tr/skills/ngamahus-fire">Türkçe</a> · <a href="/ko/skills/ngamahus-fire">한국어</a> · <a href="/ja/skills/ngamahus-fire">日本語</a> · <a href="/tw/skills/ngamahus-fire">繁體中文</a> · <a href="/th/skills/ngamahus-fire">ไทย</a></p></main></div>
   </body>
 </html>

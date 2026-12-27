@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/lifetap" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/lifetap" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/lifetap" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/lifetap" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/lifetap" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/lifetap" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/lifetap" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/lifetap" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/lifetap" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Transfusión de vida (Lifetap)","item":"https://poe2lab.net/es/skills/lifetap"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Transfusión de vida</h1><p>Asiste cualquier habilidad para convertir su costo de maná en un costo de vida. No puede asistir habilidades que reserven espíritu.</p><ul><li>Los costos de maná de las habilidades asistidas se convierten en costos de vida</li></ul><h3>Sobre Transfusión de vida</h3><p>Transfusión de vida es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 243 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/barrage">Aluvión</a> · <a href="/es/skills/blood-hunt">Cacería de sangre</a> · <a href="/es/skills/bloodhounds-mark">Señal del sabueso</a> · <a href="/es/skills/contingency-plan">Plan de contingencia</a> · <a href="/es/skills/cross-slash">Corte cruzado</a> · <a href="/es/skills/echoing-strikes">Golpes resonantes</a> · <a href="/es/skills/eclipse">Eclipse</a> · <a href="/es/skills/electrocuting-arrow">Flecha paralizante</a> · <a href="/es/skills/emergency-reload">Recarga de emergencia</a> · <a href="/es/skills/ferocious-roar">Rugido feroz</a> · <a href="/es/skills/hand-of-chayula">Mano de Chayula</a> · <a href="/es/skills/infernal-cry">Grito infernal</a> · <a href="/es/skills/intimidate">Intimidación</a> · <a href="/es/skills/mantra-of-destruction">Mantra de destrucción</a> · <a href="/es/skills/seismic-cry">Grito sísmico</a> · <a href="/es/skills/snipers-mark">Señal del tirador</a> · <a href="/es/skills/soul-offering">Ofrenda de almas</a> · <a href="/es/skills/tornado">Tornado</a> · <a href="/es/skills/whispers-of-the-damned">Susurros de los condenados</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/lifetap">English</a> · <a href="/ru/skills/lifetap">Русский</a> · <a href="/de/skills/lifetap">Deutsch</a> · <a href="/fr/skills/lifetap">Français</a> · <a href="/pt/skills/lifetap">Português</a> · <a href="/ko/skills/lifetap">한국어</a> · <a href="/ja/skills/lifetap">日本語</a> · <a href="/tw/skills/lifetap">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Transfusión de vida</h1><p>Asiste cualquier habilidad para convertir su costo de maná en un costo de vida. No puede asistir habilidades que reserven espíritu.</p><ul><li>Los costos de maná de las habilidades asistidas se convierten en costos de vida</li></ul><h3>Sobre Transfusión de vida</h3><p>Transfusión de vida es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 243 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/barrage">Aluvión</a> · <a href="/es/skills/blood-hunt">Cacería de sangre</a> · <a href="/es/skills/bloodhounds-mark">Señal del sabueso</a> · <a href="/es/skills/contingency-plan">Plan de contingencia</a> · <a href="/es/skills/cross-slash">Corte cruzado</a> · <a href="/es/skills/echoing-strikes">Golpes resonantes</a> · <a href="/es/skills/eclipse">Eclipse</a> · <a href="/es/skills/electrocuting-arrow">Flecha paralizante</a> · <a href="/es/skills/emergency-reload">Recarga de emergencia</a> · <a href="/es/skills/ferocious-roar">Rugido feroz</a> · <a href="/es/skills/hand-of-chayula">Mano de Chayula</a> · <a href="/es/skills/infernal-cry">Grito infernal</a> · <a href="/es/skills/intimidate">Intimidación</a> · <a href="/es/skills/mantra-of-destruction">Mantra de destrucción</a> · <a href="/es/skills/seismic-cry">Grito sísmico</a> · <a href="/es/skills/snipers-mark">Señal del tirador</a> · <a href="/es/skills/soul-offering">Ofrenda de almas</a> · <a href="/es/skills/tornado">Tornado</a> · <a href="/es/skills/whispers-of-the-damned">Susurros de los condenados</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/lifetap">English</a> · <a href="/ru/skills/lifetap">Русский</a> · <a href="/de/skills/lifetap">Deutsch</a> · <a href="/fr/skills/lifetap">Français</a> · <a href="/pt/skills/lifetap">Português</a> · <a href="/tr/skills/lifetap">Türkçe</a> · <a href="/ko/skills/lifetap">한국어</a> · <a href="/ja/skills/lifetap">日本語</a> · <a href="/tw/skills/lifetap">繁體中文</a> · <a href="/th/skills/lifetap">ไทย</a></p></main></div>
   </body>
 </html>

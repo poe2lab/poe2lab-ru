@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/vruuns-aftermath" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/vruuns-aftermath" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/vruuns-aftermath" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/vruuns-aftermath" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/vruuns-aftermath" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/vruuns-aftermath" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/vruuns-aftermath" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/vruuns-aftermath" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/vruuns-aftermath" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Камни умений PoE 2","item":"https://poe2lab.net/ru/skills"},{"@type":"ListItem","position":3,"name":"Последствие Рууна (Vruun's Aftermath)","item":"https://poe2lab.net/ru/skills/vruuns-aftermath"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Последствие Рууна</h1><p>Усиливает боевые кличи, заставляя уничтожать ледяные кристаллы и куски льда. Усиленные умения улучшают дополнительные атаки, если уничтожат достаточно ледяных кристаллов и кусков льда.</p><ul><li>Усиленные боевые кличи заставляют ледяные кристаллы взрываться</li><li>Усиленные боевые кличи детонируют ваши ледяные фрагменты</li><li>Усиленные боевые кличи улучшают 3 дополнительных атак, если они разрушают суммарно как минимум 5кусков льда и ледяных фрагментов</li></ul><h3>О камне: Последствие Рууна</h3><p>Последствие Рууна — родословная поддержка в Path of Exile 2: в билде может быть только одна такая. Подходит к умениям: 9 из 314.</p><h3>Подходит к умениям</h3><p><a href="/ru/skills/ancestral-cry">Клич предков</a> · <a href="/ru/skills/arctic-howl">Арктический вой</a> · <a href="/ru/skills/ferocious-roar">Свирепый рёв</a> · <a href="/ru/skills/fortifying-cry">Укрепляющий клич</a> · <a href="/ru/skills/infernal-cry">Клич преисподней</a> · <a href="/ru/skills/intimidate">Устрашение</a> · <a href="/ru/skills/lunar-blessing">Лунное благословение</a> · <a href="/ru/skills/seismic-cry">Сейсмический клич</a> · <a href="/ru/skills/whispers-of-the-damned">Шёпот проклятых</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/vruuns-aftermath">English</a> · <a href="/de/skills/vruuns-aftermath">Deutsch</a> · <a href="/fr/skills/vruuns-aftermath">Français</a> · <a href="/es/skills/vruuns-aftermath">Español</a> · <a href="/pt/skills/vruuns-aftermath">Português</a> · <a href="/ko/skills/vruuns-aftermath">한국어</a> · <a href="/ja/skills/vruuns-aftermath">日本語</a> · <a href="/tw/skills/vruuns-aftermath">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Последствие Рууна</h1><p>Усиливает боевые кличи, заставляя уничтожать ледяные кристаллы и куски льда. Усиленные умения улучшают дополнительные атаки, если уничтожат достаточно ледяных кристаллов и кусков льда.</p><ul><li>Усиленные боевые кличи заставляют ледяные кристаллы взрываться</li><li>Усиленные боевые кличи детонируют ваши ледяные фрагменты</li><li>Усиленные боевые кличи улучшают 3 дополнительных атак, если они разрушают суммарно как минимум 5кусков льда и ледяных фрагментов</li></ul><h3>О камне: Последствие Рууна</h3><p>Последствие Рууна — родословная поддержка в Path of Exile 2: в билде может быть только одна такая. Подходит к умениям: 9 из 314.</p><h3>Подходит к умениям</h3><p><a href="/ru/skills/ancestral-cry">Клич предков</a> · <a href="/ru/skills/arctic-howl">Арктический вой</a> · <a href="/ru/skills/ferocious-roar">Свирепый рёв</a> · <a href="/ru/skills/fortifying-cry">Укрепляющий клич</a> · <a href="/ru/skills/infernal-cry">Клич преисподней</a> · <a href="/ru/skills/intimidate">Устрашение</a> · <a href="/ru/skills/lunar-blessing">Лунное благословение</a> · <a href="/ru/skills/seismic-cry">Сейсмический клич</a> · <a href="/ru/skills/whispers-of-the-damned">Шёпот проклятых</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/skills/vruuns-aftermath">English</a> · <a href="/de/skills/vruuns-aftermath">Deutsch</a> · <a href="/fr/skills/vruuns-aftermath">Français</a> · <a href="/es/skills/vruuns-aftermath">Español</a> · <a href="/pt/skills/vruuns-aftermath">Português</a> · <a href="/tr/skills/vruuns-aftermath">Türkçe</a> · <a href="/ko/skills/vruuns-aftermath">한국어</a> · <a href="/ja/skills/vruuns-aftermath">日本語</a> · <a href="/tw/skills/vruuns-aftermath">繁體中文</a> · <a href="/th/skills/vruuns-aftermath">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/withering-presence" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/withering-presence" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/withering-presence" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/withering-presence" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/withering-presence" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/withering-presence" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/withering-presence" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/withering-presence" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/withering-presence" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/de"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Fertigkeitengemmen","item":"https://poe2lab.net/de/skills"},{"@type":"ListItem","position":3,"name":"Verkümmernde Präsenz (Withering Presence)","item":"https://poe2lab.net/de/skills/withering-presence"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Verkümmernde Präsenz</h1><p>Erzeugt eine Aura, durch die Gegner in Eurer Präsenz in regelmäßigen Abständen verkümmert werden.</p><ul><li>Stärkung, Dauerhaft, Aura, Chaos, Dauer</li><li>Reservierung: 30 Wille</li></ul><h3>Über Verkümmernde Präsenz</h3><p>Verkümmernde Präsenz ist eine Willegemme in Path of Exile 2: ein dauerhafter Effekt, der Wille reserviert. Wird aus einer ungeschliffenen Gemme ab Stufe 4 geschliffen. Passende Unterstützungen: 38 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Wille</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>Verkümmerungsdauer beträgt 1 Sekunden</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/prolonged-duration-i">Verlängerte Dauer I</a> · <a href="/de/skills/clarity-i">Klarheit I</a> · <a href="/de/skills/mysticism-i">Mystizismus I</a> · <a href="/de/skills/prolonged-duration-ii">Verlängerte Dauer II</a> · <a href="/de/skills/strong-hearted">Hartgesotten</a> · <a href="/de/skills/clarity-ii">Klarheit II</a> · <a href="/de/skills/chaos-mastery">Chaosbeherrschung</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/ravenous-swarm">Gefräßiger Schwarm</a> · <a href="/de/skills/blasphemy">Blasphemie</a> · <a href="/de/skills/raging-spirits">Flammenschädel</a> · <a href="/de/skills/barrier-invocation">Barrierenbeschwörung</a> · <a href="/de/skills/cast-on-critical">Zaubern bei kritischem Treffer</a> · <a href="/de/skills/cast-on-minion-death">Zaubern bei Kreaturentod</a> · <a href="/de/skills/grim-feast">Grimmiges Festmahl</a> · <a href="/de/skills/sacrifice">Opfern</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/withering-presence">English</a> · <a href="/ru/skills/withering-presence">Русский</a> · <a href="/fr/skills/withering-presence">Français</a> · <a href="/es/skills/withering-presence">Español</a> · <a href="/pt/skills/withering-presence">Português</a> · <a href="/ko/skills/withering-presence">한국어</a> · <a href="/ja/skills/withering-presence">日本語</a> · <a href="/tw/skills/withering-presence">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Verkümmernde Präsenz</h1><p>Erzeugt eine Aura, durch die Gegner in Eurer Präsenz in regelmäßigen Abständen verkümmert werden.</p><ul><li>Stärkung, Dauerhaft, Aura, Chaos, Dauer</li><li>Reservierung: 30 Wille</li></ul><h3>Über Verkümmernde Präsenz</h3><p>Verkümmernde Präsenz ist eine Willegemme in Path of Exile 2: ein dauerhafter Effekt, der Wille reserviert. Wird aus einer ungeschliffenen Gemme ab Stufe 4 geschliffen. Passende Unterstützungen: 38 von 585.</p><h3>Werte nach Gemmenstufe</h3><table><tr><th>Stufe</th><th>Wille</th></tr><tr><td>1</td><td>30</td></tr><tr><td>5</td><td>30</td></tr><tr><td>10</td><td>30</td></tr><tr><td>15</td><td>30</td></tr><tr><td>20</td><td>30</td></tr></table><h3>Effekt von 20% Qualität</h3><ul><li>Verkümmerungsdauer beträgt 1 Sekunden</li></ul><h3>Empfohlene Unterstützungen</h3><p><a href="/de/skills/prolonged-duration-i">Verlängerte Dauer I</a> · <a href="/de/skills/clarity-i">Klarheit I</a> · <a href="/de/skills/mysticism-i">Mystizismus I</a> · <a href="/de/skills/prolonged-duration-ii">Verlängerte Dauer II</a> · <a href="/de/skills/strong-hearted">Hartgesotten</a> · <a href="/de/skills/clarity-ii">Klarheit II</a> · <a href="/de/skills/chaos-mastery">Chaosbeherrschung</a></p><h3>Ähnliche Fertigkeiten</h3><p><a href="/de/skills/ravenous-swarm">Gefräßiger Schwarm</a> · <a href="/de/skills/blasphemy">Blasphemie</a> · <a href="/de/skills/raging-spirits">Flammenschädel</a> · <a href="/de/skills/barrier-invocation">Barrierenbeschwörung</a> · <a href="/de/skills/cast-on-critical">Zaubern bei kritischem Treffer</a> · <a href="/de/skills/cast-on-minion-death">Zaubern bei Kreaturentod</a> · <a href="/de/skills/grim-feast">Grimmiges Festmahl</a> · <a href="/de/skills/sacrifice">Opfern</a></p><p><a href="/de">Build-Planer</a> · <a href="/de/tree">Passivbaum</a> · <a href="/de/items">Gegenstände</a> · <a href="/de/runes">Runen</a> · <a href="/de/skills">Fertigkeiten</a> · <a href="/de/library">Builds der Spieler</a> · <a href="/de/atlas">Atlas</a> · <a href="/de/about">Über die Seite</a> · <a href="/de/privacy">Datenschutz</a> · <a href="/skills/withering-presence">English</a> · <a href="/ru/skills/withering-presence">Русский</a> · <a href="/fr/skills/withering-presence">Français</a> · <a href="/es/skills/withering-presence">Español</a> · <a href="/pt/skills/withering-presence">Português</a> · <a href="/tr/skills/withering-presence">Türkçe</a> · <a href="/ko/skills/withering-presence">한국어</a> · <a href="/ja/skills/withering-presence">日本語</a> · <a href="/tw/skills/withering-presence">繁體中文</a> · <a href="/th/skills/withering-presence">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/khatals-rejuvenation" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/khatals-rejuvenation" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/khatals-rejuvenation" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/khatals-rejuvenation" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/khatals-rejuvenation" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/khatals-rejuvenation" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/khatals-rejuvenation" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/khatals-rejuvenation" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/khatals-rejuvenation" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Rejuvenecimiento de Khatal (Khatal's Rejuvenation)","item":"https://poe2lab.net/es/skills/khatals-rejuvenation"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Rejuvenecimiento de Khatal</h1><p>Asiste habilidades que generan remanentes. Recoger los remanentes de las habilidades asistidas otorga Rejuvenecimiento de Khatal.</p><ul><li>Los remanentes creados por las habilidades asistidas otorgan Rejuvenecimiento de Khatal cuando los recoges</li></ul><h3>Sobre Rejuvenecimiento de Khatal</h3><p>Rejuvenecimiento de Khatal es una asistencia de linaje de Path of Exile 2: una build solo puede tener una de cada. Sirve para 11 de 314 habilidades.</p><h3>Sirve para habilidades</h3><p><a href="/es/skills/frost-bomb">Bomba de escarcha</a> · <a href="/es/skills/grim-feast">Festín sombrío</a> · <a href="/es/skills/lightning-warp">Teletransporte de rayo</a> · <a href="/es/skills/lingering-illusion">Ilusión persistente</a> · <a href="/es/skills/living-bomb">Bomba viviente</a> · <a href="/es/skills/mana-remnants">Remanentes de maná</a> · <a href="/es/skills/orb-of-storms">Orbe de tormentas</a> · <a href="/es/skills/remnants-of-kalguur">Remanentes de Kalguur</a> · <a href="/es/skills/scrap-collector">Recolección de chatarra</a> · <a href="/es/skills/siphon-elements">Drenaje de elementos</a> · <a href="/es/skills/snap">Ruptura</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/khatals-rejuvenation">English</a> · <a href="/ru/skills/khatals-rejuvenation">Русский</a> · <a href="/de/skills/khatals-rejuvenation">Deutsch</a> · <a href="/fr/skills/khatals-rejuvenation">Français</a> · <a href="/pt/skills/khatals-rejuvenation">Português</a> · <a href="/ko/skills/khatals-rejuvenation">한국어</a> · <a href="/ja/skills/khatals-rejuvenation">日本語</a> · <a href="/tw/skills/khatals-rejuvenation">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Rejuvenecimiento de Khatal</h1><p>Asiste habilidades que generan remanentes. Recoger los remanentes de las habilidades asistidas otorga Rejuvenecimiento de Khatal.</p><ul><li>Los remanentes creados por las habilidades asistidas otorgan Rejuvenecimiento de Khatal cuando los recoges</li></ul><h3>Sobre Rejuvenecimiento de Khatal</h3><p>Rejuvenecimiento de Khatal es una asistencia de linaje de Path of Exile 2: una build solo puede tener una de cada. Sirve para 11 de 314 habilidades.</p><h3>Sirve para habilidades</h3><p><a href="/es/skills/frost-bomb">Bomba de escarcha</a> · <a href="/es/skills/grim-feast">Festín sombrío</a> · <a href="/es/skills/lightning-warp">Teletransporte de rayo</a> · <a href="/es/skills/lingering-illusion">Ilusión persistente</a> · <a href="/es/skills/living-bomb">Bomba viviente</a> · <a href="/es/skills/mana-remnants">Remanentes de maná</a> · <a href="/es/skills/orb-of-storms">Orbe de tormentas</a> · <a href="/es/skills/remnants-of-kalguur">Remanentes de Kalguur</a> · <a href="/es/skills/scrap-collector">Recolección de chatarra</a> · <a href="/es/skills/siphon-elements">Drenaje de elementos</a> · <a href="/es/skills/snap">Ruptura</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/khatals-rejuvenation">English</a> · <a href="/ru/skills/khatals-rejuvenation">Русский</a> · <a href="/de/skills/khatals-rejuvenation">Deutsch</a> · <a href="/fr/skills/khatals-rejuvenation">Français</a> · <a href="/pt/skills/khatals-rejuvenation">Português</a> · <a href="/tr/skills/khatals-rejuvenation">Türkçe</a> · <a href="/ko/skills/khatals-rejuvenation">한국어</a> · <a href="/ja/skills/khatals-rejuvenation">日本語</a> · <a href="/tw/skills/khatals-rejuvenation">繁體中文</a> · <a href="/th/skills/khatals-rejuvenation">ไทย</a></p></main></div>
   </body>
 </html>

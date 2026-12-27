@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/privacy" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/privacy" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/privacy" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/privacy" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/privacy" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/privacy" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/privacy" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/privacy" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/privacy" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"개인정보 처리방침","item":"https://poe2lab.net/ko/privacy"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>개인정보 처리방침</h1><p>poe2lab이 저장하는 데이터와 계정 삭제 방법.</p><p>로그인하지 않으면 서버에 아무것도 저장하지 않으며 빌드는 브라우저에만 있습니다.</p><p>로그인하면(Google, Discord, 이메일) 이메일 주소, Google 또는 Discord의 이름과 아바타(해당 방법으로 로그인한 경우), 저장한 빌드를 보관합니다. 본인의 빌드를 보여주기 위한 용도로만 사용합니다.</p><p>데이터는 Supabase(데이터베이스와 로그인)에 저장되고 사이트는 Cloudflare에서 호스팅됩니다. 어떤 정보도 판매하거나 공유하지 않으며 광고도 없습니다. Cloudflare는 익명 방문 통계(방문, 페이지, 국가)를 수집하며 쿠키나 다른 사이트에서의 추적은 없습니다.</p><p>짧은 링크가 있는 빌드는 링크를 가진 누구나 볼 수 있으며 이메일은 표시되지 않습니다. 🔒 버튼으로 링크 접근을 끌 수 있습니다.</p><p>언제든지 계정과 모든 빌드를 삭제할 수 있습니다: 계정 메뉴 → '계정 삭제'.</p><p>'의견 보내기' 버튼: 텍스트, 스크린샷, 답장 주소(입력한 경우), 빌드(첨부한 경우)를 확인과 수정 목적으로만 저장합니다. 운영자만 볼 수 있습니다.</p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/privacy">English</a> · <a href="/ru/privacy">Русский</a> · <a href="/de/privacy">Deutsch</a> · <a href="/fr/privacy">Français</a> · <a href="/es/privacy">Español</a> · <a href="/pt/privacy">Português</a> · <a href="/ja/privacy">日本語</a> · <a href="/tw/privacy">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>개인정보 처리방침</h1><p>poe2lab이 저장하는 데이터와 계정 삭제 방법.</p><p>로그인하지 않으면 서버에 아무것도 저장하지 않으며 빌드는 브라우저에만 있습니다.</p><p>로그인하면(Google, Discord, 이메일) 이메일 주소, Google 또는 Discord의 이름과 아바타(해당 방법으로 로그인한 경우), 저장한 빌드를 보관합니다. 본인의 빌드를 보여주기 위한 용도로만 사용합니다.</p><p>데이터는 Supabase(데이터베이스와 로그인)에 저장되고 사이트는 Cloudflare에서 호스팅됩니다. 어떤 정보도 판매하거나 공유하지 않으며 광고도 없습니다. Cloudflare는 익명 방문 통계(방문, 페이지, 국가)를 수집하며 쿠키나 다른 사이트에서의 추적은 없습니다.</p><p>짧은 링크가 있는 빌드는 링크를 가진 누구나 볼 수 있으며 이메일은 표시되지 않습니다. 🔒 버튼으로 링크 접근을 끌 수 있습니다.</p><p>언제든지 계정과 모든 빌드를 삭제할 수 있습니다: 계정 메뉴 → '계정 삭제'.</p><p>'의견 보내기' 버튼: 텍스트, 스크린샷, 답장 주소(입력한 경우), 빌드(첨부한 경우)를 확인과 수정 목적으로만 저장합니다. 운영자만 볼 수 있습니다.</p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/privacy">English</a> · <a href="/ru/privacy">Русский</a> · <a href="/de/privacy">Deutsch</a> · <a href="/fr/privacy">Français</a> · <a href="/es/privacy">Español</a> · <a href="/pt/privacy">Português</a> · <a href="/tr/privacy">Türkçe</a> · <a href="/ja/privacy">日本語</a> · <a href="/tw/privacy">繁體中文</a> · <a href="/th/privacy">ไทย</a></p></main></div>
   </body>
 </html>

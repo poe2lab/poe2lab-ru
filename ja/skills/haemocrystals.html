@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/haemocrystals" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/haemocrystals" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/haemocrystals" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/haemocrystals" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/haemocrystals" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/haemocrystals" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/haemocrystals" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/haemocrystals" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/haemocrystals" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"血の結晶 (Haemocrystals)","item":"https://poe2lab.net/ja/skills/haemocrystals"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>血の結晶</h1><p>プレイヤー自身が使用しヒットを与えるアタックスキルをサポートする。サポートされたスキルは出血を付与できなくなるが、ヒット時に出血状態の対象をヒットした時に血の結晶をトリガーし、爆発する血で満たされたフラグメントを放つ。</p><ul><li>サポートされたスキルは出血状態の対象にヒットを与えた時に血の結晶をトリガーする</li><li>対象に付与した出血が悪化した場合、血の結晶は投射物を+2個放つ</li><li>サポートされたスキルは出血を付与できなくなる</li></ul><h3>血の結晶について</h3><p>血の結晶は Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：2。 314個中140個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/haemorrhage">ヘモレージ</a> · <a href="/ja/skills/rake">レーキ</a> · <a href="/ja/skills/rapid-assault">ラピッドアサルト</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/haemocrystals">English</a> · <a href="/ru/skills/haemocrystals">Русский</a> · <a href="/de/skills/haemocrystals">Deutsch</a> · <a href="/fr/skills/haemocrystals">Français</a> · <a href="/es/skills/haemocrystals">Español</a> · <a href="/pt/skills/haemocrystals">Português</a> · <a href="/ko/skills/haemocrystals">한국어</a> · <a href="/tw/skills/haemocrystals">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>血の結晶</h1><p>プレイヤー自身が使用しヒットを与えるアタックスキルをサポートする。サポートされたスキルは出血を付与できなくなるが、ヒット時に出血状態の対象をヒットした時に血の結晶をトリガーし、爆発する血で満たされたフラグメントを放つ。</p><ul><li>サポートされたスキルは出血状態の対象にヒットを与えた時に血の結晶をトリガーする</li><li>対象に付与した出血が悪化した場合、血の結晶は投射物を+2個放つ</li><li>サポートされたスキルは出血を付与できなくなる</li></ul><h3>血の結晶について</h3><p>血の結晶は Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：2。 314個中140個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/haemorrhage">ヘモレージ</a> · <a href="/ja/skills/rake">レーキ</a> · <a href="/ja/skills/rapid-assault">ラピッドアサルト</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/haemocrystals">English</a> · <a href="/ru/skills/haemocrystals">Русский</a> · <a href="/de/skills/haemocrystals">Deutsch</a> · <a href="/fr/skills/haemocrystals">Français</a> · <a href="/es/skills/haemocrystals">Español</a> · <a href="/pt/skills/haemocrystals">Português</a> · <a href="/tr/skills/haemocrystals">Türkçe</a> · <a href="/ko/skills/haemocrystals">한국어</a> · <a href="/tw/skills/haemocrystals">繁體中文</a> · <a href="/th/skills/haemocrystals">ไทย</a></p></main></div>
   </body>
 </html>

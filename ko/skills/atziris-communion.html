@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/atziris-communion" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/atziris-communion" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/atziris-communion" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/atziris-communion" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/atziris-communion" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/atziris-communion" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/atziris-communion" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/atziris-communion" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/atziris-communion" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ko"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 스킬 젬","item":"https://poe2lab.net/ko/skills"},{"@type":"ListItem","position":3,"name":"앗지리의 성찬식 (Atziri's Communion)","item":"https://poe2lab.net/ko/skills/atziris-communion"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>앗지리의 성찬식</h1><p>유지형 스킬에 적용됩니다. 보조 대상 스킬이 정신력이 아닌 생명력을 점유합니다. 소환수를 생성하는 스킬에는 적용되지 않습니다.</p><ul><li>보조 대상 스킬이 생명력 최대치 중 기본 정신력 점유의 66%와 / 동일한 비율을 점유</li></ul><h3>앗지리의 성찬식 정보</h3><p>앗지리의 성찬식 — Path of Exile 2의 혈통 보조입니다. 빌드에 종류별로 하나만 사용할 수 있습니다. 스킬 314개 중 59개와 호환됩니다.</p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/atziris-communion">English</a> · <a href="/ru/skills/atziris-communion">Русский</a> · <a href="/de/skills/atziris-communion">Deutsch</a> · <a href="/fr/skills/atziris-communion">Français</a> · <a href="/es/skills/atziris-communion">Español</a> · <a href="/pt/skills/atziris-communion">Português</a> · <a href="/ja/skills/atziris-communion">日本語</a> · <a href="/tw/skills/atziris-communion">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>앗지리의 성찬식</h1><p>유지형 스킬에 적용됩니다. 보조 대상 스킬이 정신력이 아닌 생명력을 점유합니다. 소환수를 생성하는 스킬에는 적용되지 않습니다.</p><ul><li>보조 대상 스킬이 생명력 최대치 중 기본 정신력 점유의 66%와 / 동일한 비율을 점유</li></ul><h3>앗지리의 성찬식 정보</h3><p>앗지리의 성찬식 — Path of Exile 2의 혈통 보조입니다. 빌드에 종류별로 하나만 사용할 수 있습니다. 스킬 314개 중 59개와 호환됩니다.</p><p><a href="/ko">빌드 플래너</a> · <a href="/ko/tree">패시브 트리</a> · <a href="/ko/items">아이템</a> · <a href="/ko/runes">룬</a> · <a href="/ko/skills">스킬</a> · <a href="/ko/library">플레이어 빌드</a> · <a href="/ko/atlas">아틀라스</a> · <a href="/ko/about">사이트 소개</a> · <a href="/ko/privacy">개인정보 처리방침</a> · <a href="/skills/atziris-communion">English</a> · <a href="/ru/skills/atziris-communion">Русский</a> · <a href="/de/skills/atziris-communion">Deutsch</a> · <a href="/fr/skills/atziris-communion">Français</a> · <a href="/es/skills/atziris-communion">Español</a> · <a href="/pt/skills/atziris-communion">Português</a> · <a href="/tr/skills/atziris-communion">Türkçe</a> · <a href="/ja/skills/atziris-communion">日本語</a> · <a href="/tw/skills/atziris-communion">繁體中文</a> · <a href="/th/skills/atziris-communion">ไทย</a></p></main></div>
   </body>
 </html>

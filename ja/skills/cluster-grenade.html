@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/cluster-grenade" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/cluster-grenade" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/cluster-grenade" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/cluster-grenade" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/cluster-grenade" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/cluster-grenade" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/cluster-grenade" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/cluster-grenade" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/cluster-grenade" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"クラスターグレネード (Cluster Grenade)","item":"https://poe2lab.net/ja/skills/cluster-grenade"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>クラスターグレネード</h1><p>フューズが切れた時に爆発する、跳躍するグレネードを放つ。爆発した時に、ミニグレネードをリング状に放ち、そのミニグレネードは静止した時に爆発する。</p><ul><li>アタック, 投射物, 範囲効果, グレネード, 火</li><li>レベル20のコスト：マナ 99</li></ul><h3>クラスターグレネードについて</h3><p>クラスターグレネードは Path of Exile 2 のスキルジェムです。 レベル13以上のジェムの原石からカットできます。 対応サポート：585個中223個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>武器ダメージ</th><th>マナ</th></tr><tr><td>1</td><td>120%</td><td>14</td></tr><tr><td>5</td><td>174%</td><td>25</td></tr><tr><td>10</td><td>246%</td><td>42</td></tr><tr><td>15</td><td>342%</td><td>66</td></tr><tr><td>20</td><td>490%</td><td>99</td></tr></table><h3>品質20%の効果</h3><ul><li>クールダウン解消レートが20%増加する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/fire-attunement">ファイヤーアチューンメント</a> · <a href="/ja/skills/short-fuse-i">短縮起爆 I</a> · <a href="/ja/skills/adhesive-grenades-i">粘着グレネード I</a> · <a href="/ja/skills/adhesive-grenades-ii">粘着グレネード II</a> · <a href="/ja/skills/deliberation">歩行狙撃</a> · <a href="/ja/skills/cooldown-recovery-i">クールダウン解消 I</a> · <a href="/ja/skills/short-fuse-ii">短縮起爆 II</a> · <a href="/ja/skills/payload">二重起爆</a> · <a href="/ja/skills/planned-fuse">時限フューズ</a> · <a href="/ja/skills/second-wind-iii">セカンドウィンド III</a> · <a href="/ja/skills/elemental-armament-i">元素武装 I</a> · <a href="/ja/skills/magnified-area-i">効果範囲拡大 I</a> · <a href="/ja/skills/elemental-armament-ii">元素武装 II</a> · <a href="/ja/skills/long-fuse-ii">遅延起爆 II</a> · <a href="/ja/skills/cooldown-recovery-ii">クールダウン解消 II</a></p><h3>似たスキル</h3><p><a href="/ja/skills/explosive-grenade">エクスプローシブグレネード</a> · <a href="/ja/skills/gas-grenade">ガスグレネード</a> · <a href="/ja/skills/oil-grenade">オイルグレネード</a> · <a href="/ja/skills/explosive-shot">エクスプローシブショット</a> · <a href="/ja/skills/flash-grenade">フラッシュグレネード</a> · <a href="/ja/skills/incendiary-shot">インセンディアリーショット</a> · <a href="/ja/skills/siege-ballista">シージバリスタ</a> · <a href="/ja/skills/voltaic-grenade">ボルタイックグレネード</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/cluster-grenade">English</a> · <a href="/ru/skills/cluster-grenade">Русский</a> · <a href="/de/skills/cluster-grenade">Deutsch</a> · <a href="/fr/skills/cluster-grenade">Français</a> · <a href="/es/skills/cluster-grenade">Español</a> · <a href="/pt/skills/cluster-grenade">Português</a> · <a href="/ko/skills/cluster-grenade">한국어</a> · <a href="/tw/skills/cluster-grenade">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>クラスターグレネード</h1><p>フューズが切れた時に爆発する、跳躍するグレネードを放つ。爆発した時に、ミニグレネードをリング状に放ち、そのミニグレネードは静止した時に爆発する。</p><ul><li>アタック, 投射物, 範囲効果, グレネード, 火</li><li>レベル20のコスト：マナ 99</li></ul><h3>クラスターグレネードについて</h3><p>クラスターグレネードは Path of Exile 2 のスキルジェムです。 レベル13以上のジェムの原石からカットできます。 対応サポート：585個中223個。</p><h3>ジェムレベルごとの数値</h3><table><tr><th>レベル</th><th>武器ダメージ</th><th>マナ</th></tr><tr><td>1</td><td>120%</td><td>14</td></tr><tr><td>5</td><td>174%</td><td>25</td></tr><tr><td>10</td><td>246%</td><td>42</td></tr><tr><td>15</td><td>342%</td><td>66</td></tr><tr><td>20</td><td>490%</td><td>99</td></tr></table><h3>品質20%の効果</h3><ul><li>クールダウン解消レートが20%増加する</li></ul><h3>おすすめのサポート</h3><p><a href="/ja/skills/fire-attunement">ファイヤーアチューンメント</a> · <a href="/ja/skills/short-fuse-i">短縮起爆 I</a> · <a href="/ja/skills/adhesive-grenades-i">粘着グレネード I</a> · <a href="/ja/skills/adhesive-grenades-ii">粘着グレネード II</a> · <a href="/ja/skills/deliberation">歩行狙撃</a> · <a href="/ja/skills/cooldown-recovery-i">クールダウン解消 I</a> · <a href="/ja/skills/short-fuse-ii">短縮起爆 II</a> · <a href="/ja/skills/payload">二重起爆</a> · <a href="/ja/skills/planned-fuse">時限フューズ</a> · <a href="/ja/skills/second-wind-iii">セカンドウィンド III</a> · <a href="/ja/skills/elemental-armament-i">元素武装 I</a> · <a href="/ja/skills/magnified-area-i">効果範囲拡大 I</a> · <a href="/ja/skills/elemental-armament-ii">元素武装 II</a> · <a href="/ja/skills/long-fuse-ii">遅延起爆 II</a> · <a href="/ja/skills/cooldown-recovery-ii">クールダウン解消 II</a></p><h3>似たスキル</h3><p><a href="/ja/skills/explosive-grenade">エクスプローシブグレネード</a> · <a href="/ja/skills/gas-grenade">ガスグレネード</a> · <a href="/ja/skills/oil-grenade">オイルグレネード</a> · <a href="/ja/skills/explosive-shot">エクスプローシブショット</a> · <a href="/ja/skills/flash-grenade">フラッシュグレネード</a> · <a href="/ja/skills/incendiary-shot">インセンディアリーショット</a> · <a href="/ja/skills/siege-ballista">シージバリスタ</a> · <a href="/ja/skills/voltaic-grenade">ボルタイックグレネード</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/cluster-grenade">English</a> · <a href="/ru/skills/cluster-grenade">Русский</a> · <a href="/de/skills/cluster-grenade">Deutsch</a> · <a href="/fr/skills/cluster-grenade">Français</a> · <a href="/es/skills/cluster-grenade">Español</a> · <a href="/pt/skills/cluster-grenade">Português</a> · <a href="/tr/skills/cluster-grenade">Türkçe</a> · <a href="/ko/skills/cluster-grenade">한국어</a> · <a href="/tw/skills/cluster-grenade">繁體中文</a> · <a href="/th/skills/cluster-grenade">ไทย</a></p></main></div>
   </body>
 </html>

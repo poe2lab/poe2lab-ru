@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/forge-hammer" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/forge-hammer" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/forge-hammer" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/forge-hammer" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/forge-hammer" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/forge-hammer" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/forge-hammer" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/forge-hammer" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/forge-hammer" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tw"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 技能寶石","item":"https://poe2lab.net/tw/skills"},{"@type":"ListItem","position":3,"name":"鍛造之錘 (Forge Hammer)","item":"https://poe2lab.net/tw/skills/forge-hammer"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>鍛造之錘</h1><p>投擲一把熾熱的錘子重擊地面，並停留在原地。錘子停留在地面時，再次使用此技能會將錘子喚回，並重置技能冷卻時間。或者，在停留的錘子附近使用戰吼會使其碎裂，以螺旋狀釋放數道熔岩裂縫。</p><ul><li>攻擊, 近戰, 重擊, 範圍效果, 火焰, 持續時間</li><li>20 級消耗：60 魔力</li></ul><h3>關於鍛造之錘</h3><p>鍛造之錘是 Path of Exile 2 的技能寶石。 可由 9 級以上的未切割寶石切割而成。 相容輔助：247 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>武器傷害</th><th>魔力</th></tr><tr><td>1</td><td>185%</td><td>9</td></tr><tr><td>5</td><td>264%</td><td>15</td></tr><tr><td>10</td><td>354%</td><td>26</td></tr><tr><td>15</td><td>452%</td><td>40</td></tr><tr><td>20</td><td>577%</td><td>60</td></tr></table><h3>20% 品質的效果</h3><ul><li>增加10%冷卻時間恢復率</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/fist-of-war-i">拳霸 I</a> · <a href="/tw/skills/fire-attunement">火焰同調</a> · <a href="/tw/skills/fiery-death">火熱死寂</a> · <a href="/tw/skills/elemental-armament-ii">元素武裝 II</a> · <a href="/tw/skills/fist-of-war-ii">拳霸 II</a> · <a href="/tw/skills/prolonged-duration-ii">延長持續時間 II</a> · <a href="/tw/skills/magnified-area-ii">增幅光環 II</a> · <a href="/tw/skills/fire-exposure">火焰曝曬</a> · <a href="/tw/skills/rage-ii">盛怒 II</a> · <a href="/tw/skills/rageforged-i">盛怒鍛造 I</a> · <a href="/tw/skills/culmination-ii">頂點 II</a> · <a href="/tw/skills/fist-of-war-iii">拳霸 III</a> · <a href="/tw/skills/rage-i">盛怒 I</a> · <a href="/tw/skills/elemental-penetration">元素穿透</a></p><h3>相似技能</h3><p><a href="/tw/skills/ancestral-cry">先祖戰吼</a> · <a href="/tw/skills/molten-forge">炎火熔爐</a> · <a href="/tw/skills/volcanic-fissure">炎火脈動</a> · <a href="/tw/skills/earthshatter">碎地重擊</a> · <a href="/tw/skills/hammer-of-the-gods">眾神之錘</a> · <a href="/tw/skills/shockwave-totem">震波圖騰</a> · <a href="/tw/skills/stampede">踐踏</a> · <a href="/tw/skills/sunder">大地震擊</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/forge-hammer">English</a> · <a href="/ru/skills/forge-hammer">Русский</a> · <a href="/de/skills/forge-hammer">Deutsch</a> · <a href="/fr/skills/forge-hammer">Français</a> · <a href="/es/skills/forge-hammer">Español</a> · <a href="/pt/skills/forge-hammer">Português</a> · <a href="/ko/skills/forge-hammer">한국어</a> · <a href="/ja/skills/forge-hammer">日本語</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>鍛造之錘</h1><p>投擲一把熾熱的錘子重擊地面，並停留在原地。錘子停留在地面時，再次使用此技能會將錘子喚回，並重置技能冷卻時間。或者，在停留的錘子附近使用戰吼會使其碎裂，以螺旋狀釋放數道熔岩裂縫。</p><ul><li>攻擊, 近戰, 重擊, 範圍效果, 火焰, 持續時間</li><li>20 級消耗：60 魔力</li></ul><h3>關於鍛造之錘</h3><p>鍛造之錘是 Path of Exile 2 的技能寶石。 可由 9 級以上的未切割寶石切割而成。 相容輔助：247 / 585。</p><h3>各寶石等級的數值</h3><table><tr><th>等級</th><th>武器傷害</th><th>魔力</th></tr><tr><td>1</td><td>185%</td><td>9</td></tr><tr><td>5</td><td>264%</td><td>15</td></tr><tr><td>10</td><td>354%</td><td>26</td></tr><tr><td>15</td><td>452%</td><td>40</td></tr><tr><td>20</td><td>577%</td><td>60</td></tr></table><h3>20% 品質的效果</h3><ul><li>增加10%冷卻時間恢復率</li></ul><h3>推薦的輔助</h3><p><a href="/tw/skills/fist-of-war-i">拳霸 I</a> · <a href="/tw/skills/fire-attunement">火焰同調</a> · <a href="/tw/skills/fiery-death">火熱死寂</a> · <a href="/tw/skills/elemental-armament-ii">元素武裝 II</a> · <a href="/tw/skills/fist-of-war-ii">拳霸 II</a> · <a href="/tw/skills/prolonged-duration-ii">延長持續時間 II</a> · <a href="/tw/skills/magnified-area-ii">增幅光環 II</a> · <a href="/tw/skills/fire-exposure">火焰曝曬</a> · <a href="/tw/skills/rage-ii">盛怒 II</a> · <a href="/tw/skills/rageforged-i">盛怒鍛造 I</a> · <a href="/tw/skills/culmination-ii">頂點 II</a> · <a href="/tw/skills/fist-of-war-iii">拳霸 III</a> · <a href="/tw/skills/rage-i">盛怒 I</a> · <a href="/tw/skills/elemental-penetration">元素穿透</a></p><h3>相似技能</h3><p><a href="/tw/skills/ancestral-cry">先祖戰吼</a> · <a href="/tw/skills/molten-forge">炎火熔爐</a> · <a href="/tw/skills/volcanic-fissure">炎火脈動</a> · <a href="/tw/skills/earthshatter">碎地重擊</a> · <a href="/tw/skills/hammer-of-the-gods">眾神之錘</a> · <a href="/tw/skills/shockwave-totem">震波圖騰</a> · <a href="/tw/skills/stampede">踐踏</a> · <a href="/tw/skills/sunder">大地震擊</a></p><p><a href="/tw">流派規劃器</a> · <a href="/tw/tree">天賦樹</a> · <a href="/tw/items">物品</a> · <a href="/tw/runes">符文</a> · <a href="/tw/skills">技能</a> · <a href="/tw/library">玩家流派</a> · <a href="/tw/atlas">輿圖</a> · <a href="/tw/about">關於</a> · <a href="/tw/privacy">隱私權</a> · <a href="/skills/forge-hammer">English</a> · <a href="/ru/skills/forge-hammer">Русский</a> · <a href="/de/skills/forge-hammer">Deutsch</a> · <a href="/fr/skills/forge-hammer">Français</a> · <a href="/es/skills/forge-hammer">Español</a> · <a href="/pt/skills/forge-hammer">Português</a> · <a href="/tr/skills/forge-hammer">Türkçe</a> · <a href="/ko/skills/forge-hammer">한국어</a> · <a href="/ja/skills/forge-hammer">日本語</a> · <a href="/th/skills/forge-hammer">ไทย</a></p></main></div>
   </body>
 </html>

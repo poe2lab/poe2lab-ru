@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Круг уязвимости</h1><p>Лунный амулет · Амулет</p><ul><li>Требования: уровень 14</li></ul><ul><li>+(20-30) к максимуму энергетического щита</li><li>10% повышение скорости умений</li><li>(12-15)% повышение шанса критического удара</li><li>-10% к сопротивлению всем стихиям</li><li>(20-30)% увеличение урона</li><li>Даёт умение: Усиливающий медальон</li></ul><h3>О предмете: Круг уязвимости</h3><p>Круг уязвимости — уникальный предмет в Path of Exile 2 на базе «Лунный амулет», тип: Амулет. Требуется: уровень 14.</p><h3>Даёт умение: Усиливающий медальон</h3><p>Герой высвобождает дремлющую силу из своего амулета на короткое время, приобретая положительный эффект, который увеличивает бонусы, получаемые от надетого амулета. Поддержание накапливает стадии, делая положительный эффект сильнее и обновляя его длительность.</p><h3>База предмета</h3><p><a href="/ru/items/FourAmulet6">Лунный амулет</a></p><h3>Другие уникальные: Амулет</h3><p><a href="/ru/items/unique-the_anvil">Наковальня</a> · <a href="/ru/items/unique-yoke_of_suffering">Бремя страданий</a> · <a href="/ru/items/unique-carnage_heart">Сердце бойни</a> · <a href="/ru/items/unique-revered_resin">Почтенная смола</a> · <a href="/ru/items/unique-stone_of_lazhwar">Камень Лазвара</a> · <a href="/ru/items/unique-surefooted_sigil">Медальон твёрдого шага</a> · <a href="/ru/items/unique-idol_of_uldurn">Идол Улдурна</a> · <a href="/ru/items/unique-astramentis">Астраментис</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-rondel_of_fragility">English</a></p></main></div>

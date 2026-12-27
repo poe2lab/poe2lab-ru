@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/danse-macabre" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/danse-macabre" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/danse-macabre" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/danse-macabre" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/danse-macabre" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/danse-macabre" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/danse-macabre" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/danse-macabre" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/danse-macabre" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Danse Macabre","item":"https://poe2lab.net/skills/danse-macabre"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Danse Macabre</h1><p>Supports Offering Skills. Supported Skills have increased Buff effect and deal more damage, but will target an additional skeletal Minion when cast. If there is not an additional skeletal Minion to target, no damage or Buff effect will be granted.</p><ul><li>Supported Offering Skills have 30% increased Buff effect</li><li>Supported Offering Skills target an additional skeletal Minion / Support Effects are only applied if an additional skeletal Minion is targeted</li><li>Supported Offering Skills deal 30% more Damage</li></ul><h3>About Danse Macabre</h3><p>Danse Macabre is a support gem in Path of Exile 2. Support gem level: 2. Fits 3 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/bone-offering">Bone Offering</a> · <a href="/skills/pain-offering">Pain Offering</a> · <a href="/skills/soul-offering">Soul Offering</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/danse-macabre">Русский</a> · <a href="/de/skills/danse-macabre">Deutsch</a> · <a href="/fr/skills/danse-macabre">Français</a> · <a href="/es/skills/danse-macabre">Español</a> · <a href="/pt/skills/danse-macabre">Português</a> · <a href="/ko/skills/danse-macabre">한국어</a> · <a href="/ja/skills/danse-macabre">日本語</a> · <a href="/tw/skills/danse-macabre">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Danse Macabre</h1><p>Supports Offering Skills. Supported Skills have increased Buff effect and deal more damage, but will target an additional skeletal Minion when cast. If there is not an additional skeletal Minion to target, no damage or Buff effect will be granted.</p><ul><li>Supported Offering Skills have 30% increased Buff effect</li><li>Supported Offering Skills target an additional skeletal Minion / Support Effects are only applied if an additional skeletal Minion is targeted</li><li>Supported Offering Skills deal 30% more Damage</li></ul><h3>About Danse Macabre</h3><p>Danse Macabre is a support gem in Path of Exile 2. Support gem level: 2. Fits 3 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/bone-offering">Bone Offering</a> · <a href="/skills/pain-offering">Pain Offering</a> · <a href="/skills/soul-offering">Soul Offering</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/danse-macabre">Русский</a> · <a href="/de/skills/danse-macabre">Deutsch</a> · <a href="/fr/skills/danse-macabre">Français</a> · <a href="/es/skills/danse-macabre">Español</a> · <a href="/pt/skills/danse-macabre">Português</a> · <a href="/tr/skills/danse-macabre">Türkçe</a> · <a href="/ko/skills/danse-macabre">한국어</a> · <a href="/ja/skills/danse-macabre">日本語</a> · <a href="/tw/skills/danse-macabre">繁體中文</a> · <a href="/th/skills/danse-macabre">ไทย</a></p></main></div>
   </body>
 </html>

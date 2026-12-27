@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/shifting-rapid-casting" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/shifting-rapid-casting" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/shifting-rapid-casting" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/shifting-rapid-casting" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/shifting-rapid-casting" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/shifting-rapid-casting" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/shifting-rapid-casting" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/shifting-rapid-casting" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/shifting-rapid-casting" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Shifting Rapid Casting","item":"https://poe2lab.net/skills/shifting-rapid-casting"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Shifting Rapid Casting</h1><p>Supports Spells, causing them to cast faster for each different Spell you've cast in the last eight seconds.</p><ul><li>Supported Skills have 10% increased Cast Speed for each different Spell you've Cast in the last eight seconds</li></ul><h3>About Shifting Rapid Casting</h3><p>Shifting Rapid Casting is a support gem in Path of Exile 2. Support gem level: 5. Fits 65 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/arc">Arc</a> · <a href="/skills/comet">Comet</a> · <a href="/skills/detonate-dead">Detonate Dead</a> · <a href="/skills/fireball">Fireball</a> · <a href="/skills/firestorm">Firestorm</a> · <a href="/skills/flame-wall">Flame Wall</a> · <a href="/skills/frost-darts">Frost Darts</a> · <a href="/skills/frostbolt">Frostbolt</a> · <a href="/skills/hollow-shell">Hollow Shell</a> · <a href="/skills/ice-nova">Ice Nova</a> · <a href="/skills/lightning-conduit">Lightning Conduit</a> · <a href="/skills/lightning-warp">Lightning Warp</a> · <a href="/skills/snap">Snap</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/shifting-rapid-casting">Русский</a> · <a href="/de/skills/shifting-rapid-casting">Deutsch</a> · <a href="/fr/skills/shifting-rapid-casting">Français</a> · <a href="/es/skills/shifting-rapid-casting">Español</a> · <a href="/pt/skills/shifting-rapid-casting">Português</a> · <a href="/ko/skills/shifting-rapid-casting">한국어</a> · <a href="/ja/skills/shifting-rapid-casting">日本語</a> · <a href="/tw/skills/shifting-rapid-casting">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Shifting Rapid Casting</h1><p>Supports Spells, causing them to cast faster for each different Spell you've cast in the last eight seconds.</p><ul><li>Supported Skills have 10% increased Cast Speed for each different Spell you've Cast in the last eight seconds</li></ul><h3>About Shifting Rapid Casting</h3><p>Shifting Rapid Casting is a support gem in Path of Exile 2. Support gem level: 5. Fits 65 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/arc">Arc</a> · <a href="/skills/comet">Comet</a> · <a href="/skills/detonate-dead">Detonate Dead</a> · <a href="/skills/fireball">Fireball</a> · <a href="/skills/firestorm">Firestorm</a> · <a href="/skills/flame-wall">Flame Wall</a> · <a href="/skills/frost-darts">Frost Darts</a> · <a href="/skills/frostbolt">Frostbolt</a> · <a href="/skills/hollow-shell">Hollow Shell</a> · <a href="/skills/ice-nova">Ice Nova</a> · <a href="/skills/lightning-conduit">Lightning Conduit</a> · <a href="/skills/lightning-warp">Lightning Warp</a> · <a href="/skills/snap">Snap</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/shifting-rapid-casting">Русский</a> · <a href="/de/skills/shifting-rapid-casting">Deutsch</a> · <a href="/fr/skills/shifting-rapid-casting">Français</a> · <a href="/es/skills/shifting-rapid-casting">Español</a> · <a href="/pt/skills/shifting-rapid-casting">Português</a> · <a href="/tr/skills/shifting-rapid-casting">Türkçe</a> · <a href="/ko/skills/shifting-rapid-casting">한국어</a> · <a href="/ja/skills/shifting-rapid-casting">日本語</a> · <a href="/tw/skills/shifting-rapid-casting">繁體中文</a> · <a href="/th/skills/shifting-rapid-casting">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/snipe" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/snipe" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/snipe" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/snipe" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/snipe" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/snipe" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/snipe" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/snipe" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/snipe" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Disparo certero (Snipe)","item":"https://poe2lab.net/es/skills/snipe"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Disparo certero</h1><p>Canaliza para cargar tu arco antes de liberar un disparo poderoso. Si lo liberas en el momento perfecto, la flecha explotará al chocar y consumirá el congelamiento al impactar directamente. Si consume el congelamiento, se mejorará la explosión.</p><ul><li>Ataque, Proyectil, AdE, Hielo, Canalización, Compensación, Repetible</li></ul><h3>Sobre Disparo certero</h3><p>Disparo certero es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 3 o superior. Asistencias compatibles: 226 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Daño del arma</th></tr><tr><td>1</td><td>100%</td></tr><tr><td>5</td><td>142%</td></tr><tr><td>10</td><td>191%</td></tr><tr><td>15</td><td>244%</td></tr><tr><td>20</td><td>312%</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>El radio de la explosión es de 0,4 metros</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/hourglass">Reloj de arena</a> · <a href="/es/skills/window-of-opportunity-i">Ventana de oportunidad I</a> · <a href="/es/skills/brutality-i">Brutalidad I</a> · <a href="/es/skills/longshot-i">Tiro largo I</a> · <a href="/es/skills/brutality-ii">Brutalidad II</a> · <a href="/es/skills/steadfast-ii">Inalterable II</a> · <a href="/es/skills/impale">Empalar</a> · <a href="/es/skills/perfection">Perfección</a> · <a href="/es/skills/execute-ii">Ejecutar II</a> · <a href="/es/skills/pure-brutality">Brutalidad pura</a> · <a href="/es/skills/heft">Peso</a> · <a href="/es/skills/deadly-resolve">Resolución letal</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/detonating-arrow">Flecha detonadora</a> · <a href="/es/skills/freezing-salvo">Salva congelante</a> · <a href="/es/skills/shockchain-arrow">Flecha de cadena electrocutante</a> · <a href="/es/skills/electrocuting-arrow">Flecha paralizante</a> · <a href="/es/skills/escape-shot">Disparo de huida</a> · <a href="/es/skills/gas-arrow">Flecha de gas</a> · <a href="/es/skills/ice-shot">Disparo de hielo</a> · <a href="/es/skills/ice-tipped-arrows">Flechas de punta helada</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/snipe">English</a> · <a href="/ru/skills/snipe">Русский</a> · <a href="/de/skills/snipe">Deutsch</a> · <a href="/fr/skills/snipe">Français</a> · <a href="/pt/skills/snipe">Português</a> · <a href="/ko/skills/snipe">한국어</a> · <a href="/ja/skills/snipe">日本語</a> · <a href="/tw/skills/snipe">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Disparo certero</h1><p>Canaliza para cargar tu arco antes de liberar un disparo poderoso. Si lo liberas en el momento perfecto, la flecha explotará al chocar y consumirá el congelamiento al impactar directamente. Si consume el congelamiento, se mejorará la explosión.</p><ul><li>Ataque, Proyectil, AdE, Hielo, Canalización, Compensación, Repetible</li></ul><h3>Sobre Disparo certero</h3><p>Disparo certero es una gema de habilidad de Path of Exile 2. Se talla a partir de una gema sin tallar de nivel 3 o superior. Asistencias compatibles: 226 de 585.</p><h3>Valores por nivel de gema</h3><table><tr><th>Nivel</th><th>Daño del arma</th></tr><tr><td>1</td><td>100%</td></tr><tr><td>5</td><td>142%</td></tr><tr><td>10</td><td>191%</td></tr><tr><td>15</td><td>244%</td></tr><tr><td>20</td><td>312%</td></tr></table><h3>Efecto de un 20% de calidad</h3><ul><li>El radio de la explosión es de 0,4 metros</li></ul><h3>Asistencias recomendadas</h3><p><a href="/es/skills/hourglass">Reloj de arena</a> · <a href="/es/skills/window-of-opportunity-i">Ventana de oportunidad I</a> · <a href="/es/skills/brutality-i">Brutalidad I</a> · <a href="/es/skills/longshot-i">Tiro largo I</a> · <a href="/es/skills/brutality-ii">Brutalidad II</a> · <a href="/es/skills/steadfast-ii">Inalterable II</a> · <a href="/es/skills/impale">Empalar</a> · <a href="/es/skills/perfection">Perfección</a> · <a href="/es/skills/execute-ii">Ejecutar II</a> · <a href="/es/skills/pure-brutality">Brutalidad pura</a> · <a href="/es/skills/heft">Peso</a> · <a href="/es/skills/deadly-resolve">Resolución letal</a></p><h3>Habilidades similares</h3><p><a href="/es/skills/detonating-arrow">Flecha detonadora</a> · <a href="/es/skills/freezing-salvo">Salva congelante</a> · <a href="/es/skills/shockchain-arrow">Flecha de cadena electrocutante</a> · <a href="/es/skills/electrocuting-arrow">Flecha paralizante</a> · <a href="/es/skills/escape-shot">Disparo de huida</a> · <a href="/es/skills/gas-arrow">Flecha de gas</a> · <a href="/es/skills/ice-shot">Disparo de hielo</a> · <a href="/es/skills/ice-tipped-arrows">Flechas de punta helada</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/snipe">English</a> · <a href="/ru/skills/snipe">Русский</a> · <a href="/de/skills/snipe">Deutsch</a> · <a href="/fr/skills/snipe">Français</a> · <a href="/pt/skills/snipe">Português</a> · <a href="/tr/skills/snipe">Türkçe</a> · <a href="/ko/skills/snipe">한국어</a> · <a href="/ja/skills/snipe">日本語</a> · <a href="/tw/skills/snipe">繁體中文</a> · <a href="/th/skills/snipe">ไทย</a></p></main></div>
   </body>
 </html>

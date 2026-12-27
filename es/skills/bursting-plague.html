@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/bursting-plague" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/bursting-plague" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/bursting-plague" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/bursting-plague" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/bursting-plague" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/bursting-plague" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/bursting-plague" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/bursting-plague" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/bursting-plague" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Plaga pustulosa (Bursting Plague)","item":"https://poe2lab.net/es/skills/bursting-plague"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Plaga pustulosa</h1><p>Asiste cualquier habilidad que impacte para que los enemigos a los que envenene obtengan Plaga a lo largo del tiempo y exploten en un estallido de plaga al morir. No puede asistir las habilidades que usan los esbirros.</p><ul><li>El veneno de las habilidades asistidas también agrega un 100% de daño por segundo al enemigo en forma de plaga, hasta un máximo del 20% de la vida máxima del enemigo</li></ul><h3>Sobre Plaga pustulosa</h3><p>Plaga pustulosa es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 186 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/cobra-lash">Latigazo de cobra</a> · <a href="/es/skills/gas-arrow">Flecha de gas</a> · <a href="/es/skills/poisonburst-arrow">Flecha de estallido venenoso</a> · <a href="/es/skills/viper-strike">Golpe de víbora</a> · <a href="/es/skills/vipers-bite">Mordida de la víbora</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/bursting-plague">English</a> · <a href="/ru/skills/bursting-plague">Русский</a> · <a href="/de/skills/bursting-plague">Deutsch</a> · <a href="/fr/skills/bursting-plague">Français</a> · <a href="/pt/skills/bursting-plague">Português</a> · <a href="/ko/skills/bursting-plague">한국어</a> · <a href="/ja/skills/bursting-plague">日本語</a> · <a href="/tw/skills/bursting-plague">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Plaga pustulosa</h1><p>Asiste cualquier habilidad que impacte para que los enemigos a los que envenene obtengan Plaga a lo largo del tiempo y exploten en un estallido de plaga al morir. No puede asistir las habilidades que usan los esbirros.</p><ul><li>El veneno de las habilidades asistidas también agrega un 100% de daño por segundo al enemigo en forma de plaga, hasta un máximo del 20% de la vida máxima del enemigo</li></ul><h3>Sobre Plaga pustulosa</h3><p>Plaga pustulosa es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 2. Sirve para 186 de 314 habilidades.</p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/cobra-lash">Latigazo de cobra</a> · <a href="/es/skills/gas-arrow">Flecha de gas</a> · <a href="/es/skills/poisonburst-arrow">Flecha de estallido venenoso</a> · <a href="/es/skills/viper-strike">Golpe de víbora</a> · <a href="/es/skills/vipers-bite">Mordida de la víbora</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/bursting-plague">English</a> · <a href="/ru/skills/bursting-plague">Русский</a> · <a href="/de/skills/bursting-plague">Deutsch</a> · <a href="/fr/skills/bursting-plague">Français</a> · <a href="/pt/skills/bursting-plague">Português</a> · <a href="/tr/skills/bursting-plague">Türkçe</a> · <a href="/ko/skills/bursting-plague">한국어</a> · <a href="/ja/skills/bursting-plague">日本語</a> · <a href="/tw/skills/bursting-plague">繁體中文</a> · <a href="/th/skills/bursting-plague">ไทย</a></p></main></div>
   </body>
 </html>

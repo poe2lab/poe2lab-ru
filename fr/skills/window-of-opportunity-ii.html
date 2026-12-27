@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/window-of-opportunity-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/window-of-opportunity-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/window-of-opportunity-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/window-of-opportunity-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/window-of-opportunity-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/window-of-opportunity-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/window-of-opportunity-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/window-of-opportunity-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/window-of-opportunity-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Intervalle stratégique II (Window of Opportunity II)","item":"https://poe2lab.net/fr/skills/window-of-opportunity-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Intervalle stratégique II</h1><p>Modifie les Aptitudes de Canalisation qui ont des effets spéciaux si elles sont relâchées avec un Timing parfait, leur permettant d'infliger davantage de dégâts si elles sont relâchées avec un Timing parfait, mais réduisant la fenêtre de Timing parfait.</p><ul><li>La fenêtre de Timing parfait est -35% plus longue</li><li>Les Aptitudes modifiées ont 45% Davantage de Dégâts lorsqu'elles sont utilisées avec un Timing parfait</li></ul><h3>À propos : Intervalle stratégique II</h3><p>Intervalle stratégique II est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 5. Convient à 3 aptitudes sur 314.</p><h3>Autres paliers de ce soutien</h3><p><a href="/fr/skills/window-of-opportunity-i">Intervalle stratégique I</a></p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/gathering-storm">Tempête imminente</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/window-of-opportunity-ii">English</a> · <a href="/ru/skills/window-of-opportunity-ii">Русский</a> · <a href="/de/skills/window-of-opportunity-ii">Deutsch</a> · <a href="/es/skills/window-of-opportunity-ii">Español</a> · <a href="/pt/skills/window-of-opportunity-ii">Português</a> · <a href="/ko/skills/window-of-opportunity-ii">한국어</a> · <a href="/ja/skills/window-of-opportunity-ii">日本語</a> · <a href="/tw/skills/window-of-opportunity-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Intervalle stratégique II</h1><p>Modifie les Aptitudes de Canalisation qui ont des effets spéciaux si elles sont relâchées avec un Timing parfait, leur permettant d'infliger davantage de dégâts si elles sont relâchées avec un Timing parfait, mais réduisant la fenêtre de Timing parfait.</p><ul><li>La fenêtre de Timing parfait est -35% plus longue</li><li>Les Aptitudes modifiées ont 45% Davantage de Dégâts lorsqu'elles sont utilisées avec un Timing parfait</li></ul><h3>À propos : Intervalle stratégique II</h3><p>Intervalle stratégique II est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 5. Convient à 3 aptitudes sur 314.</p><h3>Autres paliers de ce soutien</h3><p><a href="/fr/skills/window-of-opportunity-i">Intervalle stratégique I</a></p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/gathering-storm">Tempête imminente</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/window-of-opportunity-ii">English</a> · <a href="/ru/skills/window-of-opportunity-ii">Русский</a> · <a href="/de/skills/window-of-opportunity-ii">Deutsch</a> · <a href="/es/skills/window-of-opportunity-ii">Español</a> · <a href="/pt/skills/window-of-opportunity-ii">Português</a> · <a href="/tr/skills/window-of-opportunity-ii">Türkçe</a> · <a href="/ko/skills/window-of-opportunity-ii">한국어</a> · <a href="/ja/skills/window-of-opportunity-ii">日本語</a> · <a href="/tw/skills/window-of-opportunity-ii">繁體中文</a> · <a href="/th/skills/window-of-opportunity-ii">ไทย</a></p></main></div>
   </body>
 </html>

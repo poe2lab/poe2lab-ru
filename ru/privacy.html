@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/privacy" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/privacy" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/privacy" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/privacy" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/privacy" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/privacy" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/privacy" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/privacy" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/privacy" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ru"},{"@type":"ListItem","position":2,"name":"Конфиденциальность","item":"https://poe2lab.net/ru/privacy"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Конфиденциальность</h1><p>Какие данные хранит poe2lab и как удалить аккаунт.</p><p>Без входа сайт ничего о вас не хранит на сервере: билд лежит только в вашем браузере.</p><p>Если вы входите (Google, Discord или почта), мы храним: адрес почты, имя и аватар из Google или Discord (если вход через них) и билды, которые вы сохранили. Это нужно только, чтобы показывать вам ваши билды.</p><p>Данные хранятся у Supabase (база данных и вход), сайт размещён на Cloudflare. Мы ничего не продаём и не передаём третьим лицам, рекламы нет. Cloudflare считает анонимную статистику посещений (сколько заходов, страницы, страны) — без cookie и без слежки за вами на других сайтах.</p><p>Билд с короткой ссылкой видит любой, у кого есть ссылка; ваша почта при этом не видна. Доступ по ссылке можно закрыть кнопкой 🔒.</p><p>Удалить аккаунт и все билды можно в любой момент: меню аккаунта → «Удалить аккаунт».</p><p>Кнопка «Сообщить»: мы храним текст, скриншоты, адрес для ответа (если указали) и билд (если приложили) — только чтобы разобраться и исправить. Это видим только мы.</p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/privacy">English</a> · <a href="/de/privacy">Deutsch</a> · <a href="/fr/privacy">Français</a> · <a href="/es/privacy">Español</a> · <a href="/pt/privacy">Português</a> · <a href="/ko/privacy">한국어</a> · <a href="/ja/privacy">日本語</a> · <a href="/tw/privacy">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Конфиденциальность</h1><p>Какие данные хранит poe2lab и как удалить аккаунт.</p><p>Без входа сайт ничего о вас не хранит на сервере: билд лежит только в вашем браузере.</p><p>Если вы входите (Google, Discord или почта), мы храним: адрес почты, имя и аватар из Google или Discord (если вход через них) и билды, которые вы сохранили. Это нужно только, чтобы показывать вам ваши билды.</p><p>Данные хранятся у Supabase (база данных и вход), сайт размещён на Cloudflare. Мы ничего не продаём и не передаём третьим лицам, рекламы нет. Cloudflare считает анонимную статистику посещений (сколько заходов, страницы, страны) — без cookie и без слежки за вами на других сайтах.</p><p>Билд с короткой ссылкой видит любой, у кого есть ссылка; ваша почта при этом не видна. Доступ по ссылке можно закрыть кнопкой 🔒.</p><p>Удалить аккаунт и все билды можно в любой момент: меню аккаунта → «Удалить аккаунт».</p><p>Кнопка «Сообщить»: мы храним текст, скриншоты, адрес для ответа (если указали) и билд (если приложили) — только чтобы разобраться и исправить. Это видим только мы.</p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/privacy">English</a> · <a href="/de/privacy">Deutsch</a> · <a href="/fr/privacy">Français</a> · <a href="/es/privacy">Español</a> · <a href="/pt/privacy">Português</a> · <a href="/tr/privacy">Türkçe</a> · <a href="/ko/privacy">한국어</a> · <a href="/ja/privacy">日本語</a> · <a href="/tw/privacy">繁體中文</a> · <a href="/th/privacy">ไทย</a></p></main></div>
   </body>
 </html>

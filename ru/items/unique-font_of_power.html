@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Купель силы</h1><p>Скипетр предвестия · Скипетр</p><ul><li>Дух: 150</li><li>Требования: уровень 16, сила 12, интеллект 25</li></ul><ul><li>(30-50)% увеличение духа</li><li>+(40-60) к максимуму маны</li><li>(20-30)% повышение скорости регенерации маны</li><li>Когда член группы в вашем присутствии сотворяет чары, вы жертвуете 20% маны и он похищает эту ману</li><li>Даёт умение: Злость</li></ul><h3>О предмете: Купель силы</h3><p>Купель силы — уникальный предмет в Path of Exile 2 на базе «Скипетр предвестия», тип: Скипетр. Требуется: уровень 16, сила 12, интеллект 25.</p><h3>Даёт умение: Злость</h3><p>Пока умение активно, герой излучает ауру, которая непрерывно накладывает критическую уязвимость на врагов в присутствии героя.</p><h3>База предмета</h3><p><a href="/ru/items/FourSceptre4">Скипетр предвестия</a></p><h3>Другие уникальные: Скипетр</h3><p><a href="/ru/items/unique-hand_of_weeping_black">Рука Чёрного Плача</a> · <a href="/ru/items/unique-the_dark_defiler">Тёмный осквернитель</a> · <a href="/ru/items/unique-death_s_hand">Рука смерти</a> · <a href="/ru/items/unique-sacred_flame">Священное пламя</a> · <a href="/ru/items/unique-the_sands_of_time">Пески времени</a> · <a href="/ru/items/unique-sylvan_s_effigy">Чучело сильвана</a> · <a href="/ru/items/unique-guiding_palm">Направляющая длань</a> · <a href="/ru/items/unique-guiding_palm_of_the_eye">Направляющая длань ока</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-font_of_power">English</a></p></main></div>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/retreat-iii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/retreat-iii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/retreat-iii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/retreat-iii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/retreat-iii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/retreat-iii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/retreat-iii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/retreat-iii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/retreat-iii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/es"},{"@type":"ListItem","position":2,"name":"Gemas de habilidad de Path of Exile 2","item":"https://poe2lab.net/es/skills"},{"@type":"ListItem","position":3,"name":"Retirada III (Retreat III)","item":"https://poe2lab.net/es/skills/retreat-iii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Retirada III</h1><p>Asiste habilidades que crean proyectiles. Las habilidades asistidas infligen más daño con proyectiles si has golpeado con un impacto cuerpo a cuerpo dañino recientemente, pero ellas mismas no pueden infligir daño cuerpo a cuerpo. </p><ul><li>Las habilidades asistidas no infligen daño cuerpo a cuerpo</li><li>Las habilidades asistidas infligen un 35% más de daño de proyectiles si has infligido daño a un enemigo con un impacto cuerpo a cuerpo recientemente</li></ul><h3>Sobre Retirada III</h3><p>Retirada III es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 5. Sirve para 48 de 314 habilidades.</p><h3>Otros grados de esta asistencia</h3><p><a href="/es/skills/retreat-i">Retirada I</a> · <a href="/es/skills/retreat-ii">Retirada II</a></p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/cobra-lash">Latigazo de cobra</a> · <a href="/es/skills/ethereal-knives">Cuchillos etéreos</a> · <a href="/es/skills/molten-blast">Explosión fundida</a> · <a href="/es/skills/oil-barrage">Aluvión de aceite</a> · <a href="/es/skills/pestilent-volley">Salva pestilente</a> · <a href="/es/skills/seething-metal">Metal hirviente</a> · <a href="/es/skills/twister">Torbellino</a> · <a href="/es/skills/whirlwind-lance">Lanzada de remolino</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/retreat-iii">English</a> · <a href="/ru/skills/retreat-iii">Русский</a> · <a href="/de/skills/retreat-iii">Deutsch</a> · <a href="/fr/skills/retreat-iii">Français</a> · <a href="/pt/skills/retreat-iii">Português</a> · <a href="/ko/skills/retreat-iii">한국어</a> · <a href="/ja/skills/retreat-iii">日本語</a> · <a href="/tw/skills/retreat-iii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Retirada III</h1><p>Asiste habilidades que crean proyectiles. Las habilidades asistidas infligen más daño con proyectiles si has golpeado con un impacto cuerpo a cuerpo dañino recientemente, pero ellas mismas no pueden infligir daño cuerpo a cuerpo. </p><ul><li>Las habilidades asistidas no infligen daño cuerpo a cuerpo</li><li>Las habilidades asistidas infligen un 35% más de daño de proyectiles si has infligido daño a un enemigo con un impacto cuerpo a cuerpo recientemente</li></ul><h3>Sobre Retirada III</h3><p>Retirada III es una gema de asistencia de Path of Exile 2. Nivel de la gema de asistencia: 5. Sirve para 48 de 314 habilidades.</p><h3>Otros grados de esta asistencia</h3><p><a href="/es/skills/retreat-i">Retirada I</a> · <a href="/es/skills/retreat-ii">Retirada II</a></p><h3>Recomendada para habilidades</h3><p><a href="/es/skills/cobra-lash">Latigazo de cobra</a> · <a href="/es/skills/ethereal-knives">Cuchillos etéreos</a> · <a href="/es/skills/molten-blast">Explosión fundida</a> · <a href="/es/skills/oil-barrage">Aluvión de aceite</a> · <a href="/es/skills/pestilent-volley">Salva pestilente</a> · <a href="/es/skills/seething-metal">Metal hirviente</a> · <a href="/es/skills/twister">Torbellino</a> · <a href="/es/skills/whirlwind-lance">Lanzada de remolino</a></p><p><a href="/es">Planificador</a> · <a href="/es/tree">Árbol de pasivas</a> · <a href="/es/items">Objetos</a> · <a href="/es/runes">Runas</a> · <a href="/es/skills">Habilidades</a> · <a href="/es/library">Builds de jugadores</a> · <a href="/es/atlas">Atlas</a> · <a href="/es/about">Acerca de</a> · <a href="/es/privacy">Privacidad</a> · <a href="/skills/retreat-iii">English</a> · <a href="/ru/skills/retreat-iii">Русский</a> · <a href="/de/skills/retreat-iii">Deutsch</a> · <a href="/fr/skills/retreat-iii">Français</a> · <a href="/pt/skills/retreat-iii">Português</a> · <a href="/tr/skills/retreat-iii">Türkçe</a> · <a href="/ko/skills/retreat-iii">한국어</a> · <a href="/ja/skills/retreat-iii">日本語</a> · <a href="/tw/skills/retreat-iii">繁體中文</a> · <a href="/th/skills/retreat-iii">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/hourglass" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/hourglass" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/hourglass" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/hourglass" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/hourglass" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/hourglass" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/hourglass" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/hourglass" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/hourglass" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/ja"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 スキルジェム一覧","item":"https://poe2lab.net/ja/skills"},{"@type":"ListItem","position":3,"name":"砂時計 (Hourglass)","item":"https://poe2lab.net/ja/skills/hourglass"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>砂時計</h1><p>プレイヤー自身が使用するダメージを与えるスキルをサポートし、与えるダメージを大幅に上昇させるが、長いクールダウンを持つようにする。すでにクールダウンを持つスキルをサポートできない。</p><ul><li>サポートされたスキルは10秒のクールダウンを持つ</li></ul><h3>砂時計について</h3><p>砂時計は Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：1。 314個中161個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/comet">コメット</a> · <a href="/ja/skills/frostflame-nova">フロストフレイムノヴァ</a> · <a href="/ja/skills/high-velocity-rounds">ハイベロシティーラウンド</a> · <a href="/ja/skills/snipe">スナイプ</a> · <a href="/ja/skills/spiral-volley">スパイラルボレー</a> · <a href="/ja/skills/walking-calamity">ウォーキングカラミティ</a> · <a href="/ja/skills/wind-serpents-fury">ウィンドサーペントの怒り</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/hourglass">English</a> · <a href="/ru/skills/hourglass">Русский</a> · <a href="/de/skills/hourglass">Deutsch</a> · <a href="/fr/skills/hourglass">Français</a> · <a href="/es/skills/hourglass">Español</a> · <a href="/pt/skills/hourglass">Português</a> · <a href="/ko/skills/hourglass">한국어</a> · <a href="/tw/skills/hourglass">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>砂時計</h1><p>プレイヤー自身が使用するダメージを与えるスキルをサポートし、与えるダメージを大幅に上昇させるが、長いクールダウンを持つようにする。すでにクールダウンを持つスキルをサポートできない。</p><ul><li>サポートされたスキルは10秒のクールダウンを持つ</li></ul><h3>砂時計について</h3><p>砂時計は Path of Exile 2 のサポートジェムです。 サポートジェムのレベル：1。 314個中161個のスキルに対応します。</p><h3>おすすめのスキル</h3><p><a href="/ja/skills/comet">コメット</a> · <a href="/ja/skills/frostflame-nova">フロストフレイムノヴァ</a> · <a href="/ja/skills/high-velocity-rounds">ハイベロシティーラウンド</a> · <a href="/ja/skills/snipe">スナイプ</a> · <a href="/ja/skills/spiral-volley">スパイラルボレー</a> · <a href="/ja/skills/walking-calamity">ウォーキングカラミティ</a> · <a href="/ja/skills/wind-serpents-fury">ウィンドサーペントの怒り</a></p><p><a href="/ja">ビルドプランナー</a> · <a href="/ja/tree">パッシブツリー</a> · <a href="/ja/items">アイテム</a> · <a href="/ja/runes">ルーン</a> · <a href="/ja/skills">スキル</a> · <a href="/ja/library">みんなのビルド</a> · <a href="/ja/atlas">アトラス</a> · <a href="/ja/about">このサイトについて</a> · <a href="/ja/privacy">プライバシー</a> · <a href="/skills/hourglass">English</a> · <a href="/ru/skills/hourglass">Русский</a> · <a href="/de/skills/hourglass">Deutsch</a> · <a href="/fr/skills/hourglass">Français</a> · <a href="/es/skills/hourglass">Español</a> · <a href="/pt/skills/hourglass">Português</a> · <a href="/tr/skills/hourglass">Türkçe</a> · <a href="/ko/skills/hourglass">한국어</a> · <a href="/tw/skills/hourglass">繁體中文</a> · <a href="/th/skills/hourglass">ไทย</a></p></main></div>
   </body>
 </html>

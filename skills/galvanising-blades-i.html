@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/galvanising-blades-i" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/galvanising-blades-i" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/galvanising-blades-i" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/galvanising-blades-i" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/galvanising-blades-i" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/galvanising-blades-i" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/galvanising-blades-i" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/galvanising-blades-i" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/galvanising-blades-i" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Galvanising Blades I","item":"https://poe2lab.net/skills/galvanising-blades-i"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Galvanising Blades I</h1><p>Supports Buried Blade skills, causing you and Allies to gain damage from nearby supported  Buried Blades.</p><ul><li>You and Allies deal 3% more Melee damage with Melee Weapons per Supported Buried Blade within 2 metres, up to a maximum of 5 Blades</li></ul><h3>About Galvanising Blades I</h3><p>Galvanising Blades I is a support gem in Path of Exile 2. Support gem level: 1. Fits 3 of 314 skills.</p><h3>Other tiers of this support</h3><p><a href="/skills/galvanising-blades-ii">Galvanising Blades II</a></p><h3>Recommended for skills</h3><p><a href="/skills/earthrend">Earthrend</a> · <a href="/skills/rain-of-steel">Rain of Steel</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/galvanising-blades-i">Русский</a> · <a href="/de/skills/galvanising-blades-i">Deutsch</a> · <a href="/fr/skills/galvanising-blades-i">Français</a> · <a href="/es/skills/galvanising-blades-i">Español</a> · <a href="/pt/skills/galvanising-blades-i">Português</a> · <a href="/ko/skills/galvanising-blades-i">한국어</a> · <a href="/ja/skills/galvanising-blades-i">日本語</a> · <a href="/tw/skills/galvanising-blades-i">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Galvanising Blades I</h1><p>Supports Buried Blade skills, causing you and Allies to gain damage from nearby supported  Buried Blades.</p><ul><li>You and Allies deal 3% more Melee damage with Melee Weapons per Supported Buried Blade within 2 metres, up to a maximum of 5 Blades</li></ul><h3>About Galvanising Blades I</h3><p>Galvanising Blades I is a support gem in Path of Exile 2. Support gem level: 1. Fits 3 of 314 skills.</p><h3>Other tiers of this support</h3><p><a href="/skills/galvanising-blades-ii">Galvanising Blades II</a></p><h3>Recommended for skills</h3><p><a href="/skills/earthrend">Earthrend</a> · <a href="/skills/rain-of-steel">Rain of Steel</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/galvanising-blades-i">Русский</a> · <a href="/de/skills/galvanising-blades-i">Deutsch</a> · <a href="/fr/skills/galvanising-blades-i">Français</a> · <a href="/es/skills/galvanising-blades-i">Español</a> · <a href="/pt/skills/galvanising-blades-i">Português</a> · <a href="/tr/skills/galvanising-blades-i">Türkçe</a> · <a href="/ko/skills/galvanising-blades-i">한국어</a> · <a href="/ja/skills/galvanising-blades-i">日本語</a> · <a href="/tw/skills/galvanising-blades-i">繁體中文</a> · <a href="/th/skills/galvanising-blades-i">ไทย</a></p></main></div>
   </body>
 </html>

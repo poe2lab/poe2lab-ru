@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/uruks-smelting" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/uruks-smelting" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/uruks-smelting" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/uruks-smelting" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/uruks-smelting" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/uruks-smelting" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/uruks-smelting" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/uruks-smelting" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/uruks-smelting" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Fundição de Uruk (Uruk's Smelting)","item":"https://poe2lab.net/pt/skills/uruks-smelting"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Fundição de Uruk</h1><p>Reforça qualquer habilidade, fazendo com que as quebras de armadura aplicadas por ela sejam mais fortes. Destruir totalmente a armadura com habilidades reforçadas aumenta de forma permanente o dano físico sofrido pelo alvo, até um limite.</p><ul><li>Ao destruir a armadura com habilidades reforçadas, os alvos afetados passam a sofrer dano físico aumentado em 5% de forma permanente, até 20%</li><li>Habilidades reforçadas quebram 70% mais armadura</li></ul><h3>Sobre Fundição de Uruk</h3><p>Fundição de Uruk é um Reforço de Origem de Path of Exile 2: uma build só pode ter um de cada. Serve para 314 de 314 habilidades.</p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/uruks-smelting">English</a> · <a href="/ru/skills/uruks-smelting">Русский</a> · <a href="/de/skills/uruks-smelting">Deutsch</a> · <a href="/fr/skills/uruks-smelting">Français</a> · <a href="/es/skills/uruks-smelting">Español</a> · <a href="/ko/skills/uruks-smelting">한국어</a> · <a href="/ja/skills/uruks-smelting">日本語</a> · <a href="/tw/skills/uruks-smelting">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Fundição de Uruk</h1><p>Reforça qualquer habilidade, fazendo com que as quebras de armadura aplicadas por ela sejam mais fortes. Destruir totalmente a armadura com habilidades reforçadas aumenta de forma permanente o dano físico sofrido pelo alvo, até um limite.</p><ul><li>Ao destruir a armadura com habilidades reforçadas, os alvos afetados passam a sofrer dano físico aumentado em 5% de forma permanente, até 20%</li><li>Habilidades reforçadas quebram 70% mais armadura</li></ul><h3>Sobre Fundição de Uruk</h3><p>Fundição de Uruk é um Reforço de Origem de Path of Exile 2: uma build só pode ter um de cada. Serve para 314 de 314 habilidades.</p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/uruks-smelting">English</a> · <a href="/ru/skills/uruks-smelting">Русский</a> · <a href="/de/skills/uruks-smelting">Deutsch</a> · <a href="/fr/skills/uruks-smelting">Français</a> · <a href="/es/skills/uruks-smelting">Español</a> · <a href="/tr/skills/uruks-smelting">Türkçe</a> · <a href="/ko/skills/uruks-smelting">한국어</a> · <a href="/ja/skills/uruks-smelting">日本語</a> · <a href="/tw/skills/uruks-smelting">繁體中文</a> · <a href="/th/skills/uruks-smelting">ไทย</a></p></main></div>
   </body>
 </html>

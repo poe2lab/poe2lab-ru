@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Ловец воплей</h1><p>Ревущий посох · Посох</p><ul><li>Требования: уровень 49, интеллект 87</li></ul><ul><li>На (83-97)% больше урона от чар</li><li>+30 к интеллекту</li><li>+3 к уровню всех камней умений физических чар</li><li>(20-30)% увеличение силы замедления накладываемых вами отрицательных эффектов</li><li>Не наносит урон от стихий</li><li>Пригвожденные вами враги усмиряются</li><li>50% повышение скорости накопления шкалы пригвождения</li><li>Вызывает срабатывание Вечных криков, когда вы пригвождаете цель</li><li>Даёт умение: Высвобождение</li><li>Даёт умение: Вечные крики</li></ul><h3>О предмете: Ловец воплей</h3><p>Ловец воплей — уникальный предмет в Path of Exile 2 на базе «Ревущий посох», тип: Посох. Требуется: уровень 49, интеллект 87.</p><h3>Даёт умение: Высвобождение</h3><p>Герой ненадолго наполняет себя магией времени, улучшая следующие самостоятельно сотворённые повторяемые чары так, что они повторяются несколько раз. Не может улучшить умения с перезарядкой.</p><h3>Даёт умение: Вечные крики</h3><p>Targets you Pin become assailed by horrific screams taking Physical Hit damage on an interval until they are no longer Pinned.</p><h3>База предмета</h3><p><a href="/ru/items/FourStaff10">Ревущий посох</a></p><h3>Другие уникальные: Посох</h3><p><a href="/ru/items/unique-the_burden_of_shadows">Гнёт теней</a> · <a href="/ru/items/unique-the_raven_s_flock">Стая Ворона</a> · <a href="/ru/items/unique-the_unborn_lich">Нерождённый лич</a> · <a href="/ru/items/unique-the_watcher_in_the_dark">Смотрящий в темноте</a> · <a href="/ru/items/unique-atziri_s_rule">Закон Атзири</a> · <a href="/ru/items/unique-sire_of_shards">Повелитель осколков</a> · <a href="/ru/items/unique-the_whispering_ice">Шепчущий лёд</a> · <a href="/ru/items/unique-the_searing_touch">Опаляющее касание</a></p><p><a href="/ru">Примерочная</a> · <a href="/ru/tree">Дерево</a> · <a href="/ru/items">Предметы</a> · <a href="/ru/runes">Руны</a> · <a href="/ru/skills">Умения</a> · <a href="/ru/library">Билды игроков</a> · <a href="/ru/atlas">Атлас</a> · <a href="/ru/about">О сайте</a> · <a href="/ru/privacy">Конфиденциальность</a> · <a href="/items/unique-screamcatcher">English</a></p></main></div>

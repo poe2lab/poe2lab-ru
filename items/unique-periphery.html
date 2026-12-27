@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -66,8 +66,8 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Periphery</h1><p>Heartwood Shortbow · Bow</p><ul><li>Physical Damage: 41–76</li><li>Critical Hit Chance: 5%</li><li>Attacks per Second: 1.43</li><li>Requires: level 67, Dexterity 134</li></ul><ul><li>Adds (48-59) to (75-97) Fire Damage</li><li>Adds (35-53) to (65-80) Cold Damage</li><li>Adds (1-8) to (123-152) Lightning Damage</li><li>(8-14)% increased Attack Speed</li><li>Elemental Damage from Hits Contributes to Flammability, Ignite, and Chill Magnitudes, Freeze Buildup, and Shock Chance</li><li>Grants Skill: Azmerian Swarms</li></ul><h3>About Periphery</h3><p>Periphery is a unique item in Path of Exile 2 based on Heartwood Shortbow, type: Bow. Requires: level 67, Dexterity 134.</p><h3>Grants skill: Azmerian Swarms</h3><p>While active, summons short-lived Azmerian Swarms when you kill enemies affected by Elemental Ailments or hit Rare or Unique enemies affected by Elemental Ailments. The swarms are untargetable Minions that pursue nearby enemies to Attack them and inflict Faerie Fire on Hit.</p><h3>Item base</h3><p><a href="/items/FourBowUnique1">Heartwood Shortbow</a></p><h3>Other uniques: Bow</h3><p><a href="/items/unique-lioneye_s_glare">Lioneye's Glare</a> · <a href="/items/unique-windripper">Windripper</a> · <a href="/items/unique-voltaxic_rift">Voltaxic Rift</a> · <a href="/items/unique-the_flame_of_hope">The Flame of Hope</a> · <a href="/items/unique-fairgraves_curse">Fairgraves' Curse</a> · <a href="/items/unique-slivertongue">Slivertongue</a> · <a href="/items/unique-death_s_harp">Death's Harp</a> · <a href="/items/unique-doomfletch">Doomfletch</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/items/unique-periphery">Русский</a></p></main></div>

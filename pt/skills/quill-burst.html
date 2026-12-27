@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/quill-burst" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/quill-burst" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/quill-burst" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/quill-burst" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/quill-burst" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/quill-burst" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/quill-burst" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/quill-burst" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/quill-burst" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Rajada de Cálamos (Quill Burst)","item":"https://poe2lab.net/pt/skills/quill-burst"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,11 +75,11 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
     <div id="root"><main class="prerender"><h1>Rajada de Cálamos</h1><p>Reforça habilidades de ataque corpo a corpo capazes de atingir. Essas habilidades ativam Rajada de Cálamos, que causa seu dano de espinhos em uma área ao redor do alvo atingido. Rajada de Cálamos só pode ser ativada ao atingir após você ter
- contra-atacado com dano de espinhos. Não funciona com habilidades usadas por lacaios.</p><ul><li>Habilidades reforçadas ativam Rajada de Cálamos em seus próximos 3 acertos após você contra-atacar com espinhos</li></ul><h3>Sobre Rajada de Cálamos</h3><p>Rajada de Cálamos é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 3. Serve para 77 de 314 habilidades.</p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/quill-burst">English</a> · <a href="/ru/skills/quill-burst">Русский</a> · <a href="/de/skills/quill-burst">Deutsch</a> · <a href="/fr/skills/quill-burst">Français</a> · <a href="/es/skills/quill-burst">Español</a> · <a href="/ko/skills/quill-burst">한국어</a> · <a href="/ja/skills/quill-burst">日本語</a> · <a href="/tw/skills/quill-burst">繁體中文</a></p></main></div>
+ contra-atacado com dano de espinhos. Não funciona com habilidades usadas por lacaios.</p><ul><li>Habilidades reforçadas ativam Rajada de Cálamos em seus próximos 3 acertos após você contra-atacar com espinhos</li></ul><h3>Sobre Rajada de Cálamos</h3><p>Rajada de Cálamos é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 3. Serve para 77 de 314 habilidades.</p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/quill-burst">English</a> · <a href="/ru/skills/quill-burst">Русский</a> · <a href="/de/skills/quill-burst">Deutsch</a> · <a href="/fr/skills/quill-burst">Français</a> · <a href="/es/skills/quill-burst">Español</a> · <a href="/tr/skills/quill-burst">Türkçe</a> · <a href="/ko/skills/quill-burst">한국어</a> · <a href="/ja/skills/quill-burst">日本語</a> · <a href="/tw/skills/quill-burst">繁體中文</a> · <a href="/th/skills/quill-burst">ไทย</a></p></main></div>
   </body>
 </html>

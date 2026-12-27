@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/delayed-gratification" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/delayed-gratification" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/delayed-gratification" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/delayed-gratification" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/delayed-gratification" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/delayed-gratification" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/delayed-gratification" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/delayed-gratification" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/delayed-gratification" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Skill Gems","item":"https://poe2lab.net/skills"},{"@type":"ListItem","position":3,"name":"Delayed Gratification","item":"https://poe2lab.net/skills/delayed-gratification"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Delayed Gratification</h1><p>Supports Skills with a Usage Condition. Supported Skills can be used an additional time after their Condition has been met, but meeting that Condition is harder.</p><ul><li>Conditional requirements of Supported Skills are 150% harder to meet</li><li>Supported Conditional Skills can be used an additional time within 10 seconds of using them after meeting their requirements</li></ul><h3>About Delayed Gratification</h3><p>Delayed Gratification is a support gem in Path of Exile 2. Support gem level: 2. Fits 20 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/ancestral-cry">Ancestral Cry</a> · <a href="/skills/eclipse">Eclipse</a> · <a href="/skills/hammer-of-the-gods">Hammer of the Gods</a> · <a href="/skills/mantra-of-destruction">Mantra of Destruction</a> · <a href="/skills/nightmare">Nightmare</a> · <a href="/skills/rain-of-steel">Rain of Steel</a> · <a href="/skills/spear-of-solaris">Spear of Solaris</a> · <a href="/skills/tempest-bell">Tempest Bell</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/delayed-gratification">Русский</a> · <a href="/de/skills/delayed-gratification">Deutsch</a> · <a href="/fr/skills/delayed-gratification">Français</a> · <a href="/es/skills/delayed-gratification">Español</a> · <a href="/pt/skills/delayed-gratification">Português</a> · <a href="/ko/skills/delayed-gratification">한국어</a> · <a href="/ja/skills/delayed-gratification">日本語</a> · <a href="/tw/skills/delayed-gratification">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Delayed Gratification</h1><p>Supports Skills with a Usage Condition. Supported Skills can be used an additional time after their Condition has been met, but meeting that Condition is harder.</p><ul><li>Conditional requirements of Supported Skills are 150% harder to meet</li><li>Supported Conditional Skills can be used an additional time within 10 seconds of using them after meeting their requirements</li></ul><h3>About Delayed Gratification</h3><p>Delayed Gratification is a support gem in Path of Exile 2. Support gem level: 2. Fits 20 of 314 skills.</p><h3>Recommended for skills</h3><p><a href="/skills/ancestral-cry">Ancestral Cry</a> · <a href="/skills/eclipse">Eclipse</a> · <a href="/skills/hammer-of-the-gods">Hammer of the Gods</a> · <a href="/skills/mantra-of-destruction">Mantra of Destruction</a> · <a href="/skills/nightmare">Nightmare</a> · <a href="/skills/rain-of-steel">Rain of Steel</a> · <a href="/skills/spear-of-solaris">Spear of Solaris</a> · <a href="/skills/tempest-bell">Tempest Bell</a></p><p><a href="/">Fitting room</a> · <a href="/tree">Passive tree</a> · <a href="/items">Items</a> · <a href="/runes">Runes</a> · <a href="/skills">Skills</a> · <a href="/library">Player builds</a> · <a href="/atlas">Atlas</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/ru/skills/delayed-gratification">Русский</a> · <a href="/de/skills/delayed-gratification">Deutsch</a> · <a href="/fr/skills/delayed-gratification">Français</a> · <a href="/es/skills/delayed-gratification">Español</a> · <a href="/pt/skills/delayed-gratification">Português</a> · <a href="/tr/skills/delayed-gratification">Türkçe</a> · <a href="/ko/skills/delayed-gratification">한국어</a> · <a href="/ja/skills/delayed-gratification">日本語</a> · <a href="/tw/skills/delayed-gratification">繁體中文</a> · <a href="/th/skills/delayed-gratification">ไทย</a></p></main></div>
   </body>
 </html>

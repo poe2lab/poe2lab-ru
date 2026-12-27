@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/hourglass" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/hourglass" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/hourglass" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/hourglass" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/hourglass" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/hourglass" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/hourglass" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/hourglass" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/hourglass" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/fr"},{"@type":"ListItem","position":2,"name":"Gemmes d'aptitude Path of Exile 2","item":"https://poe2lab.net/fr/skills"},{"@type":"ListItem","position":3,"name":"Sablier (Hourglass)","item":"https://poe2lab.net/fr/skills/hourglass"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Sablier</h1><p>Modifie n'importe quelle Aptitude qui inflige des dégâts et que vous utilisez vous-même, lui permettant d'infliger des dégâts bien plus conséquents, mais lui octroyant un long Temps de recharge. Ne peut pas modifier les Aptitudes qui disposent déjà d'un Temps de recharge.</p><ul><li>Les Aptitudes modifiées ont un Temps de Recharge de 10 secondes</li></ul><h3>À propos : Sablier</h3><p>Sablier est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 1. Convient à 161 aptitudes sur 314.</p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/comet">Comète</a> · <a href="/fr/skills/frostflame-nova">Nova de givreflamme</a> · <a href="/fr/skills/high-velocity-rounds">Carreaux à haute vélocité</a> · <a href="/fr/skills/snipe">Tir d'élite</a> · <a href="/fr/skills/spiral-volley">Volée en spirale</a> · <a href="/fr/skills/walking-calamity">Calamité ambulante</a> · <a href="/fr/skills/wind-serpents-fury">Furie du serpent des vents</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/hourglass">English</a> · <a href="/ru/skills/hourglass">Русский</a> · <a href="/de/skills/hourglass">Deutsch</a> · <a href="/es/skills/hourglass">Español</a> · <a href="/pt/skills/hourglass">Português</a> · <a href="/ko/skills/hourglass">한국어</a> · <a href="/ja/skills/hourglass">日本語</a> · <a href="/tw/skills/hourglass">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Sablier</h1><p>Modifie n'importe quelle Aptitude qui inflige des dégâts et que vous utilisez vous-même, lui permettant d'infliger des dégâts bien plus conséquents, mais lui octroyant un long Temps de recharge. Ne peut pas modifier les Aptitudes qui disposent déjà d'un Temps de recharge.</p><ul><li>Les Aptitudes modifiées ont un Temps de Recharge de 10 secondes</li></ul><h3>À propos : Sablier</h3><p>Sablier est une gemme de soutien de Path of Exile 2. Niveau de la gemme de soutien : 1. Convient à 161 aptitudes sur 314.</p><h3>Recommandé pour les aptitudes</h3><p><a href="/fr/skills/comet">Comète</a> · <a href="/fr/skills/frostflame-nova">Nova de givreflamme</a> · <a href="/fr/skills/high-velocity-rounds">Carreaux à haute vélocité</a> · <a href="/fr/skills/snipe">Tir d'élite</a> · <a href="/fr/skills/spiral-volley">Volée en spirale</a> · <a href="/fr/skills/walking-calamity">Calamité ambulante</a> · <a href="/fr/skills/wind-serpents-fury">Furie du serpent des vents</a></p><p><a href="/fr">Planificateur</a> · <a href="/fr/tree">Arbre des Talents</a> · <a href="/fr/items">Objets</a> · <a href="/fr/runes">Runes</a> · <a href="/fr/skills">Aptitudes</a> · <a href="/fr/library">Builds des joueurs</a> · <a href="/fr/atlas">Atlas</a> · <a href="/fr/about">À propos</a> · <a href="/fr/privacy">Confidentialité</a> · <a href="/skills/hourglass">English</a> · <a href="/ru/skills/hourglass">Русский</a> · <a href="/de/skills/hourglass">Deutsch</a> · <a href="/es/skills/hourglass">Español</a> · <a href="/pt/skills/hourglass">Português</a> · <a href="/tr/skills/hourglass">Türkçe</a> · <a href="/ko/skills/hourglass">한국어</a> · <a href="/ja/skills/hourglass">日本語</a> · <a href="/tw/skills/hourglass">繁體中文</a> · <a href="/th/skills/hourglass">ไทย</a></p></main></div>
   </body>
 </html>

@@ -11,14 +11,14 @@
     <script>
       (function () {
         var p = location.pathname, s = null;
-        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw)(\/|$)/.exec(p);
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
         if (m) { window.__poe2labLang = m[1]; return; }
         try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
-        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw)$/.test(s || "")) {
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
           s = navigator.language || "";
           s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
         }
-        if (!/^(ru|de|fr|es|pt|ko|ja|tw)$/.test(s)) return;
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
         window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
         document.documentElement.classList.add("relang");
         if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
@@ -57,9 +57,11 @@
     <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/refraction-ii" />
     <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/refraction-ii" />
     <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/refraction-ii" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/refraction-ii" />
     <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/refraction-ii" />
     <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/refraction-ii" />
     <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/refraction-ii" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/refraction-ii" />
     <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/refraction-ii" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/pt"},{"@type":"ListItem","position":2,"name":"Gemas de Habilidade de Path of Exile 2","item":"https://poe2lab.net/pt/skills"},{"@type":"ListItem","position":3,"name":"Refração II (Refraction II)","item":"https://poe2lab.net/pt/skills/refraction-ii"}]}</script>
     <meta property="og:type" content="website" />
@@ -73,10 +75,10 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/assets/index-DfCKB6We.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BmCsHPL0.css">
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
   </head>
   <body>
-    <div id="root"><main class="prerender"><h1>Refração II</h1><p>Reforça habilidades de estandarte. As auras dos estandartes posicionados por você ganham Blindagem Refrativa, um bônus que concede deflexão e faz a armadura reduzir parte do dano de ataque elemental.</p><ul><li>Blindagem Refrativa concede deflexão equivalente a 20% da evasão</li><li>Blindagem Refrativa faz com que 30% da armadura seja aplicado ao dano de ataques elementais sofridos</li></ul><h3>Sobre Refração II</h3><p>Refração II é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 3. Serve para 3 de 314 habilidades. Adiciona 10 à reserva de Espírito.</p><h3>Outros níveis deste reforço</h3><p><a href="/pt/skills/refraction-i">Refração I</a></p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/defiance-banner">Estandarte Desafiador</a> · <a href="/pt/skills/dread-banner">Estandarte Horrendo</a> · <a href="/pt/skills/war-banner">Estandarte de Guerra</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/refraction-ii">English</a> · <a href="/ru/skills/refraction-ii">Русский</a> · <a href="/de/skills/refraction-ii">Deutsch</a> · <a href="/fr/skills/refraction-ii">Français</a> · <a href="/es/skills/refraction-ii">Español</a> · <a href="/ko/skills/refraction-ii">한국어</a> · <a href="/ja/skills/refraction-ii">日本語</a> · <a href="/tw/skills/refraction-ii">繁體中文</a></p></main></div>
+    <div id="root"><main class="prerender"><h1>Refração II</h1><p>Reforça habilidades de estandarte. As auras dos estandartes posicionados por você ganham Blindagem Refrativa, um bônus que concede deflexão e faz a armadura reduzir parte do dano de ataque elemental.</p><ul><li>Blindagem Refrativa concede deflexão equivalente a 20% da evasão</li><li>Blindagem Refrativa faz com que 30% da armadura seja aplicado ao dano de ataques elementais sofridos</li></ul><h3>Sobre Refração II</h3><p>Refração II é uma Gema de Reforço de Path of Exile 2. Nível da Gema de Reforço: 3. Serve para 3 de 314 habilidades. Adiciona 10 à reserva de Espírito.</p><h3>Outros níveis deste reforço</h3><p><a href="/pt/skills/refraction-i">Refração I</a></p><h3>Recomendado para as habilidades</h3><p><a href="/pt/skills/defiance-banner">Estandarte Desafiador</a> · <a href="/pt/skills/dread-banner">Estandarte Horrendo</a> · <a href="/pt/skills/war-banner">Estandarte de Guerra</a></p><p><a href="/pt">Planejador</a> · <a href="/pt/tree">Árvore de Passivas</a> · <a href="/pt/items">Itens</a> · <a href="/pt/runes">Runas</a> · <a href="/pt/skills">Habilidades</a> · <a href="/pt/library">Builds dos jogadores</a> · <a href="/pt/atlas">Atlas</a> · <a href="/pt/about">Sobre</a> · <a href="/pt/privacy">Privacidade</a> · <a href="/skills/refraction-ii">English</a> · <a href="/ru/skills/refraction-ii">Русский</a> · <a href="/de/skills/refraction-ii">Deutsch</a> · <a href="/fr/skills/refraction-ii">Français</a> · <a href="/es/skills/refraction-ii">Español</a> · <a href="/tr/skills/refraction-ii">Türkçe</a> · <a href="/ko/skills/refraction-ii">한국어</a> · <a href="/ja/skills/refraction-ii">日本語</a> · <a href="/tw/skills/refraction-ii">繁體中文</a> · <a href="/th/skills/refraction-ii">ไทย</a></p></main></div>
   </body>
 </html>

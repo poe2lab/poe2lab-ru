@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Один адрес сайта: www и запасной *.pages.dev → poe2lab.net (иначе билд в браузере и вход живут отдельно на каждом адресе). -->
+    <script>if (/^(www\.poe2lab\.net|poe2lab\.pages\.dev)$/.test(location.hostname)) location.replace("https://poe2lab.net" + location.pathname + location.search + location.hash);</script>
+    <!-- Язык: английские страницы — /tree, остальные — /ru/tree, /de/tree… Посетителя, выбравшего другой язык (или с браузером на нём), с адреса без папки
+         переводим в папку языка без перезагрузки; английский текст страницы при этом прячем. Правила — те же, что в src/i18n.ts. -->
+    <style>.relang .prerender { visibility: hidden; }</style>
+    <script>
+      (function () {
+        var p = location.pathname, s = null;
+        var m = /^\/(ru|de|fr|es|pt|ko|ja|tw|th|tr)(\/|$)/.exec(p);
+        if (m) { window.__poe2labLang = m[1]; return; }
+        try { s = localStorage.getItem("poe2lab.lang"); } catch (e) {}
+        if (!/^(en|ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s || "")) {
+          s = navigator.language || "";
+          s = /^zh-(tw|hk|mo|hant)/i.test(s) ? "tw" : s.slice(0, 2).toLowerCase();
+        }
+        if (!/^(ru|de|fr|es|pt|ko|ja|tw|th|tr)$/.test(s)) return;
+        window.__poe2labLang = s; // нужен и ниже: какой перевод данных качать
+        document.documentElement.classList.add("relang");
+        if (!/^\/(b\/|feedback|stats)/.test(p)) history.replaceState(null, "", "/" + s + (p === "/" ? "" : p) + location.search + location.hash);
+      })();
+    </script>
+    <!-- Светлая тема — до отрисовки, чтобы не мигало тёмным (переключатель ☀/🌙 в шапке, src/lib/theme.ts). -->
+    <script>try { if (localStorage.getItem("poe2lab.theme") === "light") document.documentElement.classList.add("light"); } catch (e) {}</script>
+    <!-- Зеркало для России: там режут Cloudflare (доходит только начало ответа, ~16 КБ, — поэтому скрипт в самом верху, до текста страницы).
+         Если сайт за 15 с не загрузил данные (флаг __poe2labStarted ставит App.tsx), переходим на ru.poe2lab.net (GitHub Pages) с тем же адресом раздела. -->
+    <script>
+      if (location.hostname === "poe2lab.net") setTimeout(function () {
+        if (window.__poe2labStarted) return;
+        var m = document.createElement("p");
+        m.style.cssText = "color:#ccc;font:16px sans-serif;text-align:center;margin-top:40vh";
+        m.textContent = "Основной адрес не загружается — открываем зеркало ru.poe2lab.net… / Opening the mirror…";
+        document.body.appendChild(m);
+        location.replace("https://ru.poe2lab.net" + location.pathname + location.search + location.hash);
+      }, 15000);
+    </script>
+    <!-- Данные игры качаем сразу, параллельно со скриптом сайта (раньше ждали, пока он загрузится и запустится, ~0,4 с).
+         src/data.ts load() берёт готовый запрос отсюда; список — те же файлы, что в loadGameData. -->
+    <script>
+      window.__poe2labData = {};
+      ["meta","stats","items","uniques","mods","item_classes","classes","campaign_rewards","tree","tree_sprites","monster_levels","skills","supports","socketables","essences","socketable_stash","gems","unique_catalog","limbs"].concat(window.__poe2labLang ? ["l10n/" + window.__poe2labLang] : [])
+        .forEach(function (f) { try { window.__poe2labData[f + ".json"] = fetch("/data/" + f + ".json"); } catch (e) {} });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Pençe Saldırı (Pounce) — yetenek — PoE 2 | poe2lab</title>
+    <!-- Заголовок, описание, canonical и og у каждой страницы свои — подставляет scripts/prerender/entry.ts. -->
+    <!-- Для поиска и превью ссылок (Discord, Telegram). Имя GGG сюда не пишем; имя игры — можно (решение Дмитрия 2026-12-25). -->
+    <meta name="description" content="Pençe Saldırı (Pounce) — yetenek | Path of Exile 2. Bir kurtadam formuna şekil değiştirerek hedef konuma sıçrar ve indiği yerdeki alanda düşmanlara hasar…" />
+    <link rel="canonical" href="https://poe2lab.net/tr/skills/pounce" />
+    <link rel="alternate" hreflang="en" href="https://poe2lab.net/skills/pounce" />
+    <link rel="alternate" hreflang="ru" href="https://poe2lab.net/ru/skills/pounce" />
+    <link rel="alternate" hreflang="de" href="https://poe2lab.net/de/skills/pounce" />
+    <link rel="alternate" hreflang="fr" href="https://poe2lab.net/fr/skills/pounce" />
+    <link rel="alternate" hreflang="es" href="https://poe2lab.net/es/skills/pounce" />
+    <link rel="alternate" hreflang="pt" href="https://poe2lab.net/pt/skills/pounce" />
+    <link rel="alternate" hreflang="tr" href="https://poe2lab.net/tr/skills/pounce" />
+    <link rel="alternate" hreflang="ko" href="https://poe2lab.net/ko/skills/pounce" />
+    <link rel="alternate" hreflang="ja" href="https://poe2lab.net/ja/skills/pounce" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://poe2lab.net/tw/skills/pounce" />
+    <link rel="alternate" hreflang="th" href="https://poe2lab.net/th/skills/pounce" />
+    <link rel="alternate" hreflang="x-default" href="https://poe2lab.net/skills/pounce" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"poe2lab","item":"https://poe2lab.net/tr"},{"@type":"ListItem","position":2,"name":"Path of Exile 2 Yetenek Taşları","item":"https://poe2lab.net/tr/skills"},{"@type":"ListItem","position":3,"name":"Pençe Saldırı (Pounce)","item":"https://poe2lab.net/tr/skills/pounce"}]}</script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="poe2lab" />
+    <meta property="og:url" content="https://poe2lab.net/tr/skills/pounce" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:title" content="Pençe Saldırı (Pounce) — yetenek — PoE 2 | poe2lab" />
+    <meta property="og:description" content="Pençe Saldırı (Pounce) — yetenek | Path of Exile 2. Bir kurtadam formuna şekil değiştirerek hedef konuma sıçrar ve indiği yerdeki alanda düşmanlara hasar…" />
+    <!-- Картинка превью: public/img/og.png (scripts/og-image.mjs). -->
+    <meta property="og:image" content="https://poe2lab.net/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-Bu6__mjd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index--SedW_YT.css">
+  </head>
+  <body>
+    <div id="root"><main class="prerender"><h1>Pençe Saldırı</h1><p>Bir kurtadam formuna şekil değiştirerek hedef konuma sıçrar ve indiği yerdeki alanda düşmanlara hasar verir. Vurulan en yüksek nadirlik seviyesindeki düşman hedeflenerek Avcı İşareti tetiklenir. Bu yetenekte bir işaret taşı yuvalıysa Avcı İşareti yerine o işaret tetiklenir. Bu yeteneği kullanmak, sahip olduğun tüm kurt minyonlarının anında sıçramasını sağlar.</p><ul><li>Saldırı, Minyon, Şekil Değiştirme, Kurtadam, Tetik, Yakın Dövüş, Çarpma, Alan Etkisi, İşaret, Süre, Hareket, Meta</li><li>20. seviyede bedel: 102 mana</li></ul><h3>Pençe Saldırı hakkında</h3><p>Pençe Saldırı, Path of Exile 2'de bir yetenek taşıdır. 3. seviye veya üstü işlenmemiş taştan yapılır. Uyumlu destekler: 238 / 585.</p><h3>Taş seviyesine göre değerler</h3><table><tr><th>Seviye</th><th>Silah hasarı</th><th>Mana</th></tr><tr><td>1</td><td>100%</td><td>15</td></tr><tr><td>5</td><td>142%</td><td>25</td></tr><tr><td>10</td><td>191%</td><td>43</td></tr><tr><td>15</td><td>244%</td><td>68</td></tr><tr><td>20</td><td>312%</td><td>102</td></tr></table><h3>Önerilen destekler</h3><p><a href="/tr/skills/fist-of-war-i">Savaş Yumruğu I</a> · <a href="/tr/skills/opening-move">Açılış Hamlesi</a> · <a href="/tr/skills/mark-of-siphoning-i">Sömürü İşareti I</a> · <a href="/tr/skills/mark-for-death-i">Ölüm İşareti I</a> · <a href="/tr/skills/momentum">İvme</a> · <a href="/tr/skills/crater">Krater</a> · <a href="/tr/skills/fist-of-war-ii">Savaş Yumruğu II</a> · <a href="/tr/skills/close-combat-i">Yakın Dövüş I</a> · <a href="/tr/skills/heavy-swing">Ağır Savuruş</a> · <a href="/tr/skills/fist-of-war-iii">Savaş Yumruğu III</a> · <a href="/tr/skills/holy-descent">Kutsal İniş</a> · <a href="/tr/skills/close-combat-ii">Yakın Dövüş II</a> · <a href="/tr/skills/mark-for-death-ii">Ölüm İşareti II</a> · <a href="/tr/skills/mark-of-siphoning-ii">Sömürü İşareti II</a> · <a href="/tr/skills/eternal-mark">Ebedî İşaret</a> · <a href="/tr/skills/overabundance-i">Aşırı Bolluk I</a> · <a href="/tr/skills/overabundance-ii">Aşırı Bolluk II</a></p><h3>Benzer yetenekler</h3><p><a href="/tr/skills/furious-slam">Hiddetli Çarpma</a> · <a href="/tr/skills/fury-of-the-mountain">Dağın Öfkesi</a> · <a href="/tr/skills/lunar-blessing">Ay Kutsaması</a> · <a href="/tr/skills/rampage">Katliam</a> · <a href="/tr/skills/cross-slash">Çapraz Kesiş</a> · <a href="/tr/skills/devour">Tüket</a> · <a href="/tr/skills/lunar-assault">Hilal Taarruzu</a> · <a href="/tr/skills/walking-calamity">Yürüyen Felaket</a></p><p><a href="/tr">Kuşanma odası</a> · <a href="/tr/tree">Pasif ağacı</a> · <a href="/tr/items">Eşyalar</a> · <a href="/tr/runes">Rünler</a> · <a href="/tr/skills">Yetenekler</a> · <a href="/tr/library">Oyuncu yapıları</a> · <a href="/tr/atlas">Atlas</a> · <a href="/tr/about">Hakkında</a> · <a href="/tr/privacy">Gizlilik</a> · <a href="/skills/pounce">English</a> · <a href="/ru/skills/pounce">Русский</a> · <a href="/de/skills/pounce">Deutsch</a> · <a href="/fr/skills/pounce">Français</a> · <a href="/es/skills/pounce">Español</a> · <a href="/pt/skills/pounce">Português</a> · <a href="/ko/skills/pounce">한국어</a> · <a href="/ja/skills/pounce">日本語</a> · <a href="/tw/skills/pounce">繁體中文</a> · <a href="/th/skills/pounce">ไทย</a></p></main></div>
+  </body>
+</html>
